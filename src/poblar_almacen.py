@@ -334,11 +334,13 @@ def cargar_hechos(
         cur.execute(
             """INSERT INTO hechos_canonicos
                    (obra_id, fragmento_id, orden_en_fragmento, posicion_global,
-                    hecho, momento_canonico, atribucion_tipo, atribucion_personaje_id)
-               VALUES (%s, %s, %s, %s, %s, %s, %s, %s)""",
+                    hecho, momento_canonico, atribucion_tipo, atribucion_personaje_id,
+                    char_inicio, char_fin, posicion_dudosa)
+               VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)""",
             (obra_id, fragmento_id, indice, posicion_global,
              hecho["hecho"], hecho["momento_canonico"], atribucion_tipo,
-             atribucion_personaje_id),
+             atribucion_personaje_id, hecho.get("char_inicio"), hecho.get("char_fin"),
+             bool(hecho.get("posicion_dudosa", False))),
         )
 
 

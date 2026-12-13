@@ -3,6 +3,9 @@
 Construir el punto de lectura de cada caso, cargar los Cantos I-IV como una
 obra aparte en la base de prueba, medir cada caso y escribir el informe en
 NOVELA_SALIDA_LECTOR (por defecto .cache/lector/).
+
+'esperados' y 'fugas' son tramos del texto: un hecho de la respuesta es
+esperado (o fuga) si cubre alguno (tramos.py, docs/posicion_hechos.md).
 """
 
 from __future__ import annotations
@@ -14,6 +17,7 @@ from contextlib import contextmanager
 from pathlib import Path
 
 from almacen_prueba import FIJOS, FIJOS_III_IV, exports_de_prueba, obra_aparte
+from tramos import cubre_alguno
 
 RAIZ = Path(__file__).resolve().parents[2]
 CASOS = RAIZ / "tests" / "fijos" / "lector" / "casos.json"
@@ -33,11 +37,6 @@ def cargar_casos() -> list[dict]:
 
 def texto(orden: int) -> str:
     return (TEXTOS / f"iliada_canto_{CANTOS[orden]}.txt").read_text(encoding="utf-8")
-
-
-def hecho_id(referencia: str) -> int:
-    orden, indice = referencia.split(".")
-    return int(orden) * 10000 + int(indice)
 
 
 def punto(caso: dict, fragmento: str) -> tuple[int, int | None]:
@@ -67,16 +66,16 @@ def obra_del_banco(bd, modelo, destino: Path):
 
 
 def medir(caso: dict, respuesta) -> dict:
-    """Por caso: si llega algún hecho esperado y en qué puesto queda el
-    mejor, qué fugas llegan (debe ser ninguna) y cuántos hechos y pasajes."""
-    esperados = {hecho_id(r) for r in caso.get("esperados", [])}
-    fugas = {hecho_id(r) for r in caso.get("fugas", [])}
-    puestos = [h.puesto for h in respuesta.hechos if h.id in esperados]
+    """Por caso: si llega algún hecho que cubra un tramo esperado y en qué
+    puesto queda el mejor, qué hechos cubren un tramo de fuga (debe ser
+    ninguno) y cuántos hechos y pasajes."""
+    esperados = caso.get("esperados", [])
+    puestos = [h.puesto for h in respuesta.hechos if cubre_alguno(h, esperados)]
     return {
         "id": caso["id"], "categoria": caso["categoria"],
         "cubierto": bool(puestos) if esperados else None,
         "puesto": min(puestos) if puestos else None,
-        "fugas": sorted(h.id for h in respuesta.hechos if h.id in fugas),
+        "fugas": sorted(h.id for h in respuesta.hechos if cubre_alguno(h, caso.get("fugas", []))),
         "hechos": len(respuesta.hechos), "omitidos": respuesta.omitidos,
         "pasajes": len(respuesta.pasajes), "vias": respuesta.candidatos,
     }

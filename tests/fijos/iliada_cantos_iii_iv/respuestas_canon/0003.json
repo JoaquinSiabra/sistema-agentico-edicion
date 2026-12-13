@@ -6,29 +6,28 @@
     "Héctor",
     "Agamenón",
     "Ulises",
-    "Ayax Telamonio",
-    "Idomeneo",
+    "Helena",
     "Príamo",
     "Antenor",
-    "Helena",
     "Iris",
     "Venus",
     "Júpiter",
     "Minerva",
-    "Laódice",
-    "Etra",
-    "Climene",
+    "Idomeneo",
+    "Ayax Telamonio",
+    "Cástor",
+    "Pólux",
     "Taltibio",
     "Ideo",
+    "Licaón",
+    "Etra",
+    "Climene",
     "Pántoo",
     "Timetes",
     "Lampo",
     "Clitio",
     "Hicetaón",
     "Ucalegonte",
-    "Cástor",
-    "Pólux",
-    "Licaón",
     "Otreo",
     "Migdón"
   ],
@@ -41,138 +40,214 @@
     "Creta",
     "Frigia",
     "Meonia",
-    "Olimpo",
     "Sangario",
-    "Cránae",
-    "Ida",
+    "Olimpo",
+    "Escamandro",
     "puertas Esceas",
-    "Océano",
-    "Plutón"
+    "Cránae",
+    "Ida"
   ],
-  "organizaciones": [],
+  "organizaciones": [
+    "troyanos",
+    "aqueos",
+    "dardanios",
+    "cretenses",
+    "amazonas",
+    "pigmeos"
+  ],
   "objetos": [
     "cetro",
     "égida",
-    "casco de bronce",
-    "coraza",
-    "grebas",
-    "escudo",
-    "espada",
-    "lanza",
-    "cratera",
-    "copas de oro",
-    "odre de piel de cabra",
-    "corderos",
-    "carro"
+    "hecatombe"
   ],
   "hechos_canonicos": [
     {
-      "hecho": "Los teucros avanzaban chillando y gritando, mientras los aqueos marchaban en silencio respirando valor.",
-      "momento_canonico": "al inicio del fragmento, versos 1-9",
+      "hecho": "Los teucros avanzaban hacia la batalla chillando y gritando, como aves; los aqueos marchaban silenciosos, respirando valor y dispuestos a ayudarse mutuamente.",
+      "momento_canonico": "al inicio de la narración del Canto III",
+      "frases": [
+        6,
+        6
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Alejandro apareció en la primera fila de los teucros con una piel de leopardo en los hombros, el corvo arco, la espada y dos lanzas de broncínea punta, desafiando a los argivos al combate singular.",
-      "momento_canonico": "versos 15-20",
+      "hecho": "Alejandro apareció en la primera fila de los teucros con una piel de leopardo en los hombros, el corvo arco, la espada y dos lanzas de broncínea punta, desafiando a los más valientes argivos a combate singular.",
+      "momento_canonico": "cuando ambos ejércitos se acercaron el uno al otro",
+      "frases": [
+        8,
+        8
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Menelao se alegró al ver a Alejandro y saltó del carro al suelo sin dejar las armas para enfrentarle.",
-      "momento_canonico": "versos 21-29",
+      "hecho": "Menelao se alegró de ver a Alejandro y saltó del carro al suelo sin dejar las armas, dispuesto a castigarle.",
+      "momento_canonico": "tras la aparición de Alejandro en primera fila",
+      "frases": [
+        9,
+        9
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Alejandro, al distinguir a Menelao entre los combatientes, retrocedió atemorizado y desapareció entre los teucros.",
-      "momento_canonico": "versos 30-37",
+      "hecho": "Alejandro, al distinguir a Menelao entre los combatientes delanteros, retrocedió al grupo de sus amigos para librarse de la muerte.",
+      "momento_canonico": "tras el avance de Menelao hacia Alejandro",
+      "frases": [
+        10,
+        11
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Héctor reprendió a Alejandro con palabras injuriosas por su cobardía y por haber traído a Helena causando males a Troya.",
-      "momento_canonico": "versos 38-57",
+      "hecho": "Héctor reprendió a Alejandro con palabras injuriosas llamándole miserable, mujeriego y seductor, vergüenza y oprobio de los troyanos.",
+      "momento_canonico": "tras la retirada de Alejandro ante Menelao",
+      "frases": [
+        12,
+        19
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Alejandro propuso un combate singular entre él y Menelao por Helena y sus riquezas, con el vencedor llevándose mujer y bienes, y con los demás jurando paz y amistad.",
-      "momento_canonico": "versos 58-75",
+      "hecho": "Héctor acusó a Alejandro de haber cruzado el mar, visitado a extranjeros y traído a Helena, esposa de un hombre belicoso, siendo esta una plaga para su padre, la ciudad y el pueblo, y causa de vergüenza para él mismo.",
+      "momento_canonico": "en el discurso de reproche de Héctor a Alejandro",
+      "frases": [
+        16,
+        19
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Alejandro propuso que él y Menelao combatieran en solitario por Helena y sus riquezas, y que el vencedor se lleve a la mujer y las riquezas, mientras los demás juren paz y amistad.",
+      "momento_canonico": "en la respuesta de Alejandro a Héctor",
+      "frases": [
+        23,
+        23
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Alejandro"
       }
     },
     {
-      "hecho": "Héctor corrió al centro de ambos ejércitos, cogió la lanza por el medio y detuvo las falanges troyanas.",
-      "momento_canonico": "versos 76-81",
+      "hecho": "Héctor corrió al centro de ambos ejércitos con la lanza cogida por el medio y detuvo las falanges troyanas.",
+      "momento_canonico": "tras la propuesta de Alejandro",
+      "frases": [
+        25,
+        25
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Agamenón ordenó a los argivos que detuvieran el combate porque Héctor quería hablarles.",
-      "momento_canonico": "versos 82-83",
+      "hecho": "Los aqueos de larga cabellera arrojaron flechas, dardos y piedras a Héctor mientras estaba en el centro.",
+      "momento_canonico": "mientras Héctor detenía las falanges troyanas",
+      "frases": [
+        26,
+        26
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Héctor transmitió a ambos ejércitos la propuesta de Alejandro de combate singular por Helena y sus riquezas, con juramento de paz.",
-      "momento_canonico": "versos 86-94",
+      "hecho": "Agamenón ordenó a los argivos que detuvieran el ataque porque Héctor quería decirles algo.",
+      "momento_canonico": "mientras los aqueos arrojaban proyectiles a Héctor",
+      "frases": [
+        27,
+        28
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Menelao propuso traer un cordero blanco y una cordera negra para la Tierra y el Sol, y otro para Júpiter, y convocar a Príamo para que sancionara los juramentos en persona.",
-      "momento_canonico": "versos 97-110",
+      "hecho": "Héctor anunció a teucros y aqueos la propuesta de Alejandro: combate singular entre Alejandro y Menelao por Helena y sus riquezas, con juramento de paz y amistad para los demás.",
+      "momento_canonico": "en el discurso de Héctor ante ambos ejércitos",
+      "frases": [
+        32,
+        33
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Menelao pidió que se trajeran corderos para sacrificar a la Tierra, el Sol y Júpiter, y que se llamara a Príamo en persona para sancionar los juramentos.",
+      "momento_canonico": "en el discurso de Menelao ante los ejércitos",
+      "frases": [
+        37,
+        42
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Menelao"
       }
     },
     {
-      "hecho": "Menelao expresó desconfianza en los hijos de Príamo por ser soberbios y fementidos, temiendo que quebraran los juramentos.",
-      "momento_canonico": "versos 105-108",
+      "hecho": "Menelao justificó pedir la presencia de Príamo porque sus hijos son soberbios y fementidos, y el viejo tiene en cuenta lo pasado y lo futuro.",
+      "momento_canonico": "en el discurso de Menelao ante los ejércitos",
+      "frases": [
+        41,
+        42
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Menelao"
       }
     },
     {
-      "hecho": "Aqueos y teucros se alegraron con la esperanza de que iba a terminar la guerra, detuvieron los corceles, bajaron de los carros y dejaron la armadura en el suelo.",
-      "momento_canonico": "versos 111-115",
+      "hecho": "Aqueos y teucros se gozaron con la esperanza de que iba a terminar la guerra; detuvieron los corceles, bajaron de los carros y dejaron la armadura en el suelo.",
+      "momento_canonico": "tras el discurso de Menelao",
+      "frases": [
+        44,
+        49
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Héctor despachó dos heraldos a la ciudad para traer las víctimas y llamar a Príamo.",
-      "momento_canonico": "verso 116",
+      "hecho": "Héctor despachó dos heraldos a la ciudad para que trajeran víctimas y llamasen a Príamo.",
+      "momento_canonico": "tras el acuerdo de tregua entre ambos ejércitos",
+      "frases": [
+        50,
+        50
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Agamenón mandó a Taltibio que fuera a las naves por un cordero, y el heraldo obedeció.",
-      "momento_canonico": "versos 118-120",
+      "hecho": "Agamenón mandó a Taltibio que se llegara a las naves por un cordero.",
+      "momento_canonico": "tras el acuerdo de tregua entre ambos ejércitos",
+      "frases": [
+        51,
+        52
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
@@ -180,23 +255,35 @@
     },
     {
       "hecho": "Iris fue en busca de Helena tomando la figura de Laódice, mujer del rey Helicaón Antenórida, que era la más hermosa de las hijas de Príamo.",
-      "momento_canonico": "versos 121-124",
+      "momento_canonico": "mientras se preparaban las víctimas para los juramentos",
+      "frases": [
+        53,
+        53
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Helena estaba en el palacio tejiendo una gran tela doble purpúrea en la que entretejía los trabajos que teucros y aqueos habían padecido por ella.",
-      "momento_canonico": "versos 125-128",
+      "hecho": "Iris halló a Helena en el palacio tejiendo una gran tela doble, purpúrea, en la que entretejía los trabajos que teucros y aqueos habían padecido por ella.",
+      "momento_canonico": "tras acudir Iris al palacio en busca de Helena",
+      "frases": [
+        54,
+        54
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Iris dijo a Helena que Alejandro y Menelao combatirían por ella con ingentes lanzas y que el vencedor la llamaría su amada esposa.",
-      "momento_canonico": "versos 130-138",
+      "hecho": "Iris informó a Helena de que Alejandro y Menelao iban a luchar con lanzas por ella, y que el vencedor la llamaría su esposa.",
+      "momento_canonico": "en el discurso de Iris a Helena",
+      "frases": [
+        56,
+        58
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Iris"
@@ -204,15 +291,35 @@
     },
     {
       "hecho": "Iris infundió en el corazón de Helena dulce deseo de su anterior marido, de su ciudad y de sus padres.",
-      "momento_canonico": "verso 139",
+      "momento_canonico": "tras el discurso de Iris a Helena",
+      "frases": [
+        59,
+        59
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Helena salió al momento cubierta con blanco velo y derramando tiernas lágrimas, acompañada de dos doncellas: Etra, hija de Piteo, y Climene, la de los grandes ojos.",
-      "momento_canonico": "versos 141-144",
+      "hecho": "Helena salió cubierta con blanco velo y derramando lágrimas, acompañada de Etra, hija de Piteo, y Climene, la de los grandes ojos.",
+      "momento_canonico": "tras recibir el mensaje de Iris",
+      "frases": [
+        60,
+        60
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Helena llegó a las puertas Esceas.",
+      "momento_canonico": "tras salir del palacio",
+      "frases": [
+        61,
+        61
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
@@ -220,191 +327,323 @@
     },
     {
       "hecho": "En las puertas Esceas estaban Príamo, Pántoo, Timetes, Lampo, Clitio, Hicetaón, Ucalegonte y Antenor, ancianos del pueblo que no combatían por su vejez pero eran buenos arengadores.",
-      "momento_canonico": "versos 146-153",
+      "momento_canonico": "cuando Helena llegó a las puertas Esceas",
+      "frases": [
+        62,
+        63
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Los ancianos troyanos en la torre dijeron entre sí que Helena era tan hermosa como una diosa y que no era reprensible que aqueos y troyanos sufrieran males por ella, pero que sería mejor que se fuera en las naves antes de convertirse en una plaga.",
-      "momento_canonico": "versos 156-160",
+      "hecho": "Los ancianos troyanos, al ver a Helena, dijeron que no era reprensible que troyanos y aqueos sufrieran por una mujer tan hermosa como ella, pero aconsejaron que se fuera en las naves antes de que se convirtiera en una plaga.",
+      "momento_canonico": "cuando los ancianos vieron acercarse a Helena",
+      "frases": [
+        65,
+        66
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Príamo"
       }
     },
     {
-      "hecho": "Príamo llamó a Helena para que se sentara a su lado, declaró que no la consideraba culpable sino a los dioses que promovieron la guerra, y le pidió que le dijera quién era el gran aqueo que veía.",
-      "momento_canonico": "versos 161-170",
-      "atribucion": {
-        "tipo": "narrador_documental",
-        "personaje": null
-      }
-    },
-    {
-      "hecho": "Helena identificó a Agamenón como el poderosísimo Agamenón Atrida, buen rey y esforzado combatiente, y dijo que fue cuñado de ella.",
-      "momento_canonico": "versos 178-180",
-      "atribucion": {
-        "tipo": "afirmacion_interesada",
-        "personaje": "Helena"
-      }
-    },
-    {
-      "hecho": "Príamo declaró haber estado en Frigia y haber visto los pueblos de Otreo y de Migdón acampados a orillas del Sangario, y hallarse entre ellos como aliado cuando llegaron las varoniles amazonas, pero que no eran tantos como los aqueos.",
-      "momento_canonico": "versos 184-189",
+      "hecho": "Príamo llamó a Helena y le dijo que no la consideraba culpable sino a los dioses que promovieron la guerra.",
+      "momento_canonico": "en el diálogo de Príamo con Helena en la torre",
+      "frases": [
+        68,
+        68
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Príamo"
       }
     },
     {
-      "hecho": "Helena identificó al aqueo de menor estatura pero más espacioso de espaldas y pecho que recorría las filas como un carnero como el hijo de Laertes, el ingenioso Ulises, criado en la áspera Ítaca, hábil en urdir engaños y dar prudentes consejos.",
-      "momento_canonico": "versos 199-202",
+      "hecho": "Helena identificó al hombre que Príamo señalaba como Agamenón Atrida, buen rey y esforzado combatiente, que había sido cuñado de ella.",
+      "momento_canonico": "en respuesta a la pregunta de Príamo sobre Agamenón",
+      "frases": [
+        74,
+        74
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Helena"
       }
     },
     {
-      "hecho": "Antenor confirmó que Ulises vino como embajador con Menelao por Helena, y que los hospedó en su palacio.",
-      "momento_canonico": "versos 203-205",
+      "hecho": "Príamo dijo que en otro tiempo fue a la Frigia, en viñas abundosa, y vio a los pueblos de Otreo y de Migdón acampados a orillas del Sangario; entre ellos se hallaba como aliado el día en que llegaron las varoniles amazonas, y no eran tantos como los aqueos.",
+      "momento_canonico": "tras la identificación de Agamenón por Helena",
+      "frases": [
+        78,
+        80
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Príamo"
+      }
+    },
+    {
+      "hecho": "Helena identificó al segundo personaje señalado por Príamo como Ulises, hijo de Laertes, criado en la áspera Ítaca, hábil en urdir engaños y dar prudentes consejos.",
+      "momento_canonico": "cuando Príamo preguntó por el segundo personaje",
+      "frases": [
+        84,
+        84
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Helena"
+      }
+    },
+    {
+      "hecho": "Antenor dijo que Ulises había venido como embajador junto con Menelao, y que él los hospedó y agasajó en su palacio.",
+      "momento_canonico": "en la intervención de Antenor tras la identificación de Ulises",
+      "frases": [
+        86,
+        86
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Antenor"
       }
     },
     {
-      "hecho": "Antenor describió que en las reuniones Menelao hablaba de prisa y poco pero claramente, sin apartarse del asunto, mientras Ulises al levantarse permanecía con la vista baja y el cetro inmóvil, pareciendo un ignorante, pero cuando hablaba sus palabras eran tan poderosas que ningún mortal le disputaba.",
-      "momento_canonico": "versos 209-224",
+      "hecho": "Antenor describió que entre los troyanos reunidos Menelao sobresalía por sus anchas espaldas de pie, pero sentado era Ulises más majestuoso; Menelao hablaba poco y claramente sin ser verboso, mientras Ulises permanecía con vista baja y ojos en el suelo, pareciendo un ignorante, pero cuando hablaba nadie le disputaba.",
+      "momento_canonico": "en la descripción de Antenor sobre la embajada anterior",
+      "frases": [
+        87,
+        90
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Antenor"
       }
     },
     {
-      "hecho": "Helena identificó al aqueo alto que descollaba entre los argivos por su cabeza y anchas espaldas como el ingente Ayax Telamonio, antemural de los aqueos.",
-      "momento_canonico": "versos 228-229",
+      "hecho": "Helena identificó al tercer personaje señalado por Príamo como Ayax Telamonio, antemural de los aqueos.",
+      "momento_canonico": "cuando Príamo preguntó por el tercer personaje",
+      "frases": [
+        92,
+        92
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Helena"
       }
     },
     {
-      "hecho": "Helena señaló a Idomeneo entre los cretenses rodeado de los capitanes de sus tropas, e indicó que Menelao le hospedó muchas veces en su palacio cuando venía de Creta.",
-      "momento_canonico": "versos 230-233",
+      "hecho": "Helena identificó a Idomeneo como un dios entre los cretenses, rodeado de los capitanes de sus tropas, y dijo que Menelao le había hospedado muchas veces en su palacio cuando venía de Creta.",
+      "momento_canonico": "en la identificación de personajes desde la torre",
+      "frases": [
+        93,
+        94
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Helena"
       }
     },
     {
-      "hecho": "Helena no veía a Cástor, domador de caballos, ni a Pólux, excelente púgil, hermanos carnales suyos nacidos de su madre, y especuló con que no habrían venido o no querían entrar en combate para no hacerse partícipes de su deshonra.",
-      "momento_canonico": "versos 236-242",
+      "hecho": "Helena no veía entre los aqueos a Cástor, domador de caballos, y Pólux, excelente púgil, hermanos carnales que le dio su madre.",
+      "momento_canonico": "al continuar identificando personajes desde la torre",
+      "frases": [
+        95,
+        97
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Helena"
       }
     },
     {
-      "hecho": "Cástor y Pólux ya estaban muertos y la fértil tierra los tenía en su seno en Lacedemonia, en su misma patria.",
-      "momento_canonico": "verso 243-244",
+      "hecho": "Cástor y Pólux estaban muertos y la fértil tierra los tenía ya en su seno, en Lacedemonia, en su misma patria.",
+      "momento_canonico": "tras la pregunta de Helena sobre sus hermanos",
+      "frases": [
+        99,
+        99
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Los heraldos atravesaban la ciudad con los dos corderos y el vino en un odre de piel de cabra; el heraldo Ideo llevaba además una reluciente cratera y copas de oro.",
-      "momento_canonico": "versos 245-249",
+      "hecho": "Los heraldos atravesaban la ciudad con los dos corderos y el vino para los juramentos; el heraldo Ideo llevaba además una reluciente cratera y copas de oro.",
+      "momento_canonico": "mientras se desarrollaba la escena en la torre",
+      "frases": [
+        100,
+        101
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "El heraldo Ideo invitó a Príamo a bajar a la llanura para sancionar los fieles juramentos del combate singular entre Alejandro y Menelao.",
-      "momento_canonico": "versos 250-258",
+      "hecho": "Ideo invitó a Príamo a bajar a la llanura para sancionar los juramentos del combate singular entre Alejandro y Menelao.",
+      "momento_canonico": "cuando el heraldo Ideo se acercó a Príamo",
+      "frases": [
+        102,
+        103
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Príamo subió al carro con Antenor a su lado y guiaron los corceles hacia la llanura por las puertas Esceas.",
-      "momento_canonico": "versos 259-263",
+      "hecho": "Príamo mandó enganchar los caballos, subió al carro con Antenor y guiaron los corceles hacia la llanura por las puertas Esceas.",
+      "momento_canonico": "tras la invitación del heraldo Ideo a Príamo",
+      "frases": [
+        105,
+        108
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Agamenón y Ulises se levantaron, los heraldos juntaron las víctimas, mezclaron vinos en la cratera y dieron aguamanos a los reyes. El Atrida cortó pelo de la cabeza de los corderos con la daga y los heraldos lo repartieron a los próceres teucros y aquivos.",
-      "momento_canonico": "versos 264-275",
+      "hecho": "Cuando llegaron al campo, Agamenón y Ulises se levantaron; los heraldos juntaron las víctimas, mezclaron vinos en la cratera y dieron aguamanos a los reyes.",
+      "momento_canonico": "al llegar Príamo y Antenor al espacio entre los ejércitos",
+      "frases": [
+        109,
+        110
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Agamenón oró en voz alta invocando a Júpiter, al Sol, a los ríos, a la Tierra y a los dioses del inframundo como testigos del juramento: si Alejandro mata a Menelao, Helena y las riquezas serían suyas y los aqueos volverían; si Menelao mata a Alejandro, los troyanos devolverán a Helena y las riquezas y pagarán indemnización; si Príamo y sus hijos se niegan, Agamenón seguirá combatiendo.",
-      "momento_canonico": "versos 276-291",
+      "hecho": "El Atrida cortó con la daga pelo de la cabeza de los corderos, y los heraldos lo repartieron a los próceres teucros y aquivos.",
+      "momento_canonico": "durante la ceremonia de juramentos en la llanura",
+      "frases": [
+        111,
+        111
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Agamenón pronunció el juramento invocando a Júpiter, el Sol, los ríos, la Tierra y los dioses infernales: si Alejandro mata a Menelao, Helena y las riquezas son suyas y los aqueos vuelven; si Menelao mata a Alejandro, los troyanos devuelven a Helena y las riquezas y pagan indemnización; y si Príamo y sus hijos se niegan a pagar, Agamenón seguirá combatiendo hasta terminar la guerra.",
+      "momento_canonico": "en la plegaria-juramento de Agamenón ante ambos ejércitos",
+      "frases": [
+        113,
+        119
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Agamenón"
       }
     },
     {
-      "hecho": "Agamenón cortó el cuello a los corderos y los puso en el suelo; llenaron las copas en la cratera y derramaron el vino orando a los dioses.",
-      "momento_canonico": "versos 292-297",
+      "hecho": "Agamenón cortó el cuello a los corderos y los puso palpitantes pero sin vida en el suelo.",
+      "momento_canonico": "tras pronunciar el juramento",
+      "frases": [
+        120,
+        120
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Júpiter no ratificó el voto de aqueos y teucros.",
-      "momento_canonico": "verso 302",
+      "hecho": "Algunos de los aqueos y de los teucros pronunciaron una maldición sobre quienes quebrantasen los juramentos.",
+      "momento_canonico": "tras el sacrificio de los corderos",
+      "frases": [
+        122,
+        125
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Príamo declaró que regresaría a Ilión porque no podía ver a su hijo combatir con Menelao, y que Júpiter y los dioses saben para cuál de ellos tiene el destino preparada la muerte.",
-      "momento_canonico": "versos 304-309",
+      "hecho": "Júpiter no ratificó el voto.",
+      "momento_canonico": "tras las imprecaciones de aqueos y teucros",
+      "frases": [
+        126,
+        126
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Príamo dijo que regresaría a Ilión porque no podría ver con sus ojos a su hijo combatiendo con Menelao.",
+      "momento_canonico": "tras los juramentos en la llanura",
+      "frases": [
+        128,
+        130
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Príamo"
       }
     },
     {
-      "hecho": "Príamo y Antenor volvieron a Ilión en el carro.",
-      "momento_canonico": "versos 310-313",
+      "hecho": "Príamo colocó los corderos en el carro, subió con Antenor y volvieron a Ilión.",
+      "momento_canonico": "tras el discurso de Príamo",
+      "frases": [
+        131,
+        132
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Héctor y Ulises midieron el campo y echaron dos suertes en un casco de bronce para decidir quién arrojaría primero la lanza; saltó la suerte de Paris.",
-      "momento_canonico": "versos 314-325",
+      "hecho": "Héctor y Ulises midieron el campo y echando dos suertes en un casco de bronce lo meneaban para decidir quién arrojaría primero la lanza.",
+      "momento_canonico": "tras la partida de Príamo",
+      "frases": [
+        133,
+        133
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Alejandro se armó con grebas ajustadas con broches de plata, la coraza de su hermano Licaón, espada de bronce con clavos de plata, escudo grande y fuerte, casco con penacho de crines de caballo y una lanza.",
-      "momento_canonico": "versos 330-338",
+      "hecho": "Al agitar las suertes saltó la de Paris, determinando que Alejandro arrojaría primero.",
+      "momento_canonico": "durante el sorteo entre Héctor y Ulises",
+      "frases": [
+        139,
+        139
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Alejandro arrojó primero la luenga lanza y dio en el escudo de Menelao sin romperlo; la punta se torció.",
-      "momento_canonico": "versos 346-349",
+      "hecho": "Alejandro se armó con grebas ajustadas con broches de plata, la coraza de su hermano Licaón, una espada de bronce guarnecida con clavos de plata, el grande y fuerte escudo, un hermoso casco con penacho de crines de caballo y una lanza; Menelao se armó de igual manera.",
+      "momento_canonico": "tras el sorteo, antes del combate singular",
+      "frases": [
+        141,
+        142
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Alejandro arrojó primero su lanza y dio en el escudo de Menelao sin romperlo; la punta se torció al chocar.",
+      "momento_canonico": "al inicio del combate singular",
+      "frases": [
+        145,
+        145
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
@@ -412,127 +651,239 @@
     },
     {
       "hecho": "Menelao oró a Júpiter para que le permitiera castigar a Alejandro que le ofendió primero.",
-      "momento_canonico": "versos 351-354",
+      "momento_canonico": "antes de arrojar su lanza en el combate singular",
+      "frases": [
+        147,
+        148
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Menelao"
       }
     },
     {
-      "hecho": "La lanza de Menelao atravesó el escudo y la coraza de Alejandro y rasgó la túnica; Alejandro se inclinó y evitó la muerte.",
-      "momento_canonico": "versos 355-360",
+      "hecho": "La lanza de Menelao atravesó el escudo de Alejandro, se clavó en la coraza y rasgó la túnica sobre el ijar; Alejandro se inclinó y evitó la muerte.",
+      "momento_canonico": "durante el combate singular",
+      "frases": [
+        149,
+        151
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Menelao desenvainó la espada y la golpeó contra la cimera del casco de Alejandro, pero la espada se rompió en tres o cuatro pedazos.",
-      "momento_canonico": "versos 361-364",
+      "hecho": "Menelao desenvainó la espada y la golpeó contra la cimera del casco de Alejandro, pero la espada se le cayó rota en tres o cuatro pedazos.",
+      "momento_canonico": "durante el combate singular, tras fallar la lanza",
+      "frases": [
+        152,
+        152
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Menelao cogió a Paris por el casco y lo arrastró hacia los aqueos; Venus rompió la correa del casco y arrebató a Alejandro envolviéndolo en densa niebla, llevándolo a su tálamo.",
-      "momento_canonico": "versos 369-382",
+      "hecho": "Menelao cogió a Alejandro por el casco y le arrastró hacia los aqueos, medio ahogado por la correa del casco que le apretaba el cuello.",
+      "momento_canonico": "durante el combate singular, tras romperse la espada",
+      "frases": [
+        156,
+        156
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Venus fue a buscar a Helena tomando la figura de una anciana cardadora de Lacedemonia que le preparaba hermosas lanas y era muy querida de Helena.",
-      "momento_canonico": "versos 383-388",
+      "hecho": "Venus rompió la correa del casco de Alejandro, que quedó vacío en manos de Menelao; el héroe lo arrojó a los aqueos y sus compañeros lo recogieron.",
+      "momento_canonico": "cuando Menelao arrastraba a Alejandro hacia los aqueos",
+      "frases": [
+        157,
+        157
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Venus dijo a Helena que Alejandro la llamaba para que volviera a casa, que se hallaba en el torneado lecho de la cámara nupcial.",
-      "momento_canonico": "versos 390-394",
+      "hecho": "Venus arrebató a Alejandro envolviéndole en densa niebla y le llevó a su oloroso y perfumado tálamo.",
+      "momento_canonico": "cuando Menelao se disponía a atacar de nuevo a Alejandro con la lanza",
+      "frases": [
+        158,
+        158
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Venus fue a llamar a Helena, que estaba en la alta torre con muchas troyanas, tomando la figura de una anciana cardadora querida de Helena que le preparaba hermosas lanas en Lacedemonia.",
+      "momento_canonico": "tras llevar a Alejandro al tálamo",
+      "frases": [
+        159,
+        159
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Venus dijo a Helena que Alejandro la llamaba para que volviera a su casa y que se hallaba en el torneado lecho de la cámara nupcial, esplendente.",
+      "momento_canonico": "en el discurso de Venus disfrazada a Helena",
+      "frases": [
+        161,
+        163
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Venus"
       }
     },
     {
-      "hecho": "Helena reconoció a Venus por su hermosísimo cuello, sus lindos pechos y sus refulgentes ojos, y se negó a ir con ella, acusándola de venir con engaños porque Menelao había vencido a Alejandro.",
-      "momento_canonico": "versos 395-412",
+      "hecho": "Helena reconoció a Venus bajo la apariencia de la anciana al ver su hermosísimo cuello, los lindos pechos y los refulgentes ojos de la diosa.",
+      "momento_canonico": "tras las palabras de Venus disfrazada",
+      "frases": [
+        165,
+        165
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Helena se negó a ir con Alejandro, acusando a Venus de querer engañarla y reprochándole que le pida volver con un hombre que acaba de perder el combate.",
+      "momento_canonico": "en la respuesta de Helena a Venus disfrazada",
+      "frases": [
+        166,
+        171
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Helena"
       }
     },
     {
-      "hecho": "Venus amenazó a Helena con abandonarla, aborrecerla y poner funestos odios entre teucros y dánaos si no obedecía.",
-      "momento_canonico": "versos 413-417",
+      "hecho": "Venus amenazó a Helena con abandonarla y poner funestos odios entre teucros y dánaos si no obedecía.",
+      "momento_canonico": "en la respuesta colérica de Venus a Helena",
+      "frases": [
+        172,
+        173
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Venus"
       }
     },
     {
-      "hecho": "Helena tuvo miedo y siguió a Venus en silencio sin que ninguna de las troyanas lo advirtiera.",
-      "momento_canonico": "versos 418-420",
+      "hecho": "Helena tuvo miedo y siguió en silencio a la diosa Venus sin que ninguna de las troyanas lo advirtiera.",
+      "momento_canonico": "tras la amenaza de Venus",
+      "frases": [
+        174,
+        175
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Venus colocó una silla delante de Alejandro; Helena se sentó y, apartando la vista de su esposo, le reprendió por haber huido del combate en lugar de haber perecido a manos de Menelao.",
-      "momento_canonico": "versos 421-436",
+      "hecho": "Venus colocó una silla delante de Alejandro en el palacio y Helena se sentó frente a su esposo.",
+      "momento_canonico": "al llegar al palacio de Alejandro",
+      "frases": [
+        177,
+        177
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Paris afirmó que Menelao venció ese día con el auxilio de Minerva, pero que otro día él le vencería porque también tienen dioses que los protegen.",
-      "momento_canonico": "versos 437-440",
+      "hecho": "Helena reprendió a Alejandro llamándole fanfarrón y diciéndole que hubiera debido perecer a manos de Menelao, y le aconsejó no provocarle de nuevo a combate.",
+      "momento_canonico": "en el discurso de Helena a Alejandro en el tálamo",
+      "frases": [
+        178,
+        181
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Helena"
+      }
+    },
+    {
+      "hecho": "Alejandro respondió que ese día había vencido Menelao con el auxilio de Minerva, pero que otro día le vencería él.",
+      "momento_canonico": "en la respuesta de Alejandro a Helena",
+      "frases": [
+        183,
+        183
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Alejandro"
       }
     },
     {
-      "hecho": "Paris declaró que jamás la pasión se había apoderado de su espíritu como en ese momento, ni cuando partieron de Lacedemonia en las naves y llegaron a la isla de Cránae donde se unió a Helena en amoroso consorcio.",
-      "momento_canonico": "versos 441-446",
+      "hecho": "Alejandro recordó a Helena que cuando la robó y partieron de Lacedemonia en las naves llegando a la isla de Cránae, allí se unió con ella en amoroso consorcio.",
+      "momento_canonico": "en las palabras de Alejandro a Helena en el tálamo",
+      "frases": [
+        185,
+        185
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Alejandro"
       }
     },
     {
-      "hecho": "Paris y Helena se acostaron juntos en el torneado lecho.",
-      "momento_canonico": "versos 447-448",
+      "hecho": "Alejandro y Helena se acostaron juntos en el torneado lecho.",
+      "momento_canonico": "al final del episodio en el tálamo",
+      "frases": [
+        186,
+        186
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Menelao se revolvía entre la muchedumbre buscando a Alejandro, pero ningún troyano ni aliado pudo mostrárselo, no por amistad sino porque a todos se les había hecho odioso como la negra muerte.",
-      "momento_canonico": "versos 449-455",
+      "hecho": "Menelao se revolvía entre la muchedumbre buscando a Alejandro, pero ningún troyano ni aliado podía mostrárselo, pues a todos se les había hecho tan odioso como la negra muerte.",
+      "momento_canonico": "tras el final del combate singular",
+      "frases": [
+        187,
+        188
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null
       }
     },
     {
-      "hecho": "Agamenón declaró ante troyanos, dardanios y aliados que la victoria había quedado por Menelao y exigió que le entregaran a Helena con sus riquezas y pagaran una indemnización justa.",
-      "momento_canonico": "versos 456-460",
+      "hecho": "Agamenón declaró ante troyanos, dárdanos y aliados que la victoria había quedado por Menelao, y exigió que le entregaran a Helena con sus riquezas y pagaran una indemnización.",
+      "momento_canonico": "tras la desaparición de Alejandro del campo de batalla",
+      "frases": [
+        190,
+        191
+      ],
       "atribucion": {
         "tipo": "afirmacion_interesada",
         "personaje": "Agamenón"
       }
     },
     {
-      "hecho": "Los demás aqueos aplaudieron las palabras de Agamenón.",
-      "momento_canonico": "verso 461",
+      "hecho": "Los aqueos aplaudieron las palabras de Agamenón.",
+      "momento_canonico": "tras la declaración de Agamenón",
+      "frases": [
+        192,
+        192
+      ],
       "atribucion": {
         "tipo": "narrador_documental",
         "personaje": null

@@ -19,12 +19,11 @@ PUNTO DE LECTURA = (hasta_fragmento, hasta_char):
   - hasta_char=N     -> del fragmento `hasta_fragmento` solo se han leído
                         los N primeros caracteres de fragmentos.texto.
 
-Dentro de un fragmento, el orden de pasajes y el de hechos NO son
-comparables (ver schema.sql): los pasajes tienen inicio_char/fin_char,
-los hechos solo un índice aproximado. Por eso, con lectura parcial:
+Con lectura parcial (docs/posicion_hechos.md):
   - pasajes: entran los que terminan antes de hasta_char (fin_char <= N);
-  - hechos:  NO entra ninguno del fragmento en curso. Es conservador
-             (se pierden hechos ya leídos), pero no filtra nada posterior.
+  - hechos:  del fragmento en curso entran solo los que tienen posición,
+             no dudosa, y terminan antes del punto (char_fin <= N). Ante
+             la duda no entra: manda la regla de ninguna fuga.
 
 El filtro va en el WHERE de SQL, nunca como post-filtro en Python: así
 lo que no se ha leído no sale nunca de la base de datos.
@@ -71,6 +70,29 @@ class Hecho:
     momento_canonico: str
     atribucion_tipo: str
     atribuido_a: str | None
+    char_inicio: int | None = None      # posición en su fragmento (fin excluido)
+    char_fin: int | None = None
+    posicion_dudosa: bool = False
+
+
+# Columnas de Hecho, en su orden, para los SELECT de hechos.
+COLUMNAS_HECHO = """f.orden_fragmento, h.orden_en_fragmento, h.hecho,
+                   h.momento_canonico, h.atribucion_tipo, a.termino,
+                   h.char_inicio, h.char_fin, h.posicion_dudosa"""
+
+
+def filtro_hasta(hasta_fragmento: int, hasta_char: int | None) -> tuple[str, list]:
+    """Condición SQL de los hechos ya leídos en el punto de lectura (alias
+    `f` para fragmentos y `h` para hechos_canonicos). Del fragmento en
+    curso, solo los que tienen posición, no dudosa, y acaban antes del
+    punto: un char_fin nulo nunca cumple la comparación."""
+    if hasta_char is None:
+        return "f.orden_fragmento <= %s", [hasta_fragmento]
+    return (
+        "(f.orden_fragmento < %s OR (f.orden_fragmento = %s AND NOT h.posicion_dudosa"
+        " AND h.char_fin <= %s))",
+        [hasta_fragmento, hasta_fragmento, hasta_char],
+    )
 
 
 def cargar_modelo() -> SentenceTransformer:
@@ -146,17 +168,15 @@ def hechos_hasta(
     hasta_char: int | None = None,
     entidad: str | None = None,
 ) -> list[Hecho]:
-    # Lectura parcial: el fragmento en curso no aporta hechos (ver docstring).
-    ultimo_completo = hasta_fragmento if hasta_char is None else hasta_fragmento - 1
-    condiciones = ["o.slug = %s", "f.orden_fragmento <= %s"]
-    params: list = [obra, ultimo_completo]
+    limite, params_limite = filtro_hasta(hasta_fragmento, hasta_char)
+    condiciones = ["o.slug = %s", limite]
+    params: list = [obra, *params_limite]
     if entidad is not None:
         filtro, params_entidad = _filtro_entidad(entidad)
         condiciones.append(filtro)
         params += params_entidad
     cur.execute(
-        f"""SELECT f.orden_fragmento, h.orden_en_fragmento, h.hecho,
-                   h.momento_canonico, h.atribucion_tipo, a.termino
+        f"""SELECT {COLUMNAS_HECHO}
             FROM hechos_canonicos h
             JOIN fragmentos f ON f.id = h.fragmento_id
             JOIN obras o ON o.id = h.obra_id
@@ -174,12 +194,6 @@ class Respuesta:
     pasajes: list[Pasaje]
     omitidos: int              # hechos que no entraron por el tope
     candidatos: dict[str, int] = field(default_factory=dict)   # hechos por vía
-
-
-def ultimo_fragmento_leido(hasta_fragmento: int, hasta_char: int | None) -> int:
-    """El último fragmento cuyos hechos se admiten: con lectura parcial, el
-    fragmento en curso no aporta hechos (ver el docstring del módulo)."""
-    return hasta_fragmento if hasta_char is None else hasta_fragmento - 1
 
 
 def consultar(
@@ -210,12 +224,12 @@ def consultar(
         raise ValueError(f"El fragmento {hasta_fragmento} tiene {len(texto)} caracteres; "
                          f"hasta_char={hasta_char}.")
 
-    hasta = ultimo_fragmento_leido(hasta_fragmento, hasta_char)
+    hasta = (hasta_fragmento, hasta_char)
     por_origen: dict = {}
     for via in vias:
         por_origen.update(buscador.VIAS[via](cur, obra, consulta, hasta_fragmento, texto, char,
                                              hasta=hasta))
-    hechos, omitidos = buscador.combinar(por_origen, hasta_fragmento, tope)
+    hechos, omitidos = buscador.combinar(por_origen, hasta_fragmento, tope, char)
     pasajes = []
     if modelo_embeddings is not None:
         pasajes = buscar_pasajes(cur, modelo_embeddings, obra, consulta, hasta_fragmento,

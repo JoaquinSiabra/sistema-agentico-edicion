@@ -72,8 +72,9 @@ discontinuo lo que todavía no:
      que contradice el canon, antes o después del punto de inserción. Solo
      un hecho del narrador puede fundar un aviso; lo que afirma un personaje
      da, como mucho, una nota. Usa el mismo modelo que el resto de fases.
-     En su banco de 27 casos (Cantos III y IV), con el buscador híbrido,
-     detectó 15 de 16 contradicciones con un aviso falso.
+     En su banco de 27 casos (Cantos III y IV), con el buscador híbrido y
+     la posición de los hechos, detectó 14 de 16 contradicciones sin
+     ningún aviso falso.
    - **Voz y edición** *(implementado, v1)*:
      [`docs/agente_voz.md`](docs/agente_voz.md). Avisa de lo que se aparta
      de la voz de la obra, pero solo de lo que se puede medir en ella: las
@@ -132,6 +133,7 @@ src/
   calibrar_taxonomia.py   # Fase 0a
   calibrar_glosario.py    # Fase 0b
   extraer_canon.py        # Fase 1
+  frases.py               # División en frases: posición de cada hecho en su fragmento
   poblar_almacen.py       # Fase 2: carga en Postgres + pgvector
   recuperar.py            # Búsqueda con filtro anti-spoiler (buscador del lector)
   buscador.py             # Vías de hechos y fusión, comunes a los dos buscadores
@@ -143,10 +145,12 @@ docs/
   buscador_hibrido.md     # Especificación del buscador, con la medida que lo decidió
   buscador_lector.md      # Especificación del buscador del lector
   agente_voz.md           # Especificación del agente de Voz y edición
+  posicion_hechos.md      # Posición de los hechos en el texto, con sus resultados
 tests/
   SPECS.md                # Qué debe cumplir cada fase y qué prueba lo comprueba
   continuidad/            # Banco de casos del agente de Continuidad
   voz/                    # Banco de casos del agente de Voz y edición
+  posiciones/             # Banco de precisión de la posición de los hechos
   fijos/                  # Cantos I-IV de la Ilíada y respuestas reales de Claude
 data/
   ejemplos/
@@ -241,14 +245,27 @@ los Cantos I-IV de la Ilíada.
 Resultados de los bancos, con base de datos y API (diciembre de 2026):
 
 - **Continuidad** (buscador híbrido: entidades y búsqueda léxica, tope de
-  60 hechos): 15 de 16 contradicciones detectadas y 1 aviso falso en
-  controles y trampas. Cumple el umbral (≥ 13/16, ≤ 1 aviso), con los
-  avisos en el límite.
+  60 hechos; canon con la posición de los hechos): 14 de 16
+  contradicciones detectadas y ningún aviso falso en controles y trampas,
+  con la gravedad y la dirección correctas en las 14. Cumple el umbral
+  (≥ 13/16, ≤ 1 aviso).
 - **Voz y edición**: normas 4/4, léxico 6/6 y ningún aviso en controles y
   trampas. Cumple.
 - **Buscador del lector**: 9 de 10 en memoria y controles, sin ninguna
   fuga. No cumple el umbral (10/10): el control E02c no llega (ver
-  [`docs/buscador_lector.md`](docs/buscador_lector.md)).
+  [`docs/buscador_lector.md`](docs/buscador_lector.md)). Con lectura a
+  mitad de canto, los hechos ya leídos del canto en curso sí llegan (P02).
+
+**Posición de los hechos** ([`docs/posicion_hechos.md`](docs/posicion_hechos.md)):
+cada hecho guarda en qué punto de su fragmento está (`char_inicio` y
+`char_fin`), sacado de las frases que lo sostienen. Dentro de un mismo
+canto, la dirección de un hecho respecto al punto de inserción la fija el
+código, y el lector a mitad de canto recibe los hechos ya leídos. Los
+Cantos I-IV se reextrajeron (338 hechos, todos con posición, 1 dudoso), y
+el banco de precisión acierta 44 de 48 tramos (92 %; umbral 90 %). Los
+bancos citan tramos del texto en vez de números de hecho, así que
+sobreviven a una reextracción. Queda para la v2 descartar los hechos de
+un tramo reescrito.
 
 Siguen en diseño Estructura y ritmo y Crítica de conjunto.
 

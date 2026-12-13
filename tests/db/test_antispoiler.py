@@ -77,9 +77,17 @@ def test_hechos_hasta_el_canto_i(cur, obra):
     assert len(hechos_hasta(cur, obra, hasta_fragmento=2)) > len(hechos)   # control
 
 
-def test_canto_en_curso_no_aporta_hechos(cur, obra, corpus):
+def test_canto_en_curso_solo_aporta_hechos_ya_leidos(cur, obra, corpus):
+    # Del canto en curso, solo los hechos situados y no dudosos que acaban
+    # antes del punto de lectura (docs/posicion_hechos.md).
     parcial = hechos_hasta(cur, obra, hasta_fragmento=2, hasta_char=corpus["corte"])
-    assert parcial == hechos_hasta(cur, obra, hasta_fragmento=1)
+    del_ii = [h for h in parcial if h.orden_fragmento == 2]
+    assert del_ii                                                      # control
+    assert all(h.char_fin is not None and h.char_fin <= corpus["corte"]
+               and not h.posicion_dudosa for h in del_ii)
+    assert [h for h in parcial if h.orden_fragmento == 1] == hechos_hasta(cur, obra, hasta_fragmento=1)
+    completos_ii = [h for h in hechos_hasta(cur, obra, hasta_fragmento=2) if h.orden_fragmento == 2]
+    assert len(del_ii) < len(completos_ii)                             # control
 
 
 def test_entidad_que_aparece_despues_no_tiene_hechos_antes(cur, obra):

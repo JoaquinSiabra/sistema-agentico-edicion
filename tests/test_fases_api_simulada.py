@@ -19,6 +19,7 @@ import calibrar_glosario
 from calibrar_glosario import REGISTROS, retirar_formas_compartidas
 import calibrar_taxonomia
 import extraer_canon
+from frases import numeradas
 
 RAIZ = Path(__file__).resolve().parents[1]
 FIJOS = RAIZ / "tests" / "fijos" / "iliada_cantos_i_ii"
@@ -184,12 +185,17 @@ def test_extraccion_de_principio_a_fin(api, monkeypatch, config_iliada, orden):
     [sistema] = peticion["system"]
     assert sistema["cache_control"] == {"type": "ephemeral"}
     assert "GLOSARIO CALIBRADO" in sistema["text"]
-    assert canto.read_text(encoding="utf-8") in peticion["messages"][0]["content"]
+    assert numeradas(canto.read_text(encoding="utf-8")) in peticion["messages"][0]["content"]
 
     canon = leer(config_iliada / "canon" / f"{orden:04d}.json")
     assert canon.pop("orden_fragmento") == orden
     assert Path(canon.pop("ruta_fragmento_origen")) == canto.resolve()
-    assert canon == leer(respuesta)
+    grabado = leer(respuesta)
+    for hecho, original in zip(canon["hechos_canonicos"], grabado["hechos_canonicos"]):
+        posicion = {k: hecho.pop(k) for k in ("char_inicio", "char_fin", "posicion_dudosa")}
+        if "frases" not in original:     # canon grabado antes de las posiciones
+            assert posicion == {"char_inicio": None, "char_fin": None, "posicion_dudosa": False}
+    assert canon == grabado
 
 
 @pytest.mark.parametrize("orden", [1, 2])

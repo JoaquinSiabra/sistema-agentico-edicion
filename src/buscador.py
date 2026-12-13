@@ -15,10 +15,15 @@ Vías (docs/buscador_hibrido.md):
 Cada vía da una lista ordenada por origen; las listas se fusionan por rango
 recíproco (RRF) y el tope se aplica después.
 
-LÍMITE — cada vía acepta `hasta`: el último fragmento cuyos hechos se
-admiten. Sin él (Continuidad) entra todo el canon; con él (el lector) la
-condición va en el WHERE de la consulta, nunca como filtro posterior: lo
-que no se ha leído no sale nunca de la base de datos.
+LÍMITE — cada vía acepta `hasta`: el punto de lectura (fragmento, char),
+con char=None si el fragmento está leído entero (recuperar.filtro_hasta).
+Sin él (Continuidad) entra todo el canon; con él (el lector) la condición
+va en el WHERE de la consulta, nunca como filtro posterior: lo que no se
+ha leído no sale nunca de la base de datos.
+
+DIRECCIÓN — entre fragmentos, por su orden; dentro del mismo fragmento,
+por la posición del hecho respecto al punto (anterior, posterior o
+solapa); sin posición, "mismo_fragmento" (docs/posicion_hechos.md).
 """
 
 from __future__ import annotations
@@ -27,7 +32,7 @@ import re
 from dataclasses import dataclass
 from fractions import Fraction
 
-from recuperar import Hecho, _filtro_entidad
+from recuperar import COLUMNAS_HECHO, Hecho, _filtro_entidad, filtro_hasta
 
 TOPE_HECHOS = 60   # medido en el banco (docs/buscador_hibrido.md): v1 usaba 200
 RRF_K = 60
@@ -44,9 +49,12 @@ class HechoContexto:
     momento_canonico: str
     atribucion_tipo: str
     atribuido_a: str | None
-    direccion: str            # anterior | posterior | mismo_fragmento
+    direccion: str            # anterior | posterior | solapa | mismo_fragmento
     origen: list[str]         # vías que lo trajeron, p.ej. ["entidad: Menelao"]
     puesto: int | None = None  # en el ranking fusionado (1 = el mejor)
+    char_inicio: int | None = None   # posición en su fragmento (fin excluido)
+    char_fin: int | None = None
+    posicion_dudosa: bool = False
 
     @property
     def del_narrador(self) -> bool:
@@ -87,19 +95,22 @@ def entidades_de_obra(cur, obra: str) -> list[dict]:
     return [{"termino": t, "alias": a, "variantes": v} for t, a, v in cur.fetchall()]
 
 
-def _limite(hasta: int | None) -> tuple[str, list]:
+Hasta = tuple[int, "int | None"]   # punto de lectura: (fragmento, char)
+
+
+def _limite(hasta: Hasta | None) -> tuple[str, list]:
     if hasta is None:
         return "", []
-    return " AND f.orden_fragmento <= %s", [hasta]
+    condicion, params = filtro_hasta(*hasta)
+    return f" AND {condicion}", params
 
 
-def hechos_de_entidad(cur, obra: str, entidad: str, hasta: int | None = None) -> list[Hecho]:
+def hechos_de_entidad(cur, obra: str, entidad: str, hasta: Hasta | None = None) -> list[Hecho]:
     """Como recuperar.hechos_hasta(entidad=...): sin `hasta`, en todo el canon."""
     filtro, params = _filtro_entidad(entidad)
     limite, params_limite = _limite(hasta)
     cur.execute(
-        f"""SELECT f.orden_fragmento, h.orden_en_fragmento, h.hecho,
-                   h.momento_canonico, h.atribucion_tipo, a.termino
+        f"""SELECT {COLUMNAS_HECHO}
             FROM hechos_canonicos h
             JOIN fragmentos f ON f.id = h.fragmento_id
             JOIN obras o ON o.id = h.obra_id
@@ -124,7 +135,7 @@ def ordenar_por_cercania(hechos: list[Hecho], orden: int) -> list[Hecho]:
 
 
 def hechos_de_entidades(cur, obra: str, terminos: list[str], prefijo: str,
-                        orden: int, hasta: int | None = None) -> dict[str, list[Hecho]]:
+                        orden: int, hasta: Hasta | None = None) -> dict[str, list[Hecho]]:
     return {f"{prefijo}: {t}": ordenar_por_cercania(hechos_de_entidad(cur, obra, t, hasta), orden)
             for t in terminos}
 
@@ -151,13 +162,13 @@ def consulta_lexica(pasaje: str) -> str | None:
 
 
 def via_entidades(cur, obra: str, pasaje: str, orden: int, texto: str,
-                  char: int, hasta: int | None = None) -> dict[str, list[Hecho]]:
+                  char: int, hasta: Hasta | None = None) -> dict[str, list[Hecho]]:
     detectadas = detectar_entidades(pasaje, entidades_de_obra(cur, obra))
     return hechos_de_entidades(cur, obra, detectadas, "entidad", orden, hasta)
 
 
 def via_entorno(cur, obra: str, pasaje: str, orden: int, texto: str,
-                char: int, hasta: int | None = None) -> dict[str, list[Hecho]]:
+                char: int, hasta: Hasta | None = None) -> dict[str, list[Hecho]]:
     """Entidades del párrafo anterior que el pasaje no nombra: el sujeto
     implícito («Y blandía la espada…» tras un párrafo sobre Menelao)."""
     entidades = entidades_de_obra(cur, obra)
@@ -168,15 +179,14 @@ def via_entorno(cur, obra: str, pasaje: str, orden: int, texto: str,
 
 
 def via_lexica(cur, obra: str, pasaje: str, orden: int, texto: str,
-               char: int, hasta: int | None = None) -> dict[str, list[Hecho]]:
+               char: int, hasta: Hasta | None = None) -> dict[str, list[Hecho]]:
     consulta = consulta_lexica(pasaje)
     if consulta is None:
         return {}
     limite, params_limite = _limite(hasta)
     # Misma expresión que el índice GIN de schema.sql (hechos_texto_idx).
     cur.execute(
-        f"""SELECT f.orden_fragmento, h.orden_en_fragmento, h.hecho,
-                  h.momento_canonico, h.atribucion_tipo, a.termino
+        f"""SELECT {COLUMNAS_HECHO}
            FROM hechos_canonicos h
            JOIN fragmentos f ON f.id = h.fragmento_id
            JOIN obras o ON o.id = h.obra_id
@@ -199,12 +209,22 @@ VIAS = {"entidades": via_entidades, "entorno": via_entorno, "lexica": via_lexica
 VIAS_V1 = ("entidades", "lexica")
 
 
-def direccion(orden_hecho: int, orden: int) -> str:
-    if orden_hecho < orden:
+def direccion(hecho: Hecho, orden: int, char: int | None = None) -> str:
+    """Dónde está el hecho respecto al punto (orden, char). En el mismo
+    fragmento y con posición: "anterior" si acaba antes del punto,
+    "posterior" si empieza después y "solapa" si lo abarca. Sin posición
+    (o sin char), "mismo_fragmento": lo decide quien lea el texto."""
+    if hecho.orden_fragmento < orden:
         return "anterior"
-    if orden_hecho > orden:
+    if hecho.orden_fragmento > orden:
         return "posterior"
-    return "mismo_fragmento"
+    if char is None or hecho.char_inicio is None or hecho.char_fin is None:
+        return "mismo_fragmento"
+    if hecho.char_fin <= char:
+        return "anterior"
+    if hecho.char_inicio >= char:
+        return "posterior"
+    return "solapa"
 
 
 def fusionar(por_origen: dict[str, list[Hecho]]) -> list[int]:
@@ -226,6 +246,7 @@ def fusionar(por_origen: dict[str, list[Hecho]]) -> list[int]:
 
 def combinar(
     por_origen: dict[str, list[Hecho]], orden: int, tope: int = TOPE_HECHOS,
+    char: int | None = None,
 ) -> tuple[list[HechoContexto], int]:
     """Une los hechos de todas las vías, sin repetir, con su dirección, su
     origen y su puesto en la fusión. Entran los `tope` mejores de la fusión.
@@ -249,8 +270,10 @@ def combinar(
             id=i, orden_fragmento=unicos[i].orden_fragmento, hecho=unicos[i].hecho,
             momento_canonico=unicos[i].momento_canonico,
             atribucion_tipo=unicos[i].atribucion_tipo, atribuido_a=unicos[i].atribuido_a,
-            direccion=direccion(unicos[i].orden_fragmento, orden),
+            direccion=direccion(unicos[i], orden, char),
             origen=sorted(origenes[i]), puesto=puestos[i],
+            char_inicio=unicos[i].char_inicio, char_fin=unicos[i].char_fin,
+            posicion_dudosa=unicos[i].posicion_dudosa,
         )
         for i in sorted(ranking[:tope])
     ]

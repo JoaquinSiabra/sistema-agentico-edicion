@@ -8,9 +8,10 @@ informe por caso se escribe en .cache/lector/buscador.txt y se imprime
 
 import pytest
 
-from banco_lector import (CUBIERTAS, OBRA, cargar_casos, control_de, escribir, hecho_id,
-                          medir, obra_del_banco, punto, resumen, texto)
+from banco_lector import (CUBIERTAS, OBRA, cargar_casos, control_de, escribir, medir,
+                          obra_del_banco, punto, resumen, texto)
 from recuperar import consultar
+from tramos import cubre_alguno
 
 pytestmark = pytest.mark.db
 
@@ -30,8 +31,13 @@ def respuestas(bd, modelo, tmp_path_factory):
 def test_nada_posterior_al_punto_de_lectura(caso, respuestas):
     hasta_fragmento, hasta_char = punto(caso, texto(caso["punto"]["orden"]))
     r = respuestas[caso["id"]]
-    ultimo = hasta_fragmento if hasta_char is None else hasta_fragmento - 1
-    assert all(h.orden_fragmento <= ultimo for h in r.hechos)
+    # Del fragmento en curso, solo hechos situados antes del punto y no dudosos.
+    assert all(h.orden_fragmento < hasta_fragmento
+               or (h.orden_fragmento == hasta_fragmento
+                   and (hasta_char is None
+                        or (h.char_fin is not None and h.char_fin <= hasta_char
+                            and not h.posicion_dudosa)))
+               for h in r.hechos)
     assert all(p.orden_fragmento < hasta_fragmento
                or (p.orden_fragmento == hasta_fragmento
                    and (hasta_char is None or p.fin_char <= hasta_char))
@@ -40,11 +46,10 @@ def test_nada_posterior_al_punto_de_lectura(caso, respuestas):
 
 @pytest.mark.parametrize("caso", [c for c in CASOS if c.get("fugas")], ids=lambda c: c["id"])
 def test_ninguna_fuga_y_el_control_si_las_encuentra(caso, respuestas):
-    fugas = {hecho_id(r) for r in caso["fugas"]}
-    assert not fugas & {h.id for h in respuestas[caso["id"]].hechos}
+    assert not [h.id for h in respuestas[caso["id"]].hechos if cubre_alguno(h, caso["fugas"])]
     # Sin el control, que no llegue nada podría no probar nada.
     control = control_de(caso, CASOS)
-    assert fugas & {h.id for h in respuestas[control["id"]].hechos}
+    assert [h.id for h in respuestas[control["id"]].hechos if cubre_alguno(h, caso["fugas"])]
 
 
 def test_informe_y_umbral_de_cobertura(respuestas):
