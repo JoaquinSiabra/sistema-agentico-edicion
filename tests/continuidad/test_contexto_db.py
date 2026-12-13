@@ -15,9 +15,10 @@ import pytest
 
 from banco import (CON_CONTRADICCION, COMBINACIONES, OBRA, SALIDA, cargar_casos, cobertura,
                    construir_caso, escribir, medir_buscador, obra_del_banco,
-                   resumen_cobertura, tabla_buscador)
+                   resumen_cobertura, tabla_buscador, tramos)
 from continuidad import reunir_contexto, texto_fragmento
 from recuperar import hechos_hasta
+from tramos import cubre_alguno
 
 pytestmark = pytest.mark.db
 
@@ -32,24 +33,36 @@ def contexto(cur, pasaje, orden=4, char=0, **opciones):
     return reunir_contexto(cur, OBRA, pasaje, orden, char, **opciones)
 
 
+def caso(identificador):
+    return next(c for c in cargar_casos() if c["id"] == identificador)
+
+
+def del_tramo(hechos, identificador):
+    """Los hechos que cubren algún tramo esperado del caso del banco:
+    S04, Cástor y Pólux ya muertos (3·243); S11, la espada rota (3·355);
+    S12, Macaón cura a Menelao (4·207)."""
+    return [h for h in hechos if cubre_alguno(h, tramos(caso(identificador)))]
+
+
 def test_epiteto_o_forma_compartida_no_trae_entidades(cur):
     ctx = contexto(cur, "Llegó el domador de caballos, valiente en la pelea.", vias=("entidades",))
     assert ctx.candidatos == {} and ctx.hechos == []
     control = contexto(cur, "Llegó Cástor.")
     assert "entidad: Cástor" in control.candidatos
-    assert 30030 in {h.id for h in control.hechos}     # Cástor y Pólux ya estaban muertos
+    assert del_tramo(control.hechos, "S04")     # Cástor y Pólux ya estaban muertos
 
 
 def test_el_contexto_incluye_hechos_posteriores_con_su_direccion(cur):
     # Desde el Canto III: Macaón sale en el catálogo del II y cura a
     # Menelao en el IV.
-    macaon = {h.id: h.direccion for h in contexto(cur, "Llegó Macaón.", orden=3).hechos}
-    assert macaon[40030] == "posterior"
-    assert {d for i, d in macaon.items() if i < 30000} == {"anterior"}
-    castor_en_iv = {h.id: h.direccion for h in contexto(cur, "Cástor.", orden=4).hechos}
-    castor_en_iii = {h.id: h.direccion for h in contexto(cur, "Cástor.", orden=3).hechos}
-    assert castor_en_iv[30030] == "anterior"
-    assert castor_en_iii[30030] == "mismo_fragmento"
+    macaon = contexto(cur, "Llegó Macaón.", orden=3).hechos
+    assert {h.direccion for h in del_tramo(macaon, "S12")} == {"posterior"}
+    assert {h.direccion for h in macaon if h.orden_fragmento < 3} == {"anterior"}
+    castor_en_iv = del_tramo(contexto(cur, "Cástor.", orden=4).hechos, "S04")
+    castor_en_iii = del_tramo(contexto(cur, "Cástor.", orden=3).hechos, "S04")
+    assert castor_en_iv and {h.direccion for h in castor_en_iv} == {"anterior"}
+    # Mismo canto, punto al comienzo (char 0): el hecho va después.
+    assert castor_en_iii and {h.direccion for h in castor_en_iii} == {"posterior"}
 
 
 def test_entre_fragmentos_la_direccion_es_correcta(cur):
@@ -114,10 +127,6 @@ def test_cobertura_del_contexto_en_el_banco(cur):
 
 # --- Buscador híbrido ---------------------------------------------------------
 
-def caso(identificador):
-    return next(c for c in cargar_casos() if c["id"] == identificador)
-
-
 def contexto_del_caso(cur, c, **opciones):
     pasaje, char = construir_caso(c, texto_fragmento(cur, OBRA, c["orden"]))
     return contexto(cur, pasaje, c["orden"], char, **opciones)
@@ -125,8 +134,8 @@ def contexto_del_caso(cur, c, **opciones):
 
 def test_la_via_lexica_encuentra_la_espada_rota_para_s11(cur):
     ctx = contexto_del_caso(cur, caso("S11"), vias=("lexica",))
-    espada = ctx.hecho(30045)
-    assert espada is not None and espada.origen == ["lexica"]
+    espada = del_tramo(ctx.hechos, "S11")
+    assert espada and all(h.origen == ["lexica"] for h in espada)
     assert 0 < ctx.candidatos["lexica"] <= 30
 
 
@@ -135,7 +144,7 @@ def test_la_via_de_entorno_detecta_a_menelao_para_s11(cur):
     assert "entorno: Menelao" in ctx.candidatos
     # El pasaje no nombra a nadie: el sujeto está en el párrafo anterior.
     assert not [o for o in ctx.candidatos if o.startswith("entidad: ")]
-    assert ctx.hecho(30045) is not None
+    assert del_tramo(ctx.hechos, "S11")
 
 
 def test_la_via_de_entorno_no_repite_lo_que_nombra_el_pasaje(cur):

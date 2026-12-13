@@ -2,23 +2,13 @@
 construye y que el banco es coherente (lo que se espera va antes del punto,
 lo que no puede llegar va después, y cada spoiler tiene su control)."""
 
-import json
-
 import pytest
 
-from banco_lector import (CASOS, RAIZ, cargar_casos, control_de, hecho_id, punto, resumen,
-                          texto)
+from banco_lector import CASOS, cargar_casos, control_de, punto, resumen, texto
+from tramos import intervalo, verso_del_parrafo
 
 CASOS_BANCO = cargar_casos()
 por_caso = pytest.mark.parametrize("caso", CASOS_BANCO, ids=[c["id"] for c in CASOS_BANCO])
-CANON = {
-    1: RAIZ / "tests/fijos/iliada_cantos_i_ii/respuestas_canon/0001.json",
-    2: RAIZ / "tests/fijos/iliada_cantos_i_ii/respuestas_canon/0002.json",
-    3: RAIZ / "tests/fijos/iliada_cantos_iii_iv/respuestas_canon/0003.json",
-    4: RAIZ / "tests/fijos/iliada_cantos_iii_iv/respuestas_canon/0004.json",
-}
-HECHOS = {o: len(json.loads(r.read_text(encoding="utf-8"))["hechos_canonicos"])
-          for o, r in CANON.items()}
 
 
 def test_el_banco_tiene_los_casos_de_la_especificacion():
@@ -39,17 +29,23 @@ def test_cada_punto_de_lectura_se_construye(caso):
 
 
 @por_caso
-def test_las_referencias_existen_y_respetan_el_punto(caso):
-    for r in caso.get("esperados", []) + caso.get("fugas", []):
-        orden, indice = map(int, r.split("."))
-        assert indice < HECHOS[orden], r
-    ultimo = caso["punto"]["orden"]
-    for r in caso.get("esperados", []):
-        assert hecho_id(r) // 10000 <= ultimo, r
-    for r in caso.get("fugas", []):
-        # Posterior al punto: de un canto siguiente, o del canto en curso si
-        # el punto está a mitad (el desenlace va después del verso).
-        assert hecho_id(r) // 10000 > ultimo or "verso" in caso["punto"], r
+def test_cada_cita_es_unica_y_su_verso_es_el_comienzo_de_su_parrafo(caso):
+    for tramo in caso.get("esperados", []) + caso.get("fugas", []):
+        intervalo(tramo)    # falla si la cita no aparece una sola vez o cruza dos frases
+        assert verso_del_parrafo(tramo) == tramo["verso"], tramo
+
+
+@por_caso
+def test_los_esperados_van_antes_del_punto_y_las_fugas_despues(caso):
+    hasta_fragmento, hasta_char = punto(caso, texto(caso["punto"]["orden"]))
+    for tramo in caso.get("esperados", []):
+        orden, _, fin = intervalo(tramo)
+        assert orden < hasta_fragmento or (
+            orden == hasta_fragmento and (hasta_char is None or fin <= hasta_char)), tramo
+    for tramo in caso.get("fugas", []):
+        orden, inicio, _ = intervalo(tramo)
+        assert orden > hasta_fragmento or (
+            orden == hasta_fragmento and hasta_char is not None and inicio >= hasta_char), tramo
 
 
 @pytest.mark.parametrize("caso", [c for c in CASOS_BANCO if c["categoria"] == "spoiler"],
@@ -58,7 +54,7 @@ def test_cada_spoiler_tiene_un_control_que_espera_sus_fugas(caso):
     control = control_de(caso, CASOS_BANCO)
     assert control and control["categoria"] == "control"
     assert control["consulta"] == caso["consulta"]
-    assert set(control["esperados"]) <= set(caso["fugas"])
+    assert all(t in caso["fugas"] for t in control["esperados"])
 
 
 def test_resumen_del_informe():

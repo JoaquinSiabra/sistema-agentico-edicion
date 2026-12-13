@@ -1,7 +1,7 @@
 """Banco de Continuidad sin base de datos ni API.
 
-Que cada caso se construye sobre el texto del fragmento, que sus hechos
-esperados existen en el canon grabado, que la puntuación clasifica los
+Que cada caso se construye sobre el texto del fragmento, que sus tramos
+esperados citan el texto de forma única, que la puntuación clasifica los
 fallos, y (S) que con las respuestas grabadas el informe se reproduce igual.
 """
 
@@ -11,11 +11,12 @@ from pathlib import Path
 
 import pytest
 
-from banco import (CON_CONTRADICCION, GLOSARIO, GRABADAS, RAIZ, cargar_casos,
-                   construir_caso, esperados, hecho_id, medir_buscador,
-                   motivo_fallo_buscador, obtener_respuesta, puntuar, tabla_buscador)
+from banco import (CON_CONTRADICCION, GRABADAS, RAIZ, cargar_casos, construir_caso,
+                   medir_buscador, motivo_fallo_buscador, obtener_respuesta, puntuar,
+                   tabla_buscador, tramos)
 from continuidad import Aviso, Contexto, Informe, combinar, validar
 from recuperar import Hecho
+from tramos import intervalo, verso_del_parrafo
 
 TEXTOS = RAIZ / "tests" / "fijos" / "textos"
 CANTOS = {3: "iii", 4: "iv"}
@@ -25,11 +26,6 @@ por_caso = pytest.mark.parametrize("caso", CASOS, ids=[c["id"] for c in CASOS])
 
 def texto(orden: int) -> str:
     return (TEXTOS / f"iliada_canto_{CANTOS[orden]}.txt").read_text(encoding="utf-8")
-
-
-def canon(orden: int) -> list[dict]:
-    ruta = GLOSARIO / "respuestas_canon" / f"{orden:04d}.json"
-    return json.loads(ruta.read_text(encoding="utf-8"))["hechos_canonicos"]
 
 
 def test_el_banco_tiene_los_casos_de_la_especificacion():
@@ -59,15 +55,11 @@ def test_verso_inexistente():
         construir_caso({"id": "X", "orden": 3, "verso": 9999}, texto(3))
 
 
-def test_referencia_a_hecho():
-    assert hecho_id("4.21") == 40021 and hecho_id("3.5") == 30005
-
-
 @por_caso
-def test_los_hechos_esperados_existen_y_son_del_narrador(caso):
-    for referencia in (r for e in caso["esperado"] for r in e["hechos"]):
-        orden, indice = map(int, referencia.split("."))
-        assert canon(orden)[indice]["atribucion"]["tipo"] == "narrador_documental"
+def test_cada_cita_es_unica_y_su_verso_es_el_comienzo_de_su_parrafo(caso):
+    for tramo in tramos(caso):
+        intervalo(tramo)    # falla si la cita no aparece una sola vez o cruza dos frases
+        assert verso_del_parrafo(tramo) == tramo["verso"], tramo
 
 
 # --- Puntuación y clasificación de fallos -----------------------------------
@@ -84,25 +76,44 @@ def informe_con(*ids) -> Informe:
                    notas=[], descartados=[], hechos_omitidos=0)
 
 
-S12 = next(c for c in CASOS if c["id"] == "S12")      # espera 4.30
+S12 = next(c for c in CASOS if c["id"] == "S12")
 CONTROL = next(c for c in CASOS if c["categoria"] == "control")
+_, INICIO_S12, FIN_S12 = intervalo(tramos(S12)[0])
+
+
+def en_s12(indice=30):
+    """Un hecho que cubre el primer tramo de S12 (solapa con su frase)."""
+    return Hecho(4, indice, "t", "m", "narrador_documental", None,
+                 char_inicio=INICIO_S12 - 5, char_fin=INICIO_S12 + 1)
+
+
+def fuera_de_s12(indice=1):
+    return Hecho(4, indice, "t", "m", "narrador_documental", None,
+                 char_inicio=FIN_S12, char_fin=FIN_S12 + 50)
+
+
+def test_un_hecho_cubre_el_tramo_si_su_posicion_solapa_con_la_frase():
+    sin_posicion = Hecho(4, 2, "t", "m", "narrador_documental", None)
+    otro_canto = Hecho(3, 30, "t", "m", "narrador_documental", None,
+                       char_inicio=INICIO_S12, char_fin=FIN_S12)
+    ctx = contexto_con(en_s12(), fuera_de_s12(), sin_posicion, otro_canto)
+    assert puntuar(S12, ctx, informe_con())["fallo"] == "agente"
+    assert medir_buscador(S12, contexto_con(fuera_de_s12(), sin_posicion, otro_canto))[
+        "llega"] is False
 
 
 def test_detectado_si_algun_aviso_cita_un_hecho_esperado():
-    r = puntuar(S12, contexto_con(Hecho(4, 30, "t", "m", "narrador_documental", None)),
-                informe_con(40030))
+    r = puntuar(S12, contexto_con(en_s12()), informe_con(40030))
     assert r["detectado"] and r["gravedad_correcta"] and r["direccion_correcta"]
 
 
 def test_fallo_del_agente_si_el_hecho_llego_y_no_lo_cito():
-    r = puntuar(S12, contexto_con(Hecho(4, 30, "t", "m", "narrador_documental", None)),
-                informe_con())
+    r = puntuar(S12, contexto_con(en_s12()), informe_con())
     assert not r["detectado"] and r["fallo"] == "agente"
 
 
 def test_fallo_del_buscador_si_el_hecho_no_llego():
-    r = puntuar(S12, contexto_con(Hecho(4, 1, "t", "m", "narrador_documental", None)),
-                informe_con(40001))
+    r = puntuar(S12, contexto_con(fuera_de_s12()), informe_con(40001))
     assert not r["detectado"] and r["fallo"] == "buscador"
 
 
@@ -136,7 +147,7 @@ def test_con_respuestas_grabadas_el_informe_se_reproduce_igual(ruta: Path):
 
 def test_las_categorias_con_contradiccion_esperan_hechos():
     for caso in CASOS:
-        assert bool(esperados(caso)) == (caso["categoria"] in CON_CONTRADICCION)
+        assert bool(tramos(caso)) == (caso["categoria"] in CON_CONTRADICCION)
 
 
 # --- NOVELA_BANCO_SOLO_CAMBIADOS (cliente falso) ----------------------------
@@ -175,9 +186,7 @@ def test_con_otro_contexto_o_sin_la_opcion_si_se_llama(api):
 # --- Informe del buscador ----------------------------------------------------
 
 def test_medida_del_buscador_por_caso():
-    hechos, _ = combinar({"entidad: Menelao": [
-        Hecho(4, 1, "t", "m", "narrador_documental", None),
-        Hecho(4, 30, "t", "m", "narrador_documental", None)]}, orden=4)
+    hechos, _ = combinar({"entidad: Menelao": [fuera_de_s12(), en_s12()]}, orden=4)
     ctx = Contexto(obra="x", orden=4, char=0, hechos=hechos, candidatos={}, hechos_omitidos=0)
     assert medir_buscador(S12, ctx) == {"llega": True, "puesto": 2, "hechos": 2}
     assert medir_buscador(S12, contexto_con())["llega"] is False

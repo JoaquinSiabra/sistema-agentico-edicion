@@ -1,8 +1,8 @@
 """Banco de casos del agente de Continuidad (tests/fijos/continuidad/casos.json).
 
 Lo que comparten las pruebas del banco: construir cada caso sobre el texto
-del fragmento, medir la cobertura del contexto (¿llegó algún hecho
-esperado, y por qué vía?), puntuar el informe del agente, clasificar cada
+del fragmento, medir la cobertura del contexto (¿llegó algún hecho que
+cubra un tramo esperado, y por qué vía?), puntuar el informe del agente, clasificar cada
 fallo como del buscador o del agente, y escribir el informe del banco.
 
 El informe y las respuestas en bruto se escriben en NOVELA_SALIDA_CONTINUIDAD
@@ -13,6 +13,10 @@ fijarlas, se copian ahí a mano las de una ejecución revisada.
 Con NOVELA_BANCO_SOLO_CAMBIADOS=1, un caso cuyo contexto tiene los mismos
 hechos que su respuesta grabada reutiliza esa respuesta en vez de llamar
 al modelo (docs/buscador_hibrido.md, «Comprobación final con la API»).
+
+Lo esperado son tramos del texto, no identificadores de hechos (que cambian
+en cada reextracción): un hecho es esperado si cubre alguno de los tramos
+del caso (tramos.py, docs/posicion_hechos.md).
 """
 
 from __future__ import annotations
@@ -26,6 +30,7 @@ from pathlib import Path
 
 from almacen_prueba import FIJOS, FIJOS_III_IV, exports_de_prueba, obra_aparte
 from continuidad import Contexto, Informe, consultar_modelo, normalizar
+from tramos import cubre_alguno
 
 RAIZ = Path(__file__).resolve().parents[2]
 CASOS = RAIZ / "tests" / "fijos" / "continuidad" / "casos.json"
@@ -69,14 +74,14 @@ def cargar_casos() -> list[dict]:
     return json.loads(CASOS.read_text(encoding="utf-8"))["casos"]
 
 
-def hecho_id(referencia: str) -> int:
-    """«<orden>.<índice>» -> posicion_global."""
-    orden, indice = referencia.split(".")
-    return int(orden) * 10000 + int(indice)
+def tramos(caso: dict) -> list[dict]:
+    """Los tramos del texto que valen como prueba del aviso esperado."""
+    return [t for e in caso["esperado"] for t in e["tramos"]]
 
 
-def esperados(caso: dict) -> set[int]:
-    return {hecho_id(r) for e in caso["esperado"] for r in e["hechos"]}
+def esperados(caso: dict, contexto: Contexto) -> set[int]:
+    """Los hechos del contexto que cubren algún tramo del caso."""
+    return {h.id for h in contexto.hechos if cubre_alguno(h, tramos(caso))}
 
 
 def construir_caso(caso: dict, texto: str) -> tuple[str, int]:
@@ -133,7 +138,7 @@ def motivo_fallo_buscador(pasaje: str, contexto: Contexto) -> str:
 
 
 def cobertura(caso: dict, pasaje: str, contexto: Contexto) -> dict:
-    llegados = {h.id: h.origen for h in contexto.hechos if h.id in esperados(caso)}
+    llegados = {h.id: h.origen for h in contexto.hechos if h.id in esperados(caso, contexto)}
     resultado = {
         "id": caso["id"], "categoria": caso["categoria"],
         "entidades": entidades_detectadas(contexto),
@@ -160,7 +165,7 @@ def garantias_incumplidas(informe: Informe, contexto: Contexto, pasaje: str) -> 
             continue
         if not h.del_narrador:
             fallos.append(f"[{a.hecho}] hecho que no es del narrador")
-        if h.direccion != "mismo_fragmento" and a.direccion != h.direccion:
+        if h.direccion in {"anterior", "posterior"} and a.direccion != h.direccion:
             fallos.append(f"[{a.hecho}] dirección {a.direccion}, debía ser {h.direccion}")
         if a.tipo not in {"hecho", "estado"} or a.gravedad not in {"contradiccion", "tension"} \
                 or a.direccion not in {"anterior", "posterior"}:
@@ -169,19 +174,21 @@ def garantias_incumplidas(informe: Informe, contexto: Contexto, pasaje: str) -> 
 
 
 def puntuar(caso: dict, contexto: Contexto, informe: Informe) -> dict:
-    """Detectado: algún aviso cita un hecho esperado. Gravedad y dirección
-    se informan aparte. Un caso no detectado es fallo del buscador si no
-    llegó ningún hecho esperado al contexto, y del agente si llegó."""
+    """Detectado: algún aviso cita un hecho que cubre un tramo esperado.
+    Gravedad y dirección se informan aparte. Un caso no detectado es fallo
+    del buscador si no llegó ningún hecho esperado al contexto, y del
+    agente si llegó."""
     if caso["categoria"] in SIN_CONTRADICCION:
         return {"avisos": len(informe.avisos), "correcto": not informe.avisos}
-    citados = [a for a in informe.avisos if a.hecho in esperados(caso)]
+    validos = esperados(caso, contexto)
+    citados = [a for a in informe.avisos if a.hecho in validos]
     resultado = {"avisos": len(informe.avisos), "detectado": bool(citados)}
     if citados:
         [esperado] = caso["esperado"]
         resultado["gravedad_correcta"] = any(a.gravedad == esperado["gravedad"] for a in citados)
         resultado["direccion_correcta"] = any(a.direccion == esperado["direccion"]
                                               for a in citados)
-    elif any(h.id in esperados(caso) for h in contexto.hechos):
+    elif validos:
         resultado["fallo"] = "agente"
     else:
         resultado["fallo"] = "buscador"
@@ -278,7 +285,8 @@ def resumen_banco(resultados: list[dict]) -> str:
 def medir_buscador(caso: dict, contexto: Contexto) -> dict:
     """Por caso y combinación: si llega algún hecho esperado, en qué puesto
     del ranking fusionado queda el mejor, y cuántos hechos tiene el contexto."""
-    puestos = [h.puesto for h in contexto.hechos if h.id in esperados(caso)]
+    validos = esperados(caso, contexto)
+    puestos = [h.puesto for h in contexto.hechos if h.id in validos]
     return {"llega": bool(puestos), "puesto": min(puestos) if puestos else None,
             "hechos": len(contexto.hechos)}
 
