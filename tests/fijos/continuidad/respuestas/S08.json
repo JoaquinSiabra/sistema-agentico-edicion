@@ -9,73 +9,88 @@
       {
         "id": 10002,
         "orden_fragmento": 1,
-        "hecho": "Apolo, hijo de Júpiter y de Latona, airado con el rey Agamenón, suscitó una maligna peste en el ejército aqueo.",
-        "momento_canonico": "verso 8",
+        "hecho": "El hijo de Júpiter y de Latona (Apolo) fue quien promovió la contienda entre ellos, airado con el rey Agamenón.",
+        "momento_canonico": "tras la invocación inicial, al comenzar la narración",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 30
+        "puesto": 30,
+        "char_inicio": 349,
+        "char_fin": 596,
+        "posicion_dudosa": false
       },
       {
         "id": 10004,
         "orden_fragmento": 1,
-        "hecho": "Crises se presentó en las naves aqueas con un inmenso rescate y las ínfulas del flechador Apolo pendiendo de un áureo cetro para redimir a su hija Criseida.",
-        "momento_canonico": "verso 8",
+        "hecho": "Crises se presentó en las naves aqueas con un inmenso rescate y las ínfulas del flechador Apolo en la mano para redimir a su hija.",
+        "momento_canonico": "al presentarse Crises ante los aqueos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 32
+        "puesto": 32,
+        "char_inicio": 596,
+        "char_fin": 876,
+        "posicion_dudosa": false
       },
       {
         "id": 10005,
         "orden_fragmento": 1,
-        "hecho": "Crises suplicó a todos los aqueos y particularmente a los dos Atridas que liberaran a su hija y admitieran el rescate.",
-        "momento_canonico": "verso 17, parlamento de Crises",
+        "hecho": "Crises suplicó a todos los aqueos, y particularmente a los dos Atridas, que pusieran en libertad a su hija y recibieran el rescate, venerando a Apolo.",
+        "momento_canonico": "en la súplica de Crises ante los aqueos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 34
+        "puesto": 34,
+        "char_inicio": 876,
+        "char_fin": 1145,
+        "posicion_dudosa": false
       },
       {
-        "id": 10010,
+        "id": 10007,
         "orden_fragmento": 1,
-        "hecho": "Crises dirigió una plegaria al soberano Apolo, hijo de Latona, pidiéndole que los dánaos pagaran sus lágrimas con sus flechas.",
-        "momento_canonico": "verso 37, plegaria de Crises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
+        "hecho": "Agamenón amenazó con no devolver a la hija de Crises, diciéndole que le sobrevendría la vejez en su casa en Argos, lejos de su patria, trabajando en el telar y compartiendo su lecho.",
+        "momento_canonico": "en el discurso de Agamenón a Crises",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 36
+        "puesto": 36,
+        "char_inicio": 1350,
+        "char_fin": 1737,
+        "posicion_dudosa": false
       },
       {
-        "id": 10018,
+        "id": 10017,
         "orden_fragmento": 1,
-        "hecho": "Calcas reveló que Apolo estaba irritado porque Agamenón había ultrajado al sacerdote Crises, no devolviendo a su hija ni admitiendo el rescate.",
-        "momento_canonico": "verso 92, parlamento de Calcas",
+        "hecho": "Calcas declaró que Apolo estaba irritado a causa del ultraje que Agamenón infirió al sacerdote Crises, a quien no devolvió la hija ni admitió el rescate.",
+        "momento_canonico": "tras la promesa de Aquiles a Calcas",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Calcas",
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 38
+        "puesto": 38,
+        "char_inicio": 4806,
+        "char_fin": 5031,
+        "posicion_dudosa": false
       },
       {
-        "id": 10024,
+        "id": 10025,
         "orden_fragmento": 1,
-        "hecho": "Agamenón amenazó con apropiarse de la recompensa de Aquiles, de Ayax o de Ulises si los aqueos no le daban otra recompensa equivalente.",
-        "momento_canonico": "verso 130, parlamento de Agamenón",
+        "hecho": "Agamenón amenazó con apoderarse de la recompensa de Aquiles, de Ayax o de Ulises si los aqueos no le daban otra equivalente a la suya.",
+        "momento_canonico": "en la réplica de Agamenón a Aquiles",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
@@ -83,106 +98,81 @@
           "entidad: Ulises",
           "lexica"
         ],
-        "puesto": 11
+        "puesto": 11,
+        "char_inicio": 7127,
+        "char_fin": 7362,
+        "posicion_dudosa": false
       },
       {
-        "id": 10025,
+        "id": 10026,
         "orden_fragmento": 1,
-        "hecho": "Agamenón ordenó botar una nave al mar, reunir remeros, embarcar víctimas para una hecatombe y a Criseida, con Ayax, Idomeneo, Ulises o Aquiles como capitán.",
-        "momento_canonico": "verso 130, parlamento de Agamenón",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
+        "hecho": "Agamenón ordenó botar una nave negra al mar con remeros y víctimas para una hecatombe, embarcar a Criseida y nombrar como capitán a Ayax, Idomeneo, Ulises o Aquiles.",
+        "momento_canonico": "en el discurso de Agamenón sobre el regreso de Criseida",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises",
           "lexica"
         ],
-        "puesto": 12
+        "puesto": 12,
+        "char_inicio": 7401,
+        "char_fin": 7743,
+        "posicion_dudosa": false
       },
       {
-        "id": 10039,
+        "id": 10045,
         "orden_fragmento": 1,
-        "hecho": "Néstor pidió a Agamenón que no quitara la moza a Aquiles y a Aquiles que no altercase de igual a igual con el rey, argumentando que Agamenón es más poderoso por reinar sobre mayor número de hombres y que Aquiles es más esforzado porque una diosa lo parió.",
-        "momento_canonico": "verso 254, parlamento de Néstor",
+        "hecho": "Néstor pidió a Agamenón que no quitara la moza a Aquiles y a Aquiles que no altercara de igual a igual con el rey.",
+        "momento_canonico": "en el discurso mediador de Néstor",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Néstor",
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 42
+        "puesto": 42,
+        "char_inicio": 14385,
+        "char_fin": 15035,
+        "posicion_dudosa": false
       },
       {
-        "id": 10041,
+        "id": 10047,
         "orden_fragmento": 1,
-        "hecho": "Aquiles declaró que no combatiría con sus manos por la moza ni con Agamenón ni con otro alguno, y advirtió que si alguien intentaba llevarse lo que tenía junto a su nave, su sangre correría en torno de su lanza.",
-        "momento_canonico": "verso 292, parlamento de Aquiles",
+        "hecho": "Aquiles declaró que no combatiría con sus manos por la moza ni obedecería a Agamenón, pero advirtió que si alguien tomara de su nave algo contra su voluntad, su sangre correría en torno de la lanza de Aquiles.",
+        "momento_canonico": "en la réplica final de Aquiles a Agamenón",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 44
+        "puesto": 44,
+        "char_inicio": 15368,
+        "char_fin": 15938,
+        "posicion_dudosa": false
       },
       {
-        "id": 10043,
+        "id": 10049,
         "orden_fragmento": 1,
-        "hecho": "El hijo de Peleo se fue hacia sus tiendas y bajeles con Patroclo y otros amigos.",
-        "momento_canonico": "verso 304",
+        "hecho": "El hijo de Peleo se fue hacia sus tiendas y bien proporcionados bajeles con Patroclo y otros amigos.",
+        "momento_canonico": "al disolverse la junta",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 45
+        "puesto": 46,
+        "char_inicio": 16072,
+        "char_fin": 16176,
+        "posicion_dudosa": false
       },
       {
-        "id": 10044,
+        "id": 10050,
         "orden_fragmento": 1,
-        "hecho": "Agamenón botó al mar una velera nave, escogió veinte remeros, cargó las víctimas de la hecatombe, embarcó a Criseida y puso como capitán al ingenioso Ulises.",
-        "momento_canonico": "verso 304",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Ulises",
-          "lexica"
-        ],
-        "puesto": 13
-      },
-      {
-        "id": 10054,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles pidió a Tetis que fuera al Olimpo a rogar a Júpiter que honrara a su hijo concediendo la victoria a los teucros hasta que los aqueos dieran satisfacción a Aquiles.",
-        "momento_canonico": "verso 364, parlamento de Aquiles a Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 47
-      },
-      {
-        "id": 10056,
-        "orden_fragmento": 1,
-        "hecho": "Tetis respondió a Aquiles lamentando haberle parido de corta vida, y le dijo que iría al nevado Olimpo a hablar con Júpiter.",
-        "momento_canonico": "verso 413, parlamento de Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Tetis",
-        "direccion": "anterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 48
-      },
-      {
-        "id": 10060,
-        "orden_fragmento": 1,
-        "hecho": "Ulises llegó a Crisa con las víctimas para la hecatombe, amainaron velas, abatieron el mástil, llevaron el buque a remos al fondeadero, echaron anclas, ataron amarras y desembarcaron.",
-        "momento_canonico": "verso 430",
+        "hecho": "Agamenón botó al mar una velera nave, escogió veinte remeros, cargó las víctimas de la hecatombe para el dios, embarcó a Criseida y nombró capitán al ingenioso Ulises.",
+        "momento_canonico": "al disolverse la junta",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -190,26 +180,16 @@
           "entidad: Ulises",
           "lexica"
         ],
-        "puesto": 14
+        "puesto": 13,
+        "char_inicio": 16176,
+        "char_fin": 16393,
+        "posicion_dudosa": false
       },
       {
-        "id": 10061,
+        "id": 10066,
         "orden_fragmento": 1,
-        "hecho": "Criseida salió de la nave y el ingenioso Ulises la llevó al altar y la puso en manos de su padre Crises.",
-        "momento_canonico": "verso 430",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Ulises"
-        ],
-        "puesto": 46
-      },
-      {
-        "id": 10062,
-        "orden_fragmento": 1,
-        "hecho": "Ulises dijo a Crises que Agamenón le enviaba a traerle la hija y a ofrecer una sacra hecatombe a Apolo en favor de los dánaos.",
-        "momento_canonico": "verso 442, parlamento de Ulises",
+        "hecho": "Ulises llegó a Crisa con las víctimas para la hecatombe, amarraron la nave, desembarcaron las víctimas y Criseida salió de la nave.",
+        "momento_canonico": "mientras Tetis partía hacia el Olimpo",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -217,117 +197,257 @@
           "entidad: Ulises",
           "lexica"
         ],
-        "puesto": 10
+        "puesto": 14,
+        "char_inicio": 22799,
+        "char_fin": 23258,
+        "posicion_dudosa": false
       },
       {
-        "id": 20020,
-        "orden_fragmento": 2,
-        "hecho": "Minerva bajó del Olimpo, llegó a las naves aqueas y encontró a Ulises inmóvil junto a su nave negra, sin tocarla, porque el pesar le llegaba al corazón.",
-        "momento_canonico": "narración (versos 166-172)",
+        "id": 10067,
+        "orden_fragmento": 1,
+        "hecho": "Ulises llevó a Criseida al altar y la puso en manos de su padre Crises, declarando que Agamenón le enviaba a traerle la hija y ofrecer una hecatombe a Apolo.",
+        "momento_canonico": "al llegar Ulises con Criseida a Crisa",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
+          "entidad: Ulises",
+          "lexica"
         ],
-        "puesto": 43
+        "puesto": 10,
+        "char_inicio": 23258,
+        "char_fin": 23563,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10068,
+        "orden_fragmento": 1,
+        "hecho": "Crises recibió con alegría a su hija amada; ordenaron la hecatombe, se lavaron las manos y tomaron harina con sal.",
+        "momento_canonico": "tras el discurso de Ulises a Crises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 47,
+        "char_inicio": 23563,
+        "char_fin": 23765,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10077,
+        "orden_fragmento": 1,
+        "hecho": "Tetis, recordando el encargo de su hijo, emergió del mar, subió al Olimpo y halló al longividente Saturnio sentado aparte de los demás dioses en la más alta cumbre del monte.",
+        "momento_canonico": "al volver los dioses al Olimpo en el duodécimo día",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 48,
+        "char_inicio": 26206,
+        "char_fin": 26453,
+        "posicion_dudosa": false
       },
       {
         "id": 20021,
         "orden_fragmento": 2,
-        "hecho": "Minerva, poniéndose al lado de Ulises, le ordenó que fuera al ejército a detener con suaves palabras a cada guerrero y no permitir que botaran los bajeles al mar.",
-        "momento_canonico": "discurso de Minerva a Ulises (versos 173-181)",
+        "hecho": "Minerva bajó del Olimpo, llegó a las naves y halló a Ulises inmóvil sin tocar su nave porque el pesar le llegaba al corazón.",
+        "momento_canonico": "tras la orden de Juno a Minerva",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
         ],
-        "puesto": 41
+        "puesto": 45,
+        "char_inicio": 8698,
+        "char_fin": 9006,
+        "posicion_dudosa": false
       },
       {
         "id": 20022,
         "orden_fragmento": 2,
-        "hecho": "Ulises reconoció la voz de Minerva, tiró su manto (que recogió el heraldo Euríbates de Ítaca, que le acompañaba), corrió hacia Agamenón para que le diera el imperecedero cetro paterno y con éste se dirigió a las naves.",
-        "momento_canonico": "narración (versos 182-187)",
+        "hecho": "Minerva ordenó a Ulises que fuera al ejército aqueo, detuviera a cada guerrero con suaves palabras y no permitiera que botaran al mar los bajeles.",
+        "momento_canonico": "en el parlamento de Minerva a Ulises",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
         ],
-        "puesto": 40
+        "puesto": 43,
+        "char_inicio": 9074,
+        "char_fin": 9515,
+        "posicion_dudosa": false
       },
       {
         "id": 20023,
         "orden_fragmento": 2,
-        "hecho": "Ulises detuvo a reyes y capitanes con suaves palabras, diciéndoles que Agamenón los estaba probando y que pronto castigaría a los que huyeran.",
-        "momento_canonico": "narración e intervenciones de Ulises (versos 188-197)",
+        "hecho": "Ulises reconoció la voz de la diosa, tiró el manto —que recogió el heraldo Euríbates de Ítaca, que le acompañaba—, corrió hacia Agamenón para que le diera el cetro paterno, y con él se dirigió a las naves de los aqueos.",
+        "momento_canonico": "tras el parlamento de Minerva a Ulises",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
         ],
-        "puesto": 39
+        "puesto": 41,
+        "char_inicio": 9525,
+        "char_fin": 9802,
+        "posicion_dudosa": false
       },
       {
         "id": 20024,
         "orden_fragmento": 2,
-        "hecho": "Ulises golpeó con el cetro a los hombres del pueblo que encontraba gritando e increpó a los que querían marcharse, diciéndoles que no todos pueden ser reyes y que uno solo debe ser príncipe.",
-        "momento_canonico": "narración (versos 198-206)",
+        "hecho": "Ulises detenía a los reyes y capitanes con suaves palabras y golpeaba con el cetro a los hombres del pueblo que gritaban, increpándoles.",
+        "momento_canonico": "durante la intervención de Ulises para detener la desbandada",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
         ],
-        "puesto": 37
+        "puesto": 40,
+        "char_inicio": 9802,
+        "char_fin": 10807,
+        "posicion_dudosa": false
       },
       {
         "id": 20025,
         "orden_fragmento": 2,
-        "hecho": "Tersites era el hombre más feo que llegó a Troya: bizco, cojo de un pie, con hombros corcovados, cabeza puntiaguda y rala cabellera; Aquiles y Ulises le aborrecían especialmente.",
-        "momento_canonico": "descripción de Tersites en la junta (versos 211-224)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
+        "hecho": "Ulises dijo a los soldados del pueblo que la soberanía de muchos no es un bien y que uno solo debe ser rey, aquel a quien Júpiter dio cetro y leyes.",
+        "momento_canonico": "durante la arenga de Ulises a los soldados",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Ulises",
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
         ],
-        "puesto": 35
+        "puesto": 39,
+        "char_inicio": 10596,
+        "char_fin": 10807,
+        "posicion_dudosa": false
       },
       {
-        "id": 20027,
+        "id": 20026,
         "orden_fragmento": 2,
-        "hecho": "Ulises se detuvo junto a Tersites, le increpó duramente y le amenazó con azotarle y expulsarle de la junta si volvía a zaherir a los reyes.",
-        "momento_canonico": "discurso de Ulises a Tersites (versos 246-264)",
+        "hecho": "Los aqueos volvieron de las naves y tiendas a la junta por obra de Ulises.",
+        "momento_canonico": "tras la intervención de Ulises",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
         ],
-        "puesto": 33
+        "puesto": 37,
+        "char_inicio": 10807,
+        "char_fin": 11170,
+        "posicion_dudosa": false
       },
       {
         "id": 20028,
         "orden_fragmento": 2,
-        "hecho": "Ulises golpeó a Tersites con el cetro en la espalda y los hombros; Tersites lloró y le apareció un cardenal en la espalda; los aqueos rieron.",
-        "momento_canonico": "narración tras el discurso de Ulises (versos 265-271)",
+        "hecho": "Tersites era odiado especialmente por Aquiles y Ulises, a quienes zahería.",
+        "momento_canonico": "en la descripción de Tersites",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
         ],
-        "puesto": 31
+        "puesto": 35,
+        "char_inicio": 11653,
+        "char_fin": 11790,
+        "posicion_dudosa": false
       },
       {
-        "id": 20029,
+        "id": 20030,
         "orden_fragmento": 2,
-        "hecho": "Minerva, transfigurada en heraldo y junto a Ulises, impuso silencio para que todos los aqueos oyeran el discurso de Ulises.",
-        "momento_canonico": "narración (versos 278-283)",
+        "hecho": "Ulises golpeó a Tersites con el cetro en la espalda y los hombros; Tersites se encorvó, le cayó una lágrima y apareció un cardenal en su espalda.",
+        "momento_canonico": "tras el discurso de Tersites",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Ulises"
+        ],
+        "puesto": 33,
+        "char_inicio": 13769,
+        "char_fin": 14067,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20031,
+        "orden_fragmento": 2,
+        "hecho": "Los aqueos, aunque afligidos, rieron al ver callar a Tersites y alabaron la acción de Ulises.",
+        "momento_canonico": "tras el castigo de Tersites",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Ulises"
+        ],
+        "puesto": 31,
+        "char_inicio": 14067,
+        "char_fin": 14444,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20032,
+        "orden_fragmento": 2,
+        "hecho": "Minerva, transfigurada en heraldo, impuso silencio junto a Ulises para que todos los aqueos oyeran su discurso.",
+        "momento_canonico": "antes del discurso de Ulises a la junta",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Ulises"
+        ],
+        "puesto": 28,
+        "char_inicio": 14481,
+        "char_fin": 14792,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20033,
+        "orden_fragmento": 2,
+        "hecho": "Ulises recordó ante la junta la profecía de Calcas en Áulide: un dragón devoró a ocho polluelos y a su madre en el plátano junto al altar, y Calcas vaticinó que combatirían nueve años y al décimo tomarían Troya.",
+        "momento_canonico": "en el discurso de Ulises a la junta",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Ulises",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Ulises"
+        ],
+        "puesto": 27,
+        "char_inicio": 15590,
+        "char_fin": 17394,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20034,
+        "orden_fragmento": 2,
+        "hecho": "Los argivos aplaudieron el discurso de Ulises con gritos que hacían retumbar las naves.",
+        "momento_canonico": "tras el discurso de Ulises a la junta",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Ulises"
+        ],
+        "puesto": 26,
+        "char_inicio": 17486,
+        "char_fin": 17630,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20038,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón, rey de hombres, inmoló un pingüe buey de cinco años al prepotente Saturno, habiendo llamado a Néstor, Idomeneo, ambos Ayaces, al hijo de Tideo y a Ulises; Menelao se presentó espontáneamente.",
+        "momento_canonico": "tras la dispersión de la junta para preparar el combate",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -335,117 +455,80 @@
           "entidad: Ulises",
           "lexica"
         ],
-        "puesto": 7
+        "puesto": 5,
+        "char_inicio": 21226,
+        "char_fin": 21629,
+        "posicion_dudosa": false
       },
       {
-        "id": 20030,
+        "id": 20060,
         "orden_fragmento": 2,
-        "hecho": "Ulises recordó ante los aqueos el prodigio ocurrido en Áulide: un dragón devoró ocho polluelos y a la madre (nueve en total) y luego fue transformado en piedra por Júpiter; Calcas vaticinó entonces que combatirían durante nueve años y al décimo tomarían Troya.",
-        "momento_canonico": "discurso de Ulises a los aqueos (versos 299-332)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Ulises",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Ulises"
-        ],
-        "puesto": 29
-      },
-      {
-        "id": 20031,
-        "orden_fragmento": 2,
-        "hecho": "Ulises afirmó que llevan ya nueve años en Troya y que todo lo vaticinado por Calcas se va cumpliendo, instando a los aqueos a quedarse hasta tomar la gran ciudad de Príamo.",
-        "momento_canonico": "discurso de Ulises a los aqueos (versos 328-332)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Ulises",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Ulises"
-        ],
-        "puesto": 27
-      },
-      {
-        "id": 20036,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón, rey de hombres, inmoló un pingüe buey de cinco años al prepotente Saturnio, reuniendo en su tienda a los principales caudillos: Néstor, Idomeneo, los dos Ayaces, Diomedes y Ulises; Menelao se presentó espontáneamente.",
-        "momento_canonico": "narración del sacrificio (versos 402-411)",
+        "hecho": "Ulises acaudillaba a los magnánimos cefalenios de Ítaca y zonas vecinas; le seguían doce naves de rojas proas.",
+        "momento_canonico": "en el catálogo de las naves, contingente cefalenio",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
         ],
-        "puesto": 26
+        "puesto": 24,
+        "char_inicio": 32751,
+        "char_fin": 33152,
+        "posicion_dudosa": false
       },
       {
-        "id": 20047,
+        "id": 20061,
         "orden_fragmento": 2,
-        "hecho": "Los atenienses, pueblo del magnánimo Erecteo criado por Minerva hija de Júpiter, tenían por jefe a Menesteo, hijo de Peteo; ningún hombre sabía como él ordenar en batalla a los combatientes en carros y los peones armados, excepto Néstor. Cincuenta negras naves le seguían.",
-        "momento_canonico": "catálogo de las naves (versos 546-556)",
+        "hecho": "Toante, hijo de Andremón, regía a los etolos; Meleagro ya había muerto y los hijos del magnánimo Eneo tampoco existían. Le seguían cuarenta naves.",
+        "momento_canonico": "en el catálogo de las naves, contingente etolo",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 18
+        "puesto": 17,
+        "char_inicio": 33152,
+        "char_fin": 33475,
+        "posicion_dudosa": false
       },
       {
-        "id": 20057,
+        "id": 20069,
         "orden_fragmento": 2,
-        "hecho": "Ulises acaudillaba a los magnánimos cefalenios de Ítaca y otras islas y territorios; doce naves de rojas proas le seguían.",
-        "momento_canonico": "catálogo de las naves (versos 631-637)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Ulises"
-        ],
-        "puesto": 25
-      },
-      {
-        "id": 20067,
-        "orden_fragmento": 2,
-        "hecho": "Eumelo, hijo querido de Admeto y de Alcestes, condujo en once naves a los de Feras y sus ciudades; Alcestes era la más hermosa de las hijas de Pelias.",
-        "momento_canonico": "catálogo de las naves (versos 711-715)",
+        "hecho": "Los de Feras y ciudades vecinas llegaron en once naves al mando de Eumelo, hijo querido de Admeto y de Alcestes, la más hermosa de las hijas de Pelias.",
+        "momento_canonico": "en el catálogo de las naves",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 19
+        "puesto": 19,
+        "char_inicio": 36751,
+        "char_fin": 37016,
+        "posicion_dudosa": false
       },
       {
-        "id": 20083,
+        "id": 20084,
         "orden_fragmento": 2,
-        "hecho": "Eneas, valiente hijo de Anquises y Venus, era caudillo de los dardanios; compartían el mando Arquéloco y Acamante, hijos de Antenor.",
-        "momento_canonico": "catálogo troyano (versos 819-823)",
+        "hecho": "Eneas, valiente hijo de Anquises y la divina Venus, era caudillo de los dardanios; compartían el mando con él Arquéloco y Acamante, hijos de Antenor.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 20
+        "puesto": 20,
+        "char_inicio": 42419,
+        "char_fin": 42693,
+        "posicion_dudosa": false
       },
       {
-        "id": 20085,
-        "orden_fragmento": 2,
-        "hecho": "Los de Adrastea, Apeso, Pitiea y el alto monte de Terea estaban a las órdenes de Adrasto y Anfio, hijos de Mérope percosio. Su padre conocía el arte adivinatoria y no quería que sus hijos fueran a la guerra, pero ellos no le obedecieron.",
-        "momento_canonico": "catálogo troyano (versos 828-834)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 22
-      },
-      {
-        "id": 30024,
+        "id": 30027,
         "orden_fragmento": 3,
-        "hecho": "Helena identificó al aqueo de menor estatura pero más espacioso de espaldas y pecho que recorría las filas como un carnero como el hijo de Laertes, el ingenioso Ulises, criado en la áspera Ítaca, hábil en urdir engaños y dar prudentes consejos.",
-        "momento_canonico": "versos 199-202",
+        "hecho": "Helena identificó al segundo personaje señalado por Príamo como Ulises, hijo de Laertes, criado en la áspera Ítaca, hábil en urdir engaños y dar prudentes consejos.",
+        "momento_canonico": "cuando Príamo preguntó por el segundo personaje",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Helena",
         "direccion": "anterior",
@@ -453,52 +536,65 @@
           "entidad: Ulises",
           "lexica"
         ],
-        "puesto": 9
+        "puesto": 8,
+        "char_inicio": 10485,
+        "char_fin": 10687,
+        "posicion_dudosa": false
       },
       {
-        "id": 30025,
+        "id": 30028,
         "orden_fragmento": 3,
-        "hecho": "Antenor confirmó que Ulises vino como embajador con Menelao por Helena, y que los hospedó en su palacio.",
-        "momento_canonico": "versos 203-205",
+        "hecho": "Antenor dijo que Ulises había venido como embajador junto con Menelao, y que él los hospedó y agasajó en su palacio.",
+        "momento_canonico": "en la intervención de Antenor tras la identificación de Ulises",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Antenor",
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
         ],
-        "puesto": 24
+        "puesto": 22,
+        "char_inicio": 10768,
+        "char_fin": 10932,
+        "posicion_dudosa": false
       },
       {
-        "id": 30026,
+        "id": 30029,
         "orden_fragmento": 3,
-        "hecho": "Antenor describió que en las reuniones Menelao hablaba de prisa y poco pero claramente, sin apartarse del asunto, mientras Ulises al levantarse permanecía con la vista baja y el cetro inmóvil, pareciendo un ignorante, pero cuando hablaba sus palabras eran tan poderosas que ningún mortal le disputaba.",
-        "momento_canonico": "versos 209-224",
+        "hecho": "Antenor describió que entre los troyanos reunidos Menelao sobresalía por sus anchas espaldas de pie, pero sentado era Ulises más majestuoso; Menelao hablaba poco y claramente sin ser verboso, mientras Ulises permanecía con vista baja y ojos en el suelo, pareciendo un ignorante, pero cuando hablaba nadie le disputaba.",
+        "momento_canonico": "en la descripción de Antenor sobre la embajada anterior",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Antenor",
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
+          "entidad: Ulises",
+          "lexica"
         ],
-        "puesto": 23
+        "puesto": 7,
+        "char_inicio": 10932,
+        "char_fin": 11698,
+        "posicion_dudosa": false
       },
       {
-        "id": 30034,
+        "id": 30037,
         "orden_fragmento": 3,
-        "hecho": "Agamenón y Ulises se levantaron, los heraldos juntaron las víctimas, mezclaron vinos en la cratera y dieron aguamanos a los reyes. El Atrida cortó pelo de la cabeza de los corderos con la daga y los heraldos lo repartieron a los próceres teucros y aquivos.",
-        "momento_canonico": "versos 264-275",
+        "hecho": "Cuando llegaron al campo, Agamenón y Ulises se levantaron; los heraldos juntaron las víctimas, mezclaron vinos en la cratera y dieron aguamanos a los reyes.",
+        "momento_canonico": "al llegar Príamo y Antenor al espacio entre los ejércitos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
         ],
-        "puesto": 21
+        "puesto": 21,
+        "char_inicio": 13782,
+        "char_fin": 14176,
+        "posicion_dudosa": false
       },
       {
-        "id": 30040,
+        "id": 30045,
         "orden_fragmento": 3,
-        "hecho": "Héctor y Ulises midieron el campo y echaron dos suertes en un casco de bronce para decidir quién arrojaría primero la lanza; saltó la suerte de Paris.",
-        "momento_canonico": "versos 314-325",
+        "hecho": "Héctor y Ulises midieron el campo y echando dos suertes en un casco de bronce lo meneaban para decidir quién arrojaría primero la lanza.",
+        "momento_canonico": "tras la partida de Príamo",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -506,143 +602,191 @@
           "entidad: Ulises",
           "lexica"
         ],
-        "puesto": 6
+        "puesto": 6,
+        "char_inicio": 16193,
+        "char_fin": 16383,
+        "posicion_dudosa": false
       },
       {
-        "id": 40043,
+        "id": 40027,
         "orden_fragmento": 4,
-        "hecho": "Agamenón encontró a Menesteo, hijo de Peteo, entre los atenienses, y cerca de ellos a Ulises con las huestes de los cefalenios, que esperaban sin avanzar porque no habían oído el grito de guerra.",
-        "momento_canonico": "verso 326-337",
+        "hecho": "Agamenón predice que Júpiter castigará a los troyanos por violar los juramentos, con sus vidas, mujeres e hijos, e Ilión perecerá.",
+        "momento_canonico": "en el discurso de Agamenón a Menelao tras la herida",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 23,
+        "char_inicio": 8020,
+        "char_fin": 8478,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40042,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a Menesteo, hijo de Peteo, entre los atenienses, y cerca de ellos a Ulises con las huestes de los cefalenios.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: Ulises",
           "lexica"
         ],
-        "puesto": 3
+        "puesto": 2,
+        "char_inicio": 16861,
+        "char_fin": 17323,
+        "posicion_dudosa": false
       },
       {
         "id": 40044,
         "orden_fragmento": 4,
-        "hecho": "Agamenón increpó a Menesteo y Ulises por abstenerse de pelear y esperar que otros tomaran la ofensiva, recordándoles que eran los primeros en ser invitados a los banquetes.",
-        "momento_canonico": "verso 338-348, discurso de Agamenón",
+        "hecho": "Agamenón increpó a Menesteo y Ulises acusándoles de ser medrosos y de abstenerse de pelear esperando que otros tomaran la ofensiva, recordándoles que siempre son los primeros en los banquetes.",
+        "momento_canonico": "en la increpación de Agamenón a Menesteo y Ulises",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
         ],
-        "puesto": 15
+        "puesto": 15,
+        "char_inicio": 17390,
+        "char_fin": 17885,
+        "posicion_dudosa": false
       },
       {
         "id": 40045,
         "orden_fragmento": 4,
-        "hecho": "Ulises respondió con irritación que no eran remisos y prometió que el padre amado de Telémaco penetraría por las primeras filas de los teucros cuando los aqueos excitaran a Marte.",
-        "momento_canonico": "verso 349-355, discurso de Ulises",
+        "hecho": "Ulises se encaró con Agamenón y negó ser remiso en el combate, afirmando que el padre de Telémaco penetraría en las primeras filas enemigas.",
+        "momento_canonico": "en la respuesta de Ulises a Agamenón",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Ulises",
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
         ],
-        "puesto": 16
+        "puesto": 16,
+        "char_inicio": 17885,
+        "char_fin": 18285,
+        "posicion_dudosa": false
       },
       {
         "id": 40046,
         "orden_fragmento": 4,
-        "hecho": "Agamenón, al ver que Ulises se irritaba, sonrió, se retractó y declaró que no fue su propósito reprenderle en demasía ni darle órdenes, reconociendo que el modo de pensar de Ulises coincide con el suyo.",
-        "momento_canonico": "verso 356-363, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: Ulises",
-          "lexica"
-        ],
-        "puesto": 5
-      },
-      {
-        "id": 40060,
-        "orden_fragmento": 4,
-        "hecho": "Elefenor Calcodontíada, caudillo de los abantes, asió a Equépolo por un pie para arrastrarlo y quitarle la armadura, pero Agenor le hirió con una lanza en el costado que quedó en descubierto al inclinarse, matándole.",
-        "momento_canonico": "verso 463-469",
+        "hecho": "Agamenón, al ver que Ulises se irritaba, se sonrió y se retractó, afirmando no haber querido reprenderle ni darle órdenes.",
+        "momento_canonico": "tras la réplica de Ulises",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
-          "lexica"
+          "entidad: Ulises"
         ],
-        "puesto": 28
+        "puesto": 18,
+        "char_inicio": 18285,
+        "char_fin": 18755,
+        "posicion_dudosa": false
       },
       {
-        "id": 40062,
+        "id": 40047,
         "orden_fragmento": 4,
-        "hecho": "Ayax Telamonio lanzó una lanza a Simoísio Antémida, hijo de Antemión, joven en flor de la juventud. Su madre le había parido a orillas del Símois cuando bajó del Ida con los padres para ver las ovejas, y por eso le llamaron Simoísio.",
-        "momento_canonico": "verso 473-479",
+        "hecho": "Agamenón encontró a Diomedes, hijo de Tideo, de pie entre los corceles y los carros, junto a Esténelo, hijo de Capaneo.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
-          "entidad: Simoísio",
           "lexica"
         ],
-        "puesto": 1
-      },
-      {
-        "id": 40063,
-        "orden_fragmento": 4,
-        "hecho": "Ayax Telamonio hirió a Simoísio en el pecho junto a la tetilla derecha cuando éste acometía; la punta broncínea salió por la espalda y Simoísio cayó en el polvo.",
-        "momento_canonico": "verso 479-489",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: Simoísio",
-          "lexica"
-        ],
-        "puesto": 4
+        "puesto": 25,
+        "char_inicio": 18808,
+        "char_fin": 18939,
+        "posicion_dudosa": false
       },
       {
         "id": 40064,
         "orden_fragmento": 4,
-        "hecho": "Ántifo Priámida lanzó su dardo contra Ayax pero no le tocó; en cambio hirió en la ingle a Leuco, compañero de Ulises, mientras arrastraba un cadáver, y Leuco cayó muerto junto al cadáver.",
-        "momento_canonico": "verso 489-493",
+        "hecho": "Ayax Telamonio hirió con una lanza a Simoísio Antémida en el pecho junto a la tetilla derecha y la punta salió por la espalda, matándole.",
+        "momento_canonico": "durante los combates singulares",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
-          "entidad: Ulises",
+          "entidad: Simoísio",
           "lexica"
         ],
-        "puesto": 8
+        "puesto": 3,
+        "char_inicio": 24625,
+        "char_fin": 25441,
+        "posicion_dudosa": false
       },
       {
         "id": 40065,
         "orden_fragmento": 4,
-        "hecho": "Ulises, muy irritado por la muerte de Leuco, atravesó las primeras filas y lanzó su broncínea lanza que perforó las sienes a Democoonte, hijo bastardo de Príamo, que había venido de Abido.",
-        "momento_canonico": "verso 494-503",
+        "hecho": "Simoísio había nacido a orillas del Símois cuando su madre bajó del Ida con sus padres para ver las ovejas, y por eso le llamaron Simoísio.",
+        "momento_canonico": "al presentarse a Simoísio antes de su muerte",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Simoísio",
+          "lexica"
+        ],
+        "puesto": 4,
+        "char_inicio": 24740,
+        "char_fin": 24873,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40066,
+        "orden_fragmento": 4,
+        "hecho": "Ántifo Priámida lanzó un dardo contra Ayax pero no le tocó; en cambio hirió en la ingle a Leuco, compañero de Ulises, que arrastraba un cadáver.",
+        "momento_canonico": "durante los combates singulares",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
         "origen": [
           "entidad: Ulises",
           "lexica"
         ],
-        "puesto": 2
+        "puesto": 9,
+        "char_inicio": 25441,
+        "char_fin": 25716,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40067,
+        "orden_fragmento": 4,
+        "hecho": "Ulises, irritado por la muerte de Leuco, atravesó las primeras filas y mató a Democoonte, hijo bastardo de Príamo, que había venido de Abido, perforándole las sienes con su lanza.",
+        "momento_canonico": "tras la muerte de Leuco",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 25716,
+        "char_fin": 26182,
+        "posicion_dudosa": false
       },
       {
         "id": 40071,
         "orden_fragmento": 4,
-        "hecho": "Toante el etolo alanceó a Píroo en el pecho por cima de una tetilla, atravesándole el pulmón; luego le arrancó la lanza, le hundió la espada en el vientre y le quitó la vida.",
-        "momento_canonico": "verso 527-531",
+        "hecho": "Diores Amarincida fue herido en el tobillo derecho por una piedra lanzada por Píroo Imbrásida, caudillo de los tracios llegado de Eno; la piedra le rompió los tendones y el hueso, y cayó; Píroo le envasó la lanza en el ombligo y lo mató.",
+        "momento_canonico": "durante la batalla",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 17
+        "puesto": 29,
+        "char_inicio": 26911,
+        "char_fin": 27405,
+        "posicion_dudosa": false
       }
     ],
     "candidatos": {
@@ -700,11 +844,11 @@
     "avisos": [
       {
         "cita": "Fué Ulises quien, con su lanza, quitó la vida á Simoísio, hijo de Antemión.",
-        "hecho": 40063,
+        "hecho": 40064,
         "tipo": "hecho",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que fue Ayax Telamonio quien hirió a Simoísio en el pecho junto a la tetilla derecha, causándole la muerte. El pasaje nuevo atribuye ese mismo acto a Ulises, lo cual es imposible tal como está."
+        "explicacion": "El canon establece que fue Ayax Telamonio quien mató a Simoísio Antémida de una lanzada en el pecho. El pasaje atribuye esa muerte a Ulises, lo cual es directamente incompatible con el hecho narrado."
       }
     ],
     "notas": []
@@ -713,13 +857,13 @@
     "avisos": [
       {
         "cita": "Fué Ulises quien, con su lanza, quitó la vida á Simoísio, hijo de Antemión.",
-        "hecho": 40063,
-        "texto_hecho": "Ayax Telamonio hirió a Simoísio en el pecho junto a la tetilla derecha cuando éste acometía; la punta broncínea salió por la espalda y Simoísio cayó en el polvo.",
+        "hecho": 40064,
+        "texto_hecho": "Ayax Telamonio hirió con una lanza a Simoísio Antémida en el pecho junto a la tetilla derecha y la punta salió por la espalda, matándole.",
         "afirmado_por": "narrador",
         "tipo": "hecho",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que fue Ayax Telamonio quien hirió a Simoísio en el pecho junto a la tetilla derecha, causándole la muerte. El pasaje nuevo atribuye ese mismo acto a Ulises, lo cual es imposible tal como está."
+        "explicacion": "El canon establece que fue Ayax Telamonio quien mató a Simoísio Antémida de una lanzada en el pecho. El pasaje atribuye esa muerte a Ulises, lo cual es directamente incompatible con el hecho narrado."
       }
     ],
     "notas": [],

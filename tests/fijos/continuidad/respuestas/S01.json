@@ -9,8 +9,8 @@
       {
         "id": 10002,
         "orden_fragmento": 1,
-        "hecho": "Apolo, hijo de Júpiter y de Latona, airado con el rey Agamenón, suscitó una maligna peste en el ejército aqueo.",
-        "momento_canonico": "verso 8",
+        "hecho": "El hijo de Júpiter y de Latona (Apolo) fue quien promovió la contienda entre ellos, airado con el rey Agamenón.",
+        "momento_canonico": "tras la invocación inicial, al comenzar la narración",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -18,26 +18,32 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 25
+        "puesto": 22,
+        "char_inicio": 349,
+        "char_fin": 596,
+        "posicion_dudosa": false
       },
       {
-        "id": 10011,
+        "id": 10010,
         "orden_fragmento": 1,
-        "hecho": "Apolo escuchó la plegaria de Crises, descendió del Olimpo con el arco y el carcaj y disparó flechas mortíferas contra los aqueos, primero contra mulos y perros, luego contra hombres.",
-        "momento_canonico": "verso 43",
+        "hecho": "Apolo oyó la plegaria de Crises y, enojado, descendió del Olimpo con arco y carcaj, disparó flechas primero contra mulos y perros y luego contra hombres, ardiendo continuamente muchas piras de cadáveres.",
+        "momento_canonico": "tras la plegaria de Crises",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 35
+        "puesto": 30,
+        "char_inicio": 2266,
+        "char_fin": 2791,
+        "posicion_dudosa": false
       },
       {
-        "id": 10028,
+        "id": 10029,
         "orden_fragmento": 1,
-        "hecho": "Agamenón respondió que Aquiles podía irse, que le era más odioso que ningún otro rey, y le amenazó con enviar su nave con amigos a llevarse a Briseida de la tienda de Aquiles.",
-        "momento_canonico": "verso 172, parlamento de Agamenón",
+        "hecho": "Agamenón respondió que Aquiles le era más odioso que cualquier otro rey porque siempre le gustaban las riñas, luchas y peleas.",
+        "momento_canonico": "en la respuesta de Agamenón a Aquiles",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
@@ -45,13 +51,33 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 22
+        "puesto": 19,
+        "char_inicio": 9024,
+        "char_fin": 9339,
+        "posicion_dudosa": false
       },
       {
-        "id": 10035,
+        "id": 10039,
         "orden_fragmento": 1,
-        "hecho": "Aquiles denostó a Agamenón llamándole borracho, cara de perro y corazón de ciervo, y prestó juramento por el cetro de que los aqueos echarían de menos a Aquiles cuando Héctor los hiciera sucumbir.",
-        "momento_canonico": "verso 223, parlamento de Aquiles",
+        "hecho": "Aquiles, sin amainar su ira, continuó denuestando a Agamenón con injuriosas voces, llamándole borracho, con cara de perro y corazón de ciervo.",
+        "momento_canonico": "tras la partida de Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 20,
+        "char_inicio": 11697,
+        "char_fin": 12243,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10040,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles juró sobre el cetro que algún día los aqueos echarían de menos a Aquiles, y que Agamenón no podría socorrerles cuando cayeran a manos de Héctor, matador de hombres.",
+        "momento_canonico": "en el juramento de Aquiles ante la junta",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
@@ -59,13 +85,16 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 23
+        "puesto": 21,
+        "char_inicio": 12243,
+        "char_fin": 12854,
+        "posicion_dudosa": false
       },
       {
-        "id": 10038,
+        "id": 10043,
         "orden_fragmento": 1,
-        "hecho": "Néstor afirmó haber tratado en otro tiempo con hombres más esforzados que Aquiles y Agamenón: Pirítoo, Driante, Ceneo, Exadio, Polifemo y Teseo, y haber combatido junto a ellos contra los Centauros.",
-        "momento_canonico": "verso 254, parlamento de Néstor",
+        "hecho": "Néstor afirmó haber conocido a héroes más esforzados que Aquiles y Agamenón, como Pirítoo, Driante, Ceneo, Exadio, Polifemo y Teseo Egida, que combatieron con los montaraces Centauros y los exterminaron.",
+        "momento_canonico": "en el discurso de Néstor como mediador",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Néstor",
         "direccion": "anterior",
@@ -73,13 +102,16 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 24
+        "puesto": 23,
+        "char_inicio": 13652,
+        "char_fin": 14077,
+        "posicion_dudosa": false
       },
       {
-        "id": 10039,
+        "id": 10045,
         "orden_fragmento": 1,
-        "hecho": "Néstor pidió a Agamenón que no quitara la moza a Aquiles y a Aquiles que no altercase de igual a igual con el rey, argumentando que Agamenón es más poderoso por reinar sobre mayor número de hombres y que Aquiles es más esforzado porque una diosa lo parió.",
-        "momento_canonico": "verso 254, parlamento de Néstor",
+        "hecho": "Néstor pidió a Agamenón que no quitara la moza a Aquiles y a Aquiles que no altercara de igual a igual con el rey.",
+        "momento_canonico": "en el discurso mediador de Néstor",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Néstor",
         "direccion": "anterior",
@@ -87,13 +119,16 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 11
+        "puesto": 24,
+        "char_inicio": 14385,
+        "char_fin": 15035,
+        "posicion_dudosa": false
       },
       {
         "id": 20003,
         "orden_fragmento": 2,
-        "hecho": "El Sueño llegó en un instante a las naves aqueas, encontró dormido a Agamenón y se puso sobre su cabeza tomando la figura de Néstor, hijo de Neleo, que era el anciano a quien Agamenón más honraba.",
-        "momento_canonico": "narración tras el discurso de Júpiter (versos 16-22)",
+        "hecho": "El Sueño llegó a las naves aqueas, encontró a Agamenón dormido en su tienda y se puso sobre su cabeza tomando la figura de Néstor, hijo de Neleo, que era el anciano a quien Agamenón más honraba.",
+        "momento_canonico": "tras el discurso de Júpiter al Sueño",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -101,13 +136,16 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 21
+        "puesto": 18,
+        "char_inicio": 876,
+        "char_fin": 1190,
+        "posicion_dudosa": false
       },
       {
-        "id": 20006,
+        "id": 20012,
         "orden_fragmento": 2,
-        "hecho": "Al despertar, Agamenón vistió una túnica fina, hermosa y nueva; se echó el gran manto, calzó bellas sandalias, colgó del hombro la espada tachonada con argénteos clavos y tomó el imperecedero cetro de su padre.",
-        "momento_canonico": "narración tras el despertar de Agamenón (versos 41-47)",
+        "hecho": "Los reyes que llevan cetro se levantaron obedeciendo a Agamenón y el pueblo acudió presuroso a la junta.",
+        "momento_canonico": "tras el discurso de Néstor en el consejo",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -115,27 +153,33 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 20
-      },
-      {
-        "id": 20013,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón empuñaba el cetro que Vulcano fabricó para Júpiter Saturnio; éste lo dio a Mercurio, quien lo regaló al excelente jinete Pélope, quien lo entregó a Atreo, pastor de hombres; Atreo al morir lo legó a Tiestes, rico en ganado, y Tiestes lo dejó a Agamenón para que reinara en muchas islas y en todo el país de Argos.",
-        "momento_canonico": "narración de la junta general (versos 100-109)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón",
-          "lexica"
-        ],
-        "puesto": 10
+        "puesto": 13,
+        "char_inicio": 4628,
+        "char_fin": 4789,
+        "posicion_dudosa": false
       },
       {
         "id": 20014,
         "orden_fragmento": 2,
-        "hecho": "Agamenón, en la junta general, afirmó que Júpiter le había prometido destruir Ilión pero que todo fue funesto engaño y ahora le ordena regresar a Argos sin gloria después de haber perdido muchos hombres.",
-        "momento_canonico": "discurso de Agamenón a los argivos (versos 110-141)",
+        "hecho": "Agamenón se levantó en la junta empuñando el cetro que Vulcano hiciera para Júpiter, quien lo dio a Mercurio, que lo regaló a Pélope, quien lo entregó a Atreo; Atreo al morir lo legó a Tiestes, y Tiestes lo dejó a Agamenón para que reinara en muchas islas y en el país de Argos.",
+        "momento_canonico": "en la descripción del cetro de Agamenón en la junta",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 5474,
+        "char_fin": 5933,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20015,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón declaró en la junta que Júpiter le había prometido destruir Troya pero que todo había sido engaño funesto, y que ahora le ordenaba regresar a Argos sin gloria tras perder muchos hombres.",
+        "momento_canonico": "en el discurso de Agamenón a la junta general",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
@@ -143,67 +187,65 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 18
+        "puesto": 15,
+        "char_inicio": 5933,
+        "char_fin": 7470,
+        "posicion_dudosa": false
       },
       {
-        "id": 20023,
+        "id": 20016,
         "orden_fragmento": 2,
-        "hecho": "Ulises detuvo a reyes y capitanes con suaves palabras, diciéndoles que Agamenón los estaba probando y que pronto castigaría a los que huyeran.",
-        "momento_canonico": "narración e intervenciones de Ulises (versos 188-197)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
+        "hecho": "Agamenón afirmó que los aqueos superan en número a los troyanos que moran en Ilión, pero que hombres de muchas ciudades han venido en ayuda de los troyanos.",
+        "momento_canonico": "en el discurso de Agamenón a la junta general",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 17
+        "puesto": 17,
+        "char_inicio": 6609,
+        "char_fin": 7110,
+        "posicion_dudosa": false
       },
       {
         "id": 20024,
         "orden_fragmento": 2,
-        "hecho": "Ulises golpeó con el cetro a los hombres del pueblo que encontraba gritando e increpó a los que querían marcharse, diciéndoles que no todos pueden ser reyes y que uno solo debe ser príncipe.",
-        "momento_canonico": "narración (versos 198-206)",
+        "hecho": "Ulises detenía a los reyes y capitanes con suaves palabras y golpeaba con el cetro a los hombres del pueblo que gritaban, increpándoles.",
+        "momento_canonico": "durante la intervención de Ulises para detener la desbandada",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 45
+        "puesto": 44,
+        "char_inicio": 9802,
+        "char_fin": 10807,
+        "posicion_dudosa": false
       },
       {
-        "id": 20025,
+        "id": 20027,
         "orden_fragmento": 2,
-        "hecho": "Tersites era el hombre más feo que llegó a Troya: bizco, cojo de un pie, con hombros corcovados, cabeza puntiaguda y rala cabellera; Aquiles y Ulises le aborrecían especialmente.",
-        "momento_canonico": "descripción de Tersites en la junta (versos 211-224)",
+        "hecho": "Tersites era el hombre más feo que llegó a Troya: bizco, cojo de un pie, con hombros corcovados sobre el pecho y cabeza puntiaguda con rala cabellera.",
+        "momento_canonico": "en la descripción de Tersites",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 47
+        "puesto": 46,
+        "char_inicio": 11467,
+        "char_fin": 11653,
+        "posicion_dudosa": false
       },
       {
-        "id": 20032,
+        "id": 20037,
         "orden_fragmento": 2,
-        "hecho": "Néstor arengó a los argivos instando a Agamenón a mandar con firme decisión y a agrupar a los hombres por tribus y familias para conocer quiénes son cobardes y quiénes valerosos.",
-        "momento_canonico": "discurso de Néstor a los argivos (versos 337-368)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón",
-          "lexica"
-        ],
-        "puesto": 19
-      },
-      {
-        "id": 20036,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón, rey de hombres, inmoló un pingüe buey de cinco años al prepotente Saturnio, reuniendo en su tienda a los principales caudillos: Néstor, Idomeneo, los dos Ayaces, Diomedes y Ulises; Menelao se presentó espontáneamente.",
-        "momento_canonico": "narración del sacrificio (versos 402-411)",
+        "hecho": "Agamenón ordenó a los héroes comer, afilar lanzas, preparar escudos, dar pasto a los caballos e inspeccionar los carros para el combate.",
+        "momento_canonico": "en la respuesta de Agamenón a Néstor",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -211,13 +253,16 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 9
+        "puesto": 16,
+        "char_inicio": 20061,
+        "char_fin": 20777,
+        "posicion_dudosa": false
       },
       {
-        "id": 20040,
+        "id": 20038,
         "orden_fragmento": 2,
-        "hecho": "Agamenón dispuso que los heraldos llamaran a la batalla a los aqueos; Minerva, la de los brillantes ojos, acompañaba a los reyes llevando la preciosa inmortal égida, instigando a los aqueos a salir al campo y poniendo fortaleza en sus corazones.",
-        "momento_canonico": "narración de la reunión del ejército (versos 441-454)",
+        "hecho": "Agamenón, rey de hombres, inmoló un pingüe buey de cinco años al prepotente Saturno, habiendo llamado a Néstor, Idomeneo, ambos Ayaces, al hijo de Tideo y a Ulises; Menelao se presentó espontáneamente.",
+        "momento_canonico": "tras la dispersión de la junta para preparar el combate",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -225,13 +270,16 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 8
+        "puesto": 8,
+        "char_inicio": 21226,
+        "char_fin": 21629,
+        "posicion_dudosa": false
       },
       {
-        "id": 20050,
+        "id": 20042,
         "orden_fragmento": 2,
-        "hecho": "Los de Micenas, Corinto y sus ciudades llegaron en cien naves a las órdenes del rey Agamenón Atrida, quien condujo muchos y valientes varones.",
-        "momento_canonico": "catálogo de las naves (versos 569-580)",
+        "hecho": "Agamenón mandó a los heraldos llamar a la batalla; Minerva acompañaba a los reyes llevando la égida inmortal que no envejece, con cien áureos borlones del valor de cien bueyes cada uno, e instigaba a los aqueos a salir al campo.",
+        "momento_canonico": "al formarse el ejército aqueo para el combate",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -239,13 +287,16 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 14
+        "puesto": 12,
+        "char_inicio": 23370,
+        "char_fin": 23967,
+        "posicion_dudosa": false
       },
       {
-        "id": 20054,
+        "id": 20057,
         "orden_fragmento": 2,
-        "hecho": "Los arcadios llegaron al mando del rey Agapenor, hijo de Anceo, en sesenta naves; el mismo Agamenón les proporcionó las naves porque los arcadios no se cuidaban de las cosas del mar.",
-        "momento_canonico": "catálogo de las naves (versos 603-614)",
+        "hecho": "Los arcadios llegaron en sesenta naves al mando del rey Agapenor, hijo de Anceo; Agamenón les proporcionó las naves porque ellos no se cuidaban de las cosas del mar.",
+        "momento_canonico": "en el catálogo de las naves, contingente arcadio",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -253,40 +304,32 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 15
+        "puesto": 11,
+        "char_inicio": 31368,
+        "char_fin": 31963,
+        "posicion_dudosa": false
       },
       {
-        "id": 20075,
+        "id": 20085,
         "orden_fragmento": 2,
-        "hecho": "Aquiles permanecía en las corvas naves irritado contra Agamenón Atrida; su gente se solazaba en la playa tirando discos, venablos o flechas; los corceles comían loto y apio palustre.",
-        "momento_canonico": "cierre del catálogo (versos 771-779)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón",
-          "lexica"
-        ],
-        "puesto": 16
-      },
-      {
-        "id": 20084,
-        "orden_fragmento": 2,
-        "hecho": "Pándaro, hijo ilustre de Licaón, a quien Apolo en persona diera el arco, gobernaba a los ricos teucros de Zelea al pie del Ida que bebían el agua del caudaloso Esepo.",
-        "momento_canonico": "catálogo troyano (versos 824-827)",
+        "hecho": "Los ricos teucros de Zelea eran gobernados por Pándaro, hijo ilustre de Licaón, a quien Apolo en persona dio el arco.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: Pándaro"
         ],
-        "puesto": 37
+        "puesto": 36,
+        "char_inicio": 42693,
+        "char_fin": 42887,
+        "posicion_dudosa": false
       },
       {
-        "id": 30022,
+        "id": 30025,
         "orden_fragmento": 3,
-        "hecho": "Helena identificó a Agamenón como el poderosísimo Agamenón Atrida, buen rey y esforzado combatiente, y dijo que fue cuñado de ella.",
-        "momento_canonico": "versos 178-180",
+        "hecho": "Helena identificó al hombre que Príamo señalaba como Agamenón Atrida, buen rey y esforzado combatiente, que había sido cuñado de ella.",
+        "momento_canonico": "en respuesta a la pregunta de Príamo sobre Agamenón",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Helena",
         "direccion": "anterior",
@@ -294,13 +337,16 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 6
+        "puesto": 5,
+        "char_inicio": 9480,
+        "char_fin": 9654,
+        "posicion_dudosa": false
       },
       {
-        "id": 30034,
+        "id": 30037,
         "orden_fragmento": 3,
-        "hecho": "Agamenón y Ulises se levantaron, los heraldos juntaron las víctimas, mezclaron vinos en la cratera y dieron aguamanos a los reyes. El Atrida cortó pelo de la cabeza de los corderos con la daga y los heraldos lo repartieron a los próceres teucros y aquivos.",
-        "momento_canonico": "versos 264-275",
+        "hecho": "Cuando llegaron al campo, Agamenón y Ulises se levantaron; los heraldos juntaron las víctimas, mezclaron vinos en la cratera y dieron aguamanos a los reyes.",
+        "momento_canonico": "al llegar Príamo y Antenor al espacio entre los ejércitos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -308,13 +354,16 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 12
+        "puesto": 10,
+        "char_inicio": 13782,
+        "char_fin": 14176,
+        "posicion_dudosa": false
       },
       {
-        "id": 30035,
+        "id": 30039,
         "orden_fragmento": 3,
-        "hecho": "Agamenón oró en voz alta invocando a Júpiter, al Sol, a los ríos, a la Tierra y a los dioses del inframundo como testigos del juramento: si Alejandro mata a Menelao, Helena y las riquezas serían suyas y los aqueos volverían; si Menelao mata a Alejandro, los troyanos devolverán a Helena y las riquezas y pagarán indemnización; si Príamo y sus hijos se niegan, Agamenón seguirá combatiendo.",
-        "momento_canonico": "versos 276-291",
+        "hecho": "Agamenón pronunció el juramento invocando a Júpiter, el Sol, los ríos, la Tierra y los dioses infernales: si Alejandro mata a Menelao, Helena y las riquezas son suyas y los aqueos vuelven; si Menelao mata a Alejandro, los troyanos devuelven a Helena y las riquezas y pagan indemnización; y si Príamo y sus hijos se niegan a pagar, Agamenón seguirá combatiendo hasta terminar la guerra.",
+        "momento_canonico": "en la plegaria-juramento de Agamenón ante ambos ejércitos",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
@@ -322,502 +371,632 @@
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 13
+        "puesto": 9,
+        "char_inicio": 14422,
+        "char_fin": 15140,
+        "posicion_dudosa": false
       },
       {
-        "id": 30036,
+        "id": 30040,
         "orden_fragmento": 3,
-        "hecho": "Agamenón cortó el cuello a los corderos y los puso en el suelo; llenaron las copas en la cratera y derramaron el vino orando a los dioses.",
-        "momento_canonico": "versos 292-297",
+        "hecho": "Agamenón cortó el cuello a los corderos y los puso palpitantes pero sin vida en el suelo.",
+        "momento_canonico": "tras pronunciar el juramento",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 60
+        "puesto": 59,
+        "char_inicio": 15140,
+        "char_fin": 15277,
+        "posicion_dudosa": false
       },
       {
-        "id": 30057,
+        "id": 30067,
         "orden_fragmento": 3,
-        "hecho": "Agamenón declaró ante troyanos, dardanios y aliados que la victoria había quedado por Menelao y exigió que le entregaran a Helena con sus riquezas y pagaran una indemnización justa.",
-        "momento_canonico": "versos 456-460",
+        "hecho": "Agamenón declaró ante troyanos, dárdanos y aliados que la victoria había quedado por Menelao, y exigió que le entregaran a Helena con sus riquezas y pagaran una indemnización.",
+        "momento_canonico": "tras la desaparición de Alejandro del campo de batalla",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 59
+        "puesto": 58,
+        "char_inicio": 23317,
+        "char_fin": 23569,
+        "posicion_dudosa": false
       },
       {
-        "id": 30058,
+        "id": 30068,
         "orden_fragmento": 3,
-        "hecho": "Los demás aqueos aplaudieron las palabras de Agamenón.",
-        "momento_canonico": "verso 461",
+        "hecho": "Los aqueos aplaudieron las palabras de Agamenón.",
+        "momento_canonico": "tras la declaración de Agamenón",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 58
+        "puesto": 57,
+        "char_inicio": 23569,
+        "char_fin": 23626,
+        "posicion_dudosa": false
       },
       {
-        "id": 40005,
+        "id": 40007,
         "orden_fragmento": 4,
-        "hecho": "Júpiter declaró que la sagrada Troya era la ciudad más preferida de su corazón entre todas las que habitan los hombres, y que su altar nunca careció de libaciones y víctimas.",
-        "momento_canonico": "verso 30, discurso de Júpiter",
+        "hecho": "Júpiter afirma que la sagrada Troya era la ciudad más querida de su corazón entre las habitadas por hombres, junto con Príamo y su pueblo.",
+        "momento_canonico": "en la respuesta de Júpiter a Juno",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Júpiter",
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 55
-      },
-      {
-        "id": 40013,
-        "orden_fragmento": 4,
-        "hecho": "Minerva se transfiguró en el varón Laódoco Antenórida, esforzado combatiente, y penetró por el ejército teucro buscando a Pándaro.",
-        "momento_canonico": "verso 85-88",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: Pándaro"
-        ],
-        "puesto": 26
+        "puesto": 53,
+        "char_inicio": 2209,
+        "char_fin": 2400,
+        "posicion_dudosa": false
       },
       {
         "id": 40014,
         "orden_fragmento": 4,
-        "hecho": "Minerva halló a Pándaro, hijo de Licaón, en medio de las filas de hombres valientes que con él llegaran de las orillas del Esepo.",
-        "momento_canonico": "verso 88-91",
+        "hecho": "Minerva se transfiguró en varón semejante a Laódoco Antenórida y penetró por el ejército teucro buscando a Pándaro.",
+        "momento_canonico": "al bajar Minerva al campo",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
-          "entidad: Pándaro",
-          "lexica"
+          "entidad: Pándaro"
         ],
-        "puesto": 2
+        "puesto": 25,
+        "char_inicio": 4330,
+        "char_fin": 4479,
+        "posicion_dudosa": false
       },
       {
         "id": 40015,
         "orden_fragmento": 4,
-        "hecho": "Minerva (disfrazada de Laódoco) persuadió a Pándaro para que disparara una flecha contra Menelao, prometiéndole gloria entre los teucros y espléndidos presentes de Alejandro.",
-        "momento_canonico": "verso 93-103, discurso de Minerva disfrazada",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Minerva",
-        "direccion": "mismo_fragmento",
+        "hecho": "Minerva encontró a Pándaro, hijo de Licaón, en medio de las filas de hombres escudados que habían llegado con él desde las orillas del Esepo.",
+        "momento_canonico": "tras la transfiguración de Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
         "origen": [
           "entidad: Pándaro",
           "lexica"
         ],
-        "puesto": 3
+        "puesto": 2,
+        "char_inicio": 4479,
+        "char_fin": 4686,
+        "posicion_dudosa": false
       },
       {
         "id": 40016,
         "orden_fragmento": 4,
-        "hecho": "Minerva (disfrazada) pidió a Pándaro que votara sacrificar a Apolo Licio una hecatombe perfecta de corderos primogénitos al volver a su patria, la sagrada ciudad de Zelea.",
-        "momento_canonico": "verso 93-103, discurso de Minerva disfrazada",
+        "hecho": "Minerva disfrazada instó a Pándaro a disparar una flecha contra Menelao, prometiéndole gloria entre los teucros y presentes de Alejandro, y sugiriéndole que votara una hecatombe de corderos a Apolo Licio en Zelea.",
+        "momento_canonico": "en el discurso de Minerva disfrazada a Pándaro",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Minerva",
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
-          "entidad: Pándaro"
+          "entidad: Pándaro",
+          "lexica"
         ],
-        "puesto": 28
+        "puesto": 4,
+        "char_inicio": 4686,
+        "char_fin": 5229,
+        "posicion_dudosa": false
       },
       {
         "id": 40017,
         "orden_fragmento": 4,
-        "hecho": "Pándaro se dejó persuadir y asió el pulido arco hecho con las astas de un buco montés al que él mismo había acechado e hirido en el pecho; los cuernos medían dieciséis palmos y fueron adornados con anillos de oro por un artífice.",
-        "momento_canonico": "verso 104-111",
+        "hecho": "Pándaro se dejó persuadir y asió el pulido arco hecho con astas de un buco montés al que él mismo había cazado.",
+        "momento_canonico": "tras el discurso de Minerva a Pándaro",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: Pándaro"
         ],
-        "puesto": 30
+        "puesto": 28,
+        "char_inicio": 5229,
+        "char_fin": 5586,
+        "posicion_dudosa": false
       },
       {
         "id": 40018,
         "orden_fragmento": 4,
-        "hecho": "Los compañeros de Pándaro le cubrieron con los escudos mientras él tendía el arco, para protegerle de los aqueos hasta que disparara.",
-        "momento_canonico": "verso 113-115",
+        "hecho": "El arco de Pándaro estaba hecho con cuernos de dieciséis palmos ajustados y pulidos por hábil artífice y adornados con anillos de oro.",
+        "momento_canonico": "al describirse el arco de Pándaro",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: Pándaro"
         ],
-        "puesto": 32
+        "puesto": 31,
+        "char_inicio": 5251,
+        "char_fin": 5586,
+        "posicion_dudosa": false
       },
       {
         "id": 40019,
         "orden_fragmento": 4,
-        "hecho": "Pándaro votó a Apolo Licio sacrificarle una hecatombe perfecta de corderos primogénitos al volver a Zelea, y luego disparó la flecha contra Menelao.",
-        "momento_canonico": "verso 116-126",
+        "hecho": "Los compañeros de Pándaro le cubrieron con sus escudos mientras tensaba el arco para que los aqueos no pudieran atacarle antes de que hiriera a Menelao.",
+        "momento_canonico": "al preparar Pándaro el disparo",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
-          "entidad: Pándaro",
-          "lexica"
+          "entidad: Pándaro"
         ],
-        "puesto": 5
+        "puesto": 32,
+        "char_inicio": 5586,
+        "char_fin": 5812,
+        "posicion_dudosa": false
       },
       {
         "id": 40020,
         "orden_fragmento": 4,
-        "hecho": "Minerva desvió la flecha de Pándaro antes de que hiriera a Menelao mortalmente, apartándola del cuerpo como una madre ahuyenta una mosca de su niño dormido, dirigiéndola a donde los anillos de oro sujetaban el cinturón.",
-        "momento_canonico": "verso 127-138",
+        "hecho": "Pándaro votó sacrificar a Apolo Licio una hecatombe de corderos primogénitos al volver a Zelea.",
+        "momento_canonico": "al preparar Pándaro el disparo",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Pándaro"
+        ],
+        "puesto": 33,
+        "char_inicio": 5812,
+        "char_fin": 6076,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40021,
+        "orden_fragmento": 4,
+        "hecho": "Pándaro disparó la flecha contra Menelao, pero Minerva la desvió y la dirigió hacia el cinturón y la coraza, de modo que solo le rasguñó la piel y brotó sangre.",
+        "momento_canonico": "tras el disparo de Pándaro",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
         "origen": [
           "entidad: Pándaro",
           "lexica"
         ],
-        "puesto": 7
+        "puesto": 7,
+        "char_inicio": 6311,
+        "char_fin": 6955,
+        "posicion_dudosa": false
       },
       {
         "id": 40023,
         "orden_fragmento": 4,
-        "hecho": "Agamenón se estremeció al ver la sangre de la herida de Menelao; también Menelao se estremeció, pero recobró el ánimo al advertir que el nervio y las plumas de la flecha quedaban fuera.",
-        "momento_canonico": "verso 148-154",
+        "hecho": "Agamenón se estremeció al ver la sangre que manaba de la herida de Menelao.",
+        "momento_canonico": "tras herir la flecha a Menelao",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 1
+        "puesto": 3,
+        "char_inicio": 7329,
+        "char_fin": 7422,
+        "posicion_dudosa": false
       },
       {
         "id": 40024,
         "orden_fragmento": 4,
-        "hecho": "Agamenón lamentó haber puesto a Menelao a luchar solo con los troyanos en el jurado convenio y le reprochó que los troyanos pisotearon los juramentos al herirle.",
-        "momento_canonico": "verso 155-182, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "hecho": "Menelao recobró el ánimo al advertir que el nervio y las plumas de la flecha quedaban fuera de la herida.",
+        "momento_canonico": "tras herir la flecha a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
         "origen": [
-          "entidad: Agamenón",
           "lexica"
         ],
-        "puesto": 4
+        "puesto": 60,
+        "char_inicio": 7422,
+        "char_fin": 7560,
+        "posicion_dudosa": false
       },
       {
         "id": 40025,
         "orden_fragmento": 4,
-        "hecho": "Agamenón afirmó que el Olímpico castigará a los troyanos por violar los juramentos, que perecerán la sagrada Ilión, Príamo y su pueblo, y que Jove agitará su égida contra ellos.",
-        "momento_canonico": "verso 155-182, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "hecho": "Agamenón asió de la mano a Menelao y le habló entre hondos suspiros mientras los compañeros gemían.",
+        "momento_canonico": "tras la herida de Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 27
+        "puesto": 26,
+        "char_inicio": 7560,
+        "char_fin": 7669,
+        "posicion_dudosa": false
       },
       {
         "id": 40026,
         "orden_fragmento": 4,
-        "hecho": "Agamenón temió que si Menelao moría, los aqueos abandonarían la empresa, dejarían a Helena en poder de Príamo y los troyanos, y sus huesos se pudrirían en Troya.",
-        "momento_canonico": "verso 155-182, discurso de Agamenón",
+        "hecho": "Agamenón afirma que fue él quien puso a Menelao delante de todos para luchar solo con los troyanos por los aqueos, en el contexto del juramento.",
+        "momento_canonico": "en el discurso de Agamenón a Menelao tras la herida",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 29
+        "puesto": 27,
+        "char_inicio": 7669,
+        "char_fin": 7890,
+        "posicion_dudosa": false
       },
       {
         "id": 40027,
         "orden_fragmento": 4,
-        "hecho": "Menelao tranquilizó a Agamenón asegurando que la flecha no le hirió mortalmente porque le protegió el cinturón labrado, la faja y la chapa forjada por el broncista.",
-        "momento_canonico": "verso 183-187, discurso de Menelao",
+        "hecho": "Agamenón predice que Júpiter castigará a los troyanos por violar los juramentos, con sus vidas, mujeres e hijos, e Ilión perecerá.",
+        "momento_canonico": "en el discurso de Agamenón a Menelao tras la herida",
         "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Menelao",
-        "direccion": "mismo_fragmento",
+        "atribuido_a": "Agamenón",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 31
+        "puesto": 29,
+        "char_inicio": 8020,
+        "char_fin": 8478,
+        "posicion_dudosa": false
       },
       {
         "id": 40028,
         "orden_fragmento": 4,
-        "hecho": "Agamenón ordenó al heraldo Taltibio que llamara a Macaón, hijo de Esculapio, para que reconociera la herida de Menelao.",
-        "momento_canonico": "verso 192-197",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: Agamenón"
-        ],
-        "puesto": 33
-      },
-      {
-        "id": 40032,
-        "orden_fragmento": 4,
-        "hecho": "Agamenón dejó los caballos y el carro a cargo de Eurimedonte, hijo de Ptolomeo Piraída, y recorrió a pie las hileras de guerreros para animarlos o increpanrlos antes de la batalla.",
-        "momento_canonico": "verso 223-250",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: Agamenón"
-        ],
-        "puesto": 34
-      },
-      {
-        "id": 40033,
-        "orden_fragmento": 4,
-        "hecho": "Agamenón animó a los argivos prometiéndoles que Júpiter no protegerá a los pérfidos teucros que violaron los juramentos, y que tomarán la ciudad llevándose esposas e hijos.",
-        "momento_canonico": "verso 234-239, discurso de Agamenón",
+        "hecho": "Menelao respondió a Agamenón tranquilizándole y afirmando que la flecha no le había herido mortalmente gracias al cinturón, la faja y la chapa.",
+        "momento_canonico": "en la respuesta de Menelao a Agamenón",
         "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "atribuido_a": "Menelao",
+        "direccion": "posterior",
         "origen": [
-          "entidad: Agamenón"
+          "entidad: Agamenón",
+          "lexica"
         ],
-        "puesto": 36
+        "puesto": 1,
+        "char_inicio": 9150,
+        "char_fin": 9392,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40029,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón ordenó al heraldo Taltibio que llamara a Macaón, hijo de Esculapio, para que reconociera la herida de Menelao.",
+        "momento_canonico": "tras el intercambio entre Agamenón y Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 6,
+        "char_inicio": 9544,
+        "char_fin": 9834,
+        "posicion_dudosa": false
       },
       {
         "id": 40034,
         "orden_fragmento": 4,
-        "hecho": "Agamenón encontró a Idomeneo en las primeras filas, semejante a un jabalí por su braveza, y a Meriones enardeciendo a los soldados de las últimas falanges.",
-        "momento_canonico": "verso 250-256",
+        "hecho": "Agamenón dejó sus caballos y carro al cuidado de Eurimedonte, hijo de Ptolomeo Piraída, y recorrió a pie las filas animando a los guerreros.",
+        "momento_canonico": "al iniciar Agamenón la revista de tropas",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 38
+        "puesto": 34,
+        "char_inicio": 11359,
+        "char_fin": 11955,
+        "posicion_dudosa": false
       },
       {
         "id": 40035,
         "orden_fragmento": 4,
-        "hecho": "Agamenón declaró a Idomeneo que le honraba de modo especial entre los dánaos tanto en la guerra como en el banquete, donde siempre tenía la copa llena como él mismo.",
-        "momento_canonico": "verso 257-264, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "hecho": "Agamenón encontró a los cretenses armándose con Idomeneo en las primeras filas y a Meriones enardeciendo a las últimas falanges.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 39
+        "puesto": 35,
+        "char_inicio": 12827,
+        "char_fin": 13080,
+        "posicion_dudosa": false
       },
       {
         "id": 40036,
         "orden_fragmento": 4,
-        "hecho": "Idomeneo se declaró amigo fiel de Agamenón y exhortó a pelear cuanto antes con los teucros, señalando que la muerte y las calamidades les aguardan por haber roto los pactos.",
-        "momento_canonico": "verso 265-271, discurso de Idomeneo",
+        "hecho": "Agamenón afirmó a Idomeneo que lo honra de modo especial entre los dánaos en la guerra y en el banquete, y que tiene siempre la copa llena como él.",
+        "momento_canonico": "en el discurso de Agamenón a Idomeneo",
         "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Idomeneo",
-        "direccion": "mismo_fragmento",
+        "atribuido_a": "Agamenón",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 40
+        "puesto": 37,
+        "char_inicio": 13165,
+        "char_fin": 13516,
+        "posicion_dudosa": false
       },
       {
         "id": 40037,
         "orden_fragmento": 4,
-        "hecho": "Agamenón encontró a los dos Ayaces armándose, seguidos de una nube de infantes, y los elogió sin necesidad de exhortarles, deseando que todos tuvieran su mismo ánimo para tomar la ciudad de Príamo.",
-        "momento_canonico": "verso 272-291",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "hecho": "Idomeneo prometió ser fiel aliado de Agamenón y pidió que se exhortara a los demás aqueos a pelear cuanto antes contra los teucros por haber roto los pactos.",
+        "momento_canonico": "en la respuesta de Idomeneo a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Idomeneo",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 41
+        "puesto": 38,
+        "char_inicio": 13582,
+        "char_fin": 13955,
+        "posicion_dudosa": false
       },
       {
         "id": 40038,
         "orden_fragmento": 4,
-        "hecho": "Agamenón encontró a Néstor ordenando y animando a los suyos junto con Pelagonte, Alástor, Cromio, Hemón y Biante.",
-        "momento_canonico": "verso 292-302",
+        "hecho": "Agamenón encontró a los dos Ayaces armándose, seguidos por una densa nube de infantes.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 42
+        "puesto": 39,
+        "char_inicio": 14024,
+        "char_fin": 14520,
+        "posicion_dudosa": false
       },
       {
-        "id": 40041,
+        "id": 40039,
         "orden_fragmento": 4,
-        "hecho": "Agamenón lamentó que Néstor no tuviera las rodillas ágiles de la juventud, siendo su ánimo el mismo, y que la vejez le agobiara.",
-        "momento_canonico": "verso 313-316, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: Agamenón"
-        ],
-        "puesto": 43
-      },
-      {
-        "id": 40043,
-        "orden_fragmento": 4,
-        "hecho": "Agamenón encontró a Menesteo, hijo de Peteo, entre los atenienses, y cerca de ellos a Ulises con las huestes de los cefalenios, que esperaban sin avanzar porque no habían oído el grito de guerra.",
-        "momento_canonico": "verso 326-337",
+        "hecho": "Agamenón encontró a Néstor ordenando a sus hombres junto con Pelagonte, Alástor, Cromio, Hemón y Biante.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 44
+        "puesto": 40,
+        "char_inicio": 14993,
+        "char_fin": 15180,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40042,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a Menesteo, hijo de Peteo, entre los atenienses, y cerca de ellos a Ulises con las huestes de los cefalenios.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 41,
+        "char_inicio": 16861,
+        "char_fin": 17323,
+        "posicion_dudosa": false
       },
       {
         "id": 40044,
         "orden_fragmento": 4,
-        "hecho": "Agamenón increpó a Menesteo y Ulises por abstenerse de pelear y esperar que otros tomaran la ofensiva, recordándoles que eran los primeros en ser invitados a los banquetes.",
-        "momento_canonico": "verso 338-348, discurso de Agamenón",
+        "hecho": "Agamenón increpó a Menesteo y Ulises acusándoles de ser medrosos y de abstenerse de pelear esperando que otros tomaran la ofensiva, recordándoles que siempre son los primeros en los banquetes.",
+        "momento_canonico": "en la increpación de Agamenón a Menesteo y Ulises",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 46
+        "puesto": 42,
+        "char_inicio": 17390,
+        "char_fin": 17885,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40045,
+        "orden_fragmento": 4,
+        "hecho": "Ulises se encaró con Agamenón y negó ser remiso en el combate, afirmando que el padre de Telémaco penetraría en las primeras filas enemigas.",
+        "momento_canonico": "en la respuesta de Ulises a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Ulises",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 43,
+        "char_inicio": 17885,
+        "char_fin": 18285,
+        "posicion_dudosa": false
       },
       {
         "id": 40046,
         "orden_fragmento": 4,
-        "hecho": "Agamenón, al ver que Ulises se irritaba, sonrió, se retractó y declaró que no fue su propósito reprenderle en demasía ni darle órdenes, reconociendo que el modo de pensar de Ulises coincide con el suyo.",
-        "momento_canonico": "verso 356-363, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "hecho": "Agamenón, al ver que Ulises se irritaba, se sonrió y se retractó, afirmando no haber querido reprenderle ni darle órdenes.",
+        "momento_canonico": "tras la réplica de Ulises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 48
+        "puesto": 45,
+        "char_inicio": 18285,
+        "char_fin": 18755,
+        "posicion_dudosa": false
       },
       {
         "id": 40047,
         "orden_fragmento": 4,
-        "hecho": "Agamenón encontró a Diomedes de pie entre los corceles y los carros, con Esténelo, hijo de Capaneo, a su lado, y le reprendió por parecer temblar.",
-        "momento_canonico": "verso 364-369",
+        "hecho": "Agamenón encontró a Diomedes, hijo de Tideo, de pie entre los corceles y los carros, junto a Esténelo, hijo de Capaneo.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 49
+        "puesto": 47,
+        "char_inicio": 18808,
+        "char_fin": 18939,
+        "posicion_dudosa": false
       },
       {
         "id": 40048,
         "orden_fragmento": 4,
-        "hecho": "Agamenón afirmó que Tideo no solía temblar sino que se adelantaba a sus compañeros y peleaba con el enemigo, según refieren quienes le vieron combatir, pues él mismo no lo presenció.",
-        "momento_canonico": "verso 370-374, discurso de Agamenón",
+        "hecho": "Agamenón reprendió a Diomedes acusándole de temblar, y comparó su actitud desfavorablemente con la de su padre Tideo, que siempre se adelantaba a pelear.",
+        "momento_canonico": "en la increpación de Agamenón a Diomedes",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 50
+        "puesto": 48,
+        "char_inicio": 18939,
+        "char_fin": 19377,
+        "posicion_dudosa": false
       },
       {
         "id": 40049,
         "orden_fragmento": 4,
-        "hecho": "Agamenón relató que Tideo estuvo en Micenas como huésped junto con Polínice para reclutar tropas contra los sagrados muros de Tebas, que los ciudadanos querían conceder auxiliares pero Júpiter con funestas señales les hizo cambiar de opinión.",
-        "momento_canonico": "verso 376-381, discurso de Agamenón",
+        "hecho": "Agamenón narra que Tideo estuvo en Micenas como huésped junto con Polínice para reclutar tropas para atacar Tebas.",
+        "momento_canonico": "en la increpación de Agamenón a Diomedes",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 51
+        "puesto": 49,
+        "char_inicio": 19377,
+        "char_fin": 19535,
+        "posicion_dudosa": false
       },
       {
         "id": 40050,
         "orden_fragmento": 4,
-        "hecho": "Agamenón relató que los aqueos nombraron embajador a Tideo para ir a Tebas; en el palacio de Eteocles se hallaban muchos cadmeos en banquete, y Tideo solo los desafió y venció en toda clase de luchas, siendo protegido por Minerva.",
-        "momento_canonico": "verso 381-390, discurso de Agamenón",
+        "hecho": "Agamenón afirma que los ciudadanos de Micenas querían dar auxiliares a Tideo y Polínice, pero Júpiter los disuadió con funestas señales.",
+        "momento_canonico": "en la increpación de Agamenón a Diomedes",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 52
+        "puesto": 50,
+        "char_inicio": 19535,
+        "char_fin": 19736,
+        "posicion_dudosa": false
       },
       {
         "id": 40051,
         "orden_fragmento": 4,
-        "hecho": "Agamenón relató que al retirarse Tideo, los cadmeos pusieron una emboscada de cincuenta jóvenes mandados por Meón Hemónida y Polifonte, hijo de Autófono; Tideo mató a todos menos a Meón, al que perdonó acatando indicaciones divinas.",
-        "momento_canonico": "verso 391-398, discurso de Agamenón",
+        "hecho": "Agamenón narra que Tideo fue enviado como embajador a Tebas, donde encontró a muchos cadmeos reunidos en banquete en el palacio de Eteocles, los desafió y venció en toda clase de luchas, protegido por Minerva.",
+        "momento_canonico": "en la increpación de Agamenón a Diomedes",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 53
+        "puesto": 51,
+        "char_inicio": 19736,
+        "char_fin": 20170,
+        "posicion_dudosa": false
       },
       {
         "id": 40052,
         "orden_fragmento": 4,
-        "hecho": "Agamenón concluyó que Tideo fue superior al hijo que engendró (Diomedes) en el combate, aunque Diomedes le supere en las juntas.",
-        "momento_canonico": "verso 399-400, discurso de Agamenón",
+        "hecho": "Agamenón narra que los cadmeos pusieron una emboscada de cincuenta jóvenes a Tideo al marcharse, al mando de Meón Hemónida y Polifonte, y que Tideo los mató a todos menos a Meón, a quien permitió volver.",
+        "momento_canonico": "en la increpación de Agamenón a Diomedes",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 54
+        "puesto": 52,
+        "char_inicio": 20170,
+        "char_fin": 20518,
+        "posicion_dudosa": false
       },
       {
         "id": 40053,
         "orden_fragmento": 4,
-        "hecho": "Esténelo, hijo de Capaneo, replicó a Agamenón afirmando que él y Diomedes son más valientes que sus padres, pues tomaron Tebas de las siete puertas confiando en indicaciones divinas y el auxilio de Júpiter, mientras que los padres perecieron por sus locuras.",
-        "momento_canonico": "verso 404-410, discurso de Esténelo",
+        "hecho": "Agamenón afirma que Diomedes es inferior a Tideo en el combate aunque superior en las juntas.",
+        "momento_canonico": "al final de la increpación de Agamenón a Diomedes",
         "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Esténelo",
-        "direccion": "mismo_fragmento",
+        "atribuido_a": "Agamenón",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 56
+        "puesto": 54,
+        "char_inicio": 20518,
+        "char_fin": 20619,
+        "posicion_dudosa": false
       },
       {
-        "id": 40054,
+        "id": 40055,
         "orden_fragmento": 4,
-        "hecho": "Diomedes mandó callar a Esténelo y declaró que no se enfadaba con Agamenón por animar a los aqueos antes del combate, y que la gloria de la victoria o el pesar de la derrota corresponde al rey.",
-        "momento_canonico": "verso 411-418, discurso de Diomedes",
+        "hecho": "Esténelo, hijo de Capaneo, replicó a Agamenón afirmando que él y Diomedes son más valientes que sus padres, pues tomaron Tebas de siete puertas con ejército menor, confiando en Júpiter.",
+        "momento_canonico": "en la réplica de Esténelo a Agamenón",
         "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Diomedes",
-        "direccion": "mismo_fragmento",
+        "atribuido_a": "Esténelo",
+        "direccion": "posterior",
         "origen": [
           "entidad: Agamenón"
         ],
-        "puesto": 57
+        "puesto": 55,
+        "char_inicio": 20775,
+        "char_fin": 21222,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40056,
+        "orden_fragmento": 4,
+        "hecho": "Diomedes ordenó a Esténelo que callara y obedeciese, y aceptó que Agamenón animara a los aqueos antes del combate.",
+        "momento_canonico": "en la respuesta de Diomedes a Esténelo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 56,
+        "char_inicio": 21222,
+        "char_fin": 21619,
+        "posicion_dudosa": false
       }
     ],
     "candidatos": {
-      "entidad: Agamenón": 92,
+      "entidad: Agamenón": 100,
       "entidad: Pándaro": 9,
       "lexica": 30
     },
-    "hechos_omitidos": 46,
+    "hechos_omitidos": 55,
     "pasajes": [
       {
         "orden_fragmento": 4,
@@ -867,19 +1046,11 @@
     "avisos": [
       {
         "cita": "su flecha había herido en el hombro al rey de hombres Agamenón",
-        "hecho": 40020,
+        "hecho": 40021,
         "tipo": "hecho",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que Minerva desvió la flecha de Pándaro y esta hirió a Menelao, no a Agamenón. El pasaje atribuye la herida al rey equivocado."
-      },
-      {
-        "cita": "su flecha había herido en el hombro al rey de hombres Agamenón",
-        "hecho": 40023,
-        "tipo": "hecho",
-        "gravedad": "contradiccion",
-        "direccion": "anterior",
-        "explicacion": "El narrador confirma que fue Menelao quien recibió la herida y se estremeció al verla; además, el narrador describe la herida en el cinturón y los muslos, no en el hombro."
+        "explicacion": "El hecho canónico establece que la flecha de Pándaro hirió a Menelao (en el cinturón y la coraza, rasguñándole la piel), no a Agamenón. El pasaje nuevo atribuye la herida al rey equivocado."
       }
     ],
     "notas": []
@@ -888,27 +1059,17 @@
     "avisos": [
       {
         "cita": "su flecha había herido en el hombro al rey de hombres Agamenón",
-        "hecho": 40020,
-        "texto_hecho": "Minerva desvió la flecha de Pándaro antes de que hiriera a Menelao mortalmente, apartándola del cuerpo como una madre ahuyenta una mosca de su niño dormido, dirigiéndola a donde los anillos de oro sujetaban el cinturón.",
+        "hecho": 40021,
+        "texto_hecho": "Pándaro disparó la flecha contra Menelao, pero Minerva la desvió y la dirigió hacia el cinturón y la coraza, de modo que solo le rasguñó la piel y brotó sangre.",
         "afirmado_por": "narrador",
         "tipo": "hecho",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que Minerva desvió la flecha de Pándaro y esta hirió a Menelao, no a Agamenón. El pasaje atribuye la herida al rey equivocado."
-      },
-      {
-        "cita": "su flecha había herido en el hombro al rey de hombres Agamenón",
-        "hecho": 40023,
-        "texto_hecho": "Agamenón se estremeció al ver la sangre de la herida de Menelao; también Menelao se estremeció, pero recobró el ánimo al advertir que el nervio y las plumas de la flecha quedaban fuera.",
-        "afirmado_por": "narrador",
-        "tipo": "hecho",
-        "gravedad": "contradiccion",
-        "direccion": "anterior",
-        "explicacion": "El narrador confirma que fue Menelao quien recibió la herida y se estremeció al verla; además, el narrador describe la herida en el cinturón y los muslos, no en el hombro."
+        "explicacion": "El hecho canónico establece que la flecha de Pándaro hirió a Menelao (en el cinturón y la coraza, rasguñándole la piel), no a Agamenón. El pasaje nuevo atribuye la herida al rey equivocado."
       }
     ],
     "notas": [],
     "descartados": [],
-    "hechos_omitidos": 46
+    "hechos_omitidos": 55
   }
 }

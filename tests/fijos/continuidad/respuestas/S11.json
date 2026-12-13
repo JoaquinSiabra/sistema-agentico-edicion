@@ -7,372 +7,488 @@
     "char": 23315,
     "hechos": [
       {
-        "id": 10028,
+        "id": 10030,
         "orden_fragmento": 1,
-        "hecho": "Agamenón respondió que Aquiles podía irse, que le era más odioso que ningún otro rey, y le amenazó con enviar su nave con amigos a llevarse a Briseida de la tienda de Aquiles.",
-        "momento_canonico": "verso 172, parlamento de Agamenón",
+        "hecho": "Agamenón amenazó con ir a la tienda de Aquiles a llevarse a Briseida, la de hermosas mejillas, como recompensa sustitutiva de Criseida.",
+        "momento_canonico": "en la amenaza final de Agamenón a Aquiles",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 6
+        "puesto": 6,
+        "char_inicio": 9382,
+        "char_fin": 9834,
+        "posicion_dudosa": false
       },
       {
-        "id": 10030,
+        "id": 10031,
         "orden_fragmento": 1,
-        "hecho": "Mientras Aquiles sacaba la espada de la vaina, Minerva bajó del cielo enviada por Juno, que amaba cordialmente a ambos héroes.",
-        "momento_canonico": "verso 188",
+        "hecho": "Aquiles, afligido, estuvo a punto de desenvaiinar la espada y matar a Agamenón, pero dudó entre eso y reprimir su furor.",
+        "momento_canonico": "tras la amenaza de Agamenón",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 7
+        "puesto": 7,
+        "char_inicio": 9834,
+        "char_fin": 10059,
+        "posicion_dudosa": false
       },
       {
-        "id": 10033,
+        "id": 10032,
         "orden_fragmento": 1,
-        "hecho": "Aquiles obedeció a Minerva, envainó la espada y no desobedeció su orden.",
-        "momento_canonico": "verso 219",
+        "hecho": "Mientras Aquiles sacaba la espada de la vaina, Minerva descendió del cielo enviada por Juno, que amaba a ambos y por ellos se preocupaba.",
+        "momento_canonico": "mientras Aquiles deliberaba sobre matar a Agamenón",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 8
+        "puesto": 8,
+        "char_inicio": 10059,
+        "char_fin": 10292,
+        "posicion_dudosa": false
       },
       {
-        "id": 10036,
+        "id": 10035,
+        "orden_fragmento": 1,
+        "hecho": "Minerva dijo a Aquiles que venía del cielo a apaciguar su cólera, enviada por Juno que amaba a ambos, y le mandó cesar de disputar, no desenvainar la espada e injuriar de palabra a Agamenón.",
+        "momento_canonico": "en el discurso de Minerva a Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 10822,
+        "char_fin": 11263,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10037,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles obedeció la orden de Minerva, envainó la enorme espada y puso la robusta mano en el argénteo puño.",
+        "momento_canonico": "tras el discurso de Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 11471,
+        "char_fin": 11590,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10041,
         "orden_fragmento": 1,
         "hecho": "Aquiles tiró a tierra el cetro tachonado con clavos de oro y tomó asiento.",
-        "momento_canonico": "verso 245",
+        "momento_canonico": "tras el juramento de Aquiles",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 9
+        "puesto": 10,
+        "char_inicio": 12854,
+        "char_fin": 12955,
+        "posicion_dudosa": false
       },
       {
-        "id": 10043,
+        "id": 10049,
         "orden_fragmento": 1,
-        "hecho": "El hijo de Peleo se fue hacia sus tiendas y bajeles con Patroclo y otros amigos.",
-        "momento_canonico": "verso 304",
+        "hecho": "El hijo de Peleo se fue hacia sus tiendas y bien proporcionados bajeles con Patroclo y otros amigos.",
+        "momento_canonico": "al disolverse la junta",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 10
+        "puesto": 11,
+        "char_inicio": 16072,
+        "char_fin": 16176,
+        "posicion_dudosa": false
       },
       {
-        "id": 10046,
+        "id": 10052,
         "orden_fragmento": 1,
-        "hecho": "Agamenón envió a sus heraldos Taltibio y Euríbates a la tienda de Aquiles a traer a Briseida.",
-        "momento_canonico": "verso 318",
+        "hecho": "Agamenón ordenó a sus heraldos Taltibio y Euríbates que fueran a la tienda de Aquiles y trajeran a Briseida, amenazando con ir él mismo con otros si no se la daban.",
+        "momento_canonico": "mientras el ejército se ocupaba de la purificación",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 11
+        "puesto": 12,
+        "char_inicio": 16784,
+        "char_fin": 17110,
+        "posicion_dudosa": false
       },
       {
-        "id": 10047,
+        "id": 10053,
         "orden_fragmento": 1,
-        "hecho": "Los heraldos llegaron a las tiendas y naves de los mirmidones y hallaron al rey Aquiles cerca de su tienda y de su negra nave.",
-        "momento_canonico": "verso 326",
+        "hecho": "Los heraldos fueron contra su voluntad por la orilla del estéril mar, llegaron a las tiendas y naves de los mirmidones y hallaron a Aquiles cerca de su tienda y de su negra nave.",
+        "momento_canonico": "tras la orden de Agamenón a los heraldos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 2
+        "puesto": 4,
+        "char_inicio": 17177,
+        "char_fin": 17356,
+        "posicion_dudosa": false
       },
       {
-        "id": 10050,
+        "id": 10056,
         "orden_fragmento": 1,
-        "hecho": "Patroclo sacó a Briseida de la tienda y la entregó a los heraldos.",
-        "momento_canonico": "verso 345",
+        "hecho": "Patroclo sacó de la tienda a Briseida, la de hermosas mejillas, y la entregó a los heraldos.",
+        "momento_canonico": "tras la orden de Aquiles a Patroclo",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 12
+        "puesto": 13,
+        "char_inicio": 18140,
+        "char_fin": 18267,
+        "posicion_dudosa": false
       },
       {
-        "id": 10061,
+        "id": 10066,
         "orden_fragmento": 1,
-        "hecho": "Criseida salió de la nave y el ingenioso Ulises la llevó al altar y la puso en manos de su padre Crises.",
-        "momento_canonico": "verso 430",
+        "hecho": "Ulises llegó a Crisa con las víctimas para la hecatombe, amarraron la nave, desembarcaron las víctimas y Criseida salió de la nave.",
+        "momento_canonico": "mientras Tetis partía hacia el Olimpo",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 13
+        "puesto": 14,
+        "char_inicio": 22799,
+        "char_fin": 23258,
+        "posicion_dudosa": false
       },
       {
         "id": 10068,
         "orden_fragmento": 1,
-        "hecho": "Al llegar al campamento aqueo, sacaron la negra nave a tierra firme y luego se dispersaron por las tiendas y bajeles.",
-        "momento_canonico": "verso 475",
+        "hecho": "Crises recibió con alegría a su hija amada; ordenaron la hecatombe, se lavaron las manos y tomaron harina con sal.",
+        "momento_canonico": "tras el discurso de Ulises a Crises",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 14
+        "puesto": 15,
+        "char_inicio": 23563,
+        "char_fin": 23765,
+        "posicion_dudosa": false
       },
       {
-        "id": 10071,
+        "id": 10074,
         "orden_fragmento": 1,
-        "hecho": "Tetis salió del mar y subió al Olimpo, halló al longividente Saturnio sentado aparte en la más alta cumbre del monte, abrazó sus rodillas con la mano izquierda y le tocó la barba con la diestra.",
-        "momento_canonico": "verso 493",
+        "hecho": "Una vez llegados al campamento aqueo, sacaron la negra nave a tierra firme y se dispersaron por las tiendas y los bajeles.",
+        "momento_canonico": "al regresar la nave al campamento aqueo",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 3
+        "puesto": 16,
+        "char_inicio": 25550,
+        "char_fin": 25768,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10078,
+        "orden_fragmento": 1,
+        "hecho": "Tetis se acomodó junto a Júpiter, abrazó sus rodillas con la mano izquierda, le tocó la barba con la diestra y le dirigió una súplica pidiendo que honrara a Aquiles y diera la victoria a los teucros hasta que los aqueos dieran satisfacción a su hijo.",
+        "momento_canonico": "al encontrar Tetis a Júpiter en el Olimpo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tetis",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 17,
+        "char_inicio": 26453,
+        "char_fin": 27003,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10083,
+        "orden_fragmento": 1,
+        "hecho": "Los dioses se levantaron al ver a Júpiter volver y salieron todos a su encuentro. Júpiter se sentó en el trono.",
+        "momento_canonico": "al regresar Júpiter a su palacio",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 18,
+        "char_inicio": 28235,
+        "char_fin": 28559,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20001,
+        "orden_fragmento": 2,
+        "hecho": "Júpiter decidió enviar al Sueño pernicioso a la tienda de Agamenón con el encargo de ordenarle que armara a los aqueos para atacar Troya.",
+        "momento_canonico": "al inicio del fragmento narrativo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 19,
+        "char_inicio": 56,
+        "char_fin": 863,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20003,
+        "orden_fragmento": 2,
+        "hecho": "El Sueño llegó a las naves aqueas, encontró a Agamenón dormido en su tienda y se puso sobre su cabeza tomando la figura de Néstor, hijo de Neleo, que era el anciano a quien Agamenón más honraba.",
+        "momento_canonico": "tras el discurso de Júpiter al Sueño",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 20,
+        "char_inicio": 876,
+        "char_fin": 1190,
+        "posicion_dudosa": false
       },
       {
         "id": 20006,
         "orden_fragmento": 2,
-        "hecho": "Al despertar, Agamenón vistió una túnica fina, hermosa y nueva; se echó el gran manto, calzó bellas sandalias, colgó del hombro la espada tachonada con argénteos clavos y tomó el imperecedero cetro de su padre.",
-        "momento_canonico": "narración tras el despertar de Agamenón (versos 41-47)",
+        "hecho": "Al despertar, Agamenón se vistió con túnica, manto, sandalias y espada tachonada con clavos argénteos, tomó el cetro de su padre y se encaminó hacia las naves.",
+        "momento_canonico": "tras la partida del Sueño",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 1
+        "puesto": 1,
+        "char_inicio": 2311,
+        "char_fin": 2614,
+        "posicion_dudosa": false
       },
       {
-        "id": 20033,
+        "id": 20026,
         "orden_fragmento": 2,
-        "hecho": "Néstor afirmó que el prepotente Saturnio se mostró propicio a los argivos relampagueando por el diestro lado el día en que se embarcaron para traer a los troyanos la muerte.",
-        "momento_canonico": "discurso de Néstor (versos 353-356)",
+        "hecho": "Los aqueos volvieron de las naves y tiendas a la junta por obra de Ulises.",
+        "momento_canonico": "tras la intervención de Ulises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 21,
+        "char_inicio": 10807,
+        "char_fin": 11170,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20029,
+        "orden_fragmento": 2,
+        "hecho": "Tersites insultó a Agamenón ante la junta, reprochándole que tenía las tiendas repletas de bronce y mujeres, que había ofendido a Aquiles arrebatándole su recompensa, y animando a los aqueos a volver a la patria.",
+        "momento_canonico": "en el discurso de Tersites a la junta",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tersites",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 22,
+        "char_inicio": 11895,
+        "char_fin": 12774,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20035,
+        "orden_fragmento": 2,
+        "hecho": "Néstor exhortó a Agamenón a mandar con firmeza a los argivos, a agruparlos por tribus y familias para distinguir a los valientes de los cobardes, y afirmó que Júpiter se mostró propicio el día del embarco relampagueando por el diestro lado.",
+        "momento_canonico": "en el discurso de Néstor a la junta",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Néstor",
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 15
+        "puesto": 23,
+        "char_inicio": 17630,
+        "char_fin": 19507,
+        "posicion_dudosa": false
       },
       {
-        "id": 20036,
+        "id": 20042,
         "orden_fragmento": 2,
-        "hecho": "Agamenón, rey de hombres, inmoló un pingüe buey de cinco años al prepotente Saturnio, reuniendo en su tienda a los principales caudillos: Néstor, Idomeneo, los dos Ayaces, Diomedes y Ulises; Menelao se presentó espontáneamente.",
-        "momento_canonico": "narración del sacrificio (versos 402-411)",
+        "hecho": "Agamenón mandó a los heraldos llamar a la batalla; Minerva acompañaba a los reyes llevando la égida inmortal que no envejece, con cien áureos borlones del valor de cien bueyes cada uno, e instigaba a los aqueos a salir al campo.",
+        "momento_canonico": "al formarse el ejército aqueo para el combate",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 16
+        "puesto": 24,
+        "char_inicio": 23370,
+        "char_fin": 23967,
+        "posicion_dudosa": false
       },
       {
-        "id": 20040,
+        "id": 20081,
         "orden_fragmento": 2,
-        "hecho": "Agamenón dispuso que los heraldos llamaran a la batalla a los aqueos; Minerva, la de los brillantes ojos, acompañaba a los reyes llevando la preciosa inmortal égida, instigando a los aqueos a salir al campo y poniendo fortaleza en sus corazones.",
-        "momento_canonico": "narración de la reunión del ejército (versos 441-454)",
+        "hecho": "Héctor, conociendo la voz de la diosa, disolvió la junta; los troyanos tomaron las armas, salieron por todas las puertas y se produjeron un gran tumulto.",
+        "momento_canonico": "tras el parlamento de Iris a los troyanos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 17
-      },
-      {
-        "id": 20080,
-        "orden_fragmento": 2,
-        "hecho": "Héctor, conociendo la voz de la diosa, disolvió la junta; los troyanos se armaron, abrieron todas las puertas y salió el ejército.",
-        "momento_canonico": "narración (versos 807-810)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 18
+        "puesto": 25,
+        "char_inicio": 41735,
+        "char_fin": 41973,
+        "posicion_dudosa": false
       },
       {
         "id": 30001,
         "orden_fragmento": 3,
-        "hecho": "Alejandro apareció en la primera fila de los teucros con una piel de leopardo en los hombros, el corvo arco, la espada y dos lanzas de broncínea punta, desafiando a los argivos al combate singular.",
-        "momento_canonico": "versos 15-20",
+        "hecho": "Alejandro apareció en la primera fila de los teucros con una piel de leopardo en los hombros, el corvo arco, la espada y dos lanzas de broncínea punta, desafiando a los más valientes argivos a combate singular.",
+        "momento_canonico": "cuando ambos ejércitos se acercaron el uno al otro",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 19
-      },
-      {
-        "id": 30018,
-        "orden_fragmento": 3,
-        "hecho": "Helena salió al momento cubierta con blanco velo y derramando tiernas lágrimas, acompañada de dos doncellas: Etra, hija de Piteo, y Climene, la de los grandes ojos.",
-        "momento_canonico": "versos 141-144",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 20
+        "puesto": 26,
+        "char_inicio": 846,
+        "char_fin": 1178,
+        "posicion_dudosa": false
       },
       {
         "id": 30020,
         "orden_fragmento": 3,
-        "hecho": "Los ancianos troyanos en la torre dijeron entre sí que Helena era tan hermosa como una diosa y que no era reprensible que aqueos y troyanos sufrieran males por ella, pero que sería mejor que se fuera en las naves antes de convertirse en una plaga.",
-        "momento_canonico": "versos 156-160",
+        "hecho": "Helena salió cubierta con blanco velo y derramando lágrimas, acompañada de Etra, hija de Piteo, y Climene, la de los grandes ojos.",
+        "momento_canonico": "tras recibir el mensaje de Iris",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 27,
+        "char_inicio": 7669,
+        "char_fin": 7879,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30023,
+        "orden_fragmento": 3,
+        "hecho": "Los ancianos troyanos, al ver a Helena, dijeron que no era reprensible que troyanos y aqueos sufrieran por una mujer tan hermosa como ella, pero aconsejaron que se fuera en las naves antes de que se convirtiera en una plaga.",
+        "momento_canonico": "cuando los ancianos vieron acercarse a Helena",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Príamo",
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 21
+        "puesto": 28,
+        "char_inicio": 8390,
+        "char_fin": 8697,
+        "posicion_dudosa": false
       },
       {
-        "id": 30026,
+        "id": 30034,
         "orden_fragmento": 3,
-        "hecho": "Antenor describió que en las reuniones Menelao hablaba de prisa y poco pero claramente, sin apartarse del asunto, mientras Ulises al levantarse permanecía con la vista baja y el cetro inmóvil, pareciendo un ignorante, pero cuando hablaba sus palabras eran tan poderosas que ningún mortal le disputaba.",
-        "momento_canonico": "versos 209-224",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Antenor",
-        "direccion": "mismo_fragmento",
+        "hecho": "Los heraldos atravesaban la ciudad con los dos corderos y el vino para los juramentos; el heraldo Ideo llevaba además una reluciente cratera y copas de oro.",
+        "momento_canonico": "mientras se desarrollaba la escena en la torre",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 22
+        "puesto": 29,
+        "char_inicio": 12693,
+        "char_fin": 12994,
+        "posicion_dudosa": false
       },
       {
-        "id": 30031,
+        "id": 30047,
         "orden_fragmento": 3,
-        "hecho": "Los heraldos atravesaban la ciudad con los dos corderos y el vino en un odre de piel de cabra; el heraldo Ideo llevaba además una reluciente cratera y copas de oro.",
-        "momento_canonico": "versos 245-249",
+        "hecho": "Alejandro se armó con grebas ajustadas con broches de plata, la coraza de su hermano Licaón, una espada de bronce guarnecida con clavos de plata, el grande y fuerte escudo, un hermoso casco con penacho de crines de caballo y una lanza; Menelao se armó de igual manera.",
+        "momento_canonico": "tras el sorteo, antes del combate singular",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 23
+        "puesto": 2,
+        "char_inicio": 16946,
+        "char_fin": 17519,
+        "posicion_dudosa": false
       },
       {
-        "id": 30041,
+        "id": 30050,
         "orden_fragmento": 3,
-        "hecho": "Alejandro se armó con grebas ajustadas con broches de plata, la coraza de su hermano Licaón, espada de bronce con clavos de plata, escudo grande y fuerte, casco con penacho de crines de caballo y una lanza.",
-        "momento_canonico": "versos 330-338",
+        "hecho": "La lanza de Menelao atravesó el escudo de Alejandro, se clavó en la coraza y rasgó la túnica sobre el ijar; Alejandro se inclinó y evitó la muerte.",
+        "momento_canonico": "durante el combate singular",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 4
+        "puesto": 30,
+        "char_inicio": 18394,
+        "char_fin": 18631,
+        "posicion_dudosa": false
       },
       {
-        "id": 30045,
+        "id": 30051,
         "orden_fragmento": 3,
-        "hecho": "Menelao desenvainó la espada y la golpeó contra la cimera del casco de Alejandro, pero la espada se rompió en tres o cuatro pedazos.",
-        "momento_canonico": "versos 361-364",
+        "hecho": "Menelao desenvainó la espada y la golpeó contra la cimera del casco de Alejandro, pero la espada se le cayó rota en tres o cuatro pedazos.",
+        "momento_canonico": "durante el combate singular, tras fallar la lanza",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 5
-      },
-      {
-        "id": 40021,
-        "orden_fragmento": 4,
-        "hecho": "La flecha atravesó el cinturón, se clavó en la coraza, rompió la chapa protectora y rasguñó la piel de Menelao, brotando sangre negra de la herida.",
-        "momento_canonico": "verso 134-140",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "posterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 24
-      },
-      {
-        "id": 40055,
-        "orden_fragmento": 4,
-        "hecho": "Diomedes saltó del carro al suelo sin soltar las armas; el resonar del bronce sobre su pecho fue tan terrible que hubiera causado pavor hasta a un hombre muy esforzado.",
-        "momento_canonico": "verso 419-421",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "posterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 25
-      },
-      {
-        "id": 40056,
-        "orden_fragmento": 4,
-        "hecho": "Las falanges de los dánaos avanzaban calladas y temerosas de sus jefes, con las armas relucientes. Los teucros avanzaban con confuso vocerío, mezclando lenguas de diferentes países.",
-        "momento_canonico": "verso 422-438",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "posterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 26
-      },
-      {
-        "id": 40063,
-        "orden_fragmento": 4,
-        "hecho": "Ayax Telamonio hirió a Simoísio en el pecho junto a la tetilla derecha cuando éste acometía; la punta broncínea salió por la espalda y Simoísio cayó en el polvo.",
-        "momento_canonico": "verso 479-489",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "posterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 27
-      },
-      {
-        "id": 40071,
-        "orden_fragmento": 4,
-        "hecho": "Toante el etolo alanceó a Píroo en el pecho por cima de una tetilla, atravesándole el pulmón; luego le arrancó la lanza, le hundió la espada en el vientre y le quitó la vida.",
-        "momento_canonico": "verso 527-531",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "posterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 28
+        "puesto": 5,
+        "char_inicio": 18631,
+        "char_fin": 18805,
+        "posicion_dudosa": false
       }
     ],
     "candidatos": {
-      "lexica": 28
+      "lexica": 30
     },
     "hechos_omitidos": 0,
     "pasajes": [
@@ -424,11 +540,11 @@
     "avisos": [
       {
         "cita": "blandía en la diestra la espada guarnecida de argénteos clavos, tan entera y reluciente como cuando salió de su tienda",
-        "hecho": 30045,
+        "hecho": 30051,
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que la espada de Menelao se rompió en tres o cuatro pedazos durante el combate singular contra Alejandro, que ya ha concluido en este punto de la obra. El pasaje la presenta entera y reluciente, lo cual es imposible sin que se haya explicado su reposición."
+        "explicacion": "El narrador establece que la espada de Menelao quedó rota en tres o cuatro pedazos durante el combate singular contra Alejandro. El pasaje la describe entera y reluciente, lo que es imposible sin explicación alguna."
       }
     ],
     "notas": []
@@ -437,13 +553,13 @@
     "avisos": [
       {
         "cita": "blandía en la diestra la espada guarnecida de argénteos clavos, tan entera y reluciente como cuando salió de su tienda",
-        "hecho": 30045,
-        "texto_hecho": "Menelao desenvainó la espada y la golpeó contra la cimera del casco de Alejandro, pero la espada se rompió en tres o cuatro pedazos.",
+        "hecho": 30051,
+        "texto_hecho": "Menelao desenvainó la espada y la golpeó contra la cimera del casco de Alejandro, pero la espada se le cayó rota en tres o cuatro pedazos.",
         "afirmado_por": "narrador",
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que la espada de Menelao se rompió en tres o cuatro pedazos durante el combate singular contra Alejandro, que ya ha concluido en este punto de la obra. El pasaje la presenta entera y reluciente, lo cual es imposible sin que se haya explicado su reposición."
+        "explicacion": "El narrador establece que la espada de Menelao quedó rota en tres o cuatro pedazos durante el combate singular contra Alejandro. El pasaje la describe entera y reluciente, lo que es imposible sin explicación alguna."
       }
     ],
     "notas": [],

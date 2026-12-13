@@ -7,10 +7,27 @@
     "char": 26432,
     "hechos": [
       {
-        "id": 10026,
+        "id": 10000,
         "orden_fragmento": 1,
-        "hecho": "Aquiles declaró que no había venido a pelear por los troyanos, pues los teucros nunca le habían causado daño personal, sino que seguía a Agamenón para vengar a Menelao y a él.",
-        "momento_canonico": "verso 148, parlamento de Aquiles",
+        "hecho": "El canto trata sobre la cólera del Pelida Aquiles, que causó infinitos males a los aqueos y precipitó al Orco muchas almas valerosas de héroes.",
+        "momento_canonico": "al inicio del fragmento, en la invocación",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 31,
+        "char_inicio": 29,
+        "char_fin": 349,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10027,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles declaró que no había venido a pelear contra los troyanos por culpa propia de éstos, pues no se llevaron sus vacas ni caballos ni destruyeron su cosecha en Ptía, sino que siguió a Agamenón para que éste y Menelao se vengaran de los troyanos.",
+        "momento_canonico": "en el discurso de Aquiles acusando a Agamenón",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
@@ -18,13 +35,16 @@
           "entidad: troyanos",
           "lexica"
         ],
-        "puesto": 26
+        "puesto": 23,
+        "char_inicio": 7989,
+        "char_fin": 8396,
+        "posicion_dudosa": false
       },
       {
-        "id": 10054,
+        "id": 10059,
         "orden_fragmento": 1,
-        "hecho": "Aquiles pidió a Tetis que fuera al Olimpo a rogar a Júpiter que honrara a su hijo concediendo la victoria a los teucros hasta que los aqueos dieran satisfacción a Aquiles.",
-        "momento_canonico": "verso 364, parlamento de Aquiles a Tetis",
+        "hecho": "Aquiles se lamentó ante Tetis de que Agamenón le había ultrajado arrebatándole su recompensa, y le pidió que fuera al Olimpo a rogar a Júpiter para que los teucros obtuvieran la victoria y los aqueos dieran satisfacción a Aquiles.",
+        "momento_canonico": "en el lamento de Aquiles dirigido a Tetis",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
@@ -33,13 +53,16 @@
           "entidad: troyanos",
           "lexica"
         ],
-        "puesto": 16
+        "puesto": 17,
+        "char_inicio": 18353,
+        "char_fin": 21787,
+        "posicion_dudosa": false
       },
       {
-        "id": 10072,
+        "id": 10078,
         "orden_fragmento": 1,
-        "hecho": "Tetis suplicó a Júpiter que honrara a su hijo concediendo la victoria a los teucros hasta que los aqueos dieran satisfacción a Aquiles y le colmaran de honores.",
-        "momento_canonico": "verso 503, parlamento de Tetis",
+        "hecho": "Tetis se acomodó junto a Júpiter, abrazó sus rodillas con la mano izquierda, le tocó la barba con la diestra y le dirigió una súplica pidiendo que honrara a Aquiles y diera la victoria a los teucros hasta que los aqueos dieran satisfacción a su hijo.",
+        "momento_canonico": "al encontrar Tetis a Júpiter en el Olimpo",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Tetis",
         "direccion": "anterior",
@@ -48,13 +71,16 @@
           "entidad: troyanos",
           "lexica"
         ],
-        "puesto": 15
+        "puesto": 16,
+        "char_inicio": 26453,
+        "char_fin": 27003,
+        "posicion_dudosa": false
       },
       {
         "id": 20007,
         "orden_fragmento": 2,
-        "hecho": "Cuando la Aurora subía al Olimpo para anunciar el día, Agamenón ordenó que los heraldos convocaran a junta a los aqueos.",
-        "momento_canonico": "narración (versos 48-52)",
+        "hecho": "Agamenón ordenó a los heraldos convocar a junta a los aqueos cuando la Aurora subía al Olimpo para anunciar el día.",
+        "momento_canonico": "al amanecer del día narrado",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -62,26 +88,83 @@
           "entidad: aqueos",
           "lexica"
         ],
-        "puesto": 31
+        "puesto": 26,
+        "char_inicio": 2614,
+        "char_fin": 2874,
+        "posicion_dudosa": false
       },
       {
         "id": 20008,
         "orden_fragmento": 2,
-        "hecho": "Antes de la junta general se celebró un consejo de magnánimos próceres junto a la nave del rey Néstor, natural de Pilos.",
-        "momento_canonico": "narración (versos 53-55)",
+        "hecho": "Antes de la junta general, se celebró un consejo de próceres junto a la nave del rey Néstor, natural de Pilos.",
+        "momento_canonico": "antes de la junta general del ejército",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 44
+        "puesto": 40,
+        "char_inicio": 2874,
+        "char_fin": 2982,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20011,
+        "orden_fragmento": 2,
+        "hecho": "Néstor apoyó el sueño de Agamenón ante el consejo, argumentando que si lo hubiera tenido otro aqueo lo creerían falso, pero que lo ha tenido quien se gloría de ser el más poderoso de los aqueos.",
+        "momento_canonico": "en el discurso de Néstor tras Agamenón en el consejo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 29,
+        "char_inicio": 4345,
+        "char_fin": 4628,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20016,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón afirmó que los aqueos superan en número a los troyanos que moran en Ilión, pero que hombres de muchas ciudades han venido en ayuda de los troyanos.",
+        "momento_canonico": "en el discurso de Agamenón a la junta general",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 32,
+        "char_inicio": 6609,
+        "char_fin": 7110,
+        "posicion_dudosa": false
       },
       {
         "id": 20026,
         "orden_fragmento": 2,
-        "hecho": "Tersites zahirió a Agamenón ante la junta, acusándole de acumular botín y mujeres, de causar males a los aqueos, y de haber ofendido a Aquiles arrebatándole su recompensa.",
-        "momento_canonico": "discurso de Tersites en la junta (versos 225-242)",
+        "hecho": "Los aqueos volvieron de las naves y tiendas a la junta por obra de Ulises.",
+        "momento_canonico": "tras la intervención de Ulises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 25,
+        "char_inicio": 10807,
+        "char_fin": 11170,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20029,
+        "orden_fragmento": 2,
+        "hecho": "Tersites insultó a Agamenón ante la junta, reprochándole que tenía las tiendas repletas de bronce y mujeres, que había ofendido a Aquiles arrebatándole su recompensa, y animando a los aqueos a volver a la patria.",
+        "momento_canonico": "en el discurso de Tersites a la junta",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Tersites",
         "direccion": "anterior",
@@ -89,26 +172,16 @@
           "entidad: aqueos",
           "lexica"
         ],
-        "puesto": 33
+        "puesto": 28,
+        "char_inicio": 11895,
+        "char_fin": 12774,
+        "posicion_dudosa": false
       },
       {
-        "id": 20027,
+        "id": 20032,
         "orden_fragmento": 2,
-        "hecho": "Ulises se detuvo junto a Tersites, le increpó duramente y le amenazó con azotarle y expulsarle de la junta si volvía a zaherir a los reyes.",
-        "momento_canonico": "discurso de Ulises a Tersites (versos 246-264)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 45
-      },
-      {
-        "id": 20029,
-        "orden_fragmento": 2,
-        "hecho": "Minerva, transfigurada en heraldo y junto a Ulises, impuso silencio para que todos los aqueos oyeran el discurso de Ulises.",
-        "momento_canonico": "narración (versos 278-283)",
+        "hecho": "Minerva, transfigurada en heraldo, impuso silencio junto a Ulises para que todos los aqueos oyeran su discurso.",
+        "momento_canonico": "antes del discurso de Ulises a la junta",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -116,173 +189,128 @@
           "entidad: aqueos",
           "lexica"
         ],
-        "puesto": 34
+        "puesto": 27,
+        "char_inicio": 14481,
+        "char_fin": 14792,
+        "posicion_dudosa": false
       },
       {
         "id": 20033,
         "orden_fragmento": 2,
-        "hecho": "Néstor afirmó que el prepotente Saturnio se mostró propicio a los argivos relampagueando por el diestro lado el día en que se embarcaron para traer a los troyanos la muerte.",
-        "momento_canonico": "discurso de Néstor (versos 353-356)",
+        "hecho": "Ulises recordó ante la junta la profecía de Calcas en Áulide: un dragón devoró a ocho polluelos y a su madre en el plátano junto al altar, y Calcas vaticinó que combatirían nueve años y al décimo tomarían Troya.",
+        "momento_canonico": "en el discurso de Ulises a la junta",
         "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos",
-          "entidad: troyanos"
-        ],
-        "puesto": 35
-      },
-      {
-        "id": 20040,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón dispuso que los heraldos llamaran a la batalla a los aqueos; Minerva, la de los brillantes ojos, acompañaba a los reyes llevando la preciosa inmortal égida, instigando a los aqueos a salir al campo y poniendo fortaleza en sus corazones.",
-        "momento_canonico": "narración de la reunión del ejército (versos 441-454)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos",
-          "lexica"
-        ],
-        "puesto": 30
-      },
-      {
-        "id": 20065,
-        "orden_fragmento": 2,
-        "hecho": "Protesilao acaudilló a los de Fílace y sus ciudades, pero ya estaba muerto cuando se describe el catálogo; fue muerto por un dárdano al saltar de la nave antes que los demás aqueos. En Fílace quedaron su desolada esposa y la casa a medio acabar.",
-        "momento_canonico": "catálogo de las naves (versos 695-710)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos",
-          "lexica"
-        ],
-        "puesto": 23
-      },
-      {
-        "id": 20066,
-        "orden_fragmento": 2,
-        "hecho": "Tras la muerte de Protesilao, los ordenaba para el combate Podarces, vástago de Marte, hermano menor del animoso Protesilao e hijo del opulento Ificles Filácida. Cuarenta negras naves les seguían.",
-        "momento_canonico": "catálogo de las naves (versos 704-710)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
+        "atribuido_a": "Ulises",
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 48
+        "puesto": 45,
+        "char_inicio": 15590,
+        "char_fin": 17394,
+        "posicion_dudosa": false
       },
       {
         "id": 20068,
         "orden_fragmento": 2,
-        "hecho": "Filoctetes, hábil arquero, era capitán de los de Metona y sus ciudades; llegaron en siete naves con cincuenta remeros expertos en el arco en cada una. Pero Filoctetes se hallaba en la isla de Lemnos, donde los aqueos lo dejaron al ser mordido por un reptil ponzoñoso. Lo ordenaba para el combate Medonte, hijo bastardo de Oileo, de quien lo tuvo Rena.",
-        "momento_canonico": "catálogo de las naves (versos 716-728)",
+        "hecho": "Protesilao fue el primer aqueo en saltar de la nave y un dárdano lo mató; en Fílace quedaron su desolada esposa y la casa a medio acabar. Podarces, su hermano menor, lo reemplazó al mando de cuarenta naves.",
+        "momento_canonico": "en el catálogo de las naves, contingente de Protesilao",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
+          "lexica"
         ],
-        "puesto": 59
-      },
-      {
-        "id": 20074,
-        "orden_fragmento": 2,
-        "hecho": "Entre los caballos de los dánaos sobresalían las yeguas de Eumelo, criadas por Apolo el del arco de plata en Perea; entre los guerreros el más valiente fue Ayax Telamonio mientras duró la cólera de Aquiles, pues éste le superaba mucho.",
-        "momento_canonico": "cierre del catálogo (versos 760-779)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ],
-        "puesto": 57
+        "puesto": 47,
+        "char_inicio": 35956,
+        "char_fin": 36751,
+        "posicion_dudosa": false
       },
       {
         "id": 20076,
         "orden_fragmento": 2,
-        "hecho": "Júpiter envió a Iris, la de los pies ligeros, como mensajera a los teucros para darles la triste noticia del avance aqueo.",
-        "momento_canonico": "narración tras el catálogo aqueo (versos 786-795)",
+        "hecho": "Entre los corceles aqueos sobresalían las yeguas del Feretíada Eumelo, criadas por Apolo en Perea; entre los guerreros, el más valiente fue Ayax Telamonio mientras duró la cólera de Aquiles, pues Aquiles le superaba mucho.",
+        "momento_canonico": "al concluir el catálogo de las naves",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: troyanos",
-          "lexica"
+          "entidad: aqueos"
         ],
-        "puesto": 29
-      },
-      {
-        "id": 20079,
-        "orden_fragmento": 2,
-        "hecho": "Iris, transfigurada en Polites, advirtió a los troyanos que el ejército aqueo que avanzaba era inmenso y recomendó a Héctor que cada caudillo mandara a los suyos en su propia lengua.",
-        "momento_canonico": "discurso de Iris transfigurada a los troyanos (versos 796-806)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Iris",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ],
-        "puesto": 60
-      },
-      {
-        "id": 20080,
-        "orden_fragmento": 2,
-        "hecho": "Héctor, conociendo la voz de la diosa, disolvió la junta; los troyanos se armaron, abrieron todas las puertas y salió el ejército.",
-        "momento_canonico": "narración (versos 807-810)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ],
-        "puesto": 58
+        "puesto": 60,
+        "char_inicio": 39254,
+        "char_fin": 39786,
+        "posicion_dudosa": false
       },
       {
         "id": 20081,
         "orden_fragmento": 2,
-        "hecho": "Los troyanos y sus auxiliares se pusieron en orden de batalla en la llanura frente a la ciudad, en una excelsa colina llamada Batiea por los hombres y tumba de la ágil Mirina por los inmortales.",
-        "momento_canonico": "narración (versos 811-815)",
+        "hecho": "Héctor, conociendo la voz de la diosa, disolvió la junta; los troyanos tomaron las armas, salieron por todas las puertas y se produjeron un gran tumulto.",
+        "momento_canonico": "tras el parlamento de Iris a los troyanos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
         ],
-        "puesto": 56
+        "puesto": 59,
+        "char_inicio": 41735,
+        "char_fin": 41973,
+        "posicion_dudosa": false
       },
       {
         "id": 20082,
         "orden_fragmento": 2,
-        "hecho": "A los troyanos los mandaba el gran Héctor Priámida, de tremolante casco, con las tropas más copiosas y valientes.",
-        "momento_canonico": "catálogo troyano (versos 816-818)",
+        "hecho": "Los troyanos y sus auxiliares se pusieron en orden de batalla en la llanura en la colina llamada por los hombres Batiea y por los inmortales tumba de la ágil Mirina.",
+        "momento_canonico": "al formarse el ejército troyano",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
         ],
-        "puesto": 55
+        "puesto": 58,
+        "char_inicio": 41973,
+        "char_fin": 42243,
+        "posicion_dudosa": false
       },
       {
-        "id": 20084,
+        "id": 20083,
         "orden_fragmento": 2,
-        "hecho": "Pándaro, hijo ilustre de Licaón, a quien Apolo en persona diera el arco, gobernaba a los ricos teucros de Zelea al pie del Ida que bebían el agua del caudaloso Esepo.",
-        "momento_canonico": "catálogo troyano (versos 824-827)",
+        "hecho": "Héctor Priámida mandaba a los troyanos con las tropas más copiosas y valientes.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
         ],
-        "puesto": 53
+        "puesto": 56,
+        "char_inicio": 42243,
+        "char_fin": 42419,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20085,
+        "orden_fragmento": 2,
+        "hecho": "Los ricos teucros de Zelea eran gobernados por Pándaro, hijo ilustre de Licaón, a quien Apolo en persona dio el arco.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 54,
+        "char_inicio": 42693,
+        "char_fin": 42887,
+        "posicion_dudosa": false
       },
       {
         "id": 30000,
         "orden_fragmento": 3,
-        "hecho": "Los teucros avanzaban chillando y gritando, mientras los aqueos marchaban en silencio respirando valor.",
-        "momento_canonico": "al inicio del fragmento, versos 1-9",
+        "hecho": "Los teucros avanzaban hacia la batalla chillando y gritando, como aves; los aqueos marchaban silenciosos, respirando valor y dispuestos a ayudarse mutuamente.",
+        "momento_canonico": "al inicio de la narración del Canto III",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -291,13 +319,16 @@
           "entidad: troyanos",
           "lexica"
         ],
-        "puesto": 14
+        "puesto": 15,
+        "char_inicio": 81,
+        "char_fin": 518,
+        "posicion_dudosa": false
       },
       {
         "id": 30001,
         "orden_fragmento": 3,
-        "hecho": "Alejandro apareció en la primera fila de los teucros con una piel de leopardo en los hombros, el corvo arco, la espada y dos lanzas de broncínea punta, desafiando a los argivos al combate singular.",
-        "momento_canonico": "versos 15-20",
+        "hecho": "Alejandro apareció en la primera fila de los teucros con una piel de leopardo en los hombros, el corvo arco, la espada y dos lanzas de broncínea punta, desafiando a los más valientes argivos a combate singular.",
+        "momento_canonico": "cuando ambos ejércitos se acercaron el uno al otro",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -305,125 +336,202 @@
           "entidad: aqueos",
           "entidad: troyanos"
         ],
-        "puesto": 32
+        "puesto": 30,
+        "char_inicio": 846,
+        "char_fin": 1178,
+        "posicion_dudosa": false
       },
       {
-        "id": 30003,
+        "id": 30004,
         "orden_fragmento": 3,
-        "hecho": "Alejandro, al distinguir a Menelao entre los combatientes, retrocedió atemorizado y desapareció entre los teucros.",
-        "momento_canonico": "versos 30-37",
+        "hecho": "Héctor reprendió a Alejandro con palabras injuriosas llamándole miserable, mujeriego y seductor, vergüenza y oprobio de los troyanos.",
+        "momento_canonico": "tras la retirada de Alejandro ante Menelao",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
         ],
-        "puesto": 51
+        "puesto": 52,
+        "char_inicio": 2076,
+        "char_fin": 3161,
+        "posicion_dudosa": false
       },
       {
-        "id": 30007,
+        "id": 30008,
         "orden_fragmento": 3,
-        "hecho": "Agamenón ordenó a los argivos que detuvieran el combate porque Héctor quería hablarles.",
-        "momento_canonico": "versos 82-83",
+        "hecho": "Los aqueos de larga cabellera arrojaron flechas, dardos y piedras a Héctor mientras estaba en el centro.",
+        "momento_canonico": "mientras Héctor detenía las falanges troyanas",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
         ],
-        "puesto": 54
+        "puesto": 57,
+        "char_inicio": 4210,
+        "char_fin": 4282,
+        "posicion_dudosa": false
       },
       {
-        "id": 30011,
+        "id": 30009,
         "orden_fragmento": 3,
-        "hecho": "Aqueos y teucros se alegraron con la esperanza de que iba a terminar la guerra, detuvieron los corceles, bajaron de los carros y dejaron la armadura en el suelo.",
-        "momento_canonico": "versos 111-115",
+        "hecho": "Agamenón ordenó a los argivos que detuvieran el ataque porque Héctor quería decirles algo.",
+        "momento_canonico": "mientras los aqueos arrojaban proyectiles a Héctor",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos",
-          "entidad: troyanos",
-          "lexica"
+          "entidad: aqueos"
         ],
-        "puesto": 13
+        "puesto": 55,
+        "char_inicio": 4282,
+        "char_fin": 4449,
+        "posicion_dudosa": false
       },
       {
-        "id": 30015,
+        "id": 30010,
         "orden_fragmento": 3,
-        "hecho": "Helena estaba en el palacio tejiendo una gran tela doble purpúrea en la que entretejía los trabajos que teucros y aqueos habían padecido por ella.",
-        "momento_canonico": "versos 125-128",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos",
-          "entidad: troyanos",
-          "lexica"
-        ],
-        "puesto": 12
-      },
-      {
-        "id": 30020,
-        "orden_fragmento": 3,
-        "hecho": "Los ancianos troyanos en la torre dijeron entre sí que Helena era tan hermosa como una diosa y que no era reprensible que aqueos y troyanos sufrieran males por ella, pero que sería mejor que se fuera en las naves antes de convertirse en una plaga.",
-        "momento_canonico": "versos 156-160",
+        "hecho": "Héctor anunció a teucros y aqueos la propuesta de Alejandro: combate singular entre Alejandro y Menelao por Helena y sus riquezas, con juramento de paz y amistad para los demás.",
+        "momento_canonico": "en el discurso de Héctor ante ambos ejércitos",
         "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Príamo",
+        "atribuido_a": "Héctor",
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
+          "entidad: troyanos",
+          "lexica"
         ],
-        "puesto": 27
+        "puesto": 14,
+        "char_inicio": 4574,
+        "char_fin": 4963,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30013,
+        "orden_fragmento": 3,
+        "hecho": "Aqueos y teucros se gozaron con la esperanza de que iba a terminar la guerra; detuvieron los corceles, bajaron de los carros y dejaron la armadura en el suelo.",
+        "momento_canonico": "tras el discurso de Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 13,
+        "char_inicio": 5891,
+        "char_fin": 6287,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30017,
+        "orden_fragmento": 3,
+        "hecho": "Iris halló a Helena en el palacio tejiendo una gran tela doble, purpúrea, en la que entretejía los trabajos que teucros y aqueos habían padecido por ella.",
+        "momento_canonico": "tras acudir Iris al palacio en busca de Helena",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 12,
+        "char_inicio": 6744,
+        "char_fin": 6971,
+        "posicion_dudosa": false
       },
       {
         "id": 30023,
         "orden_fragmento": 3,
-        "hecho": "Príamo declaró haber estado en Frigia y haber visto los pueblos de Otreo y de Migdón acampados a orillas del Sangario, y hallarse entre ellos como aliado cuando llegaron las varoniles amazonas, pero que no eran tantos como los aqueos.",
-        "momento_canonico": "versos 184-189",
+        "hecho": "Los ancianos troyanos, al ver a Helena, dijeron que no era reprensible que troyanos y aqueos sufrieran por una mujer tan hermosa como ella, pero aconsejaron que se fuera en las naves antes de que se convirtiera en una plaga.",
+        "momento_canonico": "cuando los ancianos vieron acercarse a Helena",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Príamo",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 24,
+        "char_inicio": 8390,
+        "char_fin": 8697,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30026,
+        "orden_fragmento": 3,
+        "hecho": "Príamo dijo que en otro tiempo fue a la Frigia, en viñas abundosa, y vio a los pueblos de Otreo y de Migdón acampados a orillas del Sangario; entre ellos se hallaba como aliado el día en que llegaron las varoniles amazonas, y no eran tantos como los aqueos.",
+        "momento_canonico": "tras la identificación de Agamenón por Helena",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Príamo",
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
         ],
-        "puesto": 50
-      },
-      {
-        "id": 30027,
-        "orden_fragmento": 3,
-        "hecho": "Helena identificó al aqueo alto que descollaba entre los argivos por su cabeza y anchas espaldas como el ingente Ayax Telamonio, antemural de los aqueos.",
-        "momento_canonico": "versos 228-229",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Helena",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos",
-          "lexica"
-        ],
-        "puesto": 28
+        "puesto": 50,
+        "char_inicio": 9803,
+        "char_fin": 10138,
+        "posicion_dudosa": false
       },
       {
         "id": 30029,
         "orden_fragmento": 3,
-        "hecho": "Helena no veía a Cástor, domador de caballos, ni a Pólux, excelente púgil, hermanos carnales suyos nacidos de su madre, y especuló con que no habrían venido o no querían entrar en combate para no hacerse partícipes de su deshonra.",
-        "momento_canonico": "versos 236-242",
+        "hecho": "Antenor describió que entre los troyanos reunidos Menelao sobresalía por sus anchas espaldas de pie, pero sentado era Ulises más majestuoso; Menelao hablaba poco y claramente sin ser verboso, mientras Ulises permanecía con vista baja y ojos en el suelo, pareciendo un ignorante, pero cuando hablaba nadie le disputaba.",
+        "momento_canonico": "en la descripción de Antenor sobre la embajada anterior",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Antenor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 48,
+        "char_inicio": 10932,
+        "char_fin": 11698,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30030,
+        "orden_fragmento": 3,
+        "hecho": "Helena identificó al tercer personaje señalado por Príamo como Ayax Telamonio, antemural de los aqueos.",
+        "momento_canonico": "cuando Príamo preguntó por el tercer personaje",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Helena",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 49,
+        "char_inicio": 11861,
+        "char_fin": 11978,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30032,
+        "orden_fragmento": 3,
+        "hecho": "Helena no veía entre los aqueos a Cástor, domador de caballos, y Pólux, excelente púgil, hermanos carnales que le dio su madre.",
+        "momento_canonico": "al continuar identificando personajes desde la torre",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Helena",
         "direccion": "anterior",
         "origen": [
           "entidad: Cástor",
           "entidad: Pólux",
+          "entidad: aqueos",
           "lexica"
         ],
-        "puesto": 1
+        "puesto": 1,
+        "char_inicio": 12168,
+        "char_fin": 12582,
+        "posicion_dudosa": false
       },
       {
-        "id": 30030,
+        "id": 30033,
         "orden_fragmento": 3,
-        "hecho": "Cástor y Pólux ya estaban muertos y la fértil tierra los tenía en su seno en Lacedemonia, en su misma patria.",
-        "momento_canonico": "verso 243-244",
+        "hecho": "Cástor y Pólux estaban muertos y la fértil tierra los tenía ya en su seno, en Lacedemonia, en su misma patria.",
+        "momento_canonico": "tras la pregunta de Helena sobre sus hermanos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -432,13 +540,32 @@
           "entidad: Pólux",
           "lexica"
         ],
-        "puesto": 2
+        "puesto": 2,
+        "char_inicio": 12606,
+        "char_fin": 12693,
+        "posicion_dudosa": false
       },
       {
-        "id": 30034,
+        "id": 30037,
         "orden_fragmento": 3,
-        "hecho": "Agamenón y Ulises se levantaron, los heraldos juntaron las víctimas, mezclaron vinos en la cratera y dieron aguamanos a los reyes. El Atrida cortó pelo de la cabeza de los corderos con la daga y los heraldos lo repartieron a los próceres teucros y aquivos.",
-        "momento_canonico": "versos 264-275",
+        "hecho": "Cuando llegaron al campo, Agamenón y Ulises se levantaron; los heraldos juntaron las víctimas, mezclaron vinos en la cratera y dieron aguamanos a los reyes.",
+        "momento_canonico": "al llegar Príamo y Antenor al espacio entre los ejércitos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 51,
+        "char_inicio": 13782,
+        "char_fin": 14176,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30038,
+        "orden_fragmento": 3,
+        "hecho": "El Atrida cortó con la daga pelo de la cabeza de los corderos, y los heraldos lo repartieron a los próceres teucros y aquivos.",
+        "momento_canonico": "durante la ceremonia de juramentos en la llanura",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -447,13 +574,16 @@
           "entidad: troyanos",
           "lexica"
         ],
-        "puesto": 8
+        "puesto": 11,
+        "char_inicio": 14176,
+        "char_fin": 14335,
+        "posicion_dudosa": false
       },
       {
-        "id": 30035,
+        "id": 30039,
         "orden_fragmento": 3,
-        "hecho": "Agamenón oró en voz alta invocando a Júpiter, al Sol, a los ríos, a la Tierra y a los dioses del inframundo como testigos del juramento: si Alejandro mata a Menelao, Helena y las riquezas serían suyas y los aqueos volverían; si Menelao mata a Alejandro, los troyanos devolverán a Helena y las riquezas y pagarán indemnización; si Príamo y sus hijos se niegan, Agamenón seguirá combatiendo.",
-        "momento_canonico": "versos 276-291",
+        "hecho": "Agamenón pronunció el juramento invocando a Júpiter, el Sol, los ríos, la Tierra y los dioses infernales: si Alejandro mata a Menelao, Helena y las riquezas son suyas y los aqueos vuelven; si Menelao mata a Alejandro, los troyanos devuelven a Helena y las riquezas y pagan indemnización; y si Príamo y sus hijos se niegan a pagar, Agamenón seguirá combatiendo hasta terminar la guerra.",
+        "momento_canonico": "en la plegaria-juramento de Agamenón ante ambos ejércitos",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
@@ -461,13 +591,16 @@
           "entidad: aqueos",
           "entidad: troyanos"
         ],
-        "puesto": 25
+        "puesto": 21,
+        "char_inicio": 14422,
+        "char_fin": 15140,
+        "posicion_dudosa": false
       },
       {
-        "id": 30037,
+        "id": 30041,
         "orden_fragmento": 3,
-        "hecho": "Júpiter no ratificó el voto de aqueos y teucros.",
-        "momento_canonico": "verso 302",
+        "hecho": "Algunos de los aqueos y de los teucros pronunciaron una maldición sobre quienes quebrantasen los juramentos.",
+        "momento_canonico": "tras el sacrificio de los corderos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -476,39 +609,64 @@
           "entidad: troyanos",
           "lexica"
         ],
-        "puesto": 11
+        "puesto": 10,
+        "char_inicio": 15365,
+        "char_fin": 15636,
+        "posicion_dudosa": true
       },
       {
-        "id": 30041,
+        "id": 30047,
         "orden_fragmento": 3,
-        "hecho": "Alejandro se armó con grebas ajustadas con broches de plata, la coraza de su hermano Licaón, espada de bronce con clavos de plata, escudo grande y fuerte, casco con penacho de crines de caballo y una lanza.",
-        "momento_canonico": "versos 330-338",
+        "hecho": "Alejandro se armó con grebas ajustadas con broches de plata, la coraza de su hermano Licaón, una espada de bronce guarnecida con clavos de plata, el grande y fuerte escudo, un hermoso casco con penacho de crines de caballo y una lanza; Menelao se armó de igual manera.",
+        "momento_canonico": "tras el sorteo, antes del combate singular",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 52
+        "puesto": 53,
+        "char_inicio": 16946,
+        "char_fin": 17519,
+        "posicion_dudosa": false
       },
       {
-        "id": 30046,
+        "id": 30052,
         "orden_fragmento": 3,
-        "hecho": "Menelao cogió a Paris por el casco y lo arrastró hacia los aqueos; Venus rompió la correa del casco y arrebató a Alejandro envolviéndolo en densa niebla, llevándolo a su tálamo.",
-        "momento_canonico": "versos 369-382",
+        "hecho": "Menelao cogió a Alejandro por el casco y le arrastró hacia los aqueos, medio ahogado por la correa del casco que le apretaba el cuello.",
+        "momento_canonico": "durante el combate singular, tras romperse la espada",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
         ],
-        "puesto": 49
+        "puesto": 46,
+        "char_inicio": 19055,
+        "char_fin": 19325,
+        "posicion_dudosa": false
       },
       {
-        "id": 30050,
+        "id": 30053,
         "orden_fragmento": 3,
-        "hecho": "Venus amenazó a Helena con abandonarla, aborrecerla y poner funestos odios entre teucros y dánaos si no obedecía.",
-        "momento_canonico": "versos 413-417",
+        "hecho": "Venus rompió la correa del casco de Alejandro, que quedó vacío en manos de Menelao; el héroe lo arrojó a los aqueos y sus compañeros lo recogieron.",
+        "momento_canonico": "cuando Menelao arrastraba a Alejandro hacia los aqueos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 44,
+        "char_inicio": 19325,
+        "char_fin": 19640,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30059,
+        "orden_fragmento": 3,
+        "hecho": "Venus amenazó a Helena con abandonarla y poner funestos odios entre teucros y dánaos si no obedecía.",
+        "momento_canonico": "en la respuesta colérica de Venus a Helena",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Venus",
         "direccion": "anterior",
@@ -516,336 +674,357 @@
           "entidad: aqueos",
           "entidad: troyanos"
         ],
-        "puesto": 24
+        "puesto": 20,
+        "char_inicio": 21149,
+        "char_fin": 21399,
+        "posicion_dudosa": false
       },
       {
-        "id": 30057,
+        "id": 30067,
         "orden_fragmento": 3,
-        "hecho": "Agamenón declaró ante troyanos, dardanios y aliados que la victoria había quedado por Menelao y exigió que le entregaran a Helena con sus riquezas y pagaran una indemnización justa.",
-        "momento_canonico": "versos 456-460",
+        "hecho": "Agamenón declaró ante troyanos, dárdanos y aliados que la victoria había quedado por Menelao, y exigió que le entregaran a Helena con sus riquezas y pagaran una indemnización.",
+        "momento_canonico": "tras la desaparición de Alejandro del campo de batalla",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
         ],
-        "puesto": 46
+        "puesto": 43,
+        "char_inicio": 23317,
+        "char_fin": 23569,
+        "posicion_dudosa": false
       },
       {
-        "id": 30058,
+        "id": 30068,
         "orden_fragmento": 3,
-        "hecho": "Los demás aqueos aplaudieron las palabras de Agamenón.",
-        "momento_canonico": "verso 461",
+        "hecho": "Los aqueos aplaudieron las palabras de Agamenón.",
+        "momento_canonico": "tras la declaración de Agamenón",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
         ],
-        "puesto": 47
+        "puesto": 42,
+        "char_inicio": 23569,
+        "char_fin": 23626,
+        "posicion_dudosa": false
       },
       {
-        "id": 40003,
+        "id": 40004,
         "orden_fragmento": 4,
-        "hecho": "Minerva y Juno tenían asientos contiguos y pensaban en causar daño a los teucros; Minerva guardó silencio pese a su cólera, pero Juno no pudo contener la ira.",
-        "momento_canonico": "verso 20",
+        "hecho": "Minerva y Juno tenían asientos contiguos y pensaban en causar daño a los teucros.",
+        "momento_canonico": "tras el discurso de Júpiter",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
         ],
-        "puesto": 36
+        "puesto": 33,
+        "char_inicio": 989,
+        "char_fin": 1105,
+        "posicion_dudosa": false
       },
       {
-        "id": 40009,
+        "id": 40011,
         "orden_fragmento": 4,
-        "hecho": "Juno pidió a Júpiter que enviara a Minerva al campo de batalla para procurar que los teucros fueran los primeros en violar los juramentos atacando a los aqueos.",
-        "momento_canonico": "verso 50, discurso de Juno",
+        "hecho": "Juno pide a Júpiter que mande a Minerva al campo de batalla para que los teucros sean los primeros en violar los juramentos contra los aqueos.",
+        "momento_canonico": "al final del discurso de Juno",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Juno",
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos",
           "lexica"
         ],
-        "puesto": 4
-      },
-      {
-        "id": 40010,
-        "orden_fragmento": 4,
-        "hecho": "Júpiter ordenó a Minerva que fuera al campo de los teucros y los aqueos y procurara que los teucros empezaran a ofender, contra lo jurado, a los aqueos.",
-        "momento_canonico": "verso 68-70",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: aqueos",
-          "entidad: troyanos",
-          "lexica"
-        ],
-        "puesto": 3
+        "puesto": 5,
+        "char_inicio": 3154,
+        "char_fin": 3339,
+        "posicion_dudosa": false
       },
       {
         "id": 40012,
         "orden_fragmento": 4,
-        "hecho": "Al ver a Minerva descender, teucros y aqueos se asombraron y algunos comentaron que o empezaría de nuevo el combate o Júpiter pondría amistad entre ambos pueblos.",
-        "momento_canonico": "verso 79-84",
+        "hecho": "Júpiter ordenó a Minerva que fuera al campo de los teucros y los aqueos y procurara que los teucros empezaran a ofender contra lo jurado a los aqueos.",
+        "momento_canonico": "tras el acuerdo entre Júpiter y Juno",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos",
           "lexica"
         ],
-        "puesto": 5
+        "puesto": 3,
+        "char_inicio": 3352,
+        "char_fin": 3614,
+        "posicion_dudosa": false
       },
       {
-        "id": 40015,
+        "id": 40013,
         "orden_fragmento": 4,
-        "hecho": "Minerva (disfrazada de Laódoco) persuadió a Pándaro para que disparara una flecha contra Menelao, prometiéndole gloria entre los teucros y espléndidos presentes de Alejandro.",
-        "momento_canonico": "verso 93-103, discurso de Minerva disfrazada",
+        "hecho": "Minerva bajó en raudo vuelo del Olimpo y cayó en medio del campo como una fúlgida estrella, asombrando a teucros y aqueos.",
+        "momento_canonico": "tras la orden de Júpiter a Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 3614,
+        "char_fin": 4119,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40016,
+        "orden_fragmento": 4,
+        "hecho": "Minerva disfrazada instó a Pándaro a disparar una flecha contra Menelao, prometiéndole gloria entre los teucros y presentes de Alejandro, y sugiriéndole que votara una hecatombe de corderos a Apolo Licio en Zelea.",
+        "momento_canonico": "en el discurso de Minerva disfrazada a Pándaro",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Minerva",
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
         ],
-        "puesto": 38
+        "puesto": 35,
+        "char_inicio": 4686,
+        "char_fin": 5229,
+        "posicion_dudosa": false
       },
       {
-        "id": 40018,
+        "id": 40019,
         "orden_fragmento": 4,
-        "hecho": "Los compañeros de Pándaro le cubrieron con los escudos mientras él tendía el arco, para protegerle de los aqueos hasta que disparara.",
-        "momento_canonico": "verso 113-115",
+        "hecho": "Los compañeros de Pándaro le cubrieron con sus escudos mientras tensaba el arco para que los aqueos no pudieran atacarle antes de que hiriera a Menelao.",
+        "momento_canonico": "al preparar Pándaro el disparo",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
         ],
-        "puesto": 37
-      },
-      {
-        "id": 40024,
-        "orden_fragmento": 4,
-        "hecho": "Agamenón lamentó haber puesto a Menelao a luchar solo con los troyanos en el jurado convenio y le reprochó que los troyanos pisotearon los juramentos al herirle.",
-        "momento_canonico": "verso 155-182, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: troyanos"
-        ],
-        "puesto": 39
-      },
-      {
-        "id": 40025,
-        "orden_fragmento": 4,
-        "hecho": "Agamenón afirmó que el Olímpico castigará a los troyanos por violar los juramentos, que perecerán la sagrada Ilión, Príamo y su pueblo, y que Jove agitará su égida contra ellos.",
-        "momento_canonico": "verso 155-182, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: troyanos"
-        ],
-        "puesto": 40
+        "puesto": 34,
+        "char_inicio": 5586,
+        "char_fin": 5812,
+        "posicion_dudosa": false
       },
       {
         "id": 40026,
         "orden_fragmento": 4,
-        "hecho": "Agamenón temió que si Menelao moría, los aqueos abandonarían la empresa, dejarían a Helena en poder de Príamo y los troyanos, y sus huesos se pudrirían en Troya.",
-        "momento_canonico": "verso 155-182, discurso de Agamenón",
+        "hecho": "Agamenón afirma que fue él quien puso a Menelao delante de todos para luchar solo con los troyanos por los aqueos, en el contexto del juramento.",
+        "momento_canonico": "en el discurso de Agamenón a Menelao tras la herida",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
         ],
-        "puesto": 17
+        "puesto": 18,
+        "char_inicio": 7669,
+        "char_fin": 7890,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40027,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón predice que Júpiter castigará a los troyanos por violar los juramentos, con sus vidas, mujeres e hijos, e Ilión perecerá.",
+        "momento_canonico": "en el discurso de Agamenón a Menelao tras la herida",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 37,
+        "char_inicio": 8020,
+        "char_fin": 8478,
+        "posicion_dudosa": false
       },
       {
         "id": 40033,
         "orden_fragmento": 4,
-        "hecho": "Agamenón animó a los argivos prometiéndoles que Júpiter no protegerá a los pérfidos teucros que violaron los juramentos, y que tomarán la ciudad llevándose esposas e hijos.",
-        "momento_canonico": "verso 234-239, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "hecho": "Mientras curaban a Menelao, las huestes de los teucros avanzaron y se pertrecharon para la batalla.",
+        "momento_canonico": "tras la curación de Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
         "origen": [
-          "entidad: aqueos",
           "entidad: troyanos"
         ],
-        "puesto": 18
-      },
-      {
-        "id": 40035,
-        "orden_fragmento": 4,
-        "hecho": "Agamenón declaró a Idomeneo que le honraba de modo especial entre los dánaos tanto en la guerra como en el banquete, donde siempre tenía la copa llena como él mismo.",
-        "momento_canonico": "verso 257-264, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: aqueos"
-        ],
-        "puesto": 41
+        "puesto": 38,
+        "char_inicio": 11180,
+        "char_fin": 11359,
+        "posicion_dudosa": false
       },
       {
         "id": 40036,
         "orden_fragmento": 4,
-        "hecho": "Idomeneo se declaró amigo fiel de Agamenón y exhortó a pelear cuanto antes con los teucros, señalando que la muerte y las calamidades les aguardan por haber roto los pactos.",
-        "momento_canonico": "verso 265-271, discurso de Idomeneo",
+        "hecho": "Agamenón afirmó a Idomeneo que lo honra de modo especial entre los dánaos en la guerra y en el banquete, y que tiene siempre la copa llena como él.",
+        "momento_canonico": "en el discurso de Agamenón a Idomeneo",
         "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Idomeneo",
-        "direccion": "mismo_fragmento",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
         "origen": [
-          "entidad: troyanos",
-          "lexica"
+          "entidad: aqueos"
         ],
-        "puesto": 19
+        "puesto": 36,
+        "char_inicio": 13165,
+        "char_fin": 13516,
+        "posicion_dudosa": false
       },
       {
-        "id": 40045,
+        "id": 40037,
         "orden_fragmento": 4,
-        "hecho": "Ulises respondió con irritación que no eran remisos y prometió que el padre amado de Telémaco penetraría por las primeras filas de los teucros cuando los aqueos excitaran a Marte.",
-        "momento_canonico": "verso 349-355, discurso de Ulises",
+        "hecho": "Idomeneo prometió ser fiel aliado de Agamenón y pidió que se exhortara a los demás aqueos a pelear cuanto antes contra los teucros por haber roto los pactos.",
+        "momento_canonico": "en la respuesta de Idomeneo a Agamenón",
         "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Ulises",
-        "direccion": "mismo_fragmento",
+        "atribuido_a": "Idomeneo",
+        "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos",
           "lexica"
         ],
-        "puesto": 9
+        "puesto": 4,
+        "char_inicio": 13582,
+        "char_fin": 13955,
+        "posicion_dudosa": false
       },
       {
-        "id": 40050,
+        "id": 40043,
         "orden_fragmento": 4,
-        "hecho": "Agamenón relató que los aqueos nombraron embajador a Tideo para ir a Tebas; en el palacio de Eteocles se hallaban muchos cadmeos en banquete, y Tideo solo los desafió y venció en toda clase de luchas, siendo protegido por Minerva.",
-        "momento_canonico": "verso 381-390, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "mismo_fragmento",
+        "hecho": "Los cefalenios aguardaban sin haber oído el grito de guerra porque las falanges de teucros y aqueos se ponían entonces en movimiento.",
+        "momento_canonico": "al encontrar Agamenón a Menesteo y Ulises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
+          "entidad: aqueos",
+          "entidad: troyanos",
+          "lexica"
         ],
-        "puesto": 42
-      },
-      {
-        "id": 40054,
-        "orden_fragmento": 4,
-        "hecho": "Diomedes mandó callar a Esténelo y declaró que no se enfadaba con Agamenón por animar a los aqueos antes del combate, y que la gloria de la victoria o el pesar de la derrota corresponde al rey.",
-        "momento_canonico": "verso 411-418, discurso de Diomedes",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Diomedes",
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: aqueos"
-        ],
-        "puesto": 43
+        "puesto": 9,
+        "char_inicio": 16966,
+        "char_fin": 17323,
+        "posicion_dudosa": false
       },
       {
         "id": 40056,
         "orden_fragmento": 4,
-        "hecho": "Las falanges de los dánaos avanzaban calladas y temerosas de sus jefes, con las armas relucientes. Los teucros avanzaban con confuso vocerío, mezclando lenguas de diferentes países.",
-        "momento_canonico": "verso 422-438",
+        "hecho": "Diomedes ordenó a Esténelo que callara y obedeciese, y aceptó que Agamenón animara a los aqueos antes del combate.",
+        "momento_canonico": "en la respuesta de Diomedes a Esténelo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 39,
+        "char_inicio": 21222,
+        "char_fin": 21619,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40058,
+        "orden_fragmento": 4,
+        "hecho": "Las falanges de los dánaos avanzaron en silencio y ordenadas al combate, mientras los teucros avanzaban con confuso vocerío porque procedían de diferentes países con lenguas distintas.",
+        "momento_canonico": "al iniciarse el avance de ambos ejércitos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
         ],
-        "puesto": 21
+        "puesto": 19,
+        "char_inicio": 21790,
+        "char_fin": 22714,
+        "posicion_dudosa": false
       },
       {
-        "id": 40057,
+        "id": 40059,
         "orden_fragmento": 4,
-        "hecho": "A los aqueos les excitaba Minerva; a los teucros, Marte; y a ambos pueblos, el Terror, la Fuga y la Discordia, hermana y compañera del homicida Marte, que al principio aparece pequeña y luego toca con la cabeza el cielo.",
-        "momento_canonico": "verso 438-445",
+        "hecho": "Marte excitaba a los teucros y Minerva a los aqueos, acompañados por el Terror, la Fuga y la Discordia, hermana del homicida Marte.",
+        "momento_canonico": "al iniciarse el avance de ambos ejércitos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos",
           "lexica"
         ],
-        "puesto": 6
+        "puesto": 6,
+        "char_inicio": 22714,
+        "char_fin": 23169,
+        "posicion_dudosa": false
       },
       {
-        "id": 40061,
+        "id": 40068,
         "orden_fragmento": 4,
-        "hecho": "Sobre el cuerpo de Elefenor trabaron enconada pelea teucros y aqueos.",
-        "momento_canonico": "verso 470-472",
+        "hecho": "Ante la muerte de Democoonte, Héctor y los combatientes delanteros retrocedieron y los argivos avanzaron retirando los muertos.",
+        "momento_canonico": "tras la muerte de Democoonte",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: aqueos",
-          "entidad: troyanos",
-          "lexica"
-        ],
-        "puesto": 10
-      },
-      {
-        "id": 40066,
-        "orden_fragmento": 4,
-        "hecho": "Tras la muerte de Democoonte, los combatientes delanteros y Héctor retrocedieron; los argivos dieron voces, retiraron los muertos y avanzaron.",
-        "momento_canonico": "verso 504-508",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
           "lexica"
         ],
-        "puesto": 20
+        "puesto": 22,
+        "char_inicio": 26182,
+        "char_fin": 26334,
+        "posicion_dudosa": false
       },
       {
-        "id": 40067,
+        "id": 40069,
         "orden_fragmento": 4,
-        "hecho": "Apolo, presenciando la retirada desde Pérgamo, se indignó y exhortó a los teucros a que no cedieran, señalando que los argivos no son de piedra ni de hierro, y que Aquiles, hijo de Tetis, se había quedado en las naves rumiando su cólera.",
-        "momento_canonico": "verso 509-513, discurso de Apolo",
+        "hecho": "Apolo, que presenciaba la batalla desde Pérgamo, se indignó y exhortó a los teucros a atacar, afirmando que Aquiles se había quedado en las naves rumiando su cólera.",
+        "momento_canonico": "tras el retroceso de los teucros",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Apolo",
-        "direccion": "mismo_fragmento",
+        "direccion": "solapa",
         "origen": [
-          "entidad: aqueos",
           "entidad: troyanos"
         ],
-        "puesto": 22
+        "puesto": 41,
+        "char_inicio": 26334,
+        "char_fin": 26747,
+        "posicion_dudosa": false
       },
       {
         "id": 40074,
         "orden_fragmento": 4,
-        "hecho": "Quien hubiera recorrido el campo sin estar herido, protegido por Palas Minerva, no habría reprochado los hechos de armas, pues gran número de teucros y aqueos cayeron juntos ese día.",
-        "momento_canonico": "verso 539-542",
+        "hecho": "Ese día un gran número de teucros y aqueos cayeron juntos en el polvo.",
+        "momento_canonico": "al final del fragmento",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "posterior",
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos",
           "lexica"
         ],
-        "puesto": 7
+        "puesto": 8,
+        "char_inicio": 28090,
+        "char_fin": 28373,
+        "posicion_dudosa": false
       }
     ],
     "candidatos": {
       "entidad: Cástor": 2,
       "entidad: Pólux": 2,
-      "entidad: aqueos": 71,
-      "entidad: troyanos": 40,
+      "entidad: aqueos": 67,
+      "entidad: troyanos": 38,
       "lexica": 30
     },
-    "hechos_omitidos": 34,
+    "hechos_omitidos": 29,
     "pasajes": [
       {
         "orden_fragmento": 3,
@@ -895,30 +1074,44 @@
     "avisos": [
       {
         "cita": "Cástor, domador de caballos, y su hermano Pólux, excelente púgil, peleaban junto á los aqueos y dieron muerte á muchos teucros.",
-        "hecho": 30030,
+        "hecho": 30033,
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece explícitamente que Cástor y Pólux ya estaban muertos y que la fértil tierra los tenía en su seno en Lacedemonia. Es imposible que aparezcan combatiendo en el campo de batalla troyano."
+        "explicacion": "El narrador establece explícitamente que Cástor y Pólux estaban muertos y que la fértil tierra los tenía ya en su seno en Lacedemonia; el pasaje los presenta combatiendo y matando teucros, lo cual es imposible."
       }
     ],
-    "notas": []
+    "notas": [
+      {
+        "cita": "Cástor, domador de caballos, y su hermano Pólux, excelente púgil, peleaban junto á los aqueos y dieron muerte á muchos teucros.",
+        "hecho": 30032,
+        "explicacion": "Helena, antes del punto de inserción, afirmaba no ver a Cástor y Pólux entre los aqueos, lo que choca con el pasaje; sin embargo, al ser una afirmación de personaje podría deberse a error o limitación de visión de Helena, no a un hecho narrativo firme."
+      }
+    ]
   },
   "informe": {
     "avisos": [
       {
         "cita": "Cástor, domador de caballos, y su hermano Pólux, excelente púgil, peleaban junto á los aqueos y dieron muerte á muchos teucros.",
-        "hecho": 30030,
-        "texto_hecho": "Cástor y Pólux ya estaban muertos y la fértil tierra los tenía en su seno en Lacedemonia, en su misma patria.",
+        "hecho": 30033,
+        "texto_hecho": "Cástor y Pólux estaban muertos y la fértil tierra los tenía ya en su seno, en Lacedemonia, en su misma patria.",
         "afirmado_por": "narrador",
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece explícitamente que Cástor y Pólux ya estaban muertos y que la fértil tierra los tenía en su seno en Lacedemonia. Es imposible que aparezcan combatiendo en el campo de batalla troyano."
+        "explicacion": "El narrador establece explícitamente que Cástor y Pólux estaban muertos y que la fértil tierra los tenía ya en su seno en Lacedemonia; el pasaje los presenta combatiendo y matando teucros, lo cual es imposible."
       }
     ],
-    "notas": [],
+    "notas": [
+      {
+        "cita": "Cástor, domador de caballos, y su hermano Pólux, excelente púgil, peleaban junto á los aqueos y dieron muerte á muchos teucros.",
+        "hecho": 30032,
+        "texto_hecho": "Helena no veía entre los aqueos a Cástor, domador de caballos, y Pólux, excelente púgil, hermanos carnales que le dio su madre.",
+        "afirmado_por": "Helena",
+        "explicacion": "Helena, antes del punto de inserción, afirmaba no ver a Cástor y Pólux entre los aqueos, lo que choca con el pasaje; sin embargo, al ser una afirmación de personaje podría deberse a error o limitación de visión de Helena, no a un hecho narrativo firme."
+      }
+    ],
     "descartados": [],
-    "hechos_omitidos": 34
+    "hechos_omitidos": 29
   }
 }

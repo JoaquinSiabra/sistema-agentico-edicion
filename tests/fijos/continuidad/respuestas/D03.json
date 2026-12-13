@@ -9,112 +9,152 @@
       {
         "id": 10002,
         "orden_fragmento": 1,
-        "hecho": "Apolo, hijo de Júpiter y de Latona, airado con el rey Agamenón, suscitó una maligna peste en el ejército aqueo.",
-        "momento_canonico": "verso 8",
+        "hecho": "El hijo de Júpiter y de Latona (Apolo) fue quien promovió la contienda entre ellos, airado con el rey Agamenón.",
+        "momento_canonico": "tras la invocación inicial, al comenzar la narración",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 34
+        "puesto": 34,
+        "char_inicio": 349,
+        "char_fin": 596,
+        "posicion_dudosa": false
       },
       {
         "id": 10004,
         "orden_fragmento": 1,
-        "hecho": "Crises se presentó en las naves aqueas con un inmenso rescate y las ínfulas del flechador Apolo pendiendo de un áureo cetro para redimir a su hija Criseida.",
-        "momento_canonico": "verso 8",
+        "hecho": "Crises se presentó en las naves aqueas con un inmenso rescate y las ínfulas del flechador Apolo en la mano para redimir a su hija.",
+        "momento_canonico": "al presentarse Crises ante los aqueos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 35
+        "puesto": 14,
+        "char_inicio": 596,
+        "char_fin": 876,
+        "posicion_dudosa": false
       },
       {
         "id": 10005,
         "orden_fragmento": 1,
-        "hecho": "Crises suplicó a todos los aqueos y particularmente a los dos Atridas que liberaran a su hija y admitieran el rescate.",
-        "momento_canonico": "verso 17, parlamento de Crises",
+        "hecho": "Crises suplicó a todos los aqueos, y particularmente a los dos Atridas, que pusieran en libertad a su hija y recibieran el rescate, venerando a Apolo.",
+        "momento_canonico": "en la súplica de Crises ante los aqueos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 36
+        "puesto": 35,
+        "char_inicio": 876,
+        "char_fin": 1145,
+        "posicion_dudosa": false
       },
       {
-        "id": 10010,
+        "id": 10007,
         "orden_fragmento": 1,
-        "hecho": "Crises dirigió una plegaria al soberano Apolo, hijo de Latona, pidiéndole que los dánaos pagaran sus lágrimas con sus flechas.",
-        "momento_canonico": "verso 37, plegaria de Crises",
+        "hecho": "Agamenón amenazó con no devolver a la hija de Crises, diciéndole que le sobrevendría la vejez en su casa en Argos, lejos de su patria, trabajando en el telar y compartiendo su lecho.",
+        "momento_canonico": "en el discurso de Agamenón a Crises",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 36,
+        "char_inicio": 1350,
+        "char_fin": 1737,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10012,
+        "orden_fragmento": 1,
+        "hecho": "En el décimo día, Aquiles convocó al pueblo a junta, impulsado por Juno, que se interesaba por los dánaos a quienes veía morir.",
+        "momento_canonico": "al décimo día de la peste",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 37
+        "puesto": 37,
+        "char_inicio": 2859,
+        "char_fin": 3116,
+        "posicion_dudosa": false
       },
       {
-        "id": 10013,
+        "id": 10016,
         "orden_fragmento": 1,
-        "hecho": "En el décimo día, Juno puso en el corazón de Aquiles la idea de convocar al pueblo a junta, porque se interesaba por los dánaos a quienes veía morir.",
-        "momento_canonico": "verso 53",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 38
-      },
-      {
-        "id": 10017,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles prometió proteger a Calcas con juramento por Apolo, afirmando que nadie le pondría las manos encima mientras él viviera, aunque hablara de Agamenón.",
-        "momento_canonico": "verso 84, parlamento de Aquiles",
+        "hecho": "Aquiles prometió proteger a Calcas, jurando por Apolo que ningún dánao pondría las manos en él mientras Aquiles viviera, aunque hablara de Agamenón.",
+        "momento_canonico": "tras la petición de Calcas",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 39
+        "puesto": 38,
+        "char_inicio": 4362,
+        "char_fin": 4806,
+        "posicion_dudosa": false
       },
       {
-        "id": 10018,
+        "id": 10017,
         "orden_fragmento": 1,
-        "hecho": "Calcas reveló que Apolo estaba irritado porque Agamenón había ultrajado al sacerdote Crises, no devolviendo a su hija ni admitiendo el rescate.",
-        "momento_canonico": "verso 92, parlamento de Calcas",
+        "hecho": "Calcas declaró que Apolo estaba irritado a causa del ultraje que Agamenón infirió al sacerdote Crises, a quien no devolvió la hija ni admitió el rescate.",
+        "momento_canonico": "tras la promesa de Aquiles a Calcas",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Calcas",
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 40
+        "puesto": 39,
+        "char_inicio": 4806,
+        "char_fin": 5031,
+        "posicion_dudosa": false
       },
       {
-        "id": 10032,
+        "id": 10036,
         "orden_fragmento": 1,
-        "hecho": "Minerva dijo a Aquiles que venía a apaciguar su cólera enviada por Juno, y que por el ultraje se le ofrecerían un día triples y espléndidos presentes.",
-        "momento_canonico": "verso 206, parlamento de Minerva",
+        "hecho": "Minerva prometió a Aquiles que por el ultraje se le ofrecerían un día triples y espléndidos presentes.",
+        "momento_canonico": "en el discurso de Minerva a Aquiles",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Minerva",
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 41
+        "puesto": 40,
+        "char_inicio": 11133,
+        "char_fin": 11238,
+        "posicion_dudosa": false
       },
       {
-        "id": 10035,
+        "id": 10037,
         "orden_fragmento": 1,
-        "hecho": "Aquiles denostó a Agamenón llamándole borracho, cara de perro y corazón de ciervo, y prestó juramento por el cetro de que los aqueos echarían de menos a Aquiles cuando Héctor los hiciera sucumbir.",
-        "momento_canonico": "verso 223, parlamento de Aquiles",
+        "hecho": "Aquiles obedeció la orden de Minerva, envainó la enorme espada y puso la robusta mano en el argénteo puño.",
+        "momento_canonico": "tras el discurso de Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 41,
+        "char_inicio": 11471,
+        "char_fin": 11590,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10040,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles juró sobre el cetro que algún día los aqueos echarían de menos a Aquiles, y que Agamenón no podría socorrerles cuando cayeran a manos de Héctor, matador de hombres.",
+        "momento_canonico": "en el juramento de Aquiles ante la junta",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
@@ -122,131 +162,176 @@
           "entidad: Héctor",
           "lexica"
         ],
-        "puesto": 6
+        "puesto": 4,
+        "char_inicio": 12243,
+        "char_fin": 12854,
+        "posicion_dudosa": false
       },
       {
-        "id": 10083,
+        "id": 10047,
         "orden_fragmento": 1,
-        "hecho": "Vulcano afirmó que en otra ocasión que quiso defender a Juno, Júpiter le asió por el pie y le arrojó de los divinos umbrales; que rodó todo el día y a la puesta del sol cayó en Lemnos, donde los sinties le recogieron.",
-        "momento_canonico": "verso 584, parlamento de Vulcano",
+        "hecho": "Aquiles declaró que no combatiría con sus manos por la moza ni obedecería a Agamenón, pero advirtió que si alguien tomara de su nave algo contra su voluntad, su sangre correría en torno de la lanza de Aquiles.",
+        "momento_canonico": "en la réplica final de Aquiles a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 42,
+        "char_inicio": 15368,
+        "char_fin": 15938,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10049,
+        "orden_fragmento": 1,
+        "hecho": "El hijo de Peleo se fue hacia sus tiendas y bien proporcionados bajeles con Patroclo y otros amigos.",
+        "momento_canonico": "al disolverse la junta",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 43,
+        "char_inicio": 16072,
+        "char_fin": 16176,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10067,
+        "orden_fragmento": 1,
+        "hecho": "Ulises llevó a Criseida al altar y la puso en manos de su padre Crises, declarando que Agamenón le enviaba a traerle la hija y ofrecer una hecatombe a Apolo.",
+        "momento_canonico": "al llegar Ulises con Criseida a Crisa",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 16,
+        "char_inicio": 23258,
+        "char_fin": 23563,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10068,
+        "orden_fragmento": 1,
+        "hecho": "Crises recibió con alegría a su hija amada; ordenaron la hecatombe, se lavaron las manos y tomaron harina con sal.",
+        "momento_canonico": "tras el discurso de Ulises a Crises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 18,
+        "char_inicio": 23563,
+        "char_fin": 23765,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10078,
+        "orden_fragmento": 1,
+        "hecho": "Tetis se acomodó junto a Júpiter, abrazó sus rodillas con la mano izquierda, le tocó la barba con la diestra y le dirigió una súplica pidiendo que honrara a Aquiles y diera la victoria a los teucros hasta que los aqueos dieran satisfacción a su hijo.",
+        "momento_canonico": "al encontrar Tetis a Júpiter en el Olimpo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tetis",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 20,
+        "char_inicio": 26453,
+        "char_fin": 27003,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10089,
+        "orden_fragmento": 1,
+        "hecho": "Vulcano relató que Júpiter le asió por el pie y le arrojó de los divinos umbrales cuando quiso defender a Juno; todo el día fue rodando y a la puesta del sol cayó en Lemnos, donde los sinties le recogieron.",
+        "momento_canonico": "en el discurso de Vulcano a Juno",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Vulcano",
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 11
+        "puesto": 22,
+        "char_inicio": 31077,
+        "char_fin": 31314,
+        "posicion_dudosa": false
       },
       {
-        "id": 20033,
+        "id": 20039,
         "orden_fragmento": 2,
-        "hecho": "Néstor afirmó que el prepotente Saturnio se mostró propicio a los argivos relampagueando por el diestro lado el día en que se embarcaron para traer a los troyanos la muerte.",
-        "momento_canonico": "discurso de Néstor (versos 353-356)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 14
-      },
-      {
-        "id": 20037,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón oró a Júpiter pidiendo destruir el palacio de Príamo antes de que se pusiera el sol, pegar fuego a las puertas, romper con su lanza la coraza de Héctor y ver a muchos de sus compañeros muertos.",
-        "momento_canonico": "plegaria de Agamenón (versos 412-418)",
+        "hecho": "Agamenón oró a Júpiter pidiendo destruir el palacio de Príamo antes de que se pusiera el sol y matar a Héctor.",
+        "momento_canonico": "durante el sacrificio de Agamenón",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
-          "entidad: Héctor",
-          "lexica"
+          "entidad: Héctor"
         ],
-        "puesto": 5
+        "puesto": 26,
+        "char_inicio": 21747,
+        "char_fin": 22141,
+        "posicion_dudosa": false
       },
       {
-        "id": 20047,
+        "id": 20061,
         "orden_fragmento": 2,
-        "hecho": "Los atenienses, pueblo del magnánimo Erecteo criado por Minerva hija de Júpiter, tenían por jefe a Menesteo, hijo de Peteo; ningún hombre sabía como él ordenar en batalla a los combatientes en carros y los peones armados, excepto Néstor. Cincuenta negras naves le seguían.",
-        "momento_canonico": "catálogo de las naves (versos 546-556)",
+        "hecho": "Toante, hijo de Andremón, regía a los etolos; Meleagro ya había muerto y los hijos del magnánimo Eneo tampoco existían. Le seguían cuarenta naves.",
+        "momento_canonico": "en el catálogo de las naves, contingente etolo",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 17
-      },
-      {
-        "id": 20058,
-        "orden_fragmento": 2,
-        "hecho": "Toante, hijo de Andremón, regía a los etolos; el rubio Meleagro ya había muerto y también el magnánimo Eneo; diéronse a Toante todos los poderes para que reinara sobre los etolos. Cuarenta negras naves le seguían.",
-        "momento_canonico": "catálogo de las naves (versos 638-644)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 19
-      },
-      {
-        "id": 20064,
-        "orden_fragmento": 2,
-        "hecho": "Aquiles hizo cautiva a Briseida en Lirneso, cuando destruyó esa ciudad y las murallas de Tebas, dando muerte a los belicosos Mines y Epístrofo, hijos del rey Eveno Selepíada.",
-        "momento_canonico": "catálogo de las naves, mención de Aquiles (versos 688-693)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 21
-      },
-      {
-        "id": 20065,
-        "orden_fragmento": 2,
-        "hecho": "Protesilao acaudilló a los de Fílace y sus ciudades, pero ya estaba muerto cuando se describe el catálogo; fue muerto por un dárdano al saltar de la nave antes que los demás aqueos. En Fílace quedaron su desolada esposa y la casa a medio acabar.",
-        "momento_canonico": "catálogo de las naves (versos 695-710)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 23
-      },
-      {
-        "id": 20066,
-        "orden_fragmento": 2,
-        "hecho": "Tras la muerte de Protesilao, los ordenaba para el combate Podarces, vástago de Marte, hermano menor del animoso Protesilao e hijo del opulento Ificles Filácida. Cuarenta negras naves les seguían.",
-        "momento_canonico": "catálogo de las naves (versos 704-710)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 24
+        "puesto": 8,
+        "char_inicio": 33152,
+        "char_fin": 33475,
+        "posicion_dudosa": false
       },
       {
         "id": 20067,
         "orden_fragmento": 2,
-        "hecho": "Eumelo, hijo querido de Admeto y de Alcestes, condujo en once naves a los de Feras y sus ciudades; Alcestes era la más hermosa de las hijas de Pelias.",
-        "momento_canonico": "catálogo de las naves (versos 711-715)",
+        "hecho": "Aquiles capturó a Briseida en Lirneso cuando destruyó esa ciudad y las murallas de Tebas, dando muerte a Mines y Epístrofo, hijos del rey Eveno Selepíada.",
+        "momento_canonico": "en el catálogo de las naves, contingente de Aquiles",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 25
+        "puesto": 24,
+        "char_inicio": 35459,
+        "char_fin": 35881,
+        "posicion_dudosa": false
       },
       {
         "id": 20069,
         "orden_fragmento": 2,
-        "hecho": "De los de Trica, Itoma y Ecalia eran capitanes Podalirio y Macaón, hijos de Esculapio y excelentes médicos; treinta cóncavas naves les seguían.",
-        "momento_canonico": "catálogo de las naves (versos 729-733)",
+        "hecho": "Los de Feras y ciudades vecinas llegaron en once naves al mando de Eumelo, hijo querido de Admeto y de Alcestes, la más hermosa de las hijas de Pelias.",
+        "momento_canonico": "en el catálogo de las naves",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 27,
+        "char_inicio": 36751,
+        "char_fin": 37016,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20071,
+        "orden_fragmento": 2,
+        "hecho": "Los de Trica, Itoma y Ecalia, ciudad de Eurito el ecaleo, eran capitaneados por Podalirio y Macaón, dos hijos de Esculapio y excelentes médicos; llegaron en treinta naves.",
+        "momento_canonico": "en el catálogo de las naves",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
@@ -255,249 +340,256 @@
           "entidad: Macaón",
           "lexica"
         ],
-        "puesto": 1
+        "puesto": 1,
+        "char_inicio": 37753,
+        "char_fin": 37963,
+        "posicion_dudosa": false
       },
       {
-        "id": 20071,
+        "id": 20080,
         "orden_fragmento": 2,
-        "hecho": "Polipetes, hijo de Pirítoo y nieto de Júpiter, era caudillo de los de Argisa y sus ciudades; compartía el mando con Leonteo. Cuarenta negras naves les seguían. Pirítoo engendró a Polipetes el mismo día en que castigó a los hirsutos Centauros, los echó del Pelión y los obligó a retirarse.",
-        "momento_canonico": "catálogo de las naves (versos 738-747)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 26
-      },
-      {
-        "id": 20079,
-        "orden_fragmento": 2,
-        "hecho": "Iris, transfigurada en Polites, advirtió a los troyanos que el ejército aqueo que avanzaba era inmenso y recomendó a Héctor que cada caudillo mandara a los suyos en su propia lengua.",
-        "momento_canonico": "discurso de Iris transfigurada a los troyanos (versos 796-806)",
+        "hecho": "Iris disfrazada de Polites recomendó a Héctor que cada caudillo mandara a sus propios hombres y conciudadanos, pues los aliados hablaban lenguas diversas.",
+        "momento_canonico": "en el parlamento de Iris disfrazada ante los troyanos",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Iris",
         "direccion": "anterior",
         "origen": [
           "entidad: Héctor"
         ],
-        "puesto": 22
+        "puesto": 25,
+        "char_inicio": 41122,
+        "char_fin": 41735,
+        "posicion_dudosa": false
       },
       {
-        "id": 20080,
+        "id": 20081,
         "orden_fragmento": 2,
-        "hecho": "Héctor, conociendo la voz de la diosa, disolvió la junta; los troyanos se armaron, abrieron todas las puertas y salió el ejército.",
-        "momento_canonico": "narración (versos 807-810)",
+        "hecho": "Héctor, conociendo la voz de la diosa, disolvió la junta; los troyanos tomaron las armas, salieron por todas las puertas y se produjeron un gran tumulto.",
+        "momento_canonico": "tras el parlamento de Iris a los troyanos",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "entidad: Héctor"
         ],
-        "puesto": 20
-      },
-      {
-        "id": 20082,
-        "orden_fragmento": 2,
-        "hecho": "A los troyanos los mandaba el gran Héctor Priámida, de tremolante casco, con las tropas más copiosas y valientes.",
-        "momento_canonico": "catálogo troyano (versos 816-818)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Héctor"
-        ],
-        "puesto": 18
+        "puesto": 23,
+        "char_inicio": 41735,
+        "char_fin": 41973,
+        "posicion_dudosa": false
       },
       {
         "id": 20083,
         "orden_fragmento": 2,
-        "hecho": "Eneas, valiente hijo de Anquises y Venus, era caudillo de los dardanios; compartían el mando Arquéloco y Acamante, hijos de Antenor.",
-        "momento_canonico": "catálogo troyano (versos 819-823)",
+        "hecho": "Héctor Priámida mandaba a los troyanos con las tropas más copiosas y valientes.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "lexica"
+          "entidad: Héctor"
         ],
-        "puesto": 27
+        "puesto": 21,
+        "char_inicio": 42243,
+        "char_fin": 42419,
+        "posicion_dudosa": false
       },
       {
-        "id": 20085,
+        "id": 20084,
         "orden_fragmento": 2,
-        "hecho": "Los de Adrastea, Apeso, Pitiea y el alto monte de Terea estaban a las órdenes de Adrasto y Anfio, hijos de Mérope percosio. Su padre conocía el arte adivinatoria y no quería que sus hijos fueran a la guerra, pero ellos no le obedecieron.",
-        "momento_canonico": "catálogo troyano (versos 828-834)",
+        "hecho": "Eneas, valiente hijo de Anquises y la divina Venus, era caudillo de los dardanios; compartían el mando con él Arquéloco y Acamante, hijos de Antenor.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 28
+        "puesto": 28,
+        "char_inicio": 42419,
+        "char_fin": 42693,
+        "posicion_dudosa": false
       },
       {
-        "id": 20096,
+        "id": 20094,
         "orden_fragmento": 2,
-        "hecho": "Nastes y Anfímaco, hijos de Nomión, eran caudillos de los carios de bárbaro lenguaje. Anfímaco iba al combate cubierto de oro; sucumbió en el río a manos de Aquiles, el de los pies ligeros, quien se apoderó del oro.",
-        "momento_canonico": "catálogo troyano (versos 867-875)",
+        "hecho": "Los misios eran regidos por Cromis y el augur Énomo, quien no pudo librarse de la muerte a pesar de sus agüeros y sucumbió a manos de Aquiles en el río.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 29
+        "puesto": 29,
+        "char_inicio": 44484,
+        "char_fin": 44713,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20097,
+        "orden_fragmento": 2,
+        "hecho": "Los carios de bárbaro lenguaje eran acaudillados por Nastes y Anfímaco, preclaros hijos de Nomión; Anfímaco iba al combate cubierto de oro como una doncella pero sucumbió en el río a manos de Aquiles, quien se apoderó del oro.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30,
+        "char_inicio": 45018,
+        "char_fin": 45507,
+        "posicion_dudosa": false
       },
       {
         "id": 30004,
         "orden_fragmento": 3,
-        "hecho": "Héctor reprendió a Alejandro con palabras injuriosas por su cobardía y por haber traído a Helena causando males a Troya.",
-        "momento_canonico": "versos 38-57",
+        "hecho": "Héctor reprendió a Alejandro con palabras injuriosas llamándole miserable, mujeriego y seductor, vergüenza y oprobio de los troyanos.",
+        "momento_canonico": "tras la retirada de Alejandro ante Menelao",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: Héctor"
         ],
-        "puesto": 7
+        "puesto": 7,
+        "char_inicio": 2076,
+        "char_fin": 3161,
+        "posicion_dudosa": false
       },
       {
-        "id": 30006,
+        "id": 30005,
         "orden_fragmento": 3,
-        "hecho": "Héctor corrió al centro de ambos ejércitos, cogió la lanza por el medio y detuvo las falanges troyanas.",
-        "momento_canonico": "versos 76-81",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "hecho": "Héctor acusó a Alejandro de haber cruzado el mar, visitado a extranjeros y traído a Helena, esposa de un hombre belicoso, siendo esta una plaga para su padre, la ciudad y el pueblo, y causa de vergüenza para él mismo.",
+        "momento_canonico": "en el discurso de reproche de Héctor a Alejandro",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "anterior",
         "origen": [
           "entidad: Héctor"
         ],
-        "puesto": 8
+        "puesto": 9,
+        "char_inicio": 2515,
+        "char_fin": 3161,
+        "posicion_dudosa": false
       },
       {
         "id": 30007,
         "orden_fragmento": 3,
-        "hecho": "Agamenón ordenó a los argivos que detuvieran el combate porque Héctor quería hablarles.",
-        "momento_canonico": "versos 82-83",
+        "hecho": "Héctor corrió al centro de ambos ejércitos con la lanza cogida por el medio y detuvo las falanges troyanas.",
+        "momento_canonico": "tras la propuesta de Alejandro",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: Héctor"
         ],
-        "puesto": 9
+        "puesto": 10,
+        "char_inicio": 4036,
+        "char_fin": 4210,
+        "posicion_dudosa": false
       },
       {
         "id": 30008,
         "orden_fragmento": 3,
-        "hecho": "Héctor transmitió a ambos ejércitos la propuesta de Alejandro de combate singular por Helena y sus riquezas, con juramento de paz.",
-        "momento_canonico": "versos 86-94",
+        "hecho": "Los aqueos de larga cabellera arrojaron flechas, dardos y piedras a Héctor mientras estaba en el centro.",
+        "momento_canonico": "mientras Héctor detenía las falanges troyanas",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: Héctor"
         ],
-        "puesto": 12
+        "puesto": 12,
+        "char_inicio": 4210,
+        "char_fin": 4282,
+        "posicion_dudosa": false
       },
       {
-        "id": 30012,
+        "id": 30009,
         "orden_fragmento": 3,
-        "hecho": "Héctor despachó dos heraldos a la ciudad para traer las víctimas y llamar a Príamo.",
-        "momento_canonico": "verso 116",
+        "hecho": "Agamenón ordenó a los argivos que detuvieran el ataque porque Héctor quería decirles algo.",
+        "momento_canonico": "mientras los aqueos arrojaban proyectiles a Héctor",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "entidad: Héctor"
         ],
-        "puesto": 15
+        "puesto": 13,
+        "char_inicio": 4282,
+        "char_fin": 4449,
+        "posicion_dudosa": false
       },
       {
-        "id": 30038,
+        "id": 30010,
         "orden_fragmento": 3,
-        "hecho": "Príamo declaró que regresaría a Ilión porque no podía ver a su hijo combatir con Menelao, y que Júpiter y los dioses saben para cuál de ellos tiene el destino preparada la muerte.",
-        "momento_canonico": "versos 304-309",
+        "hecho": "Héctor anunció a teucros y aqueos la propuesta de Alejandro: combate singular entre Alejandro y Menelao por Helena y sus riquezas, con juramento de paz y amistad para los demás.",
+        "momento_canonico": "en el discurso de Héctor ante ambos ejércitos",
         "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Príamo",
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "lexica"
-        ],
-        "puesto": 30
-      },
-      {
-        "id": 30040,
-        "orden_fragmento": 3,
-        "hecho": "Héctor y Ulises midieron el campo y echaron dos suertes en un casco de bronce para decidir quién arrojaría primero la lanza; saltó la suerte de Paris.",
-        "momento_canonico": "versos 314-325",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
+        "atribuido_a": "Héctor",
+        "direccion": "anterior",
         "origen": [
           "entidad: Héctor"
         ],
-        "puesto": 16
+        "puesto": 15,
+        "char_inicio": 4574,
+        "char_fin": 4963,
+        "posicion_dudosa": false
       },
       {
-        "id": 30053,
+        "id": 30014,
         "orden_fragmento": 3,
-        "hecho": "Paris afirmó que Menelao venció ese día con el auxilio de Minerva, pero que otro día él le vencería porque también tienen dioses que los protegen.",
-        "momento_canonico": "versos 437-440",
+        "hecho": "Héctor despachó dos heraldos a la ciudad para que trajeran víctimas y llamasen a Príamo.",
+        "momento_canonico": "tras el acuerdo de tregua entre ambos ejércitos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Héctor"
+        ],
+        "puesto": 17,
+        "char_inicio": 6287,
+        "char_fin": 6399,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30045,
+        "orden_fragmento": 3,
+        "hecho": "Héctor y Ulises midieron el campo y echando dos suertes en un casco de bronce lo meneaban para decidir quién arrojaría primero la lanza.",
+        "momento_canonico": "tras la partida de Príamo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Héctor"
+        ],
+        "puesto": 19,
+        "char_inicio": 16193,
+        "char_fin": 16383,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30063,
+        "orden_fragmento": 3,
+        "hecho": "Alejandro respondió que ese día había vencido Menelao con el auxilio de Minerva, pero que otro día le vencería él.",
+        "momento_canonico": "en la respuesta de Alejandro a Helena",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Alejandro",
-        "direccion": "mismo_fragmento",
+        "direccion": "anterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 31
-      },
-      {
-        "id": 40028,
-        "orden_fragmento": 4,
-        "hecho": "Agamenón ordenó al heraldo Taltibio que llamara a Macaón, hijo de Esculapio, para que reconociera la herida de Menelao.",
-        "momento_canonico": "verso 192-197",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "posterior",
-        "origen": [
-          "entidad: Esculapio",
-          "entidad: Macaón",
-          "lexica"
-        ],
-        "puesto": 2
+        "puesto": 31,
+        "char_inicio": 22417,
+        "char_fin": 22537,
+        "posicion_dudosa": false
       },
       {
         "id": 40029,
         "orden_fragmento": 4,
-        "hecho": "Taltibio encontró a Macaón en medio de las filas de hombres que le habían seguido desde Trica, criadora de caballos.",
-        "momento_canonico": "verso 198-203",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "posterior",
-        "origen": [
-          "entidad: Macaón"
-        ],
-        "puesto": 10
-      },
-      {
-        "id": 40030,
-        "orden_fragmento": 4,
-        "hecho": "Macaón arrancó la flecha del cíngulo de Menelao, desató el cinturón, quitó la faja y la chapa, chupó la sangre y aplicó drogas calmantes que Quirón había dado a su padre en prueba de amistad.",
-        "momento_canonico": "verso 207-219",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "posterior",
-        "origen": [
-          "entidad: Macaón"
-        ],
-        "puesto": 13
-      },
-      {
-        "id": 40031,
-        "orden_fragmento": 4,
-        "hecho": "Quirón dio drogas calmantes al padre de Macaón (Esculapio) en prueba de amistad.",
-        "momento_canonico": "verso 219",
+        "hecho": "Agamenón ordenó al heraldo Taltibio que llamara a Macaón, hijo de Esculapio, para que reconociera la herida de Menelao.",
+        "momento_canonico": "tras el intercambio entre Agamenón y Menelao",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "posterior",
@@ -506,39 +598,99 @@
           "entidad: Macaón",
           "lexica"
         ],
-        "puesto": 3
+        "puesto": 2,
+        "char_inicio": 9544,
+        "char_fin": 9834,
+        "posicion_dudosa": false
       },
       {
-        "id": 40064,
+        "id": 40030,
         "orden_fragmento": 4,
-        "hecho": "Ántifo Priámida lanzó su dardo contra Ayax pero no le tocó; en cambio hirió en la ingle a Leuco, compañero de Ulises, mientras arrastraba un cadáver, y Leuco cayó muerto junto al cadáver.",
-        "momento_canonico": "verso 489-493",
+        "hecho": "Taltibio buscó a Macaón y lo halló en medio de las filas de hombres escudados que le habían seguido desde Trica, criadora de caballos.",
+        "momento_canonico": "tras la orden de Agamenón a Taltibio",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Macaón"
+        ],
+        "puesto": 11,
+        "char_inicio": 9834,
+        "char_fin": 10108,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40031,
+        "orden_fragmento": 4,
+        "hecho": "Macaón y Taltibio atravesaron el campamento aqueo y llegaron donde estaba Menelao herido; Macaón arrancó la flecha del cinturón, desató el cinturón y quitó la faja y la chapa.",
+        "momento_canonico": "al llegar Macaón junto a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Macaón",
+          "lexica"
+        ],
+        "puesto": 6,
+        "char_inicio": 10384,
+        "char_fin": 10872,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40032,
+        "orden_fragmento": 4,
+        "hecho": "Macaón chupó la sangre de la herida de Menelao y le aplicó drogas calmantes que Quirón había dado a su padre Esculapio en prueba de amistad.",
+        "momento_canonico": "al curar Macaón a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Esculapio",
+          "entidad: Macaón",
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 10872,
+        "char_fin": 11042,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40047,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a Diomedes, hijo de Tideo, de pie entre los corceles y los carros, junto a Esténelo, hijo de Capaneo.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "posterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 32
+        "puesto": 32,
+        "char_inicio": 18808,
+        "char_fin": 18939,
+        "posicion_dudosa": false
       },
       {
-        "id": 40065,
+        "id": 40067,
         "orden_fragmento": 4,
-        "hecho": "Ulises, muy irritado por la muerte de Leuco, atravesó las primeras filas y lanzó su broncínea lanza que perforó las sienes a Democoonte, hijo bastardo de Príamo, que había venido de Abido.",
-        "momento_canonico": "verso 494-503",
+        "hecho": "Ulises, irritado por la muerte de Leuco, atravesó las primeras filas y mató a Democoonte, hijo bastardo de Príamo, que había venido de Abido, perforándole las sienes con su lanza.",
+        "momento_canonico": "tras la muerte de Leuco",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "posterior",
         "origen": [
           "lexica"
         ],
-        "puesto": 33
+        "puesto": 33,
+        "char_inicio": 25716,
+        "char_fin": 26182,
+        "posicion_dudosa": false
       },
       {
-        "id": 40066,
+        "id": 40068,
         "orden_fragmento": 4,
-        "hecho": "Tras la muerte de Democoonte, los combatientes delanteros y Héctor retrocedieron; los argivos dieron voces, retiraron los muertos y avanzaron.",
-        "momento_canonico": "verso 504-508",
+        "hecho": "Ante la muerte de Democoonte, Héctor y los combatientes delanteros retrocedieron y los argivos avanzaron retirando los muertos.",
+        "momento_canonico": "tras la muerte de Democoonte",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "posterior",
@@ -546,12 +698,15 @@
           "entidad: Héctor",
           "lexica"
         ],
-        "puesto": 4
+        "puesto": 5,
+        "char_inicio": 26182,
+        "char_fin": 26334,
+        "posicion_dudosa": false
       }
     ],
     "candidatos": {
       "entidad: Esculapio": 3,
-      "entidad: Héctor": 12,
+      "entidad: Héctor": 14,
       "entidad: Macaón": 5,
       "lexica": 30
     },
@@ -609,15 +764,15 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "posterior",
-        "explicacion": "El narrador indica, en un punto posterior al de inserción, que Taltibio encuentra a Macaón con vida entre las filas de combatientes, y Macaón llega a curar a Menelao. Si Macaón muere en 'aquel día', es imposible que después aparezca vivo y en funciones."
+        "explicacion": "Según el narrador, en un momento posterior al punto de inserción Agamenón ordena llamar a Macaón para que cure a Menelao, y Macaón acude y realiza la cura. Si Macaón ya hubiera muerto en este punto, no podría cumplir esa función posterior."
       },
       {
         "cita": "Aquel día Macaón, hijo de Esculapio, cayó muerto á manos de Héctor.",
-        "hecho": 40030,
+        "hecho": 40031,
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "posterior",
-        "explicacion": "El narrador describe a Macaón realizando la cura de Menelao tras el momento de inserción, lo que es incompatible con su muerte en ese mismo día."
+        "explicacion": "El narrador describe a Macaón llegando junto a Menelao herido, arrancándole la flecha y aplicándole drogas; esto es incompatible con que Macaón haya muerto antes de ese episodio."
       }
     ],
     "notas": []
@@ -627,22 +782,22 @@
       {
         "cita": "Aquel día Macaón, hijo de Esculapio, cayó muerto á manos de Héctor.",
         "hecho": 40029,
-        "texto_hecho": "Taltibio encontró a Macaón en medio de las filas de hombres que le habían seguido desde Trica, criadora de caballos.",
+        "texto_hecho": "Agamenón ordenó al heraldo Taltibio que llamara a Macaón, hijo de Esculapio, para que reconociera la herida de Menelao.",
         "afirmado_por": "narrador",
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "posterior",
-        "explicacion": "El narrador indica, en un punto posterior al de inserción, que Taltibio encuentra a Macaón con vida entre las filas de combatientes, y Macaón llega a curar a Menelao. Si Macaón muere en 'aquel día', es imposible que después aparezca vivo y en funciones."
+        "explicacion": "Según el narrador, en un momento posterior al punto de inserción Agamenón ordena llamar a Macaón para que cure a Menelao, y Macaón acude y realiza la cura. Si Macaón ya hubiera muerto en este punto, no podría cumplir esa función posterior."
       },
       {
         "cita": "Aquel día Macaón, hijo de Esculapio, cayó muerto á manos de Héctor.",
-        "hecho": 40030,
-        "texto_hecho": "Macaón arrancó la flecha del cíngulo de Menelao, desató el cinturón, quitó la faja y la chapa, chupó la sangre y aplicó drogas calmantes que Quirón había dado a su padre en prueba de amistad.",
+        "hecho": 40031,
+        "texto_hecho": "Macaón y Taltibio atravesaron el campamento aqueo y llegaron donde estaba Menelao herido; Macaón arrancó la flecha del cinturón, desató el cinturón y quitó la faja y la chapa.",
         "afirmado_por": "narrador",
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "posterior",
-        "explicacion": "El narrador describe a Macaón realizando la cura de Menelao tras el momento de inserción, lo que es incompatible con su muerte en ese mismo día."
+        "explicacion": "El narrador describe a Macaón llegando junto a Menelao herido, arrancándole la flecha y aplicándole drogas; esto es incompatible con que Macaón haya muerto antes de ese episodio."
       }
     ],
     "notas": [],
