@@ -68,8 +68,11 @@ def test_el_contexto_incluye_hechos_posteriores_con_su_direccion(cur):
 def test_entre_fragmentos_la_direccion_es_correcta(cur):
     for orden in (1, 2, 3, 4):
         for h in contexto(cur, "Menelao y Agamenón.", orden=orden).hechos:
+            # Mismo fragmento con el punto en el char 0: todo hecho situado va
+            # después; sin posición, lo decide el modelo.
             esperada = ("anterior" if h.orden_fragmento < orden else
-                        "posterior" if h.orden_fragmento > orden else "mismo_fragmento")
+                        "posterior" if h.orden_fragmento > orden or h.char_inicio is not None
+                        else "mismo_fragmento")
             assert h.direccion == esperada
 
 

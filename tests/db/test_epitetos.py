@@ -91,11 +91,12 @@ def test_el_epiteto_no_es_una_forma_de_busqueda(con_epitetos):
 
 
 def test_epiteto_compartido_en_lo_grabado(con_epitetos, cur, obra):
-    # Caso real de los Cantos I-II: «valiente en la pelea» era alias de
-    # Diomedes y de Menelao, así que a Menelao le salían hechos de Diomedes.
-    def de_diomedes(hechos):
-        return [h for h in hechos if "Diomedes, valiente en la pelea" in h]
-    assert de_diomedes(textos(con_epitetos, "iliada_epitetos", "Diomedes"))   # control
-    assert not de_diomedes(textos(con_epitetos, "iliada_epitetos", "Menelao"))
+    # Caso real de los Cantos I-II: «famoso por su lanza» era alias de
+    # Idomeneo y de Tlepólemo, así que a Tlepólemo le salían hechos de
+    # Idomeneo.
+    def de_idomeneo(hechos):
+        return [h for h in hechos if "Idomeneo, famoso por su lanza" in h]
+    assert de_idomeneo(textos(con_epitetos, "iliada_epitetos", "Idomeneo"))   # control
+    assert not de_idomeneo(textos(con_epitetos, "iliada_epitetos", "Tlepólemo"))
     # Control: el glosario grabado, sin sanear, sí se los atribuía.
-    assert de_diomedes([h.hecho for h in hechos_hasta(cur, obra, 2, entidad="Menelao")])
+    assert de_idomeneo([h.hecho for h in hechos_hasta(cur, obra, 2, entidad="Tlepólemo")])
