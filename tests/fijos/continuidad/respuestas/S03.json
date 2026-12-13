@@ -7,6 +7,32 @@
     "char": 11357,
     "hechos": [
       {
+        "id": 10000,
+        "orden_fragmento": 1,
+        "hecho": "La cólera de Aquiles causó infinitos males a los aqueos y precipitó al Orco muchas almas valerosas de héroes.",
+        "momento_canonico": "verso 1, al inicio del fragmento",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 53
+      },
+      {
+        "id": 10011,
+        "orden_fragmento": 1,
+        "hecho": "Apolo escuchó la plegaria de Crises, descendió del Olimpo con el arco y el carcaj y disparó flechas mortíferas contra los aqueos, primero contra mulos y perros, luego contra hombres.",
+        "momento_canonico": "verso 43",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 55
+      },
+      {
         "id": 10026,
         "orden_fragmento": 1,
         "hecho": "Aquiles declaró que no había venido a pelear por los troyanos, pues los teucros nunca le habían causado daño personal, sino que seguía a Agamenón para vengar a Menelao y a él.",
@@ -16,8 +42,36 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 7
+      },
+      {
+        "id": 10030,
+        "orden_fragmento": 1,
+        "hecho": "Mientras Aquiles sacaba la espada de la vaina, Minerva bajó del cielo enviada por Juno, que amaba cordialmente a ambos héroes.",
+        "momento_canonico": "verso 188",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 57
+      },
+      {
+        "id": 10035,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles denostó a Agamenón llamándole borracho, cara de perro y corazón de ciervo, y prestó juramento por el cetro de que los aqueos echarían de menos a Aquiles cuando Héctor los hiciera sucumbir.",
+        "momento_canonico": "verso 223, parlamento de Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 60
       },
       {
         "id": 10054,
@@ -28,8 +82,10 @@
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 21
       },
       {
         "id": 10072,
@@ -40,44 +96,10 @@
         "atribuido_a": "Tetis",
         "direccion": "anterior",
         "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20015,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón afirmó que el ejército aqueo es numéricamente muy superior a los troyanos que moran en Ilión, pero que los aliados venidos de muchas ciudades se lo impiden.",
-        "momento_canonico": "discurso de Agamenón a los argivos (versos 119-130)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20033,
-        "orden_fragmento": 2,
-        "hecho": "Néstor afirmó que el prepotente Saturnio se mostró propicio a los argivos relampagueando por el diestro lado el día en que se embarcaron para traer a los troyanos la muerte.",
-        "momento_canonico": "discurso de Néstor (versos 353-356)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20036,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón, rey de hombres, inmoló un pingüe buey de cinco años al prepotente Saturnio, reuniendo en su tienda a los principales caudillos: Néstor, Idomeneo, los dos Ayaces, Diomedes y Ulises; Menelao se presentó espontáneamente.",
-        "momento_canonico": "narración del sacrificio (versos 402-411)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 22
       },
       {
         "id": 20043,
@@ -89,19 +111,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Marte"
-        ]
-      },
-      {
-        "id": 20051,
-        "orden_fragmento": 2,
-        "hecho": "Los de Lacedemonia y sus ciudades llegaron en sesenta naves al mando de Menelao, valiente en el combate, impulsado por su propio ardor y deseando vengar la huida y los gemidos de Helena.",
-        "momento_canonico": "catálogo de las naves (versos 581-590)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
+        ],
+        "puesto": 31
       },
       {
         "id": 20056,
@@ -112,8 +123,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Marte"
-        ]
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 9
       },
       {
         "id": 20059,
@@ -125,7 +138,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Marte"
-        ]
+        ],
+        "puesto": 27
       },
       {
         "id": 20066,
@@ -137,115 +151,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Marte"
-        ]
-      },
-      {
-        "id": 20076,
-        "orden_fragmento": 2,
-        "hecho": "Júpiter envió a Iris, la de los pies ligeros, como mensajera a los teucros para darles la triste noticia del avance aqueo.",
-        "momento_canonico": "narración tras el catálogo aqueo (versos 786-795)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20077,
-        "orden_fragmento": 2,
-        "hecho": "Los teucros, jóvenes y viejos, se habían reunido en los pórticos del palacio de Príamo y deliberaban cuando llegó Iris.",
-        "momento_canonico": "narración (versos 788-790)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20078,
-        "orden_fragmento": 2,
-        "hecho": "Iris se presentó a los troyanos tomando la figura y voz de Polites, hijo de Príamo, que servía como atalaya en la cima del túmulo del antiguo Esietes.",
-        "momento_canonico": "narración (versos 791-795)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20079,
-        "orden_fragmento": 2,
-        "hecho": "Iris, transfigurada en Polites, advirtió a los troyanos que el ejército aqueo que avanzaba era inmenso y recomendó a Héctor que cada caudillo mandara a los suyos en su propia lengua.",
-        "momento_canonico": "discurso de Iris transfigurada a los troyanos (versos 796-806)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Iris",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20080,
-        "orden_fragmento": 2,
-        "hecho": "Héctor, conociendo la voz de la diosa, disolvió la junta; los troyanos se armaron, abrieron todas las puertas y salió el ejército.",
-        "momento_canonico": "narración (versos 807-810)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20081,
-        "orden_fragmento": 2,
-        "hecho": "Los troyanos y sus auxiliares se pusieron en orden de batalla en la llanura frente a la ciudad, en una excelsa colina llamada Batiea por los hombres y tumba de la ágil Mirina por los inmortales.",
-        "momento_canonico": "narración (versos 811-815)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20082,
-        "orden_fragmento": 2,
-        "hecho": "A los troyanos los mandaba el gran Héctor Priámida, de tremolante casco, con las tropas más copiosas y valientes.",
-        "momento_canonico": "catálogo troyano (versos 816-818)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20084,
-        "orden_fragmento": 2,
-        "hecho": "Pándaro, hijo ilustre de Licaón, a quien Apolo en persona diera el arco, gobernaba a los ricos teucros de Zelea al pie del Ida que bebían el agua del caudaloso Esepo.",
-        "momento_canonico": "catálogo troyano (versos 824-827)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 30000,
-        "orden_fragmento": 3,
-        "hecho": "Los teucros avanzaban chillando y gritando, mientras los aqueos marchaban en silencio respirando valor.",
-        "momento_canonico": "al inicio del fragmento, versos 1-9",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
+        ],
+        "puesto": 26
       },
       {
         "id": 30001,
@@ -256,20 +163,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 30002,
-        "orden_fragmento": 3,
-        "hecho": "Menelao se alegró al ver a Alejandro y saltó del carro al suelo sin dejar las armas para enfrentarle.",
-        "momento_canonico": "versos 21-29",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 14
       },
       {
         "id": 30003,
@@ -281,44 +178,10 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao",
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 30005,
-        "orden_fragmento": 3,
-        "hecho": "Alejandro propuso un combate singular entre él y Menelao por Helena y sus riquezas, con el vencedor llevándose mujer y bienes, y con los demás jurando paz y amistad.",
-        "momento_canonico": "versos 58-75",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Alejandro",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30009,
-        "orden_fragmento": 3,
-        "hecho": "Menelao propuso traer un cordero blanco y una cordera negra para la Tierra y el Sol, y otro para Júpiter, y convocar a Príamo para que sancionara los juramentos en persona.",
-        "momento_canonico": "versos 97-110",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Menelao",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30010,
-        "orden_fragmento": 3,
-        "hecho": "Menelao expresó desconfianza en los hijos de Príamo por ser soberbios y fementidos, temiendo que quebraran los juramentos.",
-        "momento_canonico": "versos 105-108",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Menelao",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 6
       },
       {
         "id": 30011,
@@ -330,7 +193,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 58
       },
       {
         "id": 30015,
@@ -342,19 +206,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 30016,
-        "orden_fragmento": 3,
-        "hecho": "Iris dijo a Helena que Alejandro y Menelao combatirían por ella con ingentes lanzas y que el vencedor la llamaría su amada esposa.",
-        "momento_canonico": "versos 130-138",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Iris",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
+        ],
+        "puesto": 56
       },
       {
         "id": 30020,
@@ -366,55 +219,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 30025,
-        "orden_fragmento": 3,
-        "hecho": "Antenor confirmó que Ulises vino como embajador con Menelao por Helena, y que los hospedó en su palacio.",
-        "momento_canonico": "versos 203-205",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Antenor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30026,
-        "orden_fragmento": 3,
-        "hecho": "Antenor describió que en las reuniones Menelao hablaba de prisa y poco pero claramente, sin apartarse del asunto, mientras Ulises al levantarse permanecía con la vista baja y el cetro inmóvil, pareciendo un ignorante, pero cuando hablaba sus palabras eran tan poderosas que ningún mortal le disputaba.",
-        "momento_canonico": "versos 209-224",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Antenor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30028,
-        "orden_fragmento": 3,
-        "hecho": "Helena señaló a Idomeneo entre los cretenses rodeado de los capitanes de sus tropas, e indicó que Menelao le hospedó muchas veces en su palacio cuando venía de Creta.",
-        "momento_canonico": "versos 230-233",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Helena",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30032,
-        "orden_fragmento": 3,
-        "hecho": "El heraldo Ideo invitó a Príamo a bajar a la llanura para sancionar los fieles juramentos del combate singular entre Alejandro y Menelao.",
-        "momento_canonico": "versos 250-258",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
+        ],
+        "puesto": 54
       },
       {
         "id": 30034,
@@ -426,7 +232,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 51
       },
       {
         "id": 30035,
@@ -438,8 +245,10 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 5
       },
       {
         "id": 30037,
@@ -451,7 +260,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 47
       },
       {
         "id": 30038,
@@ -463,7 +273,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 59
       },
       {
         "id": 30042,
@@ -474,8 +285,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 16
       },
       {
         "id": 30043,
@@ -486,8 +299,10 @@
         "atribuido_a": "Menelao",
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 18
       },
       {
         "id": 30044,
@@ -499,7 +314,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 52
       },
       {
         "id": 30045,
@@ -511,7 +327,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 49
       },
       {
         "id": 30046,
@@ -523,7 +340,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 48
       },
       {
         "id": 30049,
@@ -535,7 +353,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 44
       },
       {
         "id": 30050,
@@ -547,7 +366,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 45
       },
       {
         "id": 30052,
@@ -559,7 +379,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 42
       },
       {
         "id": 30053,
@@ -571,7 +392,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 41
       },
       {
         "id": 30056,
@@ -583,7 +405,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 39
       },
       {
         "id": 30057,
@@ -596,7 +419,8 @@
         "origen": [
           "entidad: Menelao",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 17
       },
       {
         "id": 40001,
@@ -608,7 +432,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 23
       },
       {
         "id": 40002,
@@ -620,7 +445,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 25
       },
       {
         "id": 40003,
@@ -632,7 +458,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 24
       },
       {
         "id": 40009,
@@ -643,8 +470,10 @@
         "atribuido_a": "Juno",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 10
       },
       {
         "id": 40010,
@@ -655,8 +484,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 11
       },
       {
         "id": 40012,
@@ -668,7 +499,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 28
       },
       {
         "id": 40015,
@@ -680,8 +512,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 3
       },
       {
         "id": 40019,
@@ -693,7 +527,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 29
       },
       {
         "id": 40020,
@@ -705,7 +540,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 30
       },
       {
         "id": 40021,
@@ -716,8 +552,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 13
       },
       {
         "id": 40022,
@@ -729,7 +567,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 32
       },
       {
         "id": 40023,
@@ -740,8 +579,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 40024,
@@ -753,8 +594,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 40025,
@@ -766,7 +609,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 33
       },
       {
         "id": 40026,
@@ -779,7 +623,8 @@
         "origen": [
           "entidad: Menelao",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 12
       },
       {
         "id": 40027,
@@ -791,7 +636,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 36
       },
       {
         "id": 40028,
@@ -802,8 +648,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 15
       },
       {
         "id": 40030,
@@ -815,7 +663,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 38
       },
       {
         "id": 40033,
@@ -827,7 +676,21 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 34
+      },
+      {
+        "id": 40034,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a Idomeneo en las primeras filas, semejante a un jabalí por su braveza, y a Meriones enardeciendo a los soldados de las últimas falanges.",
+        "momento_canonico": "verso 250-256",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 43
       },
       {
         "id": 40036,
@@ -839,7 +702,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 35
       },
       {
         "id": 40045,
@@ -851,8 +715,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Marte",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 40056,
@@ -864,7 +730,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 37
       },
       {
         "id": 40057,
@@ -876,8 +743,23 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Marte",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 2
+      },
+      {
+        "id": 40059,
+        "orden_fragmento": 4,
+        "hecho": "Antíloco fue el primero en matar a un teucro: hirió a Equépolo Talisíada en la cimera del casco con una lanza broncínea que atravesó el hueso de la frente, y éste cayó como una torre.",
+        "momento_canonico": "verso 457-462",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 46
       },
       {
         "id": 40061,
@@ -888,8 +770,23 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 19
+      },
+      {
+        "id": 40065,
+        "orden_fragmento": 4,
+        "hecho": "Ulises, muy irritado por la muerte de Leuco, atravesó las primeras filas y lanzó su broncínea lanza que perforó las sienes a Democoonte, hijo bastardo de Príamo, que había venido de Abido.",
+        "momento_canonico": "verso 494-503",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 50
       },
       {
         "id": 40067,
@@ -901,7 +798,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 40
       },
       {
         "id": 40074,
@@ -912,16 +810,19 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 20
       }
     ],
     "candidatos": {
       "entidad: Marte": 6,
       "entidad: Menelao": 38,
-      "entidad: troyanos": 40
+      "entidad: troyanos": 40,
+      "lexica": 30
     },
-    "hechos_omitidos": 0,
+    "hechos_omitidos": 25,
     "pasajes": [
       {
         "orden_fragmento": 3,
@@ -970,33 +871,33 @@
   "respuesta": {
     "avisos": [
       {
-        "cita": "peleó sin descanso en las primeras filas hasta la noche, sin acordarse de la herida",
+        "cita": "arremetió el primero contra los teucros y peleó sin descanso en las primeras filas hasta la noche, sin acordarse de la herida",
         "hecho": 40074,
         "tipo": "estado",
         "gravedad": "tension",
         "direccion": "posterior",
-        "explicacion": "El narrador señala que quien recorrió el campo activamente ese día lo hizo 'sin estar herido', lo que implica que los heridos no participaban en combate continuado en primera línea; que Menelao, recién curado de una herida con sangrado visible, pelee sin descanso hasta la noche sin ninguna mención a su estado físico necesita explicación."
+        "explicacion": "El narrador señala que solo los que recorrieron el campo 'sin estar heridos' no habrían reprochado los hechos de armas ese día, lo que sugiere que Menelao, herido, no actuó como combatiente de primera línea; el pasaje nuevo lo sitúa peleando sin descanso en las primeras filas hasta la noche sin explicación de cómo reconciliar su estado de herido con dicha actividad."
       }
     ],
     "notas": [
       {
         "cita": "sin acordarse de la herida",
         "hecho": 40027,
-        "explicacion": "Menelao afirmó que la flecha no le hirió mortalmente gracias al cinturón y la chapa, lo que podría justificar que él mismo considerara la herida menor; pero es declaración del personaje, no garantía narrativa de que pudiera ignorarla en combate prolongado."
+        "explicacion": "Menelao declaró que la flecha no le hirió mortalmente gracias a sus protecciones, lo que podría usarse para justificar que combatió con normalidad; pero es una afirmación del personaje, no del narrador, y no confirma que efectivamente continuara en primera línea."
       }
     ]
   },
   "informe": {
     "avisos": [
       {
-        "cita": "peleó sin descanso en las primeras filas hasta la noche, sin acordarse de la herida",
+        "cita": "arremetió el primero contra los teucros y peleó sin descanso en las primeras filas hasta la noche, sin acordarse de la herida",
         "hecho": 40074,
         "texto_hecho": "Quien hubiera recorrido el campo sin estar herido, protegido por Palas Minerva, no habría reprochado los hechos de armas, pues gran número de teucros y aqueos cayeron juntos ese día.",
         "afirmado_por": "narrador",
         "tipo": "estado",
         "gravedad": "tension",
         "direccion": "posterior",
-        "explicacion": "El narrador señala que quien recorrió el campo activamente ese día lo hizo 'sin estar herido', lo que implica que los heridos no participaban en combate continuado en primera línea; que Menelao, recién curado de una herida con sangrado visible, pelee sin descanso hasta la noche sin ninguna mención a su estado físico necesita explicación."
+        "explicacion": "El narrador señala que solo los que recorrieron el campo 'sin estar heridos' no habrían reprochado los hechos de armas ese día, lo que sugiere que Menelao, herido, no actuó como combatiente de primera línea; el pasaje nuevo lo sitúa peleando sin descanso en las primeras filas hasta la noche sin explicación de cómo reconciliar su estado de herido con dicha actividad."
       }
     ],
     "notas": [
@@ -1005,10 +906,10 @@
         "hecho": 40027,
         "texto_hecho": "Menelao tranquilizó a Agamenón asegurando que la flecha no le hirió mortalmente porque le protegió el cinturón labrado, la faja y la chapa forjada por el broncista.",
         "afirmado_por": "Menelao",
-        "explicacion": "Menelao afirmó que la flecha no le hirió mortalmente gracias al cinturón y la chapa, lo que podría justificar que él mismo considerara la herida menor; pero es declaración del personaje, no garantía narrativa de que pudiera ignorarla en combate prolongado."
+        "explicacion": "Menelao declaró que la flecha no le hirió mortalmente gracias a sus protecciones, lo que podría usarse para justificar que combatió con normalidad; pero es una afirmación del personaje, no del narrador, y no confirma que efectivamente continuara en primera línea."
       }
     ],
     "descartados": [],
-    "hechos_omitidos": 0
+    "hechos_omitidos": 25
   }
 }

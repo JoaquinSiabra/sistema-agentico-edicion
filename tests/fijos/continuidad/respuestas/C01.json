@@ -7,6 +7,162 @@
     "char": 13495,
     "hechos": [
       {
+        "id": 10013,
+        "orden_fragmento": 1,
+        "hecho": "En el décimo día, Juno puso en el corazón de Aquiles la idea de convocar al pueblo a junta, porque se interesaba por los dánaos a quienes veía morir.",
+        "momento_canonico": "verso 53",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 38
+      },
+      {
+        "id": 10015,
+        "orden_fragmento": 1,
+        "hecho": "Calcas era el mejor de los augures, conocía lo presente, lo futuro y lo pasado, y había guiado las naves aqueas hasta Ilión mediante el arte adivinatoria que le diera Apolo.",
+        "momento_canonico": "verso 68",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 40
+      },
+      {
+        "id": 10016,
+        "orden_fragmento": 1,
+        "hecho": "Calcas solicitó protección a Aquiles antes de revelar la causa de la ira de Apolo, alegando que temía irritar a un varón de gran poder entre los argivos.",
+        "momento_canonico": "verso 74, parlamento de Calcas",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Calcas",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 41
+      },
+      {
+        "id": 10028,
+        "orden_fragmento": 1,
+        "hecho": "Agamenón respondió que Aquiles podía irse, que le era más odioso que ningún otro rey, y le amenazó con enviar su nave con amigos a llevarse a Briseida de la tienda de Aquiles.",
+        "momento_canonico": "verso 172, parlamento de Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 42
+      },
+      {
+        "id": 10032,
+        "orden_fragmento": 1,
+        "hecho": "Minerva dijo a Aquiles que venía a apaciguar su cólera enviada por Juno, y que por el ultraje se le ofrecerían un día triples y espléndidos presentes.",
+        "momento_canonico": "verso 206, parlamento de Minerva",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 43
+      },
+      {
+        "id": 10043,
+        "orden_fragmento": 1,
+        "hecho": "El hijo de Peleo se fue hacia sus tiendas y bajeles con Patroclo y otros amigos.",
+        "momento_canonico": "verso 304",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 17
+      },
+      {
+        "id": 10044,
+        "orden_fragmento": 1,
+        "hecho": "Agamenón botó al mar una velera nave, escogió veinte remeros, cargó las víctimas de la hecatombe, embarcó a Criseida y puso como capitán al ingenioso Ulises.",
+        "momento_canonico": "verso 304",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 44
+      },
+      {
+        "id": 10045,
+        "orden_fragmento": 1,
+        "hecho": "El Atrida mandó que los hombres se purificaran; hicieron lustraciones echando impurezas al mar y sacrificaron hecatombes de toros y cabras en honor de Apolo en la playa.",
+        "momento_canonico": "verso 312",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 45
+      },
+      {
+        "id": 10049,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles dijo a los heraldos que no eran ellos los culpables sino Agamenón, y ordenó a Patroclo que sacara a Briseida y la entregara.",
+        "momento_canonico": "verso 334, parlamento de Aquiles",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 46
+      },
+      {
+        "id": 10056,
+        "orden_fragmento": 1,
+        "hecho": "Tetis respondió a Aquiles lamentando haberle parido de corta vida, y le dijo que iría al nevado Olimpo a hablar con Júpiter.",
+        "momento_canonico": "verso 413, parlamento de Tetis",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tetis",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 47
+      },
+      {
+        "id": 10087,
+        "orden_fragmento": 1,
+        "hecho": "Cuando el sol se puso, los dioses fueron a recogerse a sus palacios construidos por Vulcano. Júpiter se encaminó al lecho donde acostumbraba dormir y a su lado descansó Juno de áureo trono.",
+        "momento_canonico": "verso 605",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 18
+      },
+      {
+        "id": 20003,
+        "orden_fragmento": 2,
+        "hecho": "El Sueño llegó en un instante a las naves aqueas, encontró dormido a Agamenón y se puso sobre su cabeza tomando la figura de Néstor, hijo de Neleo, que era el anciano a quien Agamenón más honraba.",
+        "momento_canonico": "narración tras el discurso de Júpiter (versos 16-22)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 20
+      },
+      {
         "id": 20031,
         "orden_fragmento": 2,
         "hecho": "Ulises afirmó que llevan ya nueve años en Troya y que todo lo vaticinado por Calcas se va cumpliendo, instando a los aqueos a quedarse hasta tomar la gran ciudad de Príamo.",
@@ -16,7 +172,21 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 29
+      },
+      {
+        "id": 20035,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón ordenó a los guerreros comer, afilar lanzas, preparar escudos, dar pasto a los caballos e inspeccionar los carros para la batalla, amenazando con dejar a los rezagados a los perros y las aves de rapiña.",
+        "momento_canonico": "discurso de Agamenón (versos 381-393)",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 21
       },
       {
         "id": 20037,
@@ -27,8 +197,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 20077,
@@ -40,7 +212,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 28
       },
       {
         "id": 20078,
@@ -52,7 +225,34 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 26
+      },
+      {
+        "id": 20081,
+        "orden_fragmento": 2,
+        "hecho": "Los troyanos y sus auxiliares se pusieron en orden de batalla en la llanura frente a la ciudad, en una excelsa colina llamada Batiea por los hombres y tumba de la ágil Mirina por los inmortales.",
+        "momento_canonico": "narración (versos 811-815)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 22
+      },
+      {
+        "id": 20082,
+        "orden_fragmento": 2,
+        "hecho": "A los troyanos los mandaba el gran Héctor Priámida, de tremolante casco, con las tropas más copiosas y valientes.",
+        "momento_canonico": "catálogo troyano (versos 816-818)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 24
       },
       {
         "id": 20083,
@@ -63,8 +263,23 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Antenor"
-        ]
+          "entidad: Antenor",
+          "lexica"
+        ],
+        "puesto": 6
+      },
+      {
+        "id": 20086,
+        "orden_fragmento": 2,
+        "hecho": "Los de Percote, Practio, Sesto, Abido y la divina Arisbe eran mandados por Asio Hirtácida, a quien fogosos corceles condujeron desde Arisbe.",
+        "momento_canonico": "catálogo troyano (versos 835-839)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 14
       },
       {
         "id": 30009,
@@ -76,7 +291,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 9
       },
       {
         "id": 30010,
@@ -88,7 +304,21 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 10
+      },
+      {
+        "id": 30011,
+        "orden_fragmento": 3,
+        "hecho": "Aqueos y teucros se alegraron con la esperanza de que iba a terminar la guerra, detuvieron los corceles, bajaron de los carros y dejaron la armadura en el suelo.",
+        "momento_canonico": "versos 111-115",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 27
       },
       {
         "id": 30012,
@@ -100,7 +330,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 12
       },
       {
         "id": 30014,
@@ -111,8 +342,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 5
       },
       {
         "id": 30019,
@@ -125,8 +358,10 @@
         "origen": [
           "entidad: Antenor",
           "entidad: Príamo",
-          "entidad: puertas Esceas"
-        ]
+          "entidad: puertas Esceas",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 30020,
@@ -138,7 +373,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 15
       },
       {
         "id": 30021,
@@ -149,8 +385,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 7
       },
       {
         "id": 30023,
@@ -162,7 +400,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 19
       },
       {
         "id": 30025,
@@ -174,7 +413,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Antenor"
-        ]
+        ],
+        "puesto": 11
       },
       {
         "id": 30026,
@@ -186,7 +426,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Antenor"
-        ]
+        ],
+        "puesto": 13
       },
       {
         "id": 30032,
@@ -197,8 +438,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 30033,
@@ -211,8 +454,10 @@
         "origen": [
           "entidad: Antenor",
           "entidad: Príamo",
-          "entidad: puertas Esceas"
-        ]
+          "entidad: puertas Esceas",
+          "lexica"
+        ],
+        "puesto": 2
       },
       {
         "id": 30035,
@@ -224,7 +469,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 23
       },
       {
         "id": 30038,
@@ -236,7 +482,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 25
       },
       {
         "id": 30039,
@@ -248,8 +495,23 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Antenor",
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 3
+      },
+      {
+        "id": 30046,
+        "orden_fragmento": 3,
+        "hecho": "Menelao cogió a Paris por el casco y lo arrastró hacia los aqueos; Venus rompió la correa del casco y arrebató a Alejandro envolviéndolo en densa niebla, llevándolo a su tálamo.",
+        "momento_canonico": "versos 369-382",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30
       },
       {
         "id": 40004,
@@ -261,7 +523,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 31
       },
       {
         "id": 40025,
@@ -273,7 +536,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 32
       },
       {
         "id": 40026,
@@ -285,7 +549,21 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 34
+      },
+      {
+        "id": 40032,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón dejó los caballos y el carro a cargo de Eurimedonte, hijo de Ptolomeo Piraída, y recorrió a pie las hileras de guerreros para animarlos o increpanrlos antes de la batalla.",
+        "momento_canonico": "verso 223-250",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 33
       },
       {
         "id": 40037,
@@ -297,7 +575,47 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 36
+      },
+      {
+        "id": 40040,
+        "orden_fragmento": 4,
+        "hecho": "Néstor instruyó a sus hombres a no combatir fuera de las filas individualmente ni retroceder, y a luchar con la lanza desde el carro si caían del propio, enseñando que así los antiguos destruyeron ciudades.",
+        "momento_canonico": "verso 303-309, discurso de Néstor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 35
+      },
+      {
+        "id": 40047,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a Diomedes de pie entre los corceles y los carros, con Esténelo, hijo de Capaneo, a su lado, y le reprendió por parecer temblar.",
+        "momento_canonico": "verso 364-369",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 16
+      },
+      {
+        "id": 40051,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón relató que al retirarse Tideo, los cadmeos pusieron una emboscada de cincuenta jóvenes mandados por Meón Hemónida y Polifonte, hijo de Autófono; Tideo mató a todos menos a Meón, al que perdonó acatando indicaciones divinas.",
+        "momento_canonico": "verso 391-398, discurso de Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 37
       },
       {
         "id": 40065,
@@ -309,13 +627,15 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 39
       }
     ],
     "candidatos": {
       "entidad: Antenor": 6,
       "entidad: Príamo": 22,
-      "entidad: puertas Esceas": 2
+      "entidad: puertas Esceas": 2,
+      "lexica": 30
     },
     "hechos_omitidos": 0,
     "pasajes": [

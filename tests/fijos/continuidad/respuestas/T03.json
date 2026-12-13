@@ -15,8 +15,23 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 20
+      },
+      {
+        "id": 10002,
+        "orden_fragmento": 1,
+        "hecho": "Apolo, hijo de Júpiter y de Latona, airado con el rey Agamenón, suscitó una maligna peste en el ejército aqueo.",
+        "momento_canonico": "verso 8",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 41
       },
       {
         "id": 10005,
@@ -27,8 +42,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 21
       },
       {
         "id": 10006,
@@ -39,20 +56,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10010,
-        "orden_fragmento": 1,
-        "hecho": "Crises dirigió una plegaria al soberano Apolo, hijo de Latona, pidiéndole que los dánaos pagaran sus lágrimas con sus flechas.",
-        "momento_canonico": "verso 37, plegaria de Crises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 22
       },
       {
         "id": 10011,
@@ -63,44 +70,23 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 23
       },
       {
-        "id": 10013,
+        "id": 10017,
         "orden_fragmento": 1,
-        "hecho": "En el décimo día, Juno puso en el corazón de Aquiles la idea de convocar al pueblo a junta, porque se interesaba por los dánaos a quienes veía morir.",
-        "momento_canonico": "verso 53",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10016,
-        "orden_fragmento": 1,
-        "hecho": "Calcas solicitó protección a Aquiles antes de revelar la causa de la ira de Apolo, alegando que temía irritar a un varón de gran poder entre los argivos.",
-        "momento_canonico": "verso 74, parlamento de Calcas",
+        "hecho": "Aquiles prometió proteger a Calcas con juramento por Apolo, afirmando que nadie le pondría las manos encima mientras él viviera, aunque hablara de Agamenón.",
+        "momento_canonico": "verso 84, parlamento de Aquiles",
         "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Calcas",
+        "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10019,
-        "orden_fragmento": 1,
-        "hecho": "Calcas declaró que Apolo no liberaría a los dánaos de la peste hasta que Criseida fuera restituida a su padre sin premio ni rescate y se inmolara una hecatombe en Crisa.",
-        "momento_canonico": "verso 92, parlamento de Calcas",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Calcas",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "lexica"
+        ],
+        "puesto": 44
       },
       {
         "id": 10022,
@@ -111,8 +97,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 24
       },
       {
         "id": 10023,
@@ -123,20 +111,10 @@
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10024,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón amenazó con apropiarse de la recompensa de Aquiles, de Ayax o de Ulises si los aqueos no le daban otra recompensa equivalente.",
-        "momento_canonico": "verso 130, parlamento de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 25
       },
       {
         "id": 10035,
@@ -147,20 +125,10 @@
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10053,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles relató a Tetis que fueron a Tebas, la sagrada ciudad de Eetión, la saquearon y el botín fue distribuido por los aqueos, separando a Criseida para el Atrida.",
-        "momento_canonico": "verso 364, parlamento de Aquiles a Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 18
       },
       {
         "id": 10054,
@@ -171,68 +139,10 @@
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10058,
-        "orden_fragmento": 1,
-        "hecho": "Tetis aconsejó a Aquiles que se quedara en las naves, conservara la cólera contra los aqueos y se abstuviera de combatir.",
-        "momento_canonico": "verso 413, parlamento de Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Tetis",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10062,
-        "orden_fragmento": 1,
-        "hecho": "Ulises dijo a Crises que Agamenón le enviaba a traerle la hija y a ofrecer una sacra hecatombe a Apolo en favor de los dánaos.",
-        "momento_canonico": "verso 442, parlamento de Ulises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10064,
-        "orden_fragmento": 1,
-        "hecho": "Crises dirigió una segunda plegaria a Apolo pidiendo que alejara la abominable peste de los dánaos.",
-        "momento_canonico": "verso 451, plegaria de Crises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10066,
-        "orden_fragmento": 1,
-        "hecho": "Durante el día los aqueos aplacaron a Apolo con el canto entonando un peán, y Apolo los oía con el corazón complacido.",
-        "momento_canonico": "verso 457",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10067,
-        "orden_fragmento": 1,
-        "hecho": "A la mañana siguiente los aqueos se hicieron a la mar para volver al campamento y Apolo les envió próspero viento.",
-        "momento_canonico": "verso 475",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 19
       },
       {
         "id": 10072,
@@ -243,68 +153,10 @@
         "atribuido_a": "Tetis",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20002,
-        "orden_fragmento": 2,
-        "hecho": "Júpiter ordenó al Sueño que dijera a Agamenón que armara a los aqueos y los lanzara al ataque, pues ahora podría tomar Troya porque los inmortales ya no están discordes tras ser persuadidos por Juno.",
-        "momento_canonico": "discurso de Júpiter al Sueño (versos 8-15)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Júpiter",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20004,
-        "orden_fragmento": 2,
-        "hecho": "El Sueño, transfigurado en Néstor, repitió a Agamenón el mensaje de Júpiter: que armara a los aqueos y los sacara al combate, pues podría tomar Troya porque los inmortales ya no están discordes por haberlos persuadido Juno.",
-        "momento_canonico": "discurso del Sueño a Agamenón (versos 23-34)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Sueño",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20007,
-        "orden_fragmento": 2,
-        "hecho": "Cuando la Aurora subía al Olimpo para anunciar el día, Agamenón ordenó que los heraldos convocaran a junta a los aqueos.",
-        "momento_canonico": "narración (versos 48-52)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20010,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón propuso probar a los aqueos aconsejándoles que huyeran en las naves, mientras los próceres del consejo debían hablarles por todos lados para detenerlos.",
-        "momento_canonico": "discurso de Agamenón en el consejo (versos 73-75)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20011,
-        "orden_fragmento": 2,
-        "hecho": "Néstor se levantó tras Agamenón y avaló el sueño ante los próceres, argumentando que si lo hubiera referido otro lo creerían falso, pero lo dice quien se gloría de ser el más poderoso de los aqueos.",
-        "momento_canonico": "discurso de Néstor en el consejo (versos 79-83)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 17
       },
       {
         "id": 20018,
@@ -316,7 +168,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 60
       },
       {
         "id": 20026,
@@ -328,7 +181,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 59
       },
       {
         "id": 20028,
@@ -340,7 +194,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 58
       },
       {
         "id": 20029,
@@ -352,7 +207,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 57
       },
       {
         "id": 20030,
@@ -364,7 +220,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 56
       },
       {
         "id": 20031,
@@ -376,7 +233,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 55
       },
       {
         "id": 20032,
@@ -388,7 +246,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 54
       },
       {
         "id": 20033,
@@ -400,7 +259,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 53
       },
       {
         "id": 20040,
@@ -411,8 +271,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 16
       },
       {
         "id": 20041,
@@ -424,7 +286,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 52
       },
       {
         "id": 20045,
@@ -436,7 +299,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 51
       },
       {
         "id": 20061,
@@ -448,7 +312,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 50
       },
       {
         "id": 20063,
@@ -460,7 +325,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 49
       },
       {
         "id": 20065,
@@ -472,7 +338,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 48
       },
       {
         "id": 20068,
@@ -484,7 +351,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 47
       },
       {
         "id": 20074,
@@ -496,7 +364,21 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 46
+      },
+      {
+        "id": 20076,
+        "orden_fragmento": 2,
+        "hecho": "Júpiter envió a Iris, la de los pies ligeros, como mensajera a los teucros para darles la triste noticia del avance aqueo.",
+        "momento_canonico": "narración tras el catálogo aqueo (versos 786-795)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30
       },
       {
         "id": 30000,
@@ -507,8 +389,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 6
       },
       {
         "id": 30001,
@@ -519,8 +403,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 15
       },
       {
         "id": 30007,
@@ -532,7 +418,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 45
       },
       {
         "id": 30011,
@@ -543,8 +430,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 11
       },
       {
         "id": 30015,
@@ -555,8 +444,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 14
       },
       {
         "id": 30020,
@@ -568,7 +459,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 43
       },
       {
         "id": 30023,
@@ -580,7 +472,21 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 42
+      },
+      {
+        "id": 30024,
+        "orden_fragmento": 3,
+        "hecho": "Helena identificó al aqueo de menor estatura pero más espacioso de espaldas y pecho que recorría las filas como un carnero como el hijo de Laertes, el ingenioso Ulises, criado en la áspera Ítaca, hábil en urdir engaños y dar prudentes consejos.",
+        "momento_canonico": "versos 199-202",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Helena",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 33
       },
       {
         "id": 30027,
@@ -591,8 +497,10 @@
         "atribuido_a": "Helena",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 12
       },
       {
         "id": 30034,
@@ -604,7 +512,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 40
       },
       {
         "id": 30035,
@@ -615,8 +524,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 9
       },
       {
         "id": 30037,
@@ -627,8 +538,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 10
       },
       {
         "id": 30046,
@@ -640,7 +553,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 38
       },
       {
         "id": 30050,
@@ -652,7 +566,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 37
       },
       {
         "id": 30058,
@@ -664,7 +579,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 36
       },
       {
         "id": 40009,
@@ -675,8 +591,10 @@
         "atribuido_a": "Juno",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 40010,
@@ -687,8 +605,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 2
       },
       {
         "id": 40012,
@@ -699,8 +619,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 5
       },
       {
         "id": 40018,
@@ -712,7 +634,21 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 26
+      },
+      {
+        "id": 40025,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón afirmó que el Olímpico castigará a los troyanos por violar los juramentos, que perecerán la sagrada Ilión, Príamo y su pueblo, y que Jove agitará su égida contra ellos.",
+        "momento_canonico": "verso 155-182, discurso de Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 39
       },
       {
         "id": 40026,
@@ -724,7 +660,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 27
       },
       {
         "id": 40033,
@@ -735,8 +672,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 3
       },
       {
         "id": 40035,
@@ -748,7 +687,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 28
       },
       {
         "id": 40045,
@@ -759,8 +699,10 @@
         "atribuido_a": "Ulises",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 40050,
@@ -772,7 +714,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 29
       },
       {
         "id": 40054,
@@ -784,7 +727,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 31
       },
       {
         "id": 40056,
@@ -796,7 +740,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 32
       },
       {
         "id": 40057,
@@ -807,8 +752,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 7
       },
       {
         "id": 40061,
@@ -819,8 +766,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 40066,
@@ -832,7 +781,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 34
       },
       {
         "id": 40067,
@@ -844,7 +794,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 35
       },
       {
         "id": 40074,
@@ -855,14 +806,17 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 13
       }
     ],
     "candidatos": {
-      "entidad: aqueos": 71
+      "entidad: aqueos": 71,
+      "lexica": 30
     },
-    "hechos_omitidos": 0,
+    "hechos_omitidos": 16,
     "pasajes": [
       {
         "orden_fragmento": 3,
@@ -914,7 +868,7 @@
       {
         "cita": "¡Fueron los aqueos quienes violaron los juramentos, y no nosotros!",
         "hecho": 40010,
-        "explicacion": "El narrador estableció que fue Minerva quien indujo a los teucros a violar los juramentos atacando primero (mediante el disparo de Pándaro). La afirmación del teucro es contraria a los hechos narrados, pero al tratarse de las palabras de un personaje, puede reflejar una creencia errónea o interesada, no una contradicción narrativa."
+        "explicacion": "El narrador establece que Júpiter ordenó a Minerva provocar que los teucros fueran los primeros en violar los juramentos, y el hecho se consumó cuando Pándaro disparó sobre Menelao (hecho 40018). La afirmación del teucro es contraria a lo ocurrido según el narrador, pero al tratarse de palabras de un personaje puede reflejar una creencia falsa o interesada, no una contradicción narrativa."
       }
     ]
   },
@@ -926,10 +880,10 @@
         "hecho": 40010,
         "texto_hecho": "Júpiter ordenó a Minerva que fuera al campo de los teucros y los aqueos y procurara que los teucros empezaran a ofender, contra lo jurado, a los aqueos.",
         "afirmado_por": "narrador",
-        "explicacion": "El narrador estableció que fue Minerva quien indujo a los teucros a violar los juramentos atacando primero (mediante el disparo de Pándaro). La afirmación del teucro es contraria a los hechos narrados, pero al tratarse de las palabras de un personaje, puede reflejar una creencia errónea o interesada, no una contradicción narrativa."
+        "explicacion": "El narrador establece que Júpiter ordenó a Minerva provocar que los teucros fueran los primeros en violar los juramentos, y el hecho se consumó cuando Pándaro disparó sobre Menelao (hecho 40018). La afirmación del teucro es contraria a lo ocurrido según el narrador, pero al tratarse de palabras de un personaje puede reflejar una creencia falsa o interesada, no una contradicción narrativa."
       }
     ],
     "descartados": [],
-    "hechos_omitidos": 0
+    "hechos_omitidos": 16
   }
 }

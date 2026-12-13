@@ -1,0 +1,21 @@
+{
+  "id": "T05",
+  "pasaje": "Diomedes ciñóse la loriga y se puso el yelmo adornado con crines de caballo.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "ciñóse",
+      "yelmo"
+    ]
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

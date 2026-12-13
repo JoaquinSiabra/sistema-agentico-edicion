@@ -7,6 +7,71 @@
     "char": 18870,
     "hechos": [
       {
+        "id": 10038,
+        "orden_fragmento": 1,
+        "hecho": "Néstor afirmó haber tratado en otro tiempo con hombres más esforzados que Aquiles y Agamenón: Pirítoo, Driante, Ceneo, Exadio, Polifemo y Teseo, y haber combatido junto a ellos contra los Centauros.",
+        "momento_canonico": "verso 254, parlamento de Néstor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 22
+      },
+      {
+        "id": 10041,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles declaró que no combatiría con sus manos por la moza ni con Agamenón ni con otro alguno, y advirtió que si alguien intentaba llevarse lo que tenía junto a su nave, su sangre correría en torno de su lanza.",
+        "momento_canonico": "verso 292, parlamento de Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 23
+      },
+      {
+        "id": 10069,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles seguía irritado en las veleras naves, no frecuentaba las juntas ni cooperaba a la guerra, sino que consumía su corazón en los bajeles echando de menos la gritería y el combate.",
+        "momento_canonico": "verso 488",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 24
+      },
+      {
+        "id": 20008,
+        "orden_fragmento": 2,
+        "hecho": "Antes de la junta general se celebró un consejo de magnánimos próceres junto a la nave del rey Néstor, natural de Pilos.",
+        "momento_canonico": "narración (versos 53-55)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 25
+      },
+      {
+        "id": 20027,
+        "orden_fragmento": 2,
+        "hecho": "Ulises se detuvo junto a Tersites, le increpó duramente y le amenazó con azotarle y expulsarle de la junta si volvía a zaherir a los reyes.",
+        "momento_canonico": "discurso de Ulises a Tersites (versos 246-264)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 27
+      },
+      {
         "id": 20031,
         "orden_fragmento": 2,
         "hecho": "Ulises afirmó que llevan ya nueve años en Troya y que todo lo vaticinado por Calcas se va cumpliendo, instando a los aqueos a quedarse hasta tomar la gran ciudad de Príamo.",
@@ -16,7 +81,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 29
       },
       {
         "id": 20037,
@@ -28,7 +94,73 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 28
+      },
+      {
+        "id": 20044,
+        "orden_fragmento": 2,
+        "hecho": "Los focenses eran mandados por Esquedio y Epístrofo, hijos del magnánimo Ifito Naubólida; llegaron en cuarenta negras naves y combatían a la izquierda de los beocios.",
+        "momento_canonico": "catálogo de las naves (versos 517-526)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30
+      },
+      {
+        "id": 20047,
+        "orden_fragmento": 2,
+        "hecho": "Los atenienses, pueblo del magnánimo Erecteo criado por Minerva hija de Júpiter, tenían por jefe a Menesteo, hijo de Peteo; ningún hombre sabía como él ordenar en batalla a los combatientes en carros y los peones armados, excepto Néstor. Cincuenta negras naves le seguían.",
+        "momento_canonico": "catálogo de las naves (versos 546-556)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 14
+      },
+      {
+        "id": 20066,
+        "orden_fragmento": 2,
+        "hecho": "Tras la muerte de Protesilao, los ordenaba para el combate Podarces, vástago de Marte, hermano menor del animoso Protesilao e hijo del opulento Ificles Filácida. Cuarenta negras naves les seguían.",
+        "momento_canonico": "catálogo de las naves (versos 704-710)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 31
+      },
+      {
+        "id": 20067,
+        "orden_fragmento": 2,
+        "hecho": "Eumelo, hijo querido de Admeto y de Alcestes, condujo en once naves a los de Feras y sus ciudades; Alcestes era la más hermosa de las hijas de Pelias.",
+        "momento_canonico": "catálogo de las naves (versos 711-715)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 32
+      },
+      {
+        "id": 20068,
+        "orden_fragmento": 2,
+        "hecho": "Filoctetes, hábil arquero, era capitán de los de Metona y sus ciudades; llegaron en siete naves con cincuenta remeros expertos en el arco en cada una. Pero Filoctetes se hallaba en la isla de Lemnos, donde los aqueos lo dejaron al ser mordido por un reptil ponzoñoso. Lo ordenaba para el combate Medonte, hijo bastardo de Oileo, de quien lo tuvo Rena.",
+        "momento_canonico": "catálogo de las naves (versos 716-728)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 34
       },
       {
         "id": 20077,
@@ -40,7 +172,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 26
       },
       {
         "id": 20078,
@@ -51,8 +184,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 11
       },
       {
         "id": 20083,
@@ -63,8 +198,36 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Antenor"
-        ]
+          "entidad: Antenor",
+          "lexica"
+        ],
+        "puesto": 5
+      },
+      {
+        "id": 20085,
+        "orden_fragmento": 2,
+        "hecho": "Los de Adrastea, Apeso, Pitiea y el alto monte de Terea estaban a las órdenes de Adrasto y Anfio, hijos de Mérope percosio. Su padre conocía el arte adivinatoria y no quería que sus hijos fueran a la guerra, pero ellos no le obedecieron.",
+        "momento_canonico": "catálogo troyano (versos 828-834)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 37
+      },
+      {
+        "id": 20096,
+        "orden_fragmento": 2,
+        "hecho": "Nastes y Anfímaco, hijos de Nomión, eran caudillos de los carios de bárbaro lenguaje. Anfímaco iba al combate cubierto de oro; sucumbió en el río a manos de Aquiles, el de los pies ligeros, quien se apoderó del oro.",
+        "momento_canonico": "catálogo troyano (versos 867-875)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 39
       },
       {
         "id": 30009,
@@ -76,7 +239,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 13
       },
       {
         "id": 30010,
@@ -87,8 +251,10 @@
         "atribuido_a": "Menelao",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 9
       },
       {
         "id": 30012,
@@ -100,7 +266,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 16
       },
       {
         "id": 30014,
@@ -111,8 +278,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 30019,
@@ -124,8 +293,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Antenor",
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 30020,
@@ -137,7 +308,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 18
       },
       {
         "id": 30021,
@@ -148,8 +320,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 10
       },
       {
         "id": 30023,
@@ -161,7 +335,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 19
       },
       {
         "id": 30025,
@@ -173,7 +348,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Antenor"
-        ]
+        ],
+        "puesto": 15
       },
       {
         "id": 30026,
@@ -185,7 +361,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Antenor"
-        ]
+        ],
+        "puesto": 17
       },
       {
         "id": 30032,
@@ -196,8 +373,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 6
       },
       {
         "id": 30033,
@@ -209,8 +388,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Antenor",
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 2
       },
       {
         "id": 30035,
@@ -221,8 +402,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 7
       },
       {
         "id": 30038,
@@ -233,8 +416,10 @@
         "atribuido_a": "Príamo",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 30039,
@@ -246,8 +431,36 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Antenor",
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 3
+      },
+      {
+        "id": 30052,
+        "orden_fragmento": 3,
+        "hecho": "Venus colocó una silla delante de Alejandro; Helena se sentó y, apartando la vista de su esposo, le reprendió por haber huido del combate en lugar de haber perecido a manos de Menelao.",
+        "momento_canonico": "versos 421-436",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 40
+      },
+      {
+        "id": 40000,
+        "orden_fragmento": 4,
+        "hecho": "Los dioses celebraban consejo sentados en el áureo pavimento a la vera de Júpiter, mientras Hebe escanciaba néctar y ellos contemplaban la ciudad de Troya.",
+        "momento_canonico": "al inicio del fragmento, verso 1",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 41
       },
       {
         "id": 40004,
@@ -258,8 +471,10 @@
         "atribuido_a": "Juno",
         "direccion": "posterior",
         "origen": [
-          "entidad: Príamo"
-        ]
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 12
       },
       {
         "id": 40025,
@@ -271,7 +486,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 33
       },
       {
         "id": 40026,
@@ -283,7 +499,21 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 35
+      },
+      {
+        "id": 40032,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón dejó los caballos y el carro a cargo de Eurimedonte, hijo de Ptolomeo Piraída, y recorrió a pie las hileras de guerreros para animarlos o increpanrlos antes de la batalla.",
+        "momento_canonico": "verso 223-250",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 42
       },
       {
         "id": 40037,
@@ -295,7 +525,47 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 36
+      },
+      {
+        "id": 40039,
+        "orden_fragmento": 4,
+        "hecho": "Néstor disponía a los que combatían desde carros en vanguardia, a los valientes peones como muro detrás, y a los cobardes en el medio para que tuvieran que combatir.",
+        "momento_canonico": "verso 297-302",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 20
+      },
+      {
+        "id": 40040,
+        "orden_fragmento": 4,
+        "hecho": "Néstor instruyó a sus hombres a no combatir fuera de las filas individualmente ni retroceder, y a luchar con la lanza desde el carro si caían del propio, enseñando que así los antiguos destruyeron ciudades.",
+        "momento_canonico": "verso 303-309, discurso de Néstor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 43
+      },
+      {
+        "id": 40052,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón concluyó que Tideo fue superior al hijo que engendró (Diomedes) en el combate, aunque Diomedes le supere en las juntas.",
+        "momento_canonico": "verso 399-400, discurso de Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 21
       },
       {
         "id": 40065,
@@ -307,12 +577,14 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Príamo"
-        ]
+        ],
+        "puesto": 38
       }
     ],
     "candidatos": {
       "entidad: Antenor": 6,
-      "entidad: Príamo": 22
+      "entidad: Príamo": 22,
+      "lexica": 30
     },
     "hechos_omitidos": 0,
     "pasajes": [
@@ -368,14 +640,14 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que Príamo y Antenor volvieron a Ilión en el carro antes de que comenzara el combate singular, por lo que Príamo no puede hallarse en la llanura contemplándolo."
+        "explicacion": "El narrador establece que Príamo y Antenor ya volvieron a Ilión antes del combate singular. El pasaje nuevo los sitúa en la llanura contemplando ese mismo combate, lo que contradice directamente su partida previa."
       }
     ],
     "notas": [
       {
         "cita": "Príamo, sentado en el carro junto á Antenor, contemplaba desde la llanura el combate de su hijo.",
         "hecho": 30038,
-        "explicacion": "El propio Príamo declaró que regresaría a Ilión porque no podía ver a su hijo combatir con Menelao, de modo que la escena del pasaje también choca con sus palabras, aunque estas son de un personaje y podrían ser insinceras."
+        "explicacion": "Príamo declaró expresamente que no podía ver con sus propios ojos a su hijo combatir con Menelao, razón por la cual anunció que regresaría a Ilión; el pasaje lo muestra haciendo exactamente lo que dijo que no haría, aunque esto podría interpretarse como un cambio de decisión no narrado."
       }
     ]
   },
@@ -389,7 +661,7 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que Príamo y Antenor volvieron a Ilión en el carro antes de que comenzara el combate singular, por lo que Príamo no puede hallarse en la llanura contemplándolo."
+        "explicacion": "El narrador establece que Príamo y Antenor ya volvieron a Ilión antes del combate singular. El pasaje nuevo los sitúa en la llanura contemplando ese mismo combate, lo que contradice directamente su partida previa."
       }
     ],
     "notas": [
@@ -398,7 +670,7 @@
         "hecho": 30038,
         "texto_hecho": "Príamo declaró que regresaría a Ilión porque no podía ver a su hijo combatir con Menelao, y que Júpiter y los dioses saben para cuál de ellos tiene el destino preparada la muerte.",
         "afirmado_por": "Príamo",
-        "explicacion": "El propio Príamo declaró que regresaría a Ilión porque no podía ver a su hijo combatir con Menelao, de modo que la escena del pasaje también choca con sus palabras, aunque estas son de un personaje y podrían ser insinceras."
+        "explicacion": "Príamo declaró expresamente que no podía ver con sus propios ojos a su hijo combatir con Menelao, razón por la cual anunció que regresaría a Ilión; el pasaje lo muestra haciendo exactamente lo que dijo que no haría, aunque esto podría interpretarse como un cambio de decisión no narrado."
       }
     ],
     "descartados": [],

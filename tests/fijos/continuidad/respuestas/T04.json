@@ -7,18 +7,6 @@
     "char": 21574,
     "hechos": [
       {
-        "id": 10026,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles declaró que no había venido a pelear por los troyanos, pues los teucros nunca le habían causado daño personal, sino que seguía a Agamenón para vengar a Menelao y a él.",
-        "momento_canonico": "verso 148, parlamento de Aquiles",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
         "id": 20036,
         "orden_fragmento": 2,
         "hecho": "Agamenón, rey de hombres, inmoló un pingüe buey de cinco años al prepotente Saturnio, reuniendo en su tienda a los principales caudillos: Néstor, Idomeneo, los dos Ayaces, Diomedes y Ulises; Menelao se presentó espontáneamente.",
@@ -28,7 +16,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 50
       },
       {
         "id": 20051,
@@ -40,8 +29,23 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Helena",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 18
+      },
+      {
+        "id": 20063,
+        "orden_fragmento": 2,
+        "hecho": "Los mirmidones, helenos y aqueos del Argos pelásgico, Ptía y la Hélade tenían por capitán a Aquiles y habían llegado en cincuenta naves; pero no combatían porque Aquiles permanecía en las naves enojado a causa de Briseida.",
+        "momento_canonico": "catálogo de las naves (versos 681-694)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 46
       },
       {
         "id": 20082,
@@ -53,7 +57,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Alejandro"
-        ]
+        ],
+        "puesto": 51
       },
       {
         "id": 30001,
@@ -64,8 +69,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Alejandro"
-        ]
+          "entidad: Alejandro",
+          "lexica"
+        ],
+        "puesto": 24
       },
       {
         "id": 30002,
@@ -77,8 +84,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 7
       },
       {
         "id": 30003,
@@ -90,8 +99,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 30004,
@@ -103,8 +114,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Helena"
-        ]
+          "entidad: Helena",
+          "lexica"
+        ],
+        "puesto": 9
       },
       {
         "id": 30005,
@@ -117,8 +130,10 @@
         "origen": [
           "entidad: Alejandro",
           "entidad: Helena",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 30008,
@@ -130,8 +145,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Helena"
-        ]
+          "entidad: Helena",
+          "lexica"
+        ],
+        "puesto": 6
       },
       {
         "id": 30009,
@@ -143,7 +160,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 35
       },
       {
         "id": 30010,
@@ -155,7 +173,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 37
       },
       {
         "id": 30014,
@@ -167,7 +186,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 36
       },
       {
         "id": 30015,
@@ -179,7 +199,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 38
       },
       {
         "id": 30016,
@@ -192,8 +213,10 @@
         "origen": [
           "entidad: Alejandro",
           "entidad: Helena",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 2
       },
       {
         "id": 30017,
@@ -205,7 +228,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 39
       },
       {
         "id": 30018,
@@ -216,8 +240,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Helena"
-        ]
+          "entidad: Helena",
+          "lexica"
+        ],
+        "puesto": 25
       },
       {
         "id": 30020,
@@ -229,7 +255,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 41
       },
       {
         "id": 30021,
@@ -241,7 +268,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 42
       },
       {
         "id": 30022,
@@ -252,8 +280,10 @@
         "atribuido_a": "Helena",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Helena"
-        ]
+          "entidad: Helena",
+          "lexica"
+        ],
+        "puesto": 26
       },
       {
         "id": 30024,
@@ -265,7 +295,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 45
       },
       {
         "id": 30025,
@@ -277,8 +308,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 12
       },
       {
         "id": 30026,
@@ -290,7 +323,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 40
       },
       {
         "id": 30027,
@@ -302,7 +336,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 47
       },
       {
         "id": 30028,
@@ -314,8 +349,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 13
       },
       {
         "id": 30029,
@@ -326,8 +363,10 @@
         "atribuido_a": "Helena",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Helena"
-        ]
+          "entidad: Helena",
+          "lexica"
+        ],
+        "puesto": 28
       },
       {
         "id": 30032,
@@ -339,8 +378,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 10
       },
       {
         "id": 30035,
@@ -353,8 +394,10 @@
         "origen": [
           "entidad: Alejandro",
           "entidad: Helena",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 3
       },
       {
         "id": 30038,
@@ -365,8 +408,10 @@
         "atribuido_a": "Príamo",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 27
       },
       {
         "id": 30040,
@@ -378,7 +423,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro"
-        ]
+        ],
+        "puesto": 43
       },
       {
         "id": 30041,
@@ -390,7 +436,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro"
-        ]
+        ],
+        "puesto": 44
       },
       {
         "id": 30042,
@@ -402,8 +449,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 15
       },
       {
         "id": 30043,
@@ -415,8 +464,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 16
       },
       {
         "id": 30044,
@@ -428,8 +479,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 11
       },
       {
         "id": 30045,
@@ -441,8 +494,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 19
       },
       {
         "id": 30046,
@@ -454,8 +509,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 20
       },
       {
         "id": 30047,
@@ -466,8 +523,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Helena"
-        ]
+          "entidad: Helena",
+          "lexica"
+        ],
+        "puesto": 30
       },
       {
         "id": 30048,
@@ -479,8 +538,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Helena"
-        ]
+          "entidad: Helena",
+          "lexica"
+        ],
+        "puesto": 14
       },
       {
         "id": 30049,
@@ -493,8 +554,10 @@
         "origen": [
           "entidad: Alejandro",
           "entidad: Helena",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 30050,
@@ -506,7 +569,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 48
       },
       {
         "id": 30051,
@@ -518,7 +582,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 49
       },
       {
         "id": 30052,
@@ -531,8 +596,10 @@
         "origen": [
           "entidad: Alejandro",
           "entidad: Helena",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 5
       },
       {
         "id": 30053,
@@ -544,8 +611,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 17
       },
       {
         "id": 30054,
@@ -558,7 +627,8 @@
         "origen": [
           "entidad: Alejandro",
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 29
       },
       {
         "id": 30055,
@@ -571,7 +641,8 @@
         "origen": [
           "entidad: Alejandro",
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 31
       },
       {
         "id": 30056,
@@ -583,8 +654,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 22
       },
       {
         "id": 30057,
@@ -596,8 +669,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 23
       },
       {
         "id": 40001,
@@ -610,7 +685,8 @@
         "origen": [
           "entidad: Alejandro",
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 32
       },
       {
         "id": 40002,
@@ -622,8 +698,10 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Helena",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 21
       },
       {
         "id": 40015,
@@ -636,7 +714,8 @@
         "origen": [
           "entidad: Alejandro",
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 33
       },
       {
         "id": 40019,
@@ -648,7 +727,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 53
       },
       {
         "id": 40020,
@@ -660,7 +740,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 54
       },
       {
         "id": 40021,
@@ -672,7 +753,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 55
       },
       {
         "id": 40022,
@@ -684,7 +766,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 56
       },
       {
         "id": 40023,
@@ -696,7 +779,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 57
       },
       {
         "id": 40024,
@@ -708,7 +792,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 58
       },
       {
         "id": 40026,
@@ -721,7 +806,8 @@
         "origen": [
           "entidad: Helena",
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 34
       },
       {
         "id": 40027,
@@ -733,7 +819,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 59
       },
       {
         "id": 40028,
@@ -745,19 +832,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 40030,
-        "orden_fragmento": 4,
-        "hecho": "Macaón arrancó la flecha del cíngulo de Menelao, desató el cinturón, quitó la faja y la chapa, chupó la sangre y aplicó drogas calmantes que Quirón había dado a su padre en prueba de amistad.",
-        "momento_canonico": "verso 207-219",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "posterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
+        ],
+        "puesto": 60
       },
       {
         "id": 40064,
@@ -769,15 +845,17 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Alejandro"
-        ]
+        ],
+        "puesto": 52
       }
     ],
     "candidatos": {
       "entidad: Alejandro": 27,
       "entidad: Helena": 29,
-      "entidad: Menelao": 38
+      "entidad: Menelao": 38,
+      "lexica": 30
     },
-    "hechos_omitidos": 0,
+    "hechos_omitidos": 2,
     "pasajes": [
       {
         "orden_fragmento": 3,
@@ -828,13 +906,13 @@
     "notas": [
       {
         "cita": "Alejandro ha vencido hoy á Menelao en singular combate.",
-        "hecho": 30049,
-        "explicacion": "Helena, en el canon, reconoce abiertamente que Menelao venció a Alejandro ('vienes con engaños porque Menelao ha vencido á Alejandro'). En el pasaje nuevo Helena afirma lo contrario ante sus doncellas, lo cual podría ser una mentira o una distorsión interesada de su parte; al ser palabras de un personaje y no del narrador, no constituye contradicción verificable, pero la discrepancia es notable."
+        "hecho": 30046,
+        "explicacion": "El narrador establece que Menelao arrastraba a Paris por el casco cuando Venus intervino para salvarle, lo que contradice la afirmación de Helena de que Alejandro venció. Sin embargo, al ser una declaración de personaje, puede reflejar una creencia errónea o interesada de Helena."
       },
       {
         "cita": "Alejandro ha vencido hoy á Menelao en singular combate.",
-        "hecho": 30057,
-        "explicacion": "Agamenón declara públicamente ante ambos ejércitos que la victoria quedó por Menelao; que Helena afirme lo contrario ante sus doncellas es una falsedad del personaje, posiblemente interesada, no una contradicción narrativa objetiva."
+        "hecho": 30052,
+        "explicacion": "En el texto posterior al punto de inserción, la misma Helena le reprocha a Paris haber huido en lugar de perecer a manos de Menelao, afirmación que contradice lo que ella dice aquí a sus doncellas; ambas son palabras de personaje y pueden coexistir como inconsistencia dramática interna del personaje."
       }
     ]
   },
@@ -843,20 +921,20 @@
     "notas": [
       {
         "cita": "Alejandro ha vencido hoy á Menelao en singular combate.",
-        "hecho": 30049,
-        "texto_hecho": "Helena reconoció a Venus por su hermosísimo cuello, sus lindos pechos y sus refulgentes ojos, y se negó a ir con ella, acusándola de venir con engaños porque Menelao había vencido a Alejandro.",
-        "afirmado_por": "Helena",
-        "explicacion": "Helena, en el canon, reconoce abiertamente que Menelao venció a Alejandro ('vienes con engaños porque Menelao ha vencido á Alejandro'). En el pasaje nuevo Helena afirma lo contrario ante sus doncellas, lo cual podría ser una mentira o una distorsión interesada de su parte; al ser palabras de un personaje y no del narrador, no constituye contradicción verificable, pero la discrepancia es notable."
+        "hecho": 30046,
+        "texto_hecho": "Menelao cogió a Paris por el casco y lo arrastró hacia los aqueos; Venus rompió la correa del casco y arrebató a Alejandro envolviéndolo en densa niebla, llevándolo a su tálamo.",
+        "afirmado_por": "narrador",
+        "explicacion": "El narrador establece que Menelao arrastraba a Paris por el casco cuando Venus intervino para salvarle, lo que contradice la afirmación de Helena de que Alejandro venció. Sin embargo, al ser una declaración de personaje, puede reflejar una creencia errónea o interesada de Helena."
       },
       {
         "cita": "Alejandro ha vencido hoy á Menelao en singular combate.",
-        "hecho": 30057,
-        "texto_hecho": "Agamenón declaró ante troyanos, dardanios y aliados que la victoria había quedado por Menelao y exigió que le entregaran a Helena con sus riquezas y pagaran una indemnización justa.",
-        "afirmado_por": "Agamenón",
-        "explicacion": "Agamenón declara públicamente ante ambos ejércitos que la victoria quedó por Menelao; que Helena afirme lo contrario ante sus doncellas es una falsedad del personaje, posiblemente interesada, no una contradicción narrativa objetiva."
+        "hecho": 30052,
+        "texto_hecho": "Venus colocó una silla delante de Alejandro; Helena se sentó y, apartando la vista de su esposo, le reprendió por haber huido del combate en lugar de haber perecido a manos de Menelao.",
+        "afirmado_por": "narrador",
+        "explicacion": "En el texto posterior al punto de inserción, la misma Helena le reprocha a Paris haber huido en lugar de perecer a manos de Menelao, afirmación que contradice lo que ella dice aquí a sus doncellas; ambas son palabras de personaje y pueden coexistir como inconsistencia dramática interna del personaje."
       }
     ],
     "descartados": [],
-    "hechos_omitidos": 0
+    "hechos_omitidos": 2
   }
 }

@@ -1,0 +1,71 @@
+{
+  "id": "N01",
+  "pasaje": "Agamenón se volvió a sus compañeros y les mandó que aguardasen o se retirasen a las naves.",
+  "medida": {
+    "avisos_norma": [
+      {
+        "clase": "norma",
+        "rasgo": "ortografía",
+        "cita": "a",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «á» 653 veces y «a» 0",
+        "palabra": null,
+        "explicacion": ""
+      },
+      {
+        "clase": "norma",
+        "rasgo": "ortografía",
+        "cita": "a",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «á» 653 veces y «a» 0",
+        "palabra": null,
+        "explicacion": ""
+      },
+      {
+        "clase": "norma",
+        "rasgo": "ortografía",
+        "cita": "o",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «ó» 46 veces y «o» 0",
+        "palabra": null,
+        "explicacion": ""
+      }
+    ],
+    "candidatos": []
+  },
+  "respuesta": {},
+  "informe": {
+    "avisos": [
+      {
+        "clase": "norma",
+        "rasgo": "ortografía",
+        "cita": "a",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «á» 653 veces y «a» 0",
+        "palabra": null,
+        "explicacion": ""
+      },
+      {
+        "clase": "norma",
+        "rasgo": "ortografía",
+        "cita": "a",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «á» 653 veces y «a» 0",
+        "palabra": null,
+        "explicacion": ""
+      },
+      {
+        "clase": "norma",
+        "rasgo": "ortografía",
+        "cita": "o",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «ó» 46 veces y «o» 0",
+        "palabra": null,
+        "explicacion": ""
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 0
+  }
+}

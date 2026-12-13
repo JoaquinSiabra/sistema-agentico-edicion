@@ -7,6 +7,32 @@
     "char": 26745,
     "hechos": [
       {
+        "id": 10013,
+        "orden_fragmento": 1,
+        "hecho": "En el décimo día, Juno puso en el corazón de Aquiles la idea de convocar al pueblo a junta, porque se interesaba por los dánaos a quienes veía morir.",
+        "momento_canonico": "verso 53",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 36
+      },
+      {
+        "id": 10014,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles se levantó en la junta y propuso consultar a un adivino, sacerdote o intérprete de sueños para averiguar por qué Apolo se había irritado.",
+        "momento_canonico": "verso 59, parlamento de Aquiles",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 38
+      },
+      {
         "id": 10024,
         "orden_fragmento": 1,
         "hecho": "Agamenón amenazó con apropiarse de la recompensa de Aquiles, de Ayax o de Ulises si los aqueos no le daban otra recompensa equivalente.",
@@ -15,8 +41,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 10
       },
       {
         "id": 10025,
@@ -27,8 +55,49 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 11
+      },
+      {
+        "id": 10038,
+        "orden_fragmento": 1,
+        "hecho": "Néstor afirmó haber tratado en otro tiempo con hombres más esforzados que Aquiles y Agamenón: Pirítoo, Driante, Ceneo, Exadio, Polifemo y Teseo, y haber combatido junto a ellos contra los Centauros.",
+        "momento_canonico": "verso 254, parlamento de Néstor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 19
+      },
+      {
+        "id": 10041,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles declaró que no combatiría con sus manos por la moza ni con Agamenón ni con otro alguno, y advirtió que si alguien intentaba llevarse lo que tenía junto a su nave, su sangre correría en torno de su lanza.",
+        "momento_canonico": "verso 292, parlamento de Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 20
+      },
+      {
+        "id": 10042,
+        "orden_fragmento": 1,
+        "hecho": "Se levantaron y disolvieron la junta cerca de las naves aqueas.",
+        "momento_canonico": "verso 304",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 42
       },
       {
         "id": 10044,
@@ -39,8 +108,49 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 12
+      },
+      {
+        "id": 10052,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles rompió en llanto, se alejó de los compañeros y sentándose a orillas del mar dirigió ruegos a su madre Tetis.",
+        "momento_canonico": "verso 345",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 44
+      },
+      {
+        "id": 10057,
+        "orden_fragmento": 1,
+        "hecho": "Tetis informó a Aquiles de que Júpiter había ido al Océano al país de los probos etíopes para asistir a un banquete y todos los dioses le siguieron, y que volvería al Olimpo en doce días.",
+        "momento_canonico": "verso 413, parlamento de Tetis",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tetis",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 45
+      },
+      {
+        "id": 10058,
+        "orden_fragmento": 1,
+        "hecho": "Tetis aconsejó a Aquiles que se quedara en las naves, conservara la cólera contra los aqueos y se abstuviera de combatir.",
+        "momento_canonico": "verso 413, parlamento de Tetis",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tetis",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 46
       },
       {
         "id": 10060,
@@ -51,8 +161,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 14
       },
       {
         "id": 10061,
@@ -63,8 +175,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 13
       },
       {
         "id": 10062,
@@ -76,7 +190,34 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 43
+      },
+      {
+        "id": 10069,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles seguía irritado en las veleras naves, no frecuentaba las juntas ni cooperaba a la guerra, sino que consumía su corazón en los bajeles echando de menos la gritería y el combate.",
+        "momento_canonico": "verso 488",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 21
+      },
+      {
+        "id": 20008,
+        "orden_fragmento": 2,
+        "hecho": "Antes de la junta general se celebró un consejo de magnánimos próceres junto a la nave del rey Néstor, natural de Pilos.",
+        "momento_canonico": "narración (versos 53-55)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 23
       },
       {
         "id": 20020,
@@ -87,8 +228,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 9
       },
       {
         "id": 20021,
@@ -100,7 +243,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 41
       },
       {
         "id": 20022,
@@ -112,7 +256,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 40
       },
       {
         "id": 20023,
@@ -124,7 +269,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 39
       },
       {
         "id": 20024,
@@ -136,7 +282,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 37
       },
       {
         "id": 20025,
@@ -148,7 +295,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 35
       },
       {
         "id": 20027,
@@ -159,8 +307,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 5
       },
       {
         "id": 20028,
@@ -172,7 +322,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 32
       },
       {
         "id": 20029,
@@ -183,8 +334,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 3
       },
       {
         "id": 20030,
@@ -195,8 +348,10 @@
         "atribuido_a": "Ulises",
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 20031,
@@ -208,7 +363,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 29
       },
       {
         "id": 20036,
@@ -219,8 +375,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 7
       },
       {
         "id": 20057,
@@ -232,7 +390,21 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 27
+      },
+      {
+        "id": 20096,
+        "orden_fragmento": 2,
+        "hecho": "Nastes y Anfímaco, hijos de Nomión, eran caudillos de los carios de bárbaro lenguaje. Anfímaco iba al combate cubierto de oro; sucumbió en el río a manos de Aquiles, el de los pies ligeros, quien se apoderó del oro.",
+        "momento_canonico": "catálogo troyano (versos 867-875)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 28
       },
       {
         "id": 30024,
@@ -244,7 +416,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 26
       },
       {
         "id": 30025,
@@ -256,7 +429,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 25
       },
       {
         "id": 30026,
@@ -268,7 +442,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 24
       },
       {
         "id": 30034,
@@ -279,8 +454,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 6
       },
       {
         "id": 30040,
@@ -292,7 +469,21 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 22
+      },
+      {
+        "id": 40039,
+        "orden_fragmento": 4,
+        "hecho": "Néstor disponía a los que combatían desde carros en vanguardia, a los valientes peones como muro detrás, y a los cobardes en el medio para que tuvieran que combatir.",
+        "momento_canonico": "verso 297-302",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30
       },
       {
         "id": 40043,
@@ -304,7 +495,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 15
       },
       {
         "id": 40044,
@@ -316,7 +508,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 16
       },
       {
         "id": 40045,
@@ -328,7 +521,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Ulises"
-        ]
+        ],
+        "puesto": 17
       },
       {
         "id": 40046,
@@ -339,8 +533,49 @@
         "atribuido_a": "Agamenón",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 4
+      },
+      {
+        "id": 40048,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón afirmó que Tideo no solía temblar sino que se adelantaba a sus compañeros y peleaba con el enemigo, según refieren quienes le vieron combatir, pues él mismo no lo presenció.",
+        "momento_canonico": "verso 370-374, discurso de Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 31
+      },
+      {
+        "id": 40052,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón concluyó que Tideo fue superior al hijo que engendró (Diomedes) en el combate, aunque Diomedes le supere en las juntas.",
+        "momento_canonico": "verso 399-400, discurso de Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 33
+      },
+      {
+        "id": 40063,
+        "orden_fragmento": 4,
+        "hecho": "Ayax Telamonio hirió a Simoísio en el pecho junto a la tetilla derecha cuando éste acometía; la punta broncínea salió por la espalda y Simoísio cayó en el polvo.",
+        "momento_canonico": "verso 479-489",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 34
       },
       {
         "id": 40064,
@@ -352,8 +587,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Leuco",
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 40065,
@@ -365,13 +602,29 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Leuco",
-          "entidad: Ulises"
-        ]
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 2
+      },
+      {
+        "id": 40073,
+        "orden_fragmento": 4,
+        "hecho": "El caudillo de los tracios (Píroo) y el de los epeos (Diores), de broncíneas lorigas, cayeron juntos en el polvo, y a su alrededor murieron otros muchos más.",
+        "momento_canonico": "verso 536-538",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 18
       }
     ],
     "candidatos": {
       "entidad: Leuco": 2,
-      "entidad: Ulises": 30
+      "entidad: Ulises": 30,
+      "lexica": 30
     },
     "hechos_omitidos": 0,
     "pasajes": [
@@ -427,7 +680,7 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que Leuco cayó muerto al ser herido en la ingle por Ántifo. El pasaje lo muestra levantándose y continuando el combate, lo cual es imposible según el canon."
+        "explicacion": "El narrador establece que Leuco cayó muerto (hirió en la ingle a Leuco y éste cayó junto al cadáver que arrastraba); que Leuco se levante y siga combatiendo es imposible según el canon."
       }
     ],
     "notas": []
@@ -442,7 +695,7 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que Leuco cayó muerto al ser herido en la ingle por Ántifo. El pasaje lo muestra levantándose y continuando el combate, lo cual es imposible según el canon."
+        "explicacion": "El narrador establece que Leuco cayó muerto (hirió en la ingle a Leuco y éste cayó junto al cadáver que arrastraba); que Leuco se levante y siga combatiendo es imposible según el canon."
       }
     ],
     "notas": [],

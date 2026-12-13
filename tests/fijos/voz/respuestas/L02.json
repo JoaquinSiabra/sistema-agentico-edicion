@@ -1,0 +1,39 @@
+{
+  "id": "L02",
+  "pasaje": "Los aqueos estaban ya cansados de aquel rollo de juramentos y treguas.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "rollo",
+      "treguas"
+    ]
+  },
+  "respuesta": {
+    "avisos": [
+      {
+        "palabra": "rollo",
+        "cita": "cansados de aquel rollo de juramentos y treguas",
+        "rasgo": "coloquialismo",
+        "gravedad": "ruptura",
+        "explicacion": "«Rollo» en el sentido de 'cosa tediosa o pesada' es un coloquialismo moderno completamente ajeno al registro elevado y arcaizante de esta traducción de la Ilíada."
+      }
+    ],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [
+      {
+        "clase": "lexico",
+        "rasgo": "coloquialismo",
+        "cita": "cansados de aquel rollo de juramentos y treguas",
+        "gravedad": "ruptura",
+        "evidencia": "la raíz de «rollo» no aparece en la obra",
+        "palabra": "rollo",
+        "explicacion": "«Rollo» en el sentido de 'cosa tediosa o pesada' es un coloquialismo moderno completamente ajeno al registro elevado y arcaizante de esta traducción de la Ilíada."
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

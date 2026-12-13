@@ -33,7 +33,7 @@ def contexto(cur, pasaje, orden=4, char=0, **opciones):
 
 
 def test_epiteto_o_forma_compartida_no_trae_entidades(cur):
-    ctx = contexto(cur, "Llegó el domador de caballos, valiente en la pelea.")
+    ctx = contexto(cur, "Llegó el domador de caballos, valiente en la pelea.", vias=("entidades",))
     assert ctx.candidatos == {} and ctx.hechos == []
     control = contexto(cur, "Llegó Cástor.")
     assert "entidad: Cástor" in control.candidatos
@@ -61,7 +61,8 @@ def test_entre_fragmentos_la_direccion_es_correcta(cur):
 
 
 def test_mismo_criterio_que_hechos_hasta_sin_limite_de_posicion(cur):
-    ctx = contexto(cur, "Pándaro hirió al rey de hombres Agamenón.", tope=10**6)
+    ctx = contexto(cur, "Pándaro hirió al rey de hombres Agamenón.", tope=10**6,
+                   vias=("entidades",))
     assert set(ctx.candidatos) == {"entidad: Agamenón", "entidad: Pándaro"}
     for origen, n in ctx.candidatos.items():
         termino = origen.removeprefix("entidad: ")

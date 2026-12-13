@@ -7,6 +7,58 @@
     "char": 11357,
     "hechos": [
       {
+        "id": 10010,
+        "orden_fragmento": 1,
+        "hecho": "Crises dirigió una plegaria al soberano Apolo, hijo de Latona, pidiéndole que los dánaos pagaran sus lágrimas con sus flechas.",
+        "momento_canonico": "verso 37, plegaria de Crises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 16
+      },
+      {
+        "id": 10011,
+        "orden_fragmento": 1,
+        "hecho": "Apolo escuchó la plegaria de Crises, descendió del Olimpo con el arco y el carcaj y disparó flechas mortíferas contra los aqueos, primero contra mulos y perros, luego contra hombres.",
+        "momento_canonico": "verso 43",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 18
+      },
+      {
+        "id": 10012,
+        "orden_fragmento": 1,
+        "hecho": "Durante nueve días volaron por el ejército las flechas de Apolo.",
+        "momento_canonico": "verso 53",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 19
+      },
+      {
+        "id": 10017,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles prometió proteger a Calcas con juramento por Apolo, afirmando que nadie le pondría las manos encima mientras él viviera, aunque hablara de Agamenón.",
+        "momento_canonico": "verso 84, parlamento de Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 21
+      },
+      {
         "id": 10026,
         "orden_fragmento": 1,
         "hecho": "Aquiles declaró que no había venido a pelear por los troyanos, pues los teucros nunca le habían causado daño personal, sino que seguía a Agamenón para vengar a Menelao y a él.",
@@ -15,8 +67,75 @@
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 9
+      },
+      {
+        "id": 10036,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles tiró a tierra el cetro tachonado con clavos de oro y tomó asiento.",
+        "momento_canonico": "verso 245",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 22
+      },
+      {
+        "id": 10069,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles seguía irritado en las veleras naves, no frecuentaba las juntas ni cooperaba a la guerra, sino que consumía su corazón en los bajeles echando de menos la gritería y el combate.",
+        "momento_canonico": "verso 488",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 24
+      },
+      {
+        "id": 20002,
+        "orden_fragmento": 2,
+        "hecho": "Júpiter ordenó al Sueño que dijera a Agamenón que armara a los aqueos y los lanzara al ataque, pues ahora podría tomar Troya porque los inmortales ya no están discordes tras ser persuadidos por Juno.",
+        "momento_canonico": "discurso de Júpiter al Sueño (versos 8-15)",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 26
+      },
+      {
+        "id": 20004,
+        "orden_fragmento": 2,
+        "hecho": "El Sueño, transfigurado en Néstor, repitió a Agamenón el mensaje de Júpiter: que armara a los aqueos y los sacara al combate, pues podría tomar Troya porque los inmortales ya no están discordes por haberlos persuadido Juno.",
+        "momento_canonico": "discurso del Sueño a Agamenón (versos 23-34)",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Sueño",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 28
+      },
+      {
+        "id": 20006,
+        "orden_fragmento": 2,
+        "hecho": "Al despertar, Agamenón vistió una túnica fina, hermosa y nueva; se echó el gran manto, calzó bellas sandalias, colgó del hombro la espada tachonada con argénteos clavos y tomó el imperecedero cetro de su padre.",
+        "momento_canonico": "narración tras el despertar de Agamenón (versos 41-47)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30
       },
       {
         "id": 20036,
@@ -27,8 +146,36 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 10
+      },
+      {
+        "id": 20047,
+        "orden_fragmento": 2,
+        "hecho": "Los atenienses, pueblo del magnánimo Erecteo criado por Minerva hija de Júpiter, tenían por jefe a Menesteo, hijo de Peteo; ningún hombre sabía como él ordenar en batalla a los combatientes en carros y los peones armados, excepto Néstor. Cincuenta negras naves le seguían.",
+        "momento_canonico": "catálogo de las naves (versos 546-556)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 33
+      },
+      {
+        "id": 20049,
+        "orden_fragmento": 2,
+        "hecho": "Los de Argos y sus ciudades aledañas eran acaudillados por Diomedes, valiente en la pelea, Esténelo y Euríalo; jefe supremo era Diomedes. Ochenta negras naves les seguían.",
+        "momento_canonico": "catálogo de las naves (versos 559-568)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 35
       },
       {
         "id": 20051,
@@ -39,8 +186,114 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 11
+      },
+      {
+        "id": 20056,
+        "orden_fragmento": 2,
+        "hecho": "Los de Duliquio y las sagradas islas Equinas eran mandados por Meges Filida, igual a Marte; cuarenta negras naves le seguían.",
+        "momento_canonico": "catálogo de las naves (versos 625-630)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 38
+      },
+      {
+        "id": 20057,
+        "orden_fragmento": 2,
+        "hecho": "Ulises acaudillaba a los magnánimos cefalenios de Ítaca y otras islas y territorios; doce naves de rojas proas le seguían.",
+        "momento_canonico": "catálogo de las naves (versos 631-637)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 40
+      },
+      {
+        "id": 20058,
+        "orden_fragmento": 2,
+        "hecho": "Toante, hijo de Andremón, regía a los etolos; el rubio Meleagro ya había muerto y también el magnánimo Eneo; diéronse a Toante todos los poderes para que reinara sobre los etolos. Cuarenta negras naves le seguían.",
+        "momento_canonico": "catálogo de las naves (versos 638-644)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 42
+      },
+      {
+        "id": 20062,
+        "orden_fragmento": 2,
+        "hecho": "Los de Nísiro, Crápato, Caso, Cos y las islas Calidnas tenían por jefes a Fidipo y Ántifo, hijos del rey Tésalo Heraclida; treinta cóncavas naves les seguían.",
+        "momento_canonico": "catálogo de las naves (versos 676-680)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 43
+      },
+      {
+        "id": 20066,
+        "orden_fragmento": 2,
+        "hecho": "Tras la muerte de Protesilao, los ordenaba para el combate Podarces, vástago de Marte, hermano menor del animoso Protesilao e hijo del opulento Ificles Filácida. Cuarenta negras naves les seguían.",
+        "momento_canonico": "catálogo de las naves (versos 704-710)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 45
+      },
+      {
+        "id": 20069,
+        "orden_fragmento": 2,
+        "hecho": "De los de Trica, Itoma y Ecalia eran capitanes Podalirio y Macaón, hijos de Esculapio y excelentes médicos; treinta cóncavas naves les seguían.",
+        "momento_canonico": "catálogo de las naves (versos 729-733)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 47
+      },
+      {
+        "id": 20070,
+        "orden_fragmento": 2,
+        "hecho": "Eurípilo, hijo preclaro de Evemón, mandaba a los de Ormenio y sus ciudades; cuarenta negras naves le seguían.",
+        "momento_canonico": "catálogo de las naves (versos 734-737)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 49
+      },
+      {
+        "id": 20071,
+        "orden_fragmento": 2,
+        "hecho": "Polipetes, hijo de Pirítoo y nieto de Júpiter, era caudillo de los de Argisa y sus ciudades; compartía el mando con Leonteo. Cuarenta negras naves les seguían. Pirítoo engendró a Polipetes el mismo día en que castigó a los hirsutos Centauros, los echó del Pelión y los obligó a retirarse.",
+        "momento_canonico": "catálogo de las naves (versos 738-747)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 51
       },
       {
         "id": 30002,
@@ -52,7 +305,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 57
       },
       {
         "id": 30003,
@@ -64,7 +318,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 56
       },
       {
         "id": 30005,
@@ -76,7 +331,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 55
       },
       {
         "id": 30009,
@@ -88,7 +344,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 54
       },
       {
         "id": 30010,
@@ -100,7 +357,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 53
       },
       {
         "id": 30016,
@@ -112,7 +370,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 52
       },
       {
         "id": 30025,
@@ -124,7 +383,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 50
       },
       {
         "id": 30026,
@@ -136,7 +396,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 48
       },
       {
         "id": 30028,
@@ -148,7 +409,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 46
       },
       {
         "id": 30032,
@@ -160,7 +422,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 44
       },
       {
         "id": 30035,
@@ -171,8 +434,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 30038,
@@ -184,7 +449,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 41
       },
       {
         "id": 30042,
@@ -196,7 +462,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 39
       },
       {
         "id": 30043,
@@ -208,7 +475,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 37
       },
       {
         "id": 30044,
@@ -220,7 +488,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 36
       },
       {
         "id": 30045,
@@ -232,7 +501,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 34
       },
       {
         "id": 30046,
@@ -244,7 +514,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 32
       },
       {
         "id": 30049,
@@ -256,7 +527,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 31
       },
       {
         "id": 30052,
@@ -268,7 +540,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 29
       },
       {
         "id": 30053,
@@ -280,7 +553,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 27
       },
       {
         "id": 30056,
@@ -292,7 +566,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 25
       },
       {
         "id": 30057,
@@ -304,7 +579,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 23
       },
       {
         "id": 40001,
@@ -316,7 +592,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 12
       },
       {
         "id": 40002,
@@ -328,7 +605,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 13
       },
       {
         "id": 40015,
@@ -339,8 +617,10 @@
         "atribuido_a": "Minerva",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 3
       },
       {
         "id": 40019,
@@ -351,8 +631,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 40020,
@@ -363,8 +645,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 2
       },
       {
         "id": 40021,
@@ -375,8 +659,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 40022,
@@ -388,7 +674,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 14
       },
       {
         "id": 40023,
@@ -399,8 +686,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 5
       },
       {
         "id": 40024,
@@ -412,7 +701,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 15
       },
       {
         "id": 40026,
@@ -424,7 +714,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 17
       },
       {
         "id": 40027,
@@ -435,8 +726,10 @@
         "atribuido_a": "Menelao",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 7
       },
       {
         "id": 40028,
@@ -448,7 +741,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 20
       },
       {
         "id": 40030,
@@ -459,12 +753,15 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 6
       }
     ],
     "candidatos": {
-      "entidad: Menelao": 38
+      "entidad: Menelao": 38,
+      "lexica": 30
     },
     "hechos_omitidos": 0,
     "pasajes": [
@@ -520,7 +817,7 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que Macaón ya arrancó la flecha del cíngulo de Menelao antes del punto de inserción. El pasaje nuevo afirma que la flecha seguía clavada y que nadie se había atrevido a arrancarla, lo cual es imposible."
+        "explicacion": "El narrador establece que Macaón ya arrancó la flecha del cíngulo de Menelao antes del punto de inserción, por lo que es imposible que la flecha siga clavada en ese momento."
       }
     ],
     "notas": []
@@ -535,7 +832,7 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que Macaón ya arrancó la flecha del cíngulo de Menelao antes del punto de inserción. El pasaje nuevo afirma que la flecha seguía clavada y que nadie se había atrevido a arrancarla, lo cual es imposible."
+        "explicacion": "El narrador establece que Macaón ya arrancó la flecha del cíngulo de Menelao antes del punto de inserción, por lo que es imposible que la flecha siga clavada en ese momento."
       }
     ],
     "notas": [],

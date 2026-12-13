@@ -1,0 +1,37 @@
+{
+  "id": "C03",
+  "pasaje": "104 Así dijo Minerva. El insensato se dejó persuadir, y asió en seguida el pulido arco hecho con las astas de un lascivo buco montés, á quien él acechara é hiriera en el pecho cuando saltaba de un peñasco: el animal cayó de espaldas en la roca, y sus cuernos de dieciséis palmos fueron ajustados y pulidos por hábil artífice y adornados con anillos de oro. Pándaro tendió el arco, bajándolo é inclinándolo al suelo, y sus valientes amigos le cubrieron con los escudos, para que los belicosos aqueos no arremetieran contra él antes que Menelao, aguerrido hijo de Atreo, fuese herido. Destapó el carcaj y sacó una flecha nueva, alada, causadora de acerbos dolores; adaptó á la cuerda del arco la amarga saeta, y votó á Apolo Licio sacrificarle una hecatombe perfecta de corderos primogénitos cuando volviera á su patria, la sagrada ciudad de Zelea. Y cogiendo á la vez las plumas y el bovino nervio, tiró hacia su pecho y acercó la punta de hierro al arco. Armado así, rechinó el gran arco circular, crujió la cuerda, y saltó la puntiaguda flecha deseosa de volar sobre la multitud.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "pulido",
+      "astas",
+      "lascivo",
+      "buco",
+      "acechara",
+      "animal",
+      "cuernos",
+      "dieciséis",
+      "palmos",
+      "pulidos",
+      "inclinándolo",
+      "Destapó",
+      "causadora",
+      "acerbos",
+      "adaptó",
+      "bovino",
+      "rechinó",
+      "circular"
+    ]
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "C04",
+  "pasaje": "207 Así dijo, y Macaón sintió que en el pecho se le conmovía el ánimo. Atravesaron, hendiendo por la gente, el espacioso campamento de los aqueos; y llegando al lugar donde fué herido el rubio Menelao (éste aparecía como un dios entre los principales caudillos que en torno de él se habían congregado), Macaón arrancó la flecha del ajustado cíngulo; pero al tirar de ella, rompiéronse las plumas, y entonces desató el vistoso cinturón y quitó la faja y la chapa que hiciera el broncista. Tan pronto como vió la herida causada por la cruel saeta, chupó la sangre y aplicó con pericia drogas calmantes que á su padre había dado Quirón en prueba de amistad.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "hendiendo",
+      "congregado",
+      "cíngulo",
+      "rompiéronse",
+      "desató",
+      "vistoso",
+      "chupó",
+      "calmantes"
+    ]
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

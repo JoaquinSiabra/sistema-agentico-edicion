@@ -85,8 +85,8 @@ puesto del hecho esperado en casi todos los casos. La de entorno también
 resuelve S11, pero duplica el contexto y hunde los hechos buenos (S02:
 del puesto 6 al 38). **Decisión: por defecto, entidades + léxica con tope
 60** (peor puesto 13, así que el tope no deja fuera ningún caso). La vía de
-entorno queda disponible, sin usar por defecto. Pendiente: la comprobación
-con la API de la sección siguiente.
+entorno queda disponible, sin usar por defecto. La comprobación con la API
+de la sección siguiente lo confirma.
 
 ## Comprobación final con la API (mínima)
 
@@ -97,6 +97,35 @@ conjunto de hechos en el contexto coincide con el de su respuesta grabada
 (`tests/fijos/continuidad/respuestas/`) reutiliza esa respuesta en vez de
 llamar al modelo, y el informe dice cuántas llamadas se hicieron. El
 umbral del agente no cambia (≥ 13/16, ≤ 1 aviso en controles y trampas).
+
+### Resultado (2026-12-13)
+
+El contexto cambió en los 27 casos (el tope bajó de 200 a 60 y la vía
+léxica añade hechos a todos), así que se hicieron las 27 llamadas. Las
+respuestas sustituyen a las de la v1 en `tests/fijos/continuidad/respuestas/`.
+
+| | v1 (entidades, 200) | Híbrido (entidades + léxica, 60) | Umbral |
+|---|---|---|---|
+| Detectadas | 14/16 | **15/16** | ≥ 13/16 |
+| Avisos en controles y trampas | 0 | **1** | ≤ 1 |
+| Cobertura del contexto | 15/16 | 16/16 | — |
+| Gravedad correcta | — | 15/15 | — |
+| Dirección correcta | — | 13/15 | — |
+
+Cumple, con los avisos en el límite. S11 (la espada rota), que en la v1
+fallaba por el buscador, ahora llega por la vía léxica y se detecta. Fallos:
+
+- **S03, del agente**: el hecho esperado llegó al contexto (puesto 13 de
+  60) y no lo citó.
+- **C02, aviso falso**: el pasaje sitúa a Helena en la torre y el agente lo
+  contrapone al hecho 3.15 (Helena teje en el palacio). Son dos momentos
+  distintos de la misma escena.
+- **D01 y D02, dirección equivocada**: se detectan, pero con la dirección
+  cambiada.
+
+C02, D01 y D02 dependen de la posición en caracteres de cada hecho: sin
+ella, dentro del mismo canto no se sabe si un hecho va antes o después del
+punto de inserción. Es la decisión pendiente sobre `extraer_canon.py`.
 
 ## Pruebas
 

@@ -1,0 +1,53 @@
+{
+  "id": "N02",
+  "pasaje": "Fue Diomedes quien dio la señal, y los argivos avanzaron en silencio.",
+  "medida": {
+    "avisos_norma": [
+      {
+        "clase": "norma",
+        "rasgo": "ortografía",
+        "cita": "Fue",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «fué» 31 veces y «fue» 0",
+        "palabra": null,
+        "explicacion": ""
+      },
+      {
+        "clase": "norma",
+        "rasgo": "ortografía",
+        "cita": "dio",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «dió» 13 veces y «dio» 0",
+        "palabra": null,
+        "explicacion": ""
+      }
+    ],
+    "candidatos": []
+  },
+  "respuesta": {},
+  "informe": {
+    "avisos": [
+      {
+        "clase": "norma",
+        "rasgo": "ortografía",
+        "cita": "Fue",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «fué» 31 veces y «fue» 0",
+        "palabra": null,
+        "explicacion": ""
+      },
+      {
+        "clase": "norma",
+        "rasgo": "ortografía",
+        "cita": "dio",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «dió» 13 veces y «dio» 0",
+        "palabra": null,
+        "explicacion": ""
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 0
+  }
+}

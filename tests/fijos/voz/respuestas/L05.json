@@ -1,0 +1,38 @@
+{
+  "id": "L05",
+  "pasaje": "Los teucros se retiraron varios kilómetros hacia la ciudad.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "kilómetros"
+    ]
+  },
+  "respuesta": {
+    "avisos": [
+      {
+        "palabra": "kilómetros",
+        "cita": "Los teucros se retiraron varios kilómetros hacia la ciudad.",
+        "rasgo": "anacronismo",
+        "gravedad": "ruptura",
+        "explicacion": "El kilómetro es una unidad métrica decimal establecida en el siglo XVIII; en el mundo homérico las distancias se expresan con referencias como un tiro de piedra o similares, como ocurre en el texto anterior al punto de inserción."
+      }
+    ],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [
+      {
+        "clase": "lexico",
+        "rasgo": "anacronismo",
+        "cita": "Los teucros se retiraron varios kilómetros hacia la ciudad.",
+        "gravedad": "ruptura",
+        "evidencia": "la raíz de «kilómetros» no aparece en la obra",
+        "palabra": "kilómetros",
+        "explicacion": "El kilómetro es una unidad métrica decimal establecida en el siglo XVIII; en el mundo homérico las distancias se expresan con referencias como un tiro de piedra o similares, como ocurre en el texto anterior al punto de inserción."
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "L06",
+  "pasaje": "Al cabo de pocos minutos, los heraldos volvieron con los corderos.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "minutos"
+    ]
+  },
+  "respuesta": {
+    "avisos": [
+      {
+        "palabra": "minutos",
+        "cita": "Al cabo de pocos minutos, los heraldos volvieron con los corderos.",
+        "rasgo": "anacronismo",
+        "gravedad": "extrañeza",
+        "explicacion": "La medición del tiempo en minutos es ajena al mundo homérico y a la voz arcaizante de esta traducción, que emplea fórmulas como «al punto» o referencias imprecisas al tiempo."
+      }
+    ],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [
+      {
+        "clase": "lexico",
+        "rasgo": "anacronismo",
+        "cita": "Al cabo de pocos minutos, los heraldos volvieron con los corderos.",
+        "gravedad": "extrañeza",
+        "evidencia": "la raíz de «minutos» no aparece en la obra",
+        "palabra": "minutos",
+        "explicacion": "La medición del tiempo en minutos es ajena al mundo homérico y a la voz arcaizante de esta traducción, que emplea fórmulas como «al punto» o referencias imprecisas al tiempo."
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

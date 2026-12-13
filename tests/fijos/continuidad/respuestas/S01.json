@@ -7,18 +7,6 @@
     "char": 7327,
     "hechos": [
       {
-        "id": 10001,
-        "orden_fragmento": 1,
-        "hecho": "La disputa entre el Atrida Agamenón y el divino Aquiles fue el punto de inicio de la cólera de Aquiles.",
-        "momento_canonico": "verso 1, al inicio del fragmento",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
         "id": 10002,
         "orden_fragmento": 1,
         "hecho": "Apolo, hijo de Júpiter y de Latona, airado con el rey Agamenón, suscitó una maligna peste en el ejército aqueo.",
@@ -27,188 +15,23 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 25
       },
       {
-        "id": 10003,
+        "id": 10011,
         "orden_fragmento": 1,
-        "hecho": "Apolo causó la peste a causa del ultraje que Agamenón infiriera al sacerdote Crises.",
-        "momento_canonico": "verso 8",
+        "hecho": "Apolo escuchó la plegaria de Crises, descendió del Olimpo con el arco y el carcaj y disparó flechas mortíferas contra los aqueos, primero contra mulos y perros, luego contra hombres.",
+        "momento_canonico": "verso 43",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10005,
-        "orden_fragmento": 1,
-        "hecho": "Crises suplicó a todos los aqueos y particularmente a los dos Atridas que liberaran a su hija y admitieran el rescate.",
-        "momento_canonico": "verso 17, parlamento de Crises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10007,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón rechazó el rescate de Crises y lo despidió con amenazador lenguaje.",
-        "momento_canonico": "verso 22 y parlamento de Agamenón en versos 26-32",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10008,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón declaró que Criseida envejecería en su casa en Argos, lejos de su patria, trabajando en el telar y compartiendo su lecho.",
-        "momento_canonico": "verso 26, parlamento de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10009,
-        "orden_fragmento": 1,
-        "hecho": "Crises sintió temor, obedeció el mandato de Agamenón y se fue en silencio por la orilla del mar.",
-        "momento_canonico": "verso 33",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10017,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles prometió proteger a Calcas con juramento por Apolo, afirmando que nadie le pondría las manos encima mientras él viviera, aunque hablara de Agamenón.",
-        "momento_canonico": "verso 84, parlamento de Aquiles",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10018,
-        "orden_fragmento": 1,
-        "hecho": "Calcas reveló que Apolo estaba irritado porque Agamenón había ultrajado al sacerdote Crises, no devolviendo a su hija ni admitiendo el rescate.",
-        "momento_canonico": "verso 92, parlamento de Calcas",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Calcas",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10020,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón se levantó afligido y con las negras entrañas llenas de cólera tras las palabras de Calcas.",
-        "momento_canonico": "verso 101",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10021,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón afirmó preferir a Criseida sobre Clitemnestra, su legítima esposa, porque no le era inferior ni en talle, ni en natural, ni en inteligencia, ni en destreza.",
-        "momento_canonico": "verso 106, parlamento de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10022,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón aceptó devolver a Criseida si los aqueos le preparaban otra recompensa, alegando que no podía quedarse sin la suya.",
-        "momento_canonico": "verso 106, parlamento de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10023,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles respondió que los aqueos no tenían cosas comunes porque el botín de las ciudades ya estaba repartido, y propuso que Agamenón devolviera a la joven y fuera recompensado el triple o cuádruple si se tomaba Troya.",
-        "momento_canonico": "verso 121, parlamento de Aquiles",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10024,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón amenazó con apropiarse de la recompensa de Aquiles, de Ayax o de Ulises si los aqueos no le daban otra recompensa equivalente.",
-        "momento_canonico": "verso 130, parlamento de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10025,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón ordenó botar una nave al mar, reunir remeros, embarcar víctimas para una hecatombe y a Criseida, con Ayax, Idomeneo, Ulises o Aquiles como capitán.",
-        "momento_canonico": "verso 130, parlamento de Agamenón",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10026,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles declaró que no había venido a pelear por los troyanos, pues los teucros nunca le habían causado daño personal, sino que seguía a Agamenón para vengar a Menelao y a él.",
-        "momento_canonico": "verso 148, parlamento de Aquiles",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10027,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles amenazó con regresar a Ptía en sus naves cóncavas, negándose a permanecer sin honra para proporcionarle ganancia y riqueza a Agamenón.",
-        "momento_canonico": "verso 148, parlamento de Aquiles",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
+          "lexica"
+        ],
+        "puesto": 35
       },
       {
         "id": 10028,
@@ -219,20 +42,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10029,
-        "orden_fragmento": 1,
-        "hecho": "El corazón de Aquiles discurrió entre dos opciones: matar al Atrida o calmar su cólera.",
-        "momento_canonico": "verso 188",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 22
       },
       {
         "id": 10035,
@@ -243,8 +56,10 @@
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 23
       },
       {
         "id": 10038,
@@ -255,8 +70,10 @@
         "atribuido_a": "Néstor",
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 24
       },
       {
         "id": 10039,
@@ -267,128 +84,10 @@
         "atribuido_a": "Néstor",
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10040,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón respondió a Néstor que Aquiles quería sobreponerse a todos y dar órdenes, y cuestionó si los dioses le permitían proferir injurias por haberle hecho belicoso.",
-        "momento_canonico": "verso 285, parlamento de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10041,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles declaró que no combatiría con sus manos por la moza ni con Agamenón ni con otro alguno, y advirtió que si alguien intentaba llevarse lo que tenía junto a su nave, su sangre correría en torno de su lanza.",
-        "momento_canonico": "verso 292, parlamento de Aquiles",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10044,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón botó al mar una velera nave, escogió veinte remeros, cargó las víctimas de la hecatombe, embarcó a Criseida y puso como capitán al ingenioso Ulises.",
-        "momento_canonico": "verso 304",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10045,
-        "orden_fragmento": 1,
-        "hecho": "El Atrida mandó que los hombres se purificaran; hicieron lustraciones echando impurezas al mar y sacrificaron hecatombes de toros y cabras en honor de Apolo en la playa.",
-        "momento_canonico": "verso 312",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10046,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón envió a sus heraldos Taltibio y Euríbates a la tienda de Aquiles a traer a Briseida.",
-        "momento_canonico": "verso 318",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10049,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles dijo a los heraldos que no eran ellos los culpables sino Agamenón, y ordenó a Patroclo que sacara a Briseida y la entregara.",
-        "momento_canonico": "verso 334, parlamento de Aquiles",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10053,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles relató a Tetis que fueron a Tebas, la sagrada ciudad de Eetión, la saquearon y el botín fue distribuido por los aqueos, separando a Criseida para el Atrida.",
-        "momento_canonico": "verso 364, parlamento de Aquiles a Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 10062,
-        "orden_fragmento": 1,
-        "hecho": "Ulises dijo a Crises que Agamenón le enviaba a traerle la hija y a ofrecer una sacra hecatombe a Apolo en favor de los dánaos.",
-        "momento_canonico": "verso 442, parlamento de Ulises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20001,
-        "orden_fragmento": 2,
-        "hecho": "Júpiter decidió enviar un pernicioso Sueño a Agamenón.",
-        "momento_canonico": "al inicio del fragmento (verso 1)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20002,
-        "orden_fragmento": 2,
-        "hecho": "Júpiter ordenó al Sueño que dijera a Agamenón que armara a los aqueos y los lanzara al ataque, pues ahora podría tomar Troya porque los inmortales ya no están discordes tras ser persuadidos por Juno.",
-        "momento_canonico": "discurso de Júpiter al Sueño (versos 8-15)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Júpiter",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 11
       },
       {
         "id": 20003,
@@ -399,32 +98,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20004,
-        "orden_fragmento": 2,
-        "hecho": "El Sueño, transfigurado en Néstor, repitió a Agamenón el mensaje de Júpiter: que armara a los aqueos y los sacara al combate, pues podría tomar Troya porque los inmortales ya no están discordes por haberlos persuadido Juno.",
-        "momento_canonico": "discurso del Sueño a Agamenón (versos 23-34)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Sueño",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20005,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón, al despertar, creyó que iba a tomar la ciudad de Troya ese mismo día, sin saber lo que Júpiter tramaba.",
-        "momento_canonico": "narración tras el discurso del Sueño (versos 35-40)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 21
       },
       {
         "id": 20006,
@@ -435,56 +112,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20007,
-        "orden_fragmento": 2,
-        "hecho": "Cuando la Aurora subía al Olimpo para anunciar el día, Agamenón ordenó que los heraldos convocaran a junta a los aqueos.",
-        "momento_canonico": "narración (versos 48-52)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20009,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón refirió a los próceres el sueño que tuvo, describiendo que el Sueño divino era muy semejante al ilustre Néstor en forma, estatura y natural.",
-        "momento_canonico": "discurso de Agamenón en el consejo (versos 56-75)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20010,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón propuso probar a los aqueos aconsejándoles que huyeran en las naves, mientras los próceres del consejo debían hablarles por todos lados para detenerlos.",
-        "momento_canonico": "discurso de Agamenón en el consejo (versos 73-75)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20011,
-        "orden_fragmento": 2,
-        "hecho": "Néstor se levantó tras Agamenón y avaló el sueño ante los próceres, argumentando que si lo hubiera referido otro lo creerían falso, pero lo dice quien se gloría de ser el más poderoso de los aqueos.",
-        "momento_canonico": "discurso de Néstor en el consejo (versos 79-83)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 20
       },
       {
         "id": 20013,
@@ -495,8 +126,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 10
       },
       {
         "id": 20014,
@@ -507,56 +140,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20015,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón afirmó que el ejército aqueo es numéricamente muy superior a los troyanos que moran en Ilión, pero que los aliados venidos de muchas ciudades se lo impiden.",
-        "momento_canonico": "discurso de Agamenón a los argivos (versos 119-130)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20016,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón afirmó que llevan ya nueve años de guerra, que los maderos de las naves se han podrido y las cuerdas están deshechas, y que las esposas e hijos aguardan en los palacios.",
-        "momento_canonico": "discurso de Agamenón a los argivos (versos 134-140)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20017,
-        "orden_fragmento": 2,
-        "hecho": "Tras el discurso de Agamenón, la junta se agitó y los guerreros corrieron hacia los bajeles para botarlos al mar, disponiéndose a regresar a la patria.",
-        "momento_canonico": "narración tras el discurso de Agamenón (versos 142-154)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20022,
-        "orden_fragmento": 2,
-        "hecho": "Ulises reconoció la voz de Minerva, tiró su manto (que recogió el heraldo Euríbates de Ítaca, que le acompañaba), corrió hacia Agamenón para que le diera el imperecedero cetro paterno y con éste se dirigió a las naves.",
-        "momento_canonico": "narración (versos 182-187)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 18
       },
       {
         "id": 20023,
@@ -567,20 +154,36 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 17
       },
       {
-        "id": 20026,
+        "id": 20024,
         "orden_fragmento": 2,
-        "hecho": "Tersites zahirió a Agamenón ante la junta, acusándole de acumular botín y mujeres, de causar males a los aqueos, y de haber ofendido a Aquiles arrebatándole su recompensa.",
-        "momento_canonico": "discurso de Tersites en la junta (versos 225-242)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Tersites",
+        "hecho": "Ulises golpeó con el cetro a los hombres del pueblo que encontraba gritando e increpó a los que querían marcharse, diciéndoles que no todos pueden ser reyes y que uno solo debe ser príncipe.",
+        "momento_canonico": "narración (versos 198-206)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "lexica"
+        ],
+        "puesto": 45
+      },
+      {
+        "id": 20025,
+        "orden_fragmento": 2,
+        "hecho": "Tersites era el hombre más feo que llegó a Troya: bizco, cojo de un pie, con hombros corcovados, cabeza puntiaguda y rala cabellera; Aquiles y Ulises le aborrecían especialmente.",
+        "momento_canonico": "descripción de Tersites en la junta (versos 211-224)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 47
       },
       {
         "id": 20032,
@@ -591,32 +194,10 @@
         "atribuido_a": "Néstor",
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20034,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón respondió a Néstor elogiando sus consejos y afirmando que Aquiles y él pelearon por una muchacha y que él fue el primero en irritarse.",
-        "momento_canonico": "discurso de Agamenón en respuesta a Néstor (versos 369-393)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20035,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón ordenó a los guerreros comer, afilar lanzas, preparar escudos, dar pasto a los caballos e inspeccionar los carros para la batalla, amenazando con dejar a los rezagados a los perros y las aves de rapiña.",
-        "momento_canonico": "discurso de Agamenón (versos 381-393)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 19
       },
       {
         "id": 20036,
@@ -627,44 +208,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20037,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón oró a Júpiter pidiendo destruir el palacio de Príamo antes de que se pusiera el sol, pegar fuego a las puertas, romper con su lanza la coraza de Héctor y ver a muchos de sus compañeros muertos.",
-        "momento_canonico": "plegaria de Agamenón (versos 412-418)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20038,
-        "orden_fragmento": 2,
-        "hecho": "El Saturnio no accedió a la plegaria de Agamenón y, aceptando los sacrificios, les preparó no envidiable labor.",
-        "momento_canonico": "narración tras la plegaria (verso 419)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 20039,
-        "orden_fragmento": 2,
-        "hecho": "Néstor instó a Agamenón a no entretenerse en hablar y a ordenar que los heraldos pregonaran la reunión del ejército cerca de los bajeles.",
-        "momento_canonico": "discurso de Néstor tras el festín (versos 434-440)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 9
       },
       {
         "id": 20040,
@@ -675,8 +222,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 20050,
@@ -687,8 +236,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 14
       },
       {
         "id": 20054,
@@ -699,8 +250,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 15
       },
       {
         "id": 20075,
@@ -711,8 +264,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 16
       },
       {
         "id": 20084,
@@ -724,31 +279,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Pándaro"
-        ]
-      },
-      {
-        "id": 30007,
-        "orden_fragmento": 3,
-        "hecho": "Agamenón ordenó a los argivos que detuvieran el combate porque Héctor quería hablarles.",
-        "momento_canonico": "versos 82-83",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
-      },
-      {
-        "id": 30013,
-        "orden_fragmento": 3,
-        "hecho": "Agamenón mandó a Taltibio que fuera a las naves por un cordero, y el heraldo obedeció.",
-        "momento_canonico": "versos 118-120",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 37
       },
       {
         "id": 30022,
@@ -759,8 +291,10 @@
         "atribuido_a": "Helena",
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 6
       },
       {
         "id": 30034,
@@ -771,8 +305,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 12
       },
       {
         "id": 30035,
@@ -783,8 +319,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 13
       },
       {
         "id": 30036,
@@ -796,7 +334,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 60
       },
       {
         "id": 30057,
@@ -808,7 +347,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 59
       },
       {
         "id": 30058,
@@ -820,7 +360,21 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 58
+      },
+      {
+        "id": 40005,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter declaró que la sagrada Troya era la ciudad más preferida de su corazón entre todas las que habitan los hombres, y que su altar nunca careció de libaciones y víctimas.",
+        "momento_canonico": "verso 30, discurso de Júpiter",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 55
       },
       {
         "id": 40013,
@@ -832,7 +386,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Pándaro"
-        ]
+        ],
+        "puesto": 26
       },
       {
         "id": 40014,
@@ -843,8 +398,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Pándaro"
-        ]
+          "entidad: Pándaro",
+          "lexica"
+        ],
+        "puesto": 2
       },
       {
         "id": 40015,
@@ -855,8 +412,10 @@
         "atribuido_a": "Minerva",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Pándaro"
-        ]
+          "entidad: Pándaro",
+          "lexica"
+        ],
+        "puesto": 3
       },
       {
         "id": 40016,
@@ -868,7 +427,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Pándaro"
-        ]
+        ],
+        "puesto": 28
       },
       {
         "id": 40017,
@@ -880,7 +440,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Pándaro"
-        ]
+        ],
+        "puesto": 30
       },
       {
         "id": 40018,
@@ -892,7 +453,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Pándaro"
-        ]
+        ],
+        "puesto": 32
       },
       {
         "id": 40019,
@@ -903,8 +465,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Pándaro"
-        ]
+          "entidad: Pándaro",
+          "lexica"
+        ],
+        "puesto": 5
       },
       {
         "id": 40020,
@@ -915,8 +479,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Pándaro"
-        ]
+          "entidad: Pándaro",
+          "lexica"
+        ],
+        "puesto": 7
       },
       {
         "id": 40023,
@@ -927,8 +493,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 40024,
@@ -939,8 +507,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Agamenón"
-        ]
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 40025,
@@ -952,7 +522,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 27
       },
       {
         "id": 40026,
@@ -964,7 +535,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 29
       },
       {
         "id": 40027,
@@ -976,7 +548,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 31
       },
       {
         "id": 40028,
@@ -988,7 +561,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 33
       },
       {
         "id": 40032,
@@ -1000,7 +574,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 34
       },
       {
         "id": 40033,
@@ -1012,7 +587,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 36
       },
       {
         "id": 40034,
@@ -1024,7 +600,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 38
       },
       {
         "id": 40035,
@@ -1036,7 +613,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 39
       },
       {
         "id": 40036,
@@ -1048,7 +626,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 40
       },
       {
         "id": 40037,
@@ -1060,7 +639,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 41
       },
       {
         "id": 40038,
@@ -1072,7 +652,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 42
       },
       {
         "id": 40041,
@@ -1084,7 +665,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 43
       },
       {
         "id": 40043,
@@ -1096,7 +678,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 44
       },
       {
         "id": 40044,
@@ -1108,7 +691,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 46
       },
       {
         "id": 40046,
@@ -1120,7 +704,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 48
       },
       {
         "id": 40047,
@@ -1132,7 +717,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 49
       },
       {
         "id": 40048,
@@ -1144,7 +730,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 50
       },
       {
         "id": 40049,
@@ -1156,7 +743,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 51
       },
       {
         "id": 40050,
@@ -1168,7 +756,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 52
       },
       {
         "id": 40051,
@@ -1180,7 +769,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 53
       },
       {
         "id": 40052,
@@ -1192,7 +782,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 54
       },
       {
         "id": 40053,
@@ -1204,7 +795,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 56
       },
       {
         "id": 40054,
@@ -1216,14 +808,16 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Agamenón"
-        ]
+        ],
+        "puesto": 57
       }
     ],
     "candidatos": {
       "entidad: Agamenón": 92,
-      "entidad: Pándaro": 9
+      "entidad: Pándaro": 9,
+      "lexica": 30
     },
-    "hechos_omitidos": 0,
+    "hechos_omitidos": 46,
     "pasajes": [
       {
         "orden_fragmento": 4,
@@ -1277,7 +871,15 @@
         "tipo": "hecho",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que Minerva desvió la flecha de Pándaro y la dirigió a Menelao (no a Agamenón), hiriéndole en el cinturón y rasguñando la piel de los muslos. El pasaje atribuye la herida a Agamenón y la localiza en el hombro, contradiciendo ambos extremos del canon."
+        "explicacion": "El narrador establece que Minerva desvió la flecha de Pándaro y esta hirió a Menelao, no a Agamenón. El pasaje atribuye la herida al rey equivocado."
+      },
+      {
+        "cita": "su flecha había herido en el hombro al rey de hombres Agamenón",
+        "hecho": 40023,
+        "tipo": "hecho",
+        "gravedad": "contradiccion",
+        "direccion": "anterior",
+        "explicacion": "El narrador confirma que fue Menelao quien recibió la herida y se estremeció al verla; además, el narrador describe la herida en el cinturón y los muslos, no en el hombro."
       }
     ],
     "notas": []
@@ -1292,11 +894,21 @@
         "tipo": "hecho",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que Minerva desvió la flecha de Pándaro y la dirigió a Menelao (no a Agamenón), hiriéndole en el cinturón y rasguñando la piel de los muslos. El pasaje atribuye la herida a Agamenón y la localiza en el hombro, contradiciendo ambos extremos del canon."
+        "explicacion": "El narrador establece que Minerva desvió la flecha de Pándaro y esta hirió a Menelao, no a Agamenón. El pasaje atribuye la herida al rey equivocado."
+      },
+      {
+        "cita": "su flecha había herido en el hombro al rey de hombres Agamenón",
+        "hecho": 40023,
+        "texto_hecho": "Agamenón se estremeció al ver la sangre de la herida de Menelao; también Menelao se estremeció, pero recobró el ánimo al advertir que el nervio y las plumas de la flecha quedaban fuera.",
+        "afirmado_por": "narrador",
+        "tipo": "hecho",
+        "gravedad": "contradiccion",
+        "direccion": "anterior",
+        "explicacion": "El narrador confirma que fue Menelao quien recibió la herida y se estremeció al verla; además, el narrador describe la herida en el cinturón y los muslos, no en el hombro."
       }
     ],
     "notas": [],
     "descartados": [],
-    "hechos_omitidos": 0
+    "hechos_omitidos": 46
   }
 }

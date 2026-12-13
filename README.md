@@ -46,8 +46,8 @@ discontinuo lo que todavía no:
      anterior en dos formas — la prosa de la obra troceada en pasajes de
      ~380 tokens y vectorizada (para recuperación semántica) y las fichas
      canónicas de la Fase 1, ambas con su posición en el orden de lectura.
-   - **Buscador del lector** *(implementado; su banco con base de datos,
-     sin ejecutar)*: `recuperar.consultar` da en una sola respuesta los
+   - **Buscador del lector** *(implementado; en su banco con base de
+     datos, 9 de 10 sin ninguna fuga)*: `recuperar.consultar` da en una sola respuesta los
      hechos más relevantes para una consulta y los pasajes más parecidos,
      con un **filtro anti-spoiler**: dado un punto de lectura, nunca
      devuelve nada posterior. Especificación en
@@ -72,9 +72,9 @@ discontinuo lo que todavía no:
      que contradice el canon, antes o después del punto de inserción. Solo
      un hecho del narrador puede fundar un aviso; lo que afirma un personaje
      da, como mucho, una nota. Usa el mismo modelo que el resto de fases.
-     En su banco de 27 casos (Cantos III y IV) detectó 14 de 16
-     contradicciones sin ningún aviso falso.
-   - **Voz y edición** *(implementado, v1; banco con API sin ejecutar)*:
+     En su banco de 27 casos (Cantos III y IV), con el buscador híbrido,
+     detectó 15 de 16 contradicciones con un aviso falso.
+   - **Voz y edición** *(implementado, v1)*:
      [`docs/agente_voz.md`](docs/agente_voz.md). Avisa de lo que se aparta
      de la voz de la obra, pero solo de lo que se puede medir en ella: las
      normas de la edición (en la Segalá, «á», «fué», el diálogo entre «»)
@@ -238,15 +238,19 @@ Exploratorio, documentado tal como es. El pipeline de extracción (Fases 0a,
 anti-spoiler están implementados y cubiertos por pruebas, comprobados con
 los Cantos I-IV de la Ilíada.
 
-El agente de Continuidad v1 funciona: en su banco detectó 14 de 16
-contradicciones sin ningún aviso falso. Su buscador híbrido se eligió
-midiendo la cobertura del contexto sin API, y por defecto usa entidades y
-búsqueda léxica con un tope de 60 hechos. Falta repetir con la API los
-casos del banco cuyo contexto cambió con ese buscador.
+Resultados de los bancos, con base de datos y API (diciembre de 2026):
 
-El agente de Voz y edición y el buscador del lector están escritos y
-probados en la suite rápida, a falta de ejecutar sus bancos con API y con
-base de datos. Siguen en diseño Estructura y ritmo y Crítica de conjunto.
+- **Continuidad** (buscador híbrido: entidades y búsqueda léxica, tope de
+  60 hechos): 15 de 16 contradicciones detectadas y 1 aviso falso en
+  controles y trampas. Cumple el umbral (≥ 13/16, ≤ 1 aviso), con los
+  avisos en el límite.
+- **Voz y edición**: normas 4/4, léxico 6/6 y ningún aviso en controles y
+  trampas. Cumple.
+- **Buscador del lector**: 9 de 10 en memoria y controles, sin ninguna
+  fuga. No cumple el umbral (10/10): el control E02c no llega (ver
+  [`docs/buscador_lector.md`](docs/buscador_lector.md)).
+
+Siguen en diseño Estructura y ritmo y Crítica de conjunto.
 
 ## Licencia
 
