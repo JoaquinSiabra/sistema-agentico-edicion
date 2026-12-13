@@ -86,6 +86,30 @@ necesita Postgres):
 | Fugas | 0 en los cuatro spoilers. Sin el límite, llegarían 5 de 5 en E01, 4 de 4 en E03 y 1 de 1 en E04: los spoilers son relevantes para la consulta, no casualidades |
 | Tamaño | De 0 a 107 hechos antes del tope; M02 trae 107 por el colectivo «aqueos» |
 
+### Resultado con base de datos (2026-12-13)
+
+Con las vías por defecto (entidades y léxica, tope 60):
+
+| | Resultado |
+|---|---|
+| Memoria | 6/6 |
+| Controles | 3/4: E02c no llega |
+| Parciales | P01 1/1; P02 0/2, como se esperaba |
+| Fugas | 0 |
+| Tamaño | De 4 a 60 hechos; M02 deja 49 fuera por el tope y aun así cubre (puesto 13) |
+
+**No cumple el umbral** (9 de 10 en memoria y controles). E02c es un fallo
+del buscador: la consulta («¿Quién rompió los juramentos de la tregua?»)
+no nombra a nadie, y los hechos esperados no comparten raíz con ella (4.10
+dice «contra lo jurado»: `jur` frente a `jurament`; 4.19 cuenta el disparo
+de Pándaro sin nombrar los juramentos). La vía léxica trae 4.25 y 4.33,
+que sí hablan de «violar los juramentos», pero los afirma Agamenón y no
+son los esperados.
+
+**Siguiente paso:** según «Fuera de alcance», la cobertura con entidades y
+léxica no llega al umbral, así que este es el caso que activa la vía
+semántica sobre hechos (embeddings por hecho). Queda sin implementar.
+
 ## Pruebas (a añadir a tests/SPECS.md)
 
 | Spec | Prueba |
