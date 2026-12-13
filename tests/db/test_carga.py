@@ -6,6 +6,7 @@ import shutil
 import psycopg2
 import pytest
 
+from almacen_prueba import FIJOS, FIJOS_III_IV, exports_de_prueba, obra_aparte
 from poblar_almacen import poblar
 
 pytestmark = pytest.mark.db
@@ -23,7 +24,8 @@ def huella(cur) -> dict:
         "fragmentos": "SELECT orden_fragmento, md5(texto) FROM fragmentos ORDER BY 1",
         "pasajes": """SELECT posicion_global, inicio_char, fin_char, md5(texto)
                       FROM pasajes ORDER BY posicion_global""",
-        "hechos": """SELECT posicion_global, hecho, atribucion_tipo
+        "hechos": """SELECT posicion_global, hecho, atribucion_tipo,
+                            char_inicio, char_fin, posicion_dudosa
                      FROM hechos_canonicos ORDER BY posicion_global""",
         "menciones": """SELECT f.orden_fragmento, e.termino FROM fragmento_entidad fe
                         JOIN fragmentos f ON f.id = fe.fragmento_id
@@ -163,3 +165,40 @@ def test_glosario_ampliado_actualiza_las_entidades(bd, modelo, exports, tmp_path
             cur.execute("DELETE FROM obras WHERE slug = 'iliada_ampliada'")
         con.commit()
         con.close()
+
+
+def _con_posiciones(exports):
+    """Da a cada hecho del canon una posición inventada pero válida, como
+    la dejaría situar_hechos con un canon que trae rangos de frases."""
+    for ruta in (exports / "canon").glob("*.json"):
+        canon = leer_json(ruta)
+        for i, h in enumerate(canon["hechos_canonicos"]):
+            h.update(char_inicio=10 * i, char_fin=10 * i + 7, posicion_dudosa=i % 5 == 0)
+        ruta.write_text(json.dumps(canon, ensure_ascii=False), encoding="utf-8")
+
+
+def hechos_de_i_ii(con, slug):
+    with con.cursor() as cur:
+        cur.execute("""SELECT h.posicion_global, h.hecho, h.char_inicio, h.char_fin, h.posicion_dudosa
+                       FROM hechos_canonicos h JOIN obras o ON o.id = h.obra_id
+                       JOIN fragmentos f ON f.id = h.fragmento_id
+                       WHERE o.slug = %s AND f.orden_fragmento <= 2
+                       ORDER BY h.posicion_global""", (slug,))
+        filas = cur.fetchall()
+    con.rollback()     # solo lectura: cierra la transacción antes de la carga siguiente
+    return filas
+
+
+def test_cargar_iii_iv_despues_deja_identicos_los_hechos_de_i_ii(bd, modelo, tmp_path):
+    slug = "iliada_acumulativa"
+    solo_i_ii = exports_de_prueba(tmp_path / "i_ii", glosario=FIJOS_III_IV,
+                                  canon_de={1: FIJOS, 2: FIJOS})
+    i_iv = exports_de_prueba(tmp_path / "i_iv", glosario=FIJOS_III_IV, canon_de={
+        1: FIJOS, 2: FIJOS, 3: FIJOS_III_IV, 4: FIJOS_III_IV})
+    _con_posiciones(solo_i_ii)
+    _con_posiciones(i_iv)
+    with obra_aparte(bd, modelo, slug, solo_i_ii) as con:
+        antes = hechos_de_i_ii(con, slug)
+        assert antes and all(fila[2] is not None for fila in antes)
+        poblar(con, modelo, slug, i_iv)
+        assert hechos_de_i_ii(con, slug) == antes

@@ -69,7 +69,16 @@ Solo entra en juego si ese bloque supera el mínimo cacheable de Sonnet
 de sobra; sin Fase 0 (solo PROMPT_SISTEMA_BASE) probablemente no llegue, y
 no pasa nada: simplemente no se cachea esa llamada.
 
-No depende todavía de SQLite ni de chunking por escena.
+POSICIÓN DE CADA HECHO (docs/posicion_hechos.md) — el fragmento se envía
+dividido en frases numeradas ([F1], [F2]..., frases.py) y cada hecho
+devuelve "frases": [inicio, fin], el rango de frases que lo sostiene. El
+modelo no cuenta caracteres: elige frases, y situar_hechos pasa el rango a
+caracteres de forma determinista (char_inicio, char_fin), con una regla
+que no depende del modelo: un rango imposible deja el hecho sin posición,
+y un hecho que no comparte ninguna raíz de contenido con sus frases (sin
+contar los nombres de entidad, que aparecen en muchas) queda como
+posicion_dudosa.
+
 Solo: fragmento + config de la obra -> Claude -> JSON.
 
 --obra=<nombre> es OBLIGATORIO: fija tanto de dónde se carga la config de
@@ -97,12 +106,17 @@ Uso:
 """
 
 import json
+import re
 import sys
 from pathlib import Path
 
 import anthropic
+import snowballstemmer
+
+from frases import frases, numeradas
 
 MODELO = "claude-sonnet-4-6"
+MAXIMO_FRASES = 15   # un hecho con más frases se cuenta en el informe
 
 PROMPT_SISTEMA_BASE = """Eres un asistente de extracción de canon narrativo. \
 Tu trabajo es leer un fragmento de una novela y extraer entidades y hechos \
@@ -152,6 +166,11 @@ indica en "personaje" el nombre de quien lo afirma/narra. Si "tipo" es \
 marcar de más que dejar pasar una versión interesada como testimonio \
 neutro. Ante la duda entre cualquiera de los dos y "narrador_documental", \
 elige el que no sea "narrador_documental".
+- El fragmento llega dividido en frases numeradas ([F1], [F2]...). Para \
+cada hecho_canonico, indica en "frases" el rango de frases que lo \
+sostiene en el texto, como [primera, última] (números de frase, extremos \
+incluidos; [n, n] si basta una). Elige solo las frases donde se cuenta o \
+se afirma el hecho, no las que solo lo preparan o lo comentan.
 - "tipo_documental" describe qué clase de texto es el fragmento en sí.
 - Devuelve EXCLUSIVAMENTE el JSON, sin texto antes ni después, sin \
 markdown ni bloques de código.
@@ -170,16 +189,82 @@ este esquema JSON:
     {{
       "hecho": "",
       "momento_canonico": "",
+      "frases": [0, 0],
       "atribucion": {{"tipo": "", "personaje": null}}
     }}
   ]
 }}
 
-Fragmento:
+Fragmento (dividido en frases numeradas):
 ---
 {fragmento}
 ---
 """
+
+
+_PALABRA = re.compile(r"[^\W\d_]+")
+_lematizador = snowballstemmer.stemmer("spanish")
+# Palabras sin contenido propio: no cuentan como raíz en común.
+VACIAS = frozenset("""
+a al algo algún alguna algunas alguno algunos ante antes aquel aquella aquellas aquellos
+aquí así aun aún bajo bien cada como con contra cual cuales cuando cuyo cuya de del desde
+donde dos durante e el él ella ellas ello ellos en entre era eran es esa esas ese eso esos
+esta estaba estaban estas este esto estos fue fué fueron ha había habían han hasta hay la
+las le les lo los más me mi mientras mismo misma muy nada ni no nos o otra otras otro otros
+para pero poco por porque que qué quien quién se sea ser si sí sin sobre su sus también
+tan tanto te tenía tras tu tú u un una unas uno unos y ya yo
+""".split())
+
+
+def raices(texto: str, excluir: frozenset[str] = frozenset()) -> set[str]:
+    """Raíces de las palabras de contenido de `texto`, sin las de `excluir`."""
+    return {r for p in _PALABRA.findall(texto) if p.lower() not in VACIAS
+            and (r := _lematizador.stemWord(p.lower())) not in excluir}
+
+
+def raices_de_nombres(canon: dict, config: dict) -> frozenset[str]:
+    """Raíces de los nombres de entidad (del glosario de la obra y de las
+    listas del propio canon): aparecen en muchas frases y no sirven para
+    comprobar que un hecho sale de las suyas."""
+    formas = list(canon.get("personajes", []) + canon.get("lugares", [])
+                  + canon.get("organizaciones", []))
+    for e in config.get("personajes", []) + config.get("lugares", []) + config.get("glosario", []):
+        formas += [e["termino"], *e.get("variantes", []), *e.get("alias", [])]
+    return frozenset(raices(" ".join(f for f in formas if isinstance(f, str))))
+
+
+def situar_hechos(canon: dict, fragmento: str, config: dict) -> dict:
+    """Añade a cada hecho char_inicio, char_fin y posicion_dudosa a partir
+    de su rango de frases, y devuelve el informe: cuántos quedan sin
+    posición, cuántos dudosos y cuántos abarcan más de MAXIMO_FRASES."""
+    divididas = frases(fragmento)
+    nombres = raices_de_nombres(canon, config)
+    informe = {"hechos": 0, "frases": len(divididas), "sin_posicion": 0, "dudosos": 0, "largos": 0}
+    for hecho in canon.get("hechos_canonicos", []):
+        informe["hechos"] += 1
+        hecho["char_inicio"] = hecho["char_fin"] = None
+        hecho["posicion_dudosa"] = False
+        rango = hecho.get("frases")
+        if not (isinstance(rango, list) and len(rango) == 2
+                and all(type(n) is int for n in rango)
+                and 1 <= rango[0] <= rango[1] <= len(divididas)):
+            informe["sin_posicion"] += 1
+            continue
+        hecho["char_inicio"] = divididas[rango[0] - 1][0]
+        hecho["char_fin"] = divididas[rango[1] - 1][1]
+        texto = fragmento[hecho["char_inicio"]:hecho["char_fin"]]
+        if not raices(hecho.get("hecho", ""), nombres) & raices(texto, nombres):
+            hecho["posicion_dudosa"] = True
+            informe["dudosos"] += 1
+        if rango[1] - rango[0] + 1 > MAXIMO_FRASES:
+            informe["largos"] += 1
+    return informe
+
+
+def mostrar_informe_posiciones(informe: dict) -> None:
+    print(f"  Posiciones — {informe['hechos']} hechos sobre {informe['frases']} frases: "
+          f"{informe['sin_posicion']} sin posición, {informe['dudosos']} dudosos, "
+          f"{informe['largos']} con más de {MAXIMO_FRASES} frases.")
 
 
 def leer_fragmento(ruta: str) -> str:
@@ -315,7 +400,7 @@ def extraer_canon(fragmento: str, config: dict, directorio_debug: str = ".") -> 
         messages=[
             {
                 "role": "user",
-                "content": PROMPT_USUARIO.format(fragmento=fragmento),
+                "content": PROMPT_USUARIO.format(fragmento=numeradas(fragmento)),
             }
         ],
     )
@@ -402,6 +487,7 @@ def main():
 
     print("Llamando a Claude...")
     canon = extraer_canon(fragmento, config, directorio_debug=directorio_config)
+    mostrar_informe_posiciones(situar_hechos(canon, fragmento, config))
 
     # Claves que necesita poblar_almacen.py (Fase 2) y que extraer_canon por
     # sí solo no tiene forma de saber: dónde cae este fragmento en el orden

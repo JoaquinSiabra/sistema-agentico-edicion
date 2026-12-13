@@ -27,6 +27,7 @@ import numpy as np
 import psycopg2
 import pytest
 
+from extraer_canon import cargar_config_obra, situar_hechos
 from poblar_almacen import MODELO_EMBEDDING, cargar_modelo, poblar
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -52,16 +53,19 @@ def dsn_test() -> str:
 def exports_de_prueba(destino: Path, glosario: Path = FIJOS,
                       canon_de: dict[int, Path] | None = None) -> Path:
     """Monta data/<obra>/exports como lo deja la Fase 1: el glosario fijado
-    y un canon/NNNN.json por canto, con las dos claves que añade
-    extraer_canon.py apuntando a los textos de tests/fijos/textos.
+    y un canon/NNNN.json por canto, con lo que añade extraer_canon.py: las
+    dos claves que apuntan a los textos de tests/fijos/textos y la
+    posición de cada hecho (situar_hechos).
     Por defecto, los Cantos I-II; `canon_de` dice de qué carpeta sale el
     canon de cada canto."""
     (destino / "canon").mkdir(parents=True)
     for nombre in ("personajes_obra.json", "lugares_obra.json", "glosario_obra.json"):
         shutil.copy(glosario / nombre, destino)
+    config = cargar_config_obra(str(destino))
     for orden, fijos in (canon_de or {1: FIJOS, 2: FIJOS}).items():
         canto = CANTOS[orden]
         canon = json.loads((fijos / "respuestas_canon" / f"{orden:04d}.json").read_text(encoding="utf-8"))
+        situar_hechos(canon, (TEXTOS / f"iliada_canto_{canto}.txt").read_text(encoding="utf-8"), config)
         canon["orden_fragmento"] = orden
         canon["ruta_fragmento_origen"] = str(TEXTOS / f"iliada_canto_{canto}.txt")
         (destino / "canon" / f"{orden:04d}.json").write_text(

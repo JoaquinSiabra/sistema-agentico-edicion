@@ -97,7 +97,17 @@ CREATE TABLE hechos_canonicos (
             -- afirma cualquiera (narrador incluido), si tiene algo en juego
             -- en que se le crea. Se admiten ambos esquemas para no romper
             -- datos ya cargados con el anterior.
-    atribucion_personaje_id  INT REFERENCES entidades(id)  -- null si narrador_documental
+    atribucion_personaje_id  INT REFERENCES entidades(id),  -- null si narrador_documental
+    -- Posición del hecho dentro de SU fragmento (docs/posicion_hechos.md):
+    -- de la primera a la última frase que lo sostiene, en caracteres del
+    -- texto del fragmento (fin excluido). Null si la extracción no dio un
+    -- rango válido. posicion_dudosa: el hecho no comparte ninguna raíz de
+    -- contenido con esas frases.
+    char_inicio              INT,
+    char_fin                 INT,
+    posicion_dudosa          BOOLEAN NOT NULL DEFAULT false,
+    CONSTRAINT hechos_posicion_check CHECK (
+        (char_inicio IS NULL) = (char_fin IS NULL) AND char_inicio <= char_fin)
 );
 
 CREATE INDEX hechos_posicion_idx ON hechos_canonicos (obra_id, posicion_global);
