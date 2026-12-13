@@ -123,9 +123,30 @@ fallaba por el buscador, ahora llega por la vía léxica y se detecta. Fallos:
 - **D01 y D02, dirección equivocada**: se detectan, pero con la dirección
   cambiada.
 
-C02, D01 y D02 dependen de la posición en caracteres de cada hecho: sin
-ella, dentro del mismo canto no se sabe si un hecho va antes o después del
-punto de inserción. Es la decisión pendiente sobre `extraer_canon.py`.
+C02, D01 y D02 dependían de la posición en caracteres de cada hecho: sin
+ella, dentro del mismo canto no se sabía si un hecho va antes o después del
+punto de inserción.
+
+### Con la posición de los hechos (2026-12-13)
+
+Desde [`posicion_hechos.md`](posicion_hechos.md), cada hecho guarda su
+posición dentro del fragmento, y la dirección dentro del mismo fragmento
+es determinista: `anterior` si `char_fin <= char`, `posterior` si
+`char_inicio >= char` y `solapa` si el hecho abarca el punto (solo en ese
+caso, o sin posición, la decide el modelo). Con los Cantos I-IV
+reextraídos y las mismas vías y tope, el banco (27 llamadas) da:
+
+| | Híbrido | Híbrido con posición | Umbral |
+|---|---|---|---|
+| Detectadas | 15/16 | **14/16** | ≥ 13/16 |
+| Avisos en controles y trampas | 1 | **0** | ≤ 1 |
+| Cobertura del contexto | 16/16 | 16/16 | — |
+| Gravedad correcta | 15/15 | 14/14 | — |
+| Dirección correcta | 13/15 | 14/14 | — |
+
+D01 y D02 tienen ya la dirección correcta, y C02 no da aviso. Fallan S03
+y S12, los dos del agente (el hecho llegó al contexto y no lo citó): el
+buscador cubre los 16 casos.
 
 ## Pruebas
 
@@ -136,7 +157,7 @@ punto de inserción. Es la decisión pendiente sobre `extraer_canon.py`.
 | La consulta léxica se construye con las palabras del pasaje unidas con OR; un pasaje sin palabras con contenido no consulta nada | R |
 | RRF: un hecho en varias listas puntúa más; el tope se aplica después de fusionar; el resultado sale en orden de lectura | R |
 | Las listas de entidades se ordenan por cercanía al punto de inserción | R |
-| La vía léxica encuentra el hecho de la espada rota (3.45) para S11 | D |
+| La vía léxica encuentra para S11 el hecho de la espada rota (el que cubre su tramo, Canto III, verso 355) | D |
 | La vía de entorno detecta a Menelao para S11 | D |
 | Informe del buscador: cobertura, puesto y tamaño por caso y combinación | D |
 | Con `NOVELA_BANCO_SOLO_CAMBIADOS=1`, un caso con el mismo contexto no llama a la API | R (con el cliente falso) |
@@ -145,7 +166,7 @@ punto de inserción. Es la decisión pendiente sobre `extraer_canon.py`.
 
 - Semántica sobre hechos (embeddings por hecho): se decidirá si la
   cobertura híbrida no llega a 16/16.
-- Posición en caracteres de cada hecho (dirección dentro del mismo
-  fragmento, reescritura de pasajes): cambio de `extraer_canon.py`, aparte.
+- Reescritura de pasajes (descartar los hechos del tramo sustituido):
+  v2 de [`posicion_hechos.md`](posicion_hechos.md).
 - El buscador del lector (`recuperar.py`): no se toca, salvo para
   compartir funciones.

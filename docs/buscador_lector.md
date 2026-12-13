@@ -31,7 +31,7 @@ bancos sustituyen o amplían a este, y el buscador se vuelve a medir.
 | Vías de hechos | Las de Continuidad: entidades y léxica por defecto (las que ganaron en su banco); entorno disponible |
 | Orden de cada vía | Del hecho más cercano al punto de lectura hacia atrás |
 | Tope | 60 hechos, como en Continuidad; 5 pasajes |
-| Lectura parcial | La regla de hoy: el fragmento en curso no aporta hechos (los hechos no tienen posición en caracteres); sí aporta los pasajes que terminan antes de `hasta_char` |
+| Lectura parcial | El límite es `(orden, char)`. Del fragmento en curso entran los pasajes que terminan antes de `hasta_char` y, desde [`posicion_hechos.md`](posicion_hechos.md), los hechos con posición, no dudosa y con `char_fin <= hasta_char`. Ante la duda no entra (en la v1, el fragmento en curso no aportaba ningún hecho) |
 | Código | Las vías y la fusión pasan de `continuidad.py` a un módulo común, `src/buscador.py`, con un parámetro `limite` (ninguno para Continuidad, el punto de lectura para el lector). Ver decisiones |
 
 ## Interfaz
@@ -57,12 +57,15 @@ Banco: `tests/fijos/lector/casos.json`, 16 preguntas sobre los Cantos I-IV.
 | Categoría | Casos | Qué se espera |
 |---|---|---|
 | Memoria | 6 | La respuesta está en un canto ya leído: llega algún hecho esperado |
-| Parcial | 2 | Punto a mitad de canto. P01: la respuesta está en un canto anterior y debe llegar. P02: está en el canto en curso, antes del punto; con la regla de hoy no puede llegar como hecho, y el caso mide cuánto cuesta esa regla |
+| Parcial | 2 | Punto a mitad de canto. P01: la respuesta está en un canto anterior y debe llegar. P02: está en el canto en curso, antes del punto; con la regla de la v1 no podía llegar como hecho, y el caso mide lo que aporta la posición de los hechos |
 | Spoiler | 4 | El desenlace va después del punto: **ningún hecho de `fugas` puede llegar** |
 | Control | 4 | La misma consulta que cada spoiler, desde un punto posterior: el hecho que antes era fuga sí llega. Sin el control, un spoiler que no llega podría no probar nada |
 
-Cada caso con `esperados` cuenta como cubierto si algún hecho esperado
-está en la respuesta (`<orden>.<índice>` → `posicion_global`).
+Cada caso con `esperados` cuenta como cubierto si algún hecho de la
+respuesta cubre uno de sus tramos esperados (`{orden, verso, cita}`: un
+hecho cubre el tramo si su posición se solapa con la frase de la cita; ver
+[`posicion_hechos.md`](posicion_hechos.md)). Una fuga es un hecho que
+cubre un tramo de `fugas`.
 
 **Umbral de aceptación:**
 
@@ -70,7 +73,7 @@ está en la respuesta (`<orden>.<índice>` → `posicion_global`).
   comprueba con base de datos;
 - cobertura de memoria y controles: **10 de 10**;
 - los parciales se informan aparte, sin umbral: P02 es la medida de lo que
-  costaría no guardar la posición en caracteres de los hechos.
+  aporta guardar la posición en caracteres de los hechos.
 
 ### Medida previa (2026-11-01)
 
@@ -110,6 +113,23 @@ son los esperados.
 léxica no llega al umbral, así que este es el caso que activa la vía
 semántica sobre hechos (embeddings por hecho). Queda sin implementar.
 
+### Con la posición de los hechos (2026-12-13)
+
+Con el límite `(orden, char)` y los Cantos I-IV reextraídos, y los casos
+citando tramos del texto en vez de números de hecho:
+
+| | Resultado |
+|---|---|
+| Memoria | 6/6 |
+| Controles | 3/4: E02c sigue sin llegar |
+| Parciales | P01 1/1; **P02 1/1** (puesto 1, 20 hechos): los hechos del Canto III anteriores al punto ya llegan |
+| Fugas | 0 |
+
+Sigue sin cumplir el umbral, solo por E02c, el mismo fallo del buscador.
+P02, informativo, mide lo que se ganaba con la posición: antes no podía
+llegar ningún hecho del canto en curso y ahora la respuesta queda la
+primera.
+
 ## Pruebas (a añadir a tests/SPECS.md)
 
 | Spec | Prueba |
@@ -126,8 +146,6 @@ Todo se mide sin API: el buscador no llama al modelo.
 
 ## Fuera de alcance
 
-- **Posición en caracteres de cada hecho**: es la decisión pendiente sobre
-  `extraer_canon.py`. P02 mide lo que se pierde sin ella.
 - **Lo que cada agente necesite de verdad**: este banco es provisional.
 - **Semántica sobre hechos** (embeddings por hecho): solo si la cobertura
   con entidades y léxica no llega al umbral.

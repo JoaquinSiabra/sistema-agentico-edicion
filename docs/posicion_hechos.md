@@ -97,7 +97,7 @@ posiciones.
 Una entrada por cada tramo de los bancos de Continuidad y del lector (43),
 con el texto del hecho del canon anterior como referencia. A ellas se
 añaden 4-5 hechos que resumen una escena larga de los Cantos III-IV, con su
-tramo inicial y final, porque los 44 salen de frases concretas.
+tramo inicial y final, porque los 43 salen de frases concretas.
 
 Una entrada acierta si algún hecho del canon nuevo se solapa con su tramo y
 comparte al menos el 40 % de las raíces de contenido de la referencia.
@@ -156,9 +156,58 @@ Un commit por paso, en este orden, en una PR que fusiona el autor:
 
 Entre el paso 1 y el 5 las pruebas de los bancos fallan; la PR lo dice.
 
+## Resultados (2026-12-13)
+
+### Reextracción de los Cantos I-IV
+
+| Canto | Hechos antes | Hechos ahora |
+|---|---|---|
+| I | 88 | 95 |
+| II | 98 | 99 |
+| III | 59 | 69 |
+| IV | 75 | 75 |
+
+Ningún canto pierde hechos, y el mayor cambio en el reparto de
+`atribucion_tipo` es de 6,7 puntos (el límite era 10): el canon nuevo
+sustituye al antiguo en `tests/fijos/*/respuestas_canon/`. De los 338
+hechos, todos tienen posición y 1 queda como dudoso; la mediana es de 2
+frases por hecho, y solo uno pasa de 15.
+
+### Banco de precisión
+
+**44 de 48 (92 %; umbral 90 %). Cumple.** Fallan cuatro entradas:
+
+- **T22**: el canon nuevo no tiene el hecho de la arenga de Agamenón.
+- **T23, T28 y T34**: hay un hecho en la frase correcta, pero comparte
+  menos del 40 % de las raíces de la referencia.
+
+Escenas largas (informativo): E01 y E05 las cubre entera un solo hecho;
+E02, E03 y E04, solo en parte.
+
+### Bancos de los agentes
+
+- **Continuidad: 14/16 detectadas y 0 avisos falsos. Cumple** (≥ 13/16,
+  ≤ 1 aviso). Gravedad y dirección correctas en las 14. Lo que se
+  esperaba de la posición se cumple: D01 y D02 se detectan con la
+  dirección correcta, y C02 ya no da aviso. Fallan S03 y S12, los dos del
+  agente: el hecho llegó al contexto y no lo citó (S12 cita un hecho
+  vecino, el de Macaón arrancando la flecha, que no cubre el tramo).
+  Cobertura del contexto 16/16; 27 llamadas.
+- **Lector: 9 de 10 en memoria y controles, sin fugas.** Sigue sin
+  cumplir el umbral por E02c, el fallo del buscador ya conocido (ver
+  `docs/buscador_lector.md`). **P02 cubre** ahora (puesto 1): los hechos
+  del canto en curso anteriores al punto ya llegan.
+
+### Pruebas
+
+`pytest -q` sin fallos. Con `--db`, solo falla el umbral del banco del
+lector, por E02c.
+
 ## Fuera de alcance
 
-- **Reescrituras por tramos** (v2).
+- **Reescrituras por tramos** (v2): con la posición ya guardada, basta
+  descartar los hechos cuyo rango cae dentro del tramo sustituido. Sigue
+  sin hacer.
 - **Recalibrar el glosario**: se usa el actual.
 - **El almacén real**: se migra y se recarga después de fusionar, no en
   esta PR.

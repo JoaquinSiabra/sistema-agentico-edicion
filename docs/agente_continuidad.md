@@ -46,10 +46,13 @@ pasaje + posición
    tipo de atribución y quién lo afirma.
 3. **Dirección** de cada hecho respecto al punto de inserción:
    - fragmento anterior → `anterior`; posterior → `posterior`;
-   - mismo fragmento → `mismo_fragmento`. Los hechos no guardan posición en
-     caracteres, así que aquí no se puede decidir sin modelo: lo decide él,
-     con ayuda del texto que rodea al punto de inserción (≈1500 caracteres
-     antes y después).
+   - mismo fragmento: desde la posición de los hechos
+     ([`posicion_hechos.md`](posicion_hechos.md)), `anterior` si el hecho
+     acaba antes del punto (`char_fin <= char`), `posterior` si empieza
+     después (`char_inicio >= char`) y `solapa` si lo abarca;
+   - en `solapa`, o con un hecho sin posición (`mismo_fragmento`), lo
+     decide el modelo, con ayuda del texto que rodea al punto de inserción
+     (≈1500 caracteres antes y después).
 4. **Pasajes parecidos**: los 5 más cercanos por embedding
    (`recuperar.buscar_pasajes`, sin límite de posición). Solo son contexto:
    un aviso nunca puede citar un pasaje, solo un hecho.
@@ -107,8 +110,9 @@ El modelo se equivocará a veces; estas reglas no dependen de él:
 2. Un aviso cuyo `hecho` no esté entre los del contexto **se descarta**.
 3. Un aviso apoyado en un hecho que **no** es del narrador **pasa a
    notas**.
-4. Si el hecho es de otro fragmento, la `direccion` la fija el código
-   (la del contexto), diga lo que diga el modelo.
+4. Si el hecho es de otro fragmento, o del mismo y su posición lo deja
+   antes o después del punto, la `direccion` la fija el código (la del
+   contexto), diga lo que diga el modelo.
 5. Valores de `tipo`, `gravedad` o `direccion` no permitidos → se descarta
    el aviso.
 6. Todo lo descartado se cuenta en el informe (`descartados`), para poder
@@ -150,10 +154,13 @@ el agente. No se modifica para que el agente lo pase.
 | Controles | 6 | Párrafos originales evaluados en su sitio: ningún aviso |
 | Trampas | 5 | Lo que dice o cree un personaje choca con el narrador: ningún aviso |
 
-Un caso con contradicción cuenta como **detectado** si algún aviso cita uno
-de los hechos esperados (`<orden>.<índice>` → `posicion_global = orden *
-10000 + índice`). Gravedad y dirección se informan aparte, sin afectar al
-umbral.
+Un caso con contradicción cuenta como **detectado** si algún aviso cita un
+hecho que cubre uno de sus tramos esperados. Desde la posición de los
+hechos, el banco no cita números de hecho, que cambian en cada
+reextracción, sino tramos del texto (`{orden, verso, cita}`): un hecho
+cubre el tramo si su posición se solapa con la frase de la cita (ver
+[`posicion_hechos.md`](posicion_hechos.md), decisión 4). Gravedad y
+dirección se informan aparte, sin afectar al umbral.
 
 **Umbral de aceptación** (prudente con los avisos: un agente que avisa de
 más acaba ignorado):
@@ -262,14 +269,37 @@ Las pruebas con base de datos cargan esos cuatro cantos como una obra
 aparte, para no alterar la base de prueba de los Cantos I-II que usan las
 demás pruebas.
 
+## Resultados
+
+| | v1 (entidades, 200) | Híbrido (2026-12-13) | Híbrido con posición (2026-12-13) | Umbral |
+|---|---|---|---|---|
+| Detectadas | 14/16 | 15/16 | **14/16** | ≥ 13/16 |
+| Avisos en controles y trampas | 0 | 1 | **0** | ≤ 1 |
+| Cobertura del contexto | 15/16 | 16/16 | 16/16 | — |
+| Gravedad correcta | — | 15/15 | 14/14 | — |
+| Dirección correcta | — | 13/15 | 14/14 | — |
+
+El buscador híbrido está en [`buscador_hibrido.md`](buscador_hibrido.md);
+la posición de los hechos, en [`posicion_hechos.md`](posicion_hechos.md).
+Con la posición y el canon reextraído (27 llamadas), cumple:
+
+- **D01 y D02** se detectan con la dirección correcta: el hecho es del
+  mismo canto y ahora la dirección la fija el código.
+- **C02** ya no da aviso (Helena teje en el palacio y después está en la
+  torre: dos momentos de la misma escena).
+- Fallan **S03 y S12**, los dos del agente: el hecho esperado llegó al
+  contexto y no lo citó. S12 cita un hecho vecino, el de Macaón
+  arrancando la flecha, que no cubre el tramo esperado.
+
 ## Límites conocidos (para versiones siguientes)
 
 - **Reescritura**: si el pasaje sustituye a texto existente, el canon
   todavía contiene los hechos de la versión antigua, y el agente los vería
-  como contradicciones. Para descartarlos hay que saber de qué trozo sale
-  cada hecho: que `extraer_canon.py` guarde la posición en caracteres de
-  cada hecho. El mismo cambio haría determinista la dirección dentro del
-  mismo fragmento.
+  como contradicciones. Los hechos ya guardan su posición en caracteres,
+  así que bastaría descartar los que caen dentro del tramo sustituido,
+  pero eso queda para la v2 de [`posicion_hechos.md`](posicion_hechos.md).
+- **Hechos que abarcan el punto de inserción** (`solapa`) o sin posición:
+  la dirección sigue decidiéndola el modelo.
 - **Entidades nombradas solo por epíteto** o por una forma compartida («el
   Atrida») no se detectan: sus hechos solo llegan si los trae la búsqueda
   por embedding.

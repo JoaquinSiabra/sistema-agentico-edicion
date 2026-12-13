@@ -127,7 +127,7 @@ Entrada: un fragmento, su `--orden` y la calibración de la obra. Salida:
 | Spec | Prueba |
 |---|---|
 | Nunca devuelve un pasaje posterior al punto de lectura (fragmento y carácter) | D |
-| Nunca devuelve un hecho posterior; con lectura parcial, el fragmento en curso no aporta hechos | D |
+| Nunca devuelve un hecho posterior; con lectura parcial, del fragmento en curso solo aporta los hechos con posición, no dudosos y que acaban antes del punto | D |
 | El filtro no hace perder resultados permitidos (el índice HNSW los encuentra todos) | D |
 | Una entidad se encuentra por su término, alias o variante | D |
 | Los hechos de una entidad no incluyen los que solo coinciden por un epíteto («domador de caballos» de Héctor; «valiente en la pelea» de Diomedes no sale como hecho de Menelao) | D |
@@ -155,7 +155,7 @@ descartados por la validación y hechos omitidos por el tope.
 | Con más hechos que el tope, se omiten los peor situados en la fusión (los del fondo de las listas largas, como las de los colectivos) y se informa | R, D | [test_continuidad.py](test_continuidad.py), [continuidad/test_contexto_db.py](continuidad/test_contexto_db.py) |
 | La consulta es una sola llamada, con el modelo del resto de fases, y acepta el JSON envuelto en ```` ```json ```` | S | [test_continuidad.py](test_continuidad.py) |
 | Cada hecho del contexto indica por qué vía llegó | R, D | [test_continuidad.py](test_continuidad.py), [continuidad/test_contexto_db.py](continuidad/test_contexto_db.py) |
-| Cada caso del banco se construye sobre el texto de su fragmento, y sus hechos esperados existen y son del narrador | R | [continuidad/test_banco_casos.py](continuidad/test_banco_casos.py) |
+| Cada caso del banco se construye sobre el texto de su fragmento, y sus tramos esperados citan texto que está en él (ver *Posición de los hechos*) | R | [continuidad/test_banco_casos.py](continuidad/test_banco_casos.py) |
 | Con respuestas grabadas del banco, el informe se reproduce igual | S | [continuidad/test_banco_casos.py](continuidad/test_banco_casos.py) |
 | Cobertura del contexto en el banco (informativa, sin umbral en v1), con el motivo de cada hecho que no llega | D | [continuidad/test_contexto_db.py](continuidad/test_contexto_db.py) |
 | Banco: ≥ 13/16 detectados, ≤ 1 aviso en controles y trampas; cada fallo clasificado como del buscador o del agente | A + D | [continuidad/test_banco_api.py](continuidad/test_banco_api.py) (puntuación y clasificación también en R: [continuidad/test_banco_casos.py](continuidad/test_banco_casos.py)) |
@@ -185,7 +185,7 @@ entidades y 200).
 | El índice GIN de `schema.sql` usa la misma expresión que la consulta léxica | R | [test_continuidad.py](test_continuidad.py) |
 | RRF: un hecho en varias listas puntúa más; el tope se aplica después de fusionar; el resultado sale en orden de lectura | R | [test_continuidad.py](test_continuidad.py) |
 | Las listas de entidades se ordenan por cercanía al punto de inserción | R | [test_continuidad.py](test_continuidad.py) |
-| La vía léxica encuentra el hecho de la espada rota (3.45) para S11 | D | [continuidad/test_contexto_db.py](continuidad/test_contexto_db.py) |
+| La vía léxica encuentra para S11 el hecho de la espada rota (el que cubre su tramo, Canto III, verso 355) | D | [continuidad/test_contexto_db.py](continuidad/test_contexto_db.py) |
 | La vía de entorno detecta a Menelao para S11 | D | [continuidad/test_contexto_db.py](continuidad/test_contexto_db.py) |
 | Informe del buscador: cobertura, puesto y tamaño por caso y combinación (`.cache/continuidad/buscador.txt`), con el criterio para pasar a híbrido-60 | R (tabla), D | [continuidad/test_banco_casos.py](continuidad/test_banco_casos.py), [continuidad/test_contexto_db.py](continuidad/test_contexto_db.py) |
 | Con `NOVELA_BANCO_SOLO_CAMBIADOS=1`, un caso con el mismo contexto no llama a la API | R (con el cliente falso) | [continuidad/test_banco_casos.py](continuidad/test_banco_casos.py) |
@@ -239,10 +239,32 @@ lectura.
 |---|---|---|
 | Con un límite, cada vía filtra en el `WHERE` (la consulta lleva la condición de posición) | R (cursor falso) | [test_buscador_lector.py](test_buscador_lector.py) |
 | Sin límite, las consultas de las vías son las de siempre (las de Continuidad) | R | [test_buscador_lector.py](test_buscador_lector.py) |
-| Con lectura parcial, el fragmento en curso no aporta hechos; los pasajes llegan hasta el carácter | R | [test_buscador_lector.py](test_buscador_lector.py) |
+| Con lectura parcial, del fragmento en curso solo entran los hechos situados antes del punto (y no dudosos), con la condición en la consulta de cada vía; los pasajes llegan hasta el carácter | R | [test_buscador_lector.py](test_buscador_lector.py) |
 | Una sola respuesta: hechos fusionados en orden de lectura, tope después de fusionar, pasajes solo con modelo | R | [test_buscador_lector.py](test_buscador_lector.py) |
-| Construcción de los casos (punto por verso), referencias que existen y coherencia del banco (esperados antes del punto, fugas después, un control por spoiler) | R | [lector/test_banco_lector_casos.py](lector/test_banco_lector_casos.py) |
+| Construcción de los casos (punto por verso) y coherencia del banco (tramos esperados antes del punto, fugas después, un control por spoiler) | R | [lector/test_banco_lector_casos.py](lector/test_banco_lector_casos.py) |
 | Ningún hecho ni pasaje del banco es posterior a su punto de lectura | D | [lector/test_buscador_lector_db.py](lector/test_buscador_lector_db.py) |
 | Ninguna fuga en los spoilers, y su control sí las encuentra | D | [lector/test_buscador_lector_db.py](lector/test_buscador_lector_db.py) |
 | Cobertura de memoria y controles 10/10, con el informe por caso (`.cache/lector/buscador.txt`) | D | [lector/test_buscador_lector_db.py](lector/test_buscador_lector_db.py) |
+
+## Posición de los hechos — frases.py, extraer_canon.py y buscadores
+
+Especificación en [`docs/posicion_hechos.md`](../docs/posicion_hechos.md).
+Cada hecho guarda `char_inicio` y `char_fin` dentro de su fragmento,
+sacados del rango de frases que devuelve la extracción, y
+`posicion_dudosa` si no comparte ninguna raíz de contenido con ellas. Los
+bancos citan tramos del texto (`{orden, verso, cita}`) en vez de números
+de hecho ([tramos.py](tramos.py)).
+
+| Spec | Prueba | Dónde | Estado |
+|---|---|---|---|
+| Las frases cubren el texto sin huecos ni solapes, de forma determinista | R | [test_frases.py](test_frases.py) | Pasa |
+| `frase_de` encuentra la frase de una cita única y falla con una cita repetida o ausente | R | [test_frases.py](test_frases.py) | Pasa |
+| Un rango imposible deja el hecho sin posición; sin raíz en común queda dudoso | R | [test_posiciones.py](test_posiciones.py) | Pasa |
+| La migración da las mismas columnas y la misma restricción que `schema.sql` | R | [test_posiciones.py](test_posiciones.py) | Pasa |
+| Cargar I-II y después III-IV deja idénticos los hechos de I-II (ids, textos y posiciones) | D | [db/test_carga.py](db/test_carga.py) | Pasa |
+| Dirección dentro del mismo fragmento: anterior, posterior y solapa; solo en `solapa` (o sin posición) la decide el modelo | R, D | [test_continuidad.py](test_continuidad.py), [db/test_posiciones_db.py](db/test_posiciones_db.py), [continuidad/test_contexto_db.py](continuidad/test_contexto_db.py) | Pasa |
+| El lector a mitad de fragmento no devuelve nada posterior ni dudoso | R, D | [test_buscador_lector.py](test_buscador_lector.py), [db/test_posiciones_db.py](db/test_posiciones_db.py), [db/test_antispoiler.py](db/test_antispoiler.py) | Pasa |
+| Cada cita de los bancos es única y su verso es el comienzo de su párrafo; un hecho cubre el tramo si su posición se solapa con la frase | R | [posiciones/test_banco_posiciones.py](posiciones/test_banco_posiciones.py), [continuidad/test_banco_casos.py](continuidad/test_banco_casos.py), [lector/test_banco_lector_casos.py](lector/test_banco_lector_casos.py) | Pasa |
+| Banco de precisión ≥ 90 % (informe en `.cache/posiciones/precision.txt`) | R (sobre `respuestas_canon`) | [posiciones/test_banco_posiciones.py](posiciones/test_banco_posiciones.py) | Pasa: 44/48 (92 %) |
+| Bancos de Continuidad y del lector con los tramos | A, D | [continuidad/test_banco_api.py](continuidad/test_banco_api.py), [lector/test_buscador_lector_db.py](lector/test_buscador_lector_db.py) | Continuidad pasa (14/16, 0 avisos). El lector falla el umbral por E02c (9/10, fallo del buscador ya conocido); P02 cubre |
 
