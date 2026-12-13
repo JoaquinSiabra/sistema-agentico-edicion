@@ -107,6 +107,23 @@ def test_direccion_respecto_al_punto_de_insercion():
     assert [h.direccion for h in hechos] == ["anterior", "mismo_fragmento", "posterior"]
 
 
+def situado(indice, inicio, fin, dudosa=False):
+    return Hecho(4, indice, f"hecho {indice}", "m", "narrador_documental", None,
+                 char_inicio=inicio, char_fin=fin, posicion_dudosa=dudosa)
+
+
+def test_en_el_mismo_fragmento_la_posicion_fija_la_direccion():
+    lista = [situado(1, 0, 100), situado(2, 100, 200), situado(3, 150, 300),
+             situado(4, 400, 500), situado(5, None, None)]
+    hechos, _ = combinar({"entidad: X": lista}, orden=4, char=200)
+    assert [h.direccion for h in hechos] == [
+        "anterior", "anterior", "solapa", "posterior", "mismo_fragmento"]
+    assert (hechos[0].char_inicio, hechos[0].char_fin) == (0, 100)
+    # Sin punto en caracteres no hay con qué comparar.
+    sin_char, _ = combinar({"entidad: X": lista}, orden=4)
+    assert {h.direccion for h in sin_char} == {"mismo_fragmento"}
+
+
 def test_con_mas_hechos_que_el_tope_se_omiten_los_peor_situados_y_se_informa():
     # Los de una entidad general («aqueos») al fondo de su lista puntúan
     # poco: entran antes los primeros de cada lista.
@@ -334,6 +351,25 @@ def test_entre_fragmentos_la_direccion_la_fija_el_codigo(dicho):
 @pytest.mark.parametrize("dicho", ["anterior", "posterior"])
 def test_en_el_mismo_fragmento_la_direccion_la_decide_el_modelo(dicho):
     informe = validar({"avisos": [aviso(hecho=40030, direccion=dicho)]}, contexto(), PASAJE)
+    assert [a.direccion for a in informe.avisos] == [dicho]
+
+
+@pytest.mark.parametrize("dicho", ["anterior", "posterior", None])
+def test_en_el_mismo_fragmento_con_posicion_la_direccion_la_fija_el_codigo(dicho):
+    hechos, _ = combinar({"entidad: Menelao": [situado(30, 0, 50)]}, orden=4, char=100)
+    ctx = Contexto(obra="iliada", orden=4, char=100, hechos=hechos,
+                   candidatos={"entidad: Menelao": 1}, hechos_omitidos=0)
+    informe = validar({"avisos": [aviso(hecho=40030, direccion=dicho)]}, ctx, PASAJE)
+    assert [a.direccion for a in informe.avisos] == ["anterior"]
+
+
+@pytest.mark.parametrize("dicho", ["anterior", "posterior"])
+def test_si_el_hecho_solapa_el_punto_la_direccion_la_decide_el_modelo(dicho):
+    hechos, _ = combinar({"entidad: Menelao": [situado(30, 50, 150)]}, orden=4, char=100)
+    ctx = Contexto(obra="iliada", orden=4, char=100, hechos=hechos,
+                   candidatos={"entidad: Menelao": 1}, hechos_omitidos=0)
+    assert hechos[0].direccion == "solapa"
+    informe = validar({"avisos": [aviso(hecho=40030, direccion=dicho)]}, ctx, PASAJE)
     assert [a.direccion for a in informe.avisos] == [dicho]
 
 

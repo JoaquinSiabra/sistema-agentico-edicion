@@ -95,7 +95,8 @@ misma tarde sin decir cómo llegó.
 - Tipo: "hecho" si contradice algo que ocurrió; "estado" si contradice el \
 estado de un personaje o un objeto.
 - Dirección: "anterior" si el hecho está antes del punto de inserción, \
-"posterior" si está después. Para los hechos marcados "mismo_fragmento", \
+"posterior" si está después. Para los hechos marcados "mismo_fragmento" \
+(sin posición en el texto) o "solapa" (abarcan el punto de inserción), \
 decídelo tú con el texto que rodea al punto de inserción.
 - La "cita" es un fragmento LITERAL del pasaje nuevo, copiado tal cual.
 - "hecho" es el identificador numérico de un hecho de la lista. Los pasajes \
@@ -200,7 +201,7 @@ def reunir_contexto(
     por_origen: dict[str, list[Hecho]] = {}
     for via in vias:
         por_origen.update(VIAS[via](cur, obra, pasaje, orden, texto, char))
-    hechos, omitidos = combinar(por_origen, orden, tope)
+    hechos, omitidos = combinar(por_origen, orden, tope, char)
 
     pasajes = []
     if modelo_embeddings is not None:
@@ -310,7 +311,7 @@ def validar(respuesta: dict, contexto: Contexto, pasaje: str) -> Informe:
                               explicacion=str(aviso.get("explicacion", ""))))
             continue
         sentido = aviso.get("direccion")
-        if hecho.direccion != "mismo_fragmento":
+        if hecho.direccion in DIRECCIONES:      # la fija el código; si no, el modelo
             sentido = hecho.direccion
         if aviso.get("tipo") not in TIPOS or aviso.get("gravedad") not in GRAVEDADES \
                 or sentido not in DIRECCIONES:

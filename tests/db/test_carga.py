@@ -6,7 +6,8 @@ import shutil
 import psycopg2
 import pytest
 
-from almacen_prueba import FIJOS, FIJOS_III_IV, exports_de_prueba, obra_aparte
+from almacen_prueba import (FIJOS, FIJOS_III_IV, con_posiciones_inventadas, exports_de_prueba,
+                            obra_aparte)
 from poblar_almacen import poblar
 
 pytestmark = pytest.mark.db
@@ -167,16 +168,6 @@ def test_glosario_ampliado_actualiza_las_entidades(bd, modelo, exports, tmp_path
         con.close()
 
 
-def _con_posiciones(exports):
-    """Da a cada hecho del canon una posición inventada pero válida, como
-    la dejaría situar_hechos con un canon que trae rangos de frases."""
-    for ruta in (exports / "canon").glob("*.json"):
-        canon = leer_json(ruta)
-        for i, h in enumerate(canon["hechos_canonicos"]):
-            h.update(char_inicio=10 * i, char_fin=10 * i + 7, posicion_dudosa=i % 5 == 0)
-        ruta.write_text(json.dumps(canon, ensure_ascii=False), encoding="utf-8")
-
-
 def hechos_de_i_ii(con, slug):
     with con.cursor() as cur:
         cur.execute("""SELECT h.posicion_global, h.hecho, h.char_inicio, h.char_fin, h.posicion_dudosa
@@ -195,8 +186,8 @@ def test_cargar_iii_iv_despues_deja_identicos_los_hechos_de_i_ii(bd, modelo, tmp
                                   canon_de={1: FIJOS, 2: FIJOS})
     i_iv = exports_de_prueba(tmp_path / "i_iv", glosario=FIJOS_III_IV, canon_de={
         1: FIJOS, 2: FIJOS, 3: FIJOS_III_IV, 4: FIJOS_III_IV})
-    _con_posiciones(solo_i_ii)
-    _con_posiciones(i_iv)
+    con_posiciones_inventadas(solo_i_ii)
+    con_posiciones_inventadas(i_iv)
     with obra_aparte(bd, modelo, slug, solo_i_ii) as con:
         antes = hechos_de_i_ii(con, slug)
         assert antes and all(fila[2] is not None for fila in antes)

@@ -11,7 +11,7 @@ import pytest
 
 import buscador
 import recuperar
-from recuperar import Hecho, consultar, ultimo_fragmento_leido
+from recuperar import Hecho, consultar, filtro_hasta
 
 
 class CursorFalso:
@@ -33,7 +33,7 @@ FILA = (3, 45, "La espada se rompió.", "verso 361", "narrador_documental", None
 
 def test_hechos_de_entidad_con_limite_filtra_en_la_consulta():
     cur = CursorFalso([FILA])
-    buscador.hechos_de_entidad(cur, "iliada", "Menelao", hasta=2)
+    buscador.hechos_de_entidad(cur, "iliada", "Menelao", hasta=(2, None))
     [(sql, params)] = cur.consultas
     assert "AND f.orden_fragmento <= %s" in sql
     assert params == ["iliada", "Menelao", "Menelao", 2]
@@ -50,7 +50,7 @@ def test_hechos_de_entidad_sin_limite_es_la_consulta_de_siempre():
 
 def test_via_lexica_con_limite_filtra_en_la_consulta():
     cur = CursorFalso([FILA])
-    buscador.via_lexica(cur, "iliada", "La espada rota.", 3, "", 0, hasta=2)
+    buscador.via_lexica(cur, "iliada", "La espada rota.", 3, "", 0, hasta=(2, None))
     [(sql, params)] = cur.consultas
     assert "@@ q AND f.orden_fragmento <= %s" in sql
     assert params == ["la | espada | rota", "iliada", 2, buscador.MAXIMO_LEXICA]
@@ -71,21 +71,32 @@ def test_las_vias_de_entidades_pasan_el_limite(monkeypatch):
                         lambda cur, obra: [{"termino": "Menelao", "alias": [], "variantes": []}])
     monkeypatch.setattr(buscador, "hechos_de_entidad",
                         lambda cur, obra, t, hasta=None: recibido.append(hasta) or [])
-    buscador.via_entidades(None, "iliada", "Menelao.", 3, "", 0, hasta=2)
+    buscador.via_entidades(None, "iliada", "Menelao.", 3, "", 0, hasta=(3, 7))
     texto = "Habló Menelao.\n\n"
-    buscador.via_entorno(None, "iliada", "Y calló.", 3, texto, len(texto), hasta=2)
-    assert recibido == [2, 2]
+    buscador.via_entorno(None, "iliada", "Y calló.", 3, texto, len(texto), hasta=(3, 7))
+    assert recibido == [(3, 7), (3, 7)]
+
+
+def test_a_mitad_de_fragmento_cada_via_filtra_por_posicion_en_la_consulta():
+    cur = CursorFalso([FILA])
+    buscador.via_lexica(cur, "iliada", "La espada rota.", 3, "", 0, hasta=(3, 500))
+    buscador.hechos_de_entidad(cur, "iliada", "Menelao", hasta=(3, 500))
+    for sql, params in cur.consultas:
+        assert "NOT h.posicion_dudosa AND h.char_fin <= %s" in sql
+        assert sql.count("%s") == len(params) and params.count(500) == 1
 
 
 # --- Punto de lectura --------------------------------------------------------
 
-@pytest.mark.parametrize("hasta_fragmento, hasta_char, ultimo", [
-    (3, None, 3),    # fragmento leído entero
-    (3, 5000, 2),    # lectura parcial: el fragmento en curso no aporta hechos
-    (3, 0, 2),
-])
-def test_ultimo_fragmento_cuyos_hechos_se_admiten(hasta_fragmento, hasta_char, ultimo):
-    assert ultimo_fragmento_leido(hasta_fragmento, hasta_char) == ultimo
+def test_con_el_fragmento_leido_entero_entra_hasta_ese_fragmento():
+    assert filtro_hasta(3, None) == ("f.orden_fragmento <= %s", [3])
+
+
+def test_a_mitad_de_fragmento_solo_entran_los_hechos_situados_antes_del_punto():
+    condicion, params = filtro_hasta(3, 5000)
+    assert condicion == ("(f.orden_fragmento < %s OR (f.orden_fragmento = %s"
+                         " AND NOT h.posicion_dudosa AND h.char_fin <= %s))")
+    assert params == [3, 3, 5000]
 
 
 # --- consultar --------------------------------------------------------------
@@ -118,7 +129,8 @@ def vias_falsas(monkeypatch):
 
 def test_consultar_con_el_fragmento_leido_entero(vias_falsas):
     respuesta = consultar("cur", "iliada", "¿Y Menelao?", 3, vias=("entidades", "lexica"))
-    assert vias_falsas["vias"] == [("entidades", 3, len(TEXTO), 3), ("lexica", 3, len(TEXTO), 3)]
+    assert vias_falsas["vias"] == [("entidades", 3, len(TEXTO), (3, None)),
+                                   ("lexica", 3, len(TEXTO), (3, None))]
     # Una sola respuesta: hechos fusionados, en orden de lectura.
     assert [h.id for h in respuesta.hechos] == [10003, 20005]
     assert [h.puesto for h in respuesta.hechos] == [2, 1]   # 20005 llega por dos vías
@@ -129,8 +141,8 @@ def test_consultar_con_el_fragmento_leido_entero(vias_falsas):
 def test_consultar_a_mitad_de_fragmento(vias_falsas):
     respuesta = consultar("cur", "iliada", "¿Y Menelao?", 3, hasta_char=5,
                           modelo_embeddings="modelo", vias=("entidades",), k_pasajes=7)
-    # Los hechos, solo hasta el fragmento anterior; los pasajes, hasta el carácter.
-    assert vias_falsas["vias"] == [("entidades", 3, 5, 2)]
+    # Hechos y pasajes, hasta el carácter.
+    assert vias_falsas["vias"] == [("entidades", 3, 5, (3, 5))]
     assert vias_falsas["pasajes"] == [("cur", "modelo", "iliada", "¿Y Menelao?", 3, 5, 7)]
     assert respuesta.pasajes == ["pasaje"]
 

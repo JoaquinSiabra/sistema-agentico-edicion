@@ -73,6 +73,18 @@ def exports_de_prueba(destino: Path, glosario: Path = FIJOS,
     return destino
 
 
+def con_posiciones_inventadas(exports: Path) -> Path:
+    """Da a cada hecho del canon una posición válida pero inventada (el
+    hecho i ocupa los caracteres 10·i a 10·i+7; uno de cada cinco, dudoso),
+    para probar la carga y los buscadores sin depender de la extracción."""
+    for ruta in (exports / "canon").glob("*.json"):
+        canon = json.loads(ruta.read_text(encoding="utf-8"))
+        for i, h in enumerate(canon["hechos_canonicos"]):
+            h.update(char_inicio=10 * i, char_fin=10 * i + 7, posicion_dudosa=i % 5 == 0)
+        ruta.write_text(json.dumps(canon, ensure_ascii=False), encoding="utf-8")
+    return exports
+
+
 @pytest.fixture(scope="session")
 def obra() -> str:
     return OBRA
