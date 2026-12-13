@@ -1,0 +1,34 @@
+{
+  "id": "C05",
+  "pasaje": "446 Cuando los ejércitos llegaron á juntarse, chocaron entre sí los escudos, las lanzas y el valor de los hombres armados de broncíneas corazas, y al aproximarse las abollonadas rodelas se produjo un gran tumulto. Allí se oían simultáneamente los lamentos de los moribundos y los gritos jactanciosos de los matadores, y la tierra manaba sangre. Como dos torrentes nacidos en grandes manantiales se despeñan por los montes, reunen las fervientes aguas en hondo barranco abierto en el valle y producen un estruendo que oye desde lejos el pastor en la montaña; así eran la gritería y el trabajo de los que vinieron á las manos.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "aproximarse",
+      "abollonadas",
+      "rodelas",
+      "oían",
+      "simultáneamente",
+      "moribundos",
+      "jactanciosos",
+      "torrentes",
+      "manantiales",
+      "despeñan",
+      "fervientes",
+      "barranco",
+      "abierto",
+      "valle",
+      "oye"
+    ]
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

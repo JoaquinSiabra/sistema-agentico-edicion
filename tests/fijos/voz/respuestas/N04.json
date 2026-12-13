@@ -1,0 +1,35 @@
+{
+  "id": "N04",
+  "pasaje": "Y Héctor les dijo: \"Tened ánimo, troyanos, que hoy la victoria será nuestra.\"",
+  "medida": {
+    "avisos_norma": [
+      {
+        "clase": "norma",
+        "rasgo": "marcas de diálogo",
+        "cita": "\"",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «comillas angulares» 111 veces y «comillas inglesas» 0",
+        "palabra": null,
+        "explicacion": ""
+      }
+    ],
+    "candidatos": []
+  },
+  "respuesta": {},
+  "informe": {
+    "avisos": [
+      {
+        "clase": "norma",
+        "rasgo": "marcas de diálogo",
+        "cita": "\"",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «comillas angulares» 111 veces y «comillas inglesas» 0",
+        "palabra": null,
+        "explicacion": ""
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "C06",
+  "pasaje": "517 Fué entonces cuando el hado echó los lazos de la muerte á Diores Amarincida. Herido en el tobillo derecho por puntiaguda piedra que le tiró Píroo Imbrásida, caudillo de los tracios, que había llegado de Eno—la insolente piedra rompióle ambos tendones y el hueso,—cayó de espaldas en el polvo, y expirante tendía los brazos á sus camaradas cuando el mismo Píroo acudió presuroso y le envasó la lanza en el ombligo; derramáronse los intestinos y las tinieblas velaron los ojos del guerrero.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "lazos",
+      "rompióle",
+      "tendones",
+      "expirante",
+      "camaradas",
+      "envasó",
+      "ombligo",
+      "derramáronse",
+      "intestinos"
+    ]
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

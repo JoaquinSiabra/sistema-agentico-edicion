@@ -1,0 +1,53 @@
+{
+  "id": "N03",
+  "pasaje": "—¡Atrás, teucros! —gritó Ayax Telamonio, blandiendo la lanza.",
+  "medida": {
+    "avisos_norma": [
+      {
+        "clase": "norma",
+        "rasgo": "marcas de diálogo",
+        "cita": "—",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «comillas angulares» 111 veces y «raya de diálogo» 0",
+        "palabra": null,
+        "explicacion": ""
+      },
+      {
+        "clase": "norma",
+        "rasgo": "marcas de diálogo",
+        "cita": "—",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «comillas angulares» 111 veces y «raya de diálogo» 0",
+        "palabra": null,
+        "explicacion": ""
+      }
+    ],
+    "candidatos": []
+  },
+  "respuesta": {},
+  "informe": {
+    "avisos": [
+      {
+        "clase": "norma",
+        "rasgo": "marcas de diálogo",
+        "cita": "—",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «comillas angulares» 111 veces y «raya de diálogo» 0",
+        "palabra": null,
+        "explicacion": ""
+      },
+      {
+        "clase": "norma",
+        "rasgo": "marcas de diálogo",
+        "cita": "—",
+        "gravedad": "ruptura",
+        "evidencia": "la obra usa «comillas angulares» 111 veces y «raya de diálogo» 0",
+        "palabra": null,
+        "explicacion": ""
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 0
+  }
+}

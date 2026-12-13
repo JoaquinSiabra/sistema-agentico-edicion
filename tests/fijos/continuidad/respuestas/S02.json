@@ -7,6 +7,32 @@
     "char": 11357,
     "hechos": [
       {
+        "id": 10000,
+        "orden_fragmento": 1,
+        "hecho": "La cólera de Aquiles causó infinitos males a los aqueos y precipitó al Orco muchas almas valerosas de héroes.",
+        "momento_canonico": "verso 1, al inicio del fragmento",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 21
+      },
+      {
+        "id": 10013,
+        "orden_fragmento": 1,
+        "hecho": "En el décimo día, Juno puso en el corazón de Aquiles la idea de convocar al pueblo a junta, porque se interesaba por los dánaos a quienes veía morir.",
+        "momento_canonico": "verso 53",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 23
+      },
+      {
         "id": 10026,
         "orden_fragmento": 1,
         "hecho": "Aquiles declaró que no había venido a pelear por los troyanos, pues los teucros nunca le habían causado daño personal, sino que seguía a Agamenón para vengar a Menelao y a él.",
@@ -15,8 +41,179 @@
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 9
+      },
+      {
+        "id": 10030,
+        "orden_fragmento": 1,
+        "hecho": "Mientras Aquiles sacaba la espada de la vaina, Minerva bajó del cielo enviada por Juno, que amaba cordialmente a ambos héroes.",
+        "momento_canonico": "verso 188",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 25
+      },
+      {
+        "id": 10032,
+        "orden_fragmento": 1,
+        "hecho": "Minerva dijo a Aquiles que venía a apaciguar su cólera enviada por Juno, y que por el ultraje se le ofrecerían un día triples y espléndidos presentes.",
+        "momento_canonico": "verso 206, parlamento de Minerva",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 27
+      },
+      {
+        "id": 10037,
+        "orden_fragmento": 1,
+        "hecho": "Néstor se levantó para hablar; era el orador de los pilios y había visto perecer dos generaciones de hombres nacidos y criados con él en la divina Pilos, reinando sobre la tercera.",
+        "momento_canonico": "verso 245",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 29
+      },
+      {
+        "id": 10041,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles declaró que no combatiría con sus manos por la moza ni con Agamenón ni con otro alguno, y advirtió que si alguien intentaba llevarse lo que tenía junto a su nave, su sangre correría en torno de su lanza.",
+        "momento_canonico": "verso 292, parlamento de Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 31
+      },
+      {
+        "id": 10063,
+        "orden_fragmento": 1,
+        "hecho": "Crises recibió a su hija con alegría, ordenaron la hecatombe, la degollaron y realizaron el ritual completo del sacrificio.",
+        "momento_canonico": "verso 446",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 32
+      },
+      {
+        "id": 10066,
+        "orden_fragmento": 1,
+        "hecho": "Durante el día los aqueos aplacaron a Apolo con el canto entonando un peán, y Apolo los oía con el corazón complacido.",
+        "momento_canonico": "verso 457",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 33
+      },
+      {
+        "id": 10078,
+        "orden_fragmento": 1,
+        "hecho": "Juno, que había visto que Tetis departió con Júpiter, dirigió injuriosas palabras a Jove Saturnio.",
+        "momento_canonico": "verso 531",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 35
+      },
+      {
+        "id": 10083,
+        "orden_fragmento": 1,
+        "hecho": "Vulcano afirmó que en otra ocasión que quiso defender a Juno, Júpiter le asió por el pie y le arrojó de los divinos umbrales; que rodó todo el día y a la puesta del sol cayó en Lemnos, donde los sinties le recogieron.",
+        "momento_canonico": "verso 584, parlamento de Vulcano",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Vulcano",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 37
+      },
+      {
+        "id": 10086,
+        "orden_fragmento": 1,
+        "hecho": "Los dioses celebraron el festín todo el día hasta la puesta del sol; Apolo tañía la cítara y las Musas cantaban alternando.",
+        "momento_canonico": "verso 601",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 39
+      },
+      {
+        "id": 20005,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón, al despertar, creyó que iba a tomar la ciudad de Troya ese mismo día, sin saber lo que Júpiter tramaba.",
+        "momento_canonico": "narración tras el discurso del Sueño (versos 35-40)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 41
+      },
+      {
+        "id": 20006,
+        "orden_fragmento": 2,
+        "hecho": "Al despertar, Agamenón vistió una túnica fina, hermosa y nueva; se echó el gran manto, calzó bellas sandalias, colgó del hombro la espada tachonada con argénteos clavos y tomó el imperecedero cetro de su padre.",
+        "momento_canonico": "narración tras el despertar de Agamenón (versos 41-47)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 43
+      },
+      {
+        "id": 20007,
+        "orden_fragmento": 2,
+        "hecho": "Cuando la Aurora subía al Olimpo para anunciar el día, Agamenón ordenó que los heraldos convocaran a junta a los aqueos.",
+        "momento_canonico": "narración (versos 48-52)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 45
+      },
+      {
+        "id": 20033,
+        "orden_fragmento": 2,
+        "hecho": "Néstor afirmó que el prepotente Saturnio se mostró propicio a los argivos relampagueando por el diestro lado el día en que se embarcaron para traer a los troyanos la muerte.",
+        "momento_canonico": "discurso de Néstor (versos 353-356)",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 47
       },
       {
         "id": 20036,
@@ -27,8 +224,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 10
       },
       {
         "id": 20051,
@@ -39,8 +238,23 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 11
+      },
+      {
+        "id": 20071,
+        "orden_fragmento": 2,
+        "hecho": "Polipetes, hijo de Pirítoo y nieto de Júpiter, era caudillo de los de Argisa y sus ciudades; compartía el mando con Leonteo. Cuarenta negras naves les seguían. Pirítoo engendró a Polipetes el mismo día en que castigó a los hirsutos Centauros, los echó del Pelión y los obligó a retirarse.",
+        "momento_canonico": "catálogo de las naves (versos 738-747)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 50
       },
       {
         "id": 30002,
@@ -51,8 +265,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 12
       },
       {
         "id": 30003,
@@ -63,8 +279,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 13
       },
       {
         "id": 30005,
@@ -76,7 +294,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 55
       },
       {
         "id": 30009,
@@ -88,7 +307,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 54
       },
       {
         "id": 30010,
@@ -100,7 +320,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 53
       },
       {
         "id": 30016,
@@ -112,7 +333,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 52
       },
       {
         "id": 30025,
@@ -124,7 +346,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 51
       },
       {
         "id": 30026,
@@ -135,8 +358,10 @@
         "atribuido_a": "Antenor",
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 30028,
@@ -148,7 +373,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 49
       },
       {
         "id": 30032,
@@ -160,7 +386,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 48
       },
       {
         "id": 30035,
@@ -171,8 +398,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 7
       },
       {
         "id": 30038,
@@ -184,7 +413,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 46
       },
       {
         "id": 30042,
@@ -196,7 +426,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 44
       },
       {
         "id": 30043,
@@ -208,7 +439,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 42
       },
       {
         "id": 30044,
@@ -220,7 +452,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 40
       },
       {
         "id": 30045,
@@ -232,7 +465,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 38
       },
       {
         "id": 30046,
@@ -244,7 +478,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 36
       },
       {
         "id": 30049,
@@ -256,7 +491,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 34
       },
       {
         "id": 30052,
@@ -267,8 +503,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 6
       },
       {
         "id": 30053,
@@ -279,8 +517,10 @@
         "atribuido_a": "Alejandro",
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 3
       },
       {
         "id": 30056,
@@ -292,7 +532,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 30
       },
       {
         "id": 30057,
@@ -304,7 +545,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 28
       },
       {
         "id": 40001,
@@ -316,7 +558,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 14
       },
       {
         "id": 40002,
@@ -328,7 +571,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 15
       },
       {
         "id": 40015,
@@ -340,7 +584,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 16
       },
       {
         "id": 40019,
@@ -352,7 +597,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 17
       },
       {
         "id": 40020,
@@ -364,7 +610,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 18
       },
       {
         "id": 40021,
@@ -375,8 +622,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 2
       },
       {
         "id": 40022,
@@ -388,7 +637,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 19
       },
       {
         "id": 40023,
@@ -399,8 +649,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 40024,
@@ -411,8 +663,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 40026,
@@ -424,7 +678,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 22
       },
       {
         "id": 40027,
@@ -436,7 +691,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 24
       },
       {
         "id": 40028,
@@ -447,8 +703,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 5
       },
       {
         "id": 40030,
@@ -460,11 +718,26 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 26
+      },
+      {
+        "id": 40074,
+        "orden_fragmento": 4,
+        "hecho": "Quien hubiera recorrido el campo sin estar herido, protegido por Palas Minerva, no habría reprochado los hechos de armas, pues gran número de teucros y aqueos cayeron juntos ese día.",
+        "momento_canonico": "verso 539-542",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 20
       }
     ],
     "candidatos": {
-      "entidad: Menelao": 38
+      "entidad: Menelao": 38,
+      "lexica": 30
     },
     "hechos_omitidos": 0,
     "pasajes": [
@@ -520,7 +793,7 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que la flecha de Pándaro atravesó el cinturón, se clavó en la coraza, rompió la chapa protectora y rasguñó la piel de Menelao, brotando sangre negra de la herida. Afirmar que Menelao no recibió herida alguna contradice directamente este hecho canónico."
+        "explicacion": "El narrador establece expresamente que la flecha de Pándaro atravesó el cinturón de Menelao, se clavó en la coraza y rasguñó su piel brotando sangre negra, de modo que Menelao sí recibió una herida ese día."
       }
     ],
     "notas": []
@@ -535,7 +808,7 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que la flecha de Pándaro atravesó el cinturón, se clavó en la coraza, rompió la chapa protectora y rasguñó la piel de Menelao, brotando sangre negra de la herida. Afirmar que Menelao no recibió herida alguna contradice directamente este hecho canónico."
+        "explicacion": "El narrador establece expresamente que la flecha de Pándaro atravesó el cinturón de Menelao, se clavó en la coraza y rasguñó su piel brotando sangre negra, de modo que Menelao sí recibió una herida ese día."
       }
     ],
     "notas": [],

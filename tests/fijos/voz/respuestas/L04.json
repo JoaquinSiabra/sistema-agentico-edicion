@@ -1,0 +1,55 @@
+{
+  "id": "L04",
+  "pasaje": "El escudo de Ayax resistió el golpe como un blindaje de acero.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "blindaje",
+      "acero"
+    ]
+  },
+  "respuesta": {
+    "avisos": [
+      {
+        "palabra": "blindaje",
+        "cita": "El escudo de Ayax resistió el golpe como un blindaje de acero.",
+        "rasgo": "anacronismo",
+        "gravedad": "ruptura",
+        "explicacion": "«Blindaje» es un concepto de protección metálica industrial o militar moderno, ajeno al mundo homérico, donde la defensa se expresa con términos como «bronce», «coraza» o «escudo»."
+      },
+      {
+        "palabra": "acero",
+        "cita": "El escudo de Ayax resistió el golpe como un blindaje de acero.",
+        "rasgo": "anacronismo",
+        "gravedad": "ruptura",
+        "explicacion": "El mundo épico de esta obra es de Edad del Bronce; el acero como material de armas y armaduras es posterior y contradice el universo tecnológico del texto, donde el metal de combate es sistemáticamente el bronce."
+      }
+    ],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [
+      {
+        "clase": "lexico",
+        "rasgo": "anacronismo",
+        "cita": "El escudo de Ayax resistió el golpe como un blindaje de acero.",
+        "gravedad": "ruptura",
+        "evidencia": "la raíz de «blindaje» no aparece en la obra",
+        "palabra": "blindaje",
+        "explicacion": "«Blindaje» es un concepto de protección metálica industrial o militar moderno, ajeno al mundo homérico, donde la defensa se expresa con términos como «bronce», «coraza» o «escudo»."
+      },
+      {
+        "clase": "lexico",
+        "rasgo": "anacronismo",
+        "cita": "El escudo de Ayax resistió el golpe como un blindaje de acero.",
+        "gravedad": "ruptura",
+        "evidencia": "la raíz de «acero» no aparece en la obra",
+        "palabra": "acero",
+        "explicacion": "El mundo épico de esta obra es de Edad del Bronce; el acero como material de armas y armaduras es posterior y contradice el universo tecnológico del texto, donde el metal de combate es sistemáticamente el bronce."
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

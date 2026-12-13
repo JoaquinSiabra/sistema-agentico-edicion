@@ -1,0 +1,55 @@
+{
+  "id": "L01",
+  "pasaje": "Agamenón pasaba revista á las tropas mirando de cuando en cuando su reloj, pues el tiempo apremiaba.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "reloj",
+      "apremiaba"
+    ]
+  },
+  "respuesta": {
+    "avisos": [
+      {
+        "palabra": "reloj",
+        "cita": "mirando de cuando en cuando su reloj",
+        "rasgo": "anacronismo",
+        "gravedad": "ruptura",
+        "explicacion": "El reloj personal no existe en el mundo homérico; medir el tiempo así es imposible en este universo narrativo."
+      },
+      {
+        "palabra": "apremiaba",
+        "cita": "pues el tiempo apremiaba",
+        "rasgo": "coloquialismo",
+        "gravedad": "extrañeza",
+        "explicacion": "«Apremiar» en el sentido de «urgir el tiempo» es una construcción de registro más moderno y coloquial, alejada del tono solemne y elevado de la voz de esta obra."
+      }
+    ],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [
+      {
+        "clase": "lexico",
+        "rasgo": "anacronismo",
+        "cita": "mirando de cuando en cuando su reloj",
+        "gravedad": "ruptura",
+        "evidencia": "la raíz de «reloj» no aparece en la obra",
+        "palabra": "reloj",
+        "explicacion": "El reloj personal no existe en el mundo homérico; medir el tiempo así es imposible en este universo narrativo."
+      },
+      {
+        "clase": "lexico",
+        "rasgo": "coloquialismo",
+        "cita": "pues el tiempo apremiaba",
+        "gravedad": "extrañeza",
+        "evidencia": "la raíz de «apremiaba» no aparece en la obra",
+        "palabra": "apremiaba",
+        "explicacion": "«Apremiar» en el sentido de «urgir el tiempo» es una construcción de registro más moderno y coloquial, alejada del tono solemne y elevado de la voz de esta obra."
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

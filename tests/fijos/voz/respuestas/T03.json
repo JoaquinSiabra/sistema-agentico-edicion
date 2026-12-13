@@ -1,0 +1,26 @@
+{
+  "id": "T03",
+  "pasaje": "223 Entonces no hubieras visto que el divino Agamenón se durmiera, temblara ó rehuyera el combate; pues iba presuroso á la lid, donde los varones alcanzan gloria. Dejó los caballos y el carro de broncíneos adornos—Eurimedonte, hijo de Ptolomeo Piraída, se quedó á cierta distancia con los fogosos corceles,—encargó al auriga que no se alejara por si el cansancio se apoderaba de sus miembros, mientras ejercía el mando sobre aquella multitud de hombres, y empezó á recorrer á pie las hileras de guerreros. Á los dánaos, de ágiles corceles, que se apercibían para la pelea, los animaba diciendo:",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "rehuyera",
+      "lid",
+      "Eurimedonte",
+      "auriga",
+      "cansancio",
+      "ejercía",
+      "hileras"
+    ]
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

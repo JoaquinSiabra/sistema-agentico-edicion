@@ -1,0 +1,26 @@
+{
+  "id": "T02",
+  "pasaje": "127 No se olvidaron de ti, oh Menelao, los felices é inmortales dioses y especialmente la hija de Júpiter, que impera en las batallas; la cual, poniéndose delante, desvió la amarga flecha: apartóla del cuerpo como la madre ahuyenta una mosca de su niño que duerme plácidamente, y la dirigió al lugar donde los anillos de oro sujetaban el cinturón y la coraza era doble. La amarga saeta atravesó el ajustado cinturón, obra de artífice; se clavó en la magnífica coraza, y rompiendo la chapa que el héroe llevaba para proteger el cuerpo contra las flechas y que le defendió mucho, rasguñó la piel y al momento brotó de la herida la negra sangre.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "felices",
+      "desvió",
+      "apartóla",
+      "ahuyenta",
+      "plácidamente",
+      "rasguñó",
+      "brotó"
+    ]
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

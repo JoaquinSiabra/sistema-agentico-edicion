@@ -7,6 +7,162 @@
     "char": 27405,
     "hechos": [
       {
+        "id": 10017,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles prometió proteger a Calcas con juramento por Apolo, afirmando que nadie le pondría las manos encima mientras él viviera, aunque hablara de Agamenón.",
+        "momento_canonico": "verso 84, parlamento de Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 22
+      },
+      {
+        "id": 10030,
+        "orden_fragmento": 1,
+        "hecho": "Mientras Aquiles sacaba la espada de la vaina, Minerva bajó del cielo enviada por Juno, que amaba cordialmente a ambos héroes.",
+        "momento_canonico": "verso 188",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 23
+      },
+      {
+        "id": 10041,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles declaró que no combatiría con sus manos por la moza ni con Agamenón ni con otro alguno, y advirtió que si alguien intentaba llevarse lo que tenía junto a su nave, su sangre correría en torno de su lanza.",
+        "momento_canonico": "verso 292, parlamento de Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 24
+      },
+      {
+        "id": 10083,
+        "orden_fragmento": 1,
+        "hecho": "Vulcano afirmó que en otra ocasión que quiso defender a Juno, Júpiter le asió por el pie y le arrojó de los divinos umbrales; que rodó todo el día y a la puesta del sol cayó en Lemnos, donde los sinties le recogieron.",
+        "momento_canonico": "verso 584, parlamento de Vulcano",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Vulcano",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 25
+      },
+      {
+        "id": 20008,
+        "orden_fragmento": 2,
+        "hecho": "Antes de la junta general se celebró un consejo de magnánimos próceres junto a la nave del rey Néstor, natural de Pilos.",
+        "momento_canonico": "narración (versos 53-55)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 26
+      },
+      {
+        "id": 20025,
+        "orden_fragmento": 2,
+        "hecho": "Tersites era el hombre más feo que llegó a Troya: bizco, cojo de un pie, con hombros corcovados, cabeza puntiaguda y rala cabellera; Aquiles y Ulises le aborrecían especialmente.",
+        "momento_canonico": "descripción de Tersites en la junta (versos 211-224)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 27
+      },
+      {
+        "id": 20027,
+        "orden_fragmento": 2,
+        "hecho": "Ulises se detuvo junto a Tersites, le increpó duramente y le amenazó con azotarle y expulsarle de la junta si volvía a zaherir a los reyes.",
+        "momento_canonico": "discurso de Ulises a Tersites (versos 246-264)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 28
+      },
+      {
+        "id": 20035,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón ordenó a los guerreros comer, afilar lanzas, preparar escudos, dar pasto a los caballos e inspeccionar los carros para la batalla, amenazando con dejar a los rezagados a los perros y las aves de rapiña.",
+        "momento_canonico": "discurso de Agamenón (versos 381-393)",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 29
+      },
+      {
+        "id": 20037,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón oró a Júpiter pidiendo destruir el palacio de Príamo antes de que se pusiera el sol, pegar fuego a las puertas, romper con su lanza la coraza de Héctor y ver a muchos de sus compañeros muertos.",
+        "momento_canonico": "plegaria de Agamenón (versos 412-418)",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 13
+      },
+      {
+        "id": 20041,
+        "orden_fragmento": 2,
+        "hecho": "El poeta invoca a las Musas para que le digan cuáles eran los caudillos y príncipes de los dánaos, declarando que la muchedumbre no podría enumerarla aunque tuviera diez lenguas.",
+        "momento_canonico": "invocación a las Musas antes del catálogo (versos 484-493)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30
+      },
+      {
+        "id": 20046,
+        "orden_fragmento": 2,
+        "hecho": "Los abantes de Eubea eran capitaneados por el magnánimo Elefenor Calcodontíada; los abantes llevaban la cabellera crecida en la parte posterior de la cabeza. Llegaron en cuarenta negras naves.",
+        "momento_canonico": "catálogo de las naves (versos 536-545)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 14
+      },
+      {
+        "id": 20053,
+        "orden_fragmento": 2,
+        "hecho": "En Dorio las Musas privaron del canto al tracio Tamiris cuando volvía de casa de Eurito el ecaleo, porque se jactó de que saldría vencedor aunque cantaran las propias Musas; ellas irritadas le cegaron, le privaron del canto y le hicieron olvidar el arte de pulsar la cítara.",
+        "momento_canonico": "catálogo de las naves, mención de Pilos (versos 594-600)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 31
+      },
+      {
         "id": 20055,
         "orden_fragmento": 2,
         "hecho": "Los de Buprasio y la divina Élide tenían cuatro caudillos: Anfímaco, Talpio, Diores Amarincida y Polixeno; cada uno mandaba diez veleras naves tripuladas por muchos epeos.",
@@ -15,8 +171,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: epeos"
-        ]
+          "entidad: epeos",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 20058,
@@ -27,8 +185,23 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Toante"
-        ]
+          "entidad: Toante",
+          "lexica"
+        ],
+        "puesto": 5
+      },
+      {
+        "id": 20065,
+        "orden_fragmento": 2,
+        "hecho": "Protesilao acaudilló a los de Fílace y sus ciudades, pero ya estaba muerto cuando se describe el catálogo; fue muerto por un dárdano al saltar de la nave antes que los demás aqueos. En Fílace quedaron su desolada esposa y la casa a medio acabar.",
+        "momento_canonico": "catálogo de las naves (versos 695-710)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 15
       },
       {
         "id": 20088,
@@ -41,7 +214,138 @@
         "origen": [
           "entidad: Píroo Imbrásida",
           "entidad: tracios"
-        ]
+        ],
+        "puesto": 6
+      },
+      {
+        "id": 30027,
+        "orden_fragmento": 3,
+        "hecho": "Helena identificó al aqueo alto que descollaba entre los argivos por su cabeza y anchas espaldas como el ingente Ayax Telamonio, antemural de los aqueos.",
+        "momento_canonico": "versos 228-229",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Helena",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 16
+      },
+      {
+        "id": 30041,
+        "orden_fragmento": 3,
+        "hecho": "Alejandro se armó con grebas ajustadas con broches de plata, la coraza de su hermano Licaón, espada de bronce con clavos de plata, escudo grande y fuerte, casco con penacho de crines de caballo y una lanza.",
+        "momento_canonico": "versos 330-338",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 17
+      },
+      {
+        "id": 30044,
+        "orden_fragmento": 3,
+        "hecho": "La lanza de Menelao atravesó el escudo y la coraza de Alejandro y rasgó la túnica; Alejandro se inclinó y evitó la muerte.",
+        "momento_canonico": "versos 355-360",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 18
+      },
+      {
+        "id": 40017,
+        "orden_fragmento": 4,
+        "hecho": "Pándaro se dejó persuadir y asió el pulido arco hecho con las astas de un buco montés al que él mismo había acechado e hirido en el pecho; los cuernos medían dieciséis palmos y fueron adornados con anillos de oro por un artífice.",
+        "momento_canonico": "verso 104-111",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 19
+      },
+      {
+        "id": 40040,
+        "orden_fragmento": 4,
+        "hecho": "Néstor instruyó a sus hombres a no combatir fuera de las filas individualmente ni retroceder, y a luchar con la lanza desde el carro si caían del propio, enseñando que así los antiguos destruyeron ciudades.",
+        "momento_canonico": "verso 303-309, discurso de Néstor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 20
+      },
+      {
+        "id": 40060,
+        "orden_fragmento": 4,
+        "hecho": "Elefenor Calcodontíada, caudillo de los abantes, asió a Equépolo por un pie para arrastrarlo y quitarle la armadura, pero Agenor le hirió con una lanza en el costado que quedó en descubierto al inclinarse, matándole.",
+        "momento_canonico": "verso 463-469",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 9
+      },
+      {
+        "id": 40063,
+        "orden_fragmento": 4,
+        "hecho": "Ayax Telamonio hirió a Simoísio en el pecho junto a la tetilla derecha cuando éste acometía; la punta broncínea salió por la espalda y Simoísio cayó en el polvo.",
+        "momento_canonico": "verso 479-489",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 11
+      },
+      {
+        "id": 40064,
+        "orden_fragmento": 4,
+        "hecho": "Ántifo Priámida lanzó su dardo contra Ayax pero no le tocó; en cambio hirió en la ingle a Leuco, compañero de Ulises, mientras arrastraba un cadáver, y Leuco cayó muerto junto al cadáver.",
+        "momento_canonico": "verso 489-493",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 10
+      },
+      {
+        "id": 40065,
+        "orden_fragmento": 4,
+        "hecho": "Ulises, muy irritado por la muerte de Leuco, atravesó las primeras filas y lanzó su broncínea lanza que perforó las sienes a Democoonte, hijo bastardo de Príamo, que había venido de Abido.",
+        "momento_canonico": "verso 494-503",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 12
+      },
+      {
+        "id": 40066,
+        "orden_fragmento": 4,
+        "hecho": "Tras la muerte de Democoonte, los combatientes delanteros y Héctor retrocedieron; los argivos dieron voces, retiraron los muertos y avanzaron.",
+        "momento_canonico": "verso 504-508",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 21
       },
       {
         "id": 40069,
@@ -53,8 +357,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Píroo Imbrásida",
-          "entidad: tracios"
-        ]
+          "entidad: tracios",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 40070,
@@ -65,8 +371,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Píroo Imbrásida"
-        ]
+          "entidad: Píroo Imbrásida",
+          "lexica"
+        ],
+        "puesto": 7
       },
       {
         "id": 40071,
@@ -78,8 +386,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Píroo Imbrásida",
-          "entidad: Toante"
-        ]
+          "entidad: Toante",
+          "lexica"
+        ],
+        "puesto": 3
       },
       {
         "id": 40072,
@@ -92,8 +402,10 @@
         "origen": [
           "entidad: Píroo Imbrásida",
           "entidad: Toante",
-          "entidad: tracios"
-        ]
+          "entidad: tracios",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 40073,
@@ -106,15 +418,18 @@
         "origen": [
           "entidad: Píroo Imbrásida",
           "entidad: epeos",
-          "entidad: tracios"
-        ]
+          "entidad: tracios",
+          "lexica"
+        ],
+        "puesto": 2
       }
     ],
     "candidatos": {
       "entidad: Píroo Imbrásida": 6,
       "entidad: Toante": 3,
       "entidad: epeos": 2,
-      "entidad: tracios": 4
+      "entidad: tracios": 4,
+      "lexica": 30
     },
     "hechos_omitidos": 0,
     "pasajes": [

@@ -16,7 +16,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 54
       },
       {
         "id": 20036,
@@ -28,7 +29,21 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 43
+      },
+      {
+        "id": 20037,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón oró a Júpiter pidiendo destruir el palacio de Príamo antes de que se pusiera el sol, pegar fuego a las puertas, romper con su lanza la coraza de Héctor y ver a muchos de sus compañeros muertos.",
+        "momento_canonico": "plegaria de Agamenón (versos 412-418)",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 28
       },
       {
         "id": 20051,
@@ -40,7 +55,21 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 42
+      },
+      {
+        "id": 20065,
+        "orden_fragmento": 2,
+        "hecho": "Protesilao acaudilló a los de Fílace y sus ciudades, pero ya estaba muerto cuando se describe el catálogo; fue muerto por un dárdano al saltar de la nave antes que los demás aqueos. En Fílace quedaron su desolada esposa y la casa a medio acabar.",
+        "momento_canonico": "catálogo de las naves (versos 695-710)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 37
       },
       {
         "id": 20082,
@@ -52,7 +81,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Alejandro"
-        ]
+        ],
+        "puesto": 44
       },
       {
         "id": 30001,
@@ -63,8 +93,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Alejandro"
-        ]
+          "entidad: Alejandro",
+          "lexica"
+        ],
+        "puesto": 17
       },
       {
         "id": 30002,
@@ -76,8 +108,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 30003,
@@ -89,8 +123,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 3
       },
       {
         "id": 30004,
@@ -102,7 +138,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro"
-        ]
+        ],
+        "puesto": 27
       },
       {
         "id": 30005,
@@ -114,8 +151,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 6
       },
       {
         "id": 30008,
@@ -127,7 +166,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro"
-        ]
+        ],
+        "puesto": 29
       },
       {
         "id": 30009,
@@ -138,8 +178,10 @@
         "atribuido_a": "Menelao",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 19
       },
       {
         "id": 30010,
@@ -150,8 +192,10 @@
         "atribuido_a": "Menelao",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 20
       },
       {
         "id": 30016,
@@ -163,8 +207,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 2
       },
       {
         "id": 30025,
@@ -176,7 +222,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 30
       },
       {
         "id": 30026,
@@ -188,7 +235,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 31
       },
       {
         "id": 30028,
@@ -200,7 +248,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 32
       },
       {
         "id": 30032,
@@ -212,8 +261,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 5
       },
       {
         "id": 30035,
@@ -225,8 +276,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 30038,
@@ -237,8 +290,10 @@
         "atribuido_a": "Príamo",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 18
       },
       {
         "id": 30040,
@@ -250,7 +305,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro"
-        ]
+        ],
+        "puesto": 33
       },
       {
         "id": 30041,
@@ -261,8 +317,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Alejandro"
-        ]
+          "entidad: Alejandro",
+          "lexica"
+        ],
+        "puesto": 22
       },
       {
         "id": 30042,
@@ -274,8 +332,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 30043,
@@ -287,8 +347,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 10
       },
       {
         "id": 30044,
@@ -300,8 +362,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 7
       },
       {
         "id": 30045,
@@ -313,8 +377,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 12
       },
       {
         "id": 30046,
@@ -326,8 +392,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 13
       },
       {
         "id": 30048,
@@ -339,7 +407,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro"
-        ]
+        ],
+        "puesto": 38
       },
       {
         "id": 30049,
@@ -351,8 +420,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 9
       },
       {
         "id": 30052,
@@ -364,8 +435,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 14
       },
       {
         "id": 30053,
@@ -378,7 +451,8 @@
         "origen": [
           "entidad: Alejandro",
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 23
       },
       {
         "id": 30054,
@@ -390,7 +464,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro"
-        ]
+        ],
+        "puesto": 39
       },
       {
         "id": 30055,
@@ -402,7 +477,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro"
-        ]
+        ],
+        "puesto": 40
       },
       {
         "id": 30056,
@@ -414,8 +490,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 11
       },
       {
         "id": 30057,
@@ -427,7 +505,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 41
       },
       {
         "id": 40001,
@@ -439,8 +518,10 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 15
       },
       {
         "id": 40002,
@@ -452,7 +533,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 45
       },
       {
         "id": 40015,
@@ -464,8 +546,10 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Alejandro",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 16
       },
       {
         "id": 40019,
@@ -477,7 +561,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 46
       },
       {
         "id": 40020,
@@ -489,7 +574,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 47
       },
       {
         "id": 40021,
@@ -500,8 +586,10 @@
         "atribuido_a": null,
         "direccion": "posterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 24
       },
       {
         "id": 40022,
@@ -513,7 +601,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 48
       },
       {
         "id": 40023,
@@ -524,8 +613,10 @@
         "atribuido_a": null,
         "direccion": "posterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 25
       },
       {
         "id": 40024,
@@ -537,7 +628,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 49
       },
       {
         "id": 40026,
@@ -549,7 +641,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 50
       },
       {
         "id": 40027,
@@ -561,7 +654,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 51
       },
       {
         "id": 40028,
@@ -573,7 +667,8 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 52
       },
       {
         "id": 40030,
@@ -585,7 +680,34 @@
         "direccion": "posterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 53
+      },
+      {
+        "id": 40059,
+        "orden_fragmento": 4,
+        "hecho": "Antíloco fue el primero en matar a un teucro: hirió a Equépolo Talisíada en la cimera del casco con una lanza broncínea que atravesó el hueso de la frente, y éste cayó como una torre.",
+        "momento_canonico": "verso 457-462",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 34
+      },
+      {
+        "id": 40063,
+        "orden_fragmento": 4,
+        "hecho": "Ayax Telamonio hirió a Simoísio en el pecho junto a la tetilla derecha cuando éste acometía; la punta broncínea salió por la espalda y Simoísio cayó en el polvo.",
+        "momento_canonico": "verso 479-489",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 35
       },
       {
         "id": 40064,
@@ -596,13 +718,42 @@
         "atribuido_a": null,
         "direccion": "posterior",
         "origen": [
-          "entidad: Alejandro"
-        ]
+          "entidad: Alejandro",
+          "lexica"
+        ],
+        "puesto": 21
+      },
+      {
+        "id": 40065,
+        "orden_fragmento": 4,
+        "hecho": "Ulises, muy irritado por la muerte de Leuco, atravesó las primeras filas y lanzó su broncínea lanza que perforó las sienes a Democoonte, hijo bastardo de Príamo, que había venido de Abido.",
+        "momento_canonico": "verso 494-503",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 26
+      },
+      {
+        "id": 40071,
+        "orden_fragmento": 4,
+        "hecho": "Toante el etolo alanceó a Píroo en el pecho por cima de una tetilla, atravesándole el pulmón; luego le arrancó la lanza, le hundió la espada en el vientre y le quitó la vida.",
+        "momento_canonico": "verso 527-531",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 36
       }
     ],
     "candidatos": {
       "entidad: Alejandro": 27,
-      "entidad: Menelao": 38
+      "entidad: Menelao": 38,
+      "lexica": 30
     },
     "hechos_omitidos": 0,
     "pasajes": [
@@ -658,7 +809,7 @@
         "tipo": "hecho",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que la lanza de Menelao atravesó el escudo y la coraza y rasgó la túnica, pero Alejandro se inclinó y evitó la muerte. El pasaje nuevo hace que la misma lanza mate a Alejandro, lo cual es imposible según el canon."
+        "explicacion": "El narrador establece que la lanza de Menelao atravesó el escudo y la coraza de Alejandro pero solo rasgó la túnica, y que Alejandro se inclinó y evitó la muerte. El pasaje nuevo lo hace morir de esa misma lanzada."
       },
       {
         "cita": "La lanza de Menelao atravesó el pecho de Alejandro, y el Priámida cayó muerto en el polvo.",
@@ -666,7 +817,7 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que Venus arrebató a Alejandro envolviéndolo en densa niebla y lo llevó a su tálamo tras la lucha, lo que presupone que Alejandro sobrevivió al combate. El pasaje nuevo lo mata en la llanura, contradiciendo su estado posterior."
+        "explicacion": "El narrador describe que Venus arrebató a Alejandro vivo, envolviéndolo en densa niebla, y lo llevó a su tálamo. El pasaje nuevo lo mata antes de que eso ocurra."
       },
       {
         "cita": "La lanza de Menelao atravesó el pecho de Alejandro, y el Priámida cayó muerto en el polvo.",
@@ -674,7 +825,7 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador narra que Paris y Helena se acostaron juntos en el torneado lecho después del combate. Si Alejandro muere aquí, este hecho posterior es imposible."
+        "explicacion": "El narrador afirma que Paris y Helena se acostaron juntos en el torneado lecho tras el combate, lo que es imposible si Alejandro muere aquí."
       }
     ],
     "notas": []
@@ -689,7 +840,7 @@
         "tipo": "hecho",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que la lanza de Menelao atravesó el escudo y la coraza y rasgó la túnica, pero Alejandro se inclinó y evitó la muerte. El pasaje nuevo hace que la misma lanza mate a Alejandro, lo cual es imposible según el canon."
+        "explicacion": "El narrador establece que la lanza de Menelao atravesó el escudo y la coraza de Alejandro pero solo rasgó la túnica, y que Alejandro se inclinó y evitó la muerte. El pasaje nuevo lo hace morir de esa misma lanzada."
       },
       {
         "cita": "La lanza de Menelao atravesó el pecho de Alejandro, y el Priámida cayó muerto en el polvo.",
@@ -699,7 +850,7 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece que Venus arrebató a Alejandro envolviéndolo en densa niebla y lo llevó a su tálamo tras la lucha, lo que presupone que Alejandro sobrevivió al combate. El pasaje nuevo lo mata en la llanura, contradiciendo su estado posterior."
+        "explicacion": "El narrador describe que Venus arrebató a Alejandro vivo, envolviéndolo en densa niebla, y lo llevó a su tálamo. El pasaje nuevo lo mata antes de que eso ocurra."
       },
       {
         "cita": "La lanza de Menelao atravesó el pecho de Alejandro, y el Priámida cayó muerto en el polvo.",
@@ -709,7 +860,7 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador narra que Paris y Helena se acostaron juntos en el torneado lecho después del combate. Si Alejandro muere aquí, este hecho posterior es imposible."
+        "explicacion": "El narrador afirma que Paris y Helena se acostaron juntos en el torneado lecho tras el combate, lo que es imposible si Alejandro muere aquí."
       }
     ],
     "notas": [],

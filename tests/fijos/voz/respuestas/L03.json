@@ -1,0 +1,38 @@
+{
+  "id": "L03",
+  "pasaje": "Menelao, todavía con estrés por el combate, apenas podía sostener la lanza.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "estrés"
+    ]
+  },
+  "respuesta": {
+    "avisos": [
+      {
+        "palabra": "estrés",
+        "cita": "Menelao, todavía con estrés por el combate, apenas podía sostener la lanza.",
+        "rasgo": "anacronismo",
+        "gravedad": "ruptura",
+        "explicacion": "«Estrés» es un concepto psicológico moderno, ajeno al mundo heroico de la épica griega; en la voz de esta obra se emplearían términos como «agitación», «ardor» o «fatiga»."
+      }
+    ],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [
+      {
+        "clase": "lexico",
+        "rasgo": "anacronismo",
+        "cita": "Menelao, todavía con estrés por el combate, apenas podía sostener la lanza.",
+        "gravedad": "ruptura",
+        "evidencia": "la raíz de «estrés» no aparece en la obra",
+        "palabra": "estrés",
+        "explicacion": "«Estrés» es un concepto psicológico moderno, ajeno al mundo heroico de la épica griega; en la voz de esta obra se emplearían términos como «agitación», «ardor» o «fatiga»."
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

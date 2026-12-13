@@ -7,138 +7,6 @@
     "char": 26432,
     "hechos": [
       {
-        "id": 10000,
-        "orden_fragmento": 1,
-        "hecho": "La cólera de Aquiles causó infinitos males a los aqueos y precipitó al Orco muchas almas valerosas de héroes.",
-        "momento_canonico": "verso 1, al inicio del fragmento",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10005,
-        "orden_fragmento": 1,
-        "hecho": "Crises suplicó a todos los aqueos y particularmente a los dos Atridas que liberaran a su hija y admitieran el rescate.",
-        "momento_canonico": "verso 17, parlamento de Crises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10006,
-        "orden_fragmento": 1,
-        "hecho": "Todos los aqueos aprobaron en voz alta respetar al sacerdote y admitir el rescate.",
-        "momento_canonico": "verso 22",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10010,
-        "orden_fragmento": 1,
-        "hecho": "Crises dirigió una plegaria al soberano Apolo, hijo de Latona, pidiéndole que los dánaos pagaran sus lágrimas con sus flechas.",
-        "momento_canonico": "verso 37, plegaria de Crises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10011,
-        "orden_fragmento": 1,
-        "hecho": "Apolo escuchó la plegaria de Crises, descendió del Olimpo con el arco y el carcaj y disparó flechas mortíferas contra los aqueos, primero contra mulos y perros, luego contra hombres.",
-        "momento_canonico": "verso 43",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10013,
-        "orden_fragmento": 1,
-        "hecho": "En el décimo día, Juno puso en el corazón de Aquiles la idea de convocar al pueblo a junta, porque se interesaba por los dánaos a quienes veía morir.",
-        "momento_canonico": "verso 53",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10016,
-        "orden_fragmento": 1,
-        "hecho": "Calcas solicitó protección a Aquiles antes de revelar la causa de la ira de Apolo, alegando que temía irritar a un varón de gran poder entre los argivos.",
-        "momento_canonico": "verso 74, parlamento de Calcas",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Calcas",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10019,
-        "orden_fragmento": 1,
-        "hecho": "Calcas declaró que Apolo no liberaría a los dánaos de la peste hasta que Criseida fuera restituida a su padre sin premio ni rescate y se inmolara una hecatombe en Crisa.",
-        "momento_canonico": "verso 92, parlamento de Calcas",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Calcas",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10022,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón aceptó devolver a Criseida si los aqueos le preparaban otra recompensa, alegando que no podía quedarse sin la suya.",
-        "momento_canonico": "verso 106, parlamento de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10023,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles respondió que los aqueos no tenían cosas comunes porque el botín de las ciudades ya estaba repartido, y propuso que Agamenón devolviera a la joven y fuera recompensado el triple o cuádruple si se tomaba Troya.",
-        "momento_canonico": "verso 121, parlamento de Aquiles",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10024,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón amenazó con apropiarse de la recompensa de Aquiles, de Ayax o de Ulises si los aqueos no le daban otra recompensa equivalente.",
-        "momento_canonico": "verso 130, parlamento de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
         "id": 10026,
         "orden_fragmento": 1,
         "hecho": "Aquiles declaró que no había venido a pelear por los troyanos, pues los teucros nunca le habían causado daño personal, sino que seguía a Agamenón para vengar a Menelao y a él.",
@@ -147,32 +15,10 @@
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 10035,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles denostó a Agamenón llamándole borracho, cara de perro y corazón de ciervo, y prestó juramento por el cetro de que los aqueos echarían de menos a Aquiles cuando Héctor los hiciera sucumbir.",
-        "momento_canonico": "verso 223, parlamento de Aquiles",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10053,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles relató a Tetis que fueron a Tebas, la sagrada ciudad de Eetión, la saquearon y el botín fue distribuido por los aqueos, separando a Criseida para el Atrida.",
-        "momento_canonico": "verso 364, parlamento de Aquiles a Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 26
       },
       {
         "id": 10054,
@@ -184,68 +30,10 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 10058,
-        "orden_fragmento": 1,
-        "hecho": "Tetis aconsejó a Aquiles que se quedara en las naves, conservara la cólera contra los aqueos y se abstuviera de combatir.",
-        "momento_canonico": "verso 413, parlamento de Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Tetis",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10062,
-        "orden_fragmento": 1,
-        "hecho": "Ulises dijo a Crises que Agamenón le enviaba a traerle la hija y a ofrecer una sacra hecatombe a Apolo en favor de los dánaos.",
-        "momento_canonico": "verso 442, parlamento de Ulises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10064,
-        "orden_fragmento": 1,
-        "hecho": "Crises dirigió una segunda plegaria a Apolo pidiendo que alejara la abominable peste de los dánaos.",
-        "momento_canonico": "verso 451, plegaria de Crises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10066,
-        "orden_fragmento": 1,
-        "hecho": "Durante el día los aqueos aplacaron a Apolo con el canto entonando un peán, y Apolo los oía con el corazón complacido.",
-        "momento_canonico": "verso 457",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10067,
-        "orden_fragmento": 1,
-        "hecho": "A la mañana siguiente los aqueos se hicieron a la mar para volver al campamento y Apolo les envió próspero viento.",
-        "momento_canonico": "verso 475",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 16
       },
       {
         "id": 10072,
@@ -257,32 +45,10 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20002,
-        "orden_fragmento": 2,
-        "hecho": "Júpiter ordenó al Sueño que dijera a Agamenón que armara a los aqueos y los lanzara al ataque, pues ahora podría tomar Troya porque los inmortales ya no están discordes tras ser persuadidos por Juno.",
-        "momento_canonico": "discurso de Júpiter al Sueño (versos 8-15)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Júpiter",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20004,
-        "orden_fragmento": 2,
-        "hecho": "El Sueño, transfigurado en Néstor, repitió a Agamenón el mensaje de Júpiter: que armara a los aqueos y los sacara al combate, pues podría tomar Troya porque los inmortales ya no están discordes por haberlos persuadido Juno.",
-        "momento_canonico": "discurso del Sueño a Agamenón (versos 23-34)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Sueño",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 15
       },
       {
         "id": 20007,
@@ -293,56 +59,23 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 31
       },
       {
-        "id": 20010,
+        "id": 20008,
         "orden_fragmento": 2,
-        "hecho": "Agamenón propuso probar a los aqueos aconsejándoles que huyeran en las naves, mientras los próceres del consejo debían hablarles por todos lados para detenerlos.",
-        "momento_canonico": "discurso de Agamenón en el consejo (versos 73-75)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20011,
-        "orden_fragmento": 2,
-        "hecho": "Néstor se levantó tras Agamenón y avaló el sueño ante los próceres, argumentando que si lo hubiera referido otro lo creerían falso, pero lo dice quien se gloría de ser el más poderoso de los aqueos.",
-        "momento_canonico": "discurso de Néstor en el consejo (versos 79-83)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20015,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón afirmó que el ejército aqueo es numéricamente muy superior a los troyanos que moran en Ilión, pero que los aliados venidos de muchas ciudades se lo impiden.",
-        "momento_canonico": "discurso de Agamenón a los argivos (versos 119-130)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20018,
-        "orden_fragmento": 2,
-        "hecho": "El regreso de los argivos habría ocurrido antes de lo dispuesto por el destino si Juno no hubiera intervenido.",
-        "momento_canonico": "narración (verso 155-156)",
+        "hecho": "Antes de la junta general se celebró un consejo de magnánimos próceres junto a la nave del rey Néstor, natural de Pilos.",
+        "momento_canonico": "narración (versos 53-55)",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "lexica"
+        ],
+        "puesto": 44
       },
       {
         "id": 20026,
@@ -353,20 +86,23 @@
         "atribuido_a": "Tersites",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 33
       },
       {
-        "id": 20028,
+        "id": 20027,
         "orden_fragmento": 2,
-        "hecho": "Ulises golpeó a Tersites con el cetro en la espalda y los hombros; Tersites lloró y le apareció un cardenal en la espalda; los aqueos rieron.",
-        "momento_canonico": "narración tras el discurso de Ulises (versos 265-271)",
+        "hecho": "Ulises se detuvo junto a Tersites, le increpó duramente y le amenazó con azotarle y expulsarle de la junta si volvía a zaherir a los reyes.",
+        "momento_canonico": "discurso de Ulises a Tersites (versos 246-264)",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "lexica"
+        ],
+        "puesto": 45
       },
       {
         "id": 20029,
@@ -377,44 +113,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20030,
-        "orden_fragmento": 2,
-        "hecho": "Ulises recordó ante los aqueos el prodigio ocurrido en Áulide: un dragón devoró ocho polluelos y a la madre (nueve en total) y luego fue transformado en piedra por Júpiter; Calcas vaticinó entonces que combatirían durante nueve años y al décimo tomarían Troya.",
-        "momento_canonico": "discurso de Ulises a los aqueos (versos 299-332)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Ulises",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20031,
-        "orden_fragmento": 2,
-        "hecho": "Ulises afirmó que llevan ya nueve años en Troya y que todo lo vaticinado por Calcas se va cumpliendo, instando a los aqueos a quedarse hasta tomar la gran ciudad de Príamo.",
-        "momento_canonico": "discurso de Ulises a los aqueos (versos 328-332)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Ulises",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20032,
-        "orden_fragmento": 2,
-        "hecho": "Néstor arengó a los argivos instando a Agamenón a mandar con firme decisión y a agrupar a los hombres por tribus y familias para conocer quiénes son cobardes y quiénes valerosos.",
-        "momento_canonico": "discurso de Néstor a los argivos (versos 337-368)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 34
       },
       {
         "id": 20033,
@@ -427,7 +129,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 35
       },
       {
         "id": 20040,
@@ -438,56 +141,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20041,
-        "orden_fragmento": 2,
-        "hecho": "El poeta invoca a las Musas para que le digan cuáles eran los caudillos y príncipes de los dánaos, declarando que la muchedumbre no podría enumerarla aunque tuviera diez lenguas.",
-        "momento_canonico": "invocación a las Musas antes del catálogo (versos 484-493)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20045,
-        "orden_fragmento": 2,
-        "hecho": "Los locrenses eran acaudillados por Ayax de Oileo, menor y mucho menor que Ayax Telamonio; era bajo de cuerpo, llevaba coraza de lino y superaba a todos los helenos y aqueos en el manejo de la lanza. Llegaron en cuarenta negras naves.",
-        "momento_canonico": "catálogo de las naves (versos 527-535)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20061,
-        "orden_fragmento": 2,
-        "hecho": "Nireo condujo desde Sima tres naves bien proporcionadas; era el más hermoso de los dánaos que fueron a Troya, exceptuando al eximio Pelida, pero era tímido y poca la gente que mandaba.",
-        "momento_canonico": "catálogo de las naves (versos 671-675)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20063,
-        "orden_fragmento": 2,
-        "hecho": "Los mirmidones, helenos y aqueos del Argos pelásgico, Ptía y la Hélade tenían por capitán a Aquiles y habían llegado en cincuenta naves; pero no combatían porque Aquiles permanecía en las naves enojado a causa de Briseida.",
-        "momento_canonico": "catálogo de las naves (versos 681-694)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 30
       },
       {
         "id": 20065,
@@ -498,8 +155,23 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 23
+      },
+      {
+        "id": 20066,
+        "orden_fragmento": 2,
+        "hecho": "Tras la muerte de Protesilao, los ordenaba para el combate Podarces, vástago de Marte, hermano menor del animoso Protesilao e hijo del opulento Ificles Filácida. Cuarenta negras naves les seguían.",
+        "momento_canonico": "catálogo de las naves (versos 704-710)",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 48
       },
       {
         "id": 20068,
@@ -511,7 +183,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 59
       },
       {
         "id": 20074,
@@ -523,7 +196,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 57
       },
       {
         "id": 20076,
@@ -534,32 +208,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20077,
-        "orden_fragmento": 2,
-        "hecho": "Los teucros, jóvenes y viejos, se habían reunido en los pórticos del palacio de Príamo y deliberaban cuando llegó Iris.",
-        "momento_canonico": "narración (versos 788-790)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20078,
-        "orden_fragmento": 2,
-        "hecho": "Iris se presentó a los troyanos tomando la figura y voz de Polites, hijo de Príamo, que servía como atalaya en la cima del túmulo del antiguo Esietes.",
-        "momento_canonico": "narración (versos 791-795)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 29
       },
       {
         "id": 20079,
@@ -571,7 +223,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 60
       },
       {
         "id": 20080,
@@ -583,7 +236,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 58
       },
       {
         "id": 20081,
@@ -595,7 +249,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 56
       },
       {
         "id": 20082,
@@ -607,7 +262,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 55
       },
       {
         "id": 20084,
@@ -619,7 +275,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 53
       },
       {
         "id": 30000,
@@ -631,8 +288,10 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 14
       },
       {
         "id": 30001,
@@ -645,7 +304,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 32
       },
       {
         "id": 30003,
@@ -657,7 +317,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 51
       },
       {
         "id": 30007,
@@ -669,7 +330,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 54
       },
       {
         "id": 30011,
@@ -681,8 +343,10 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 13
       },
       {
         "id": 30015,
@@ -694,8 +358,10 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 12
       },
       {
         "id": 30020,
@@ -708,7 +374,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 27
       },
       {
         "id": 30023,
@@ -720,7 +387,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 50
       },
       {
         "id": 30027,
@@ -731,8 +399,10 @@
         "atribuido_a": "Helena",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 28
       },
       {
         "id": 30029,
@@ -744,8 +414,10 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Cástor",
-          "entidad: Pólux"
-        ]
+          "entidad: Pólux",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 30030,
@@ -757,8 +429,10 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Cástor",
-          "entidad: Pólux"
-        ]
+          "entidad: Pólux",
+          "lexica"
+        ],
+        "puesto": 2
       },
       {
         "id": 30034,
@@ -770,8 +444,10 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 30035,
@@ -784,7 +460,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 25
       },
       {
         "id": 30037,
@@ -796,8 +473,23 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 11
+      },
+      {
+        "id": 30041,
+        "orden_fragmento": 3,
+        "hecho": "Alejandro se armó con grebas ajustadas con broches de plata, la coraza de su hermano Licaón, espada de bronce con clavos de plata, escudo grande y fuerte, casco con penacho de crines de caballo y una lanza.",
+        "momento_canonico": "versos 330-338",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 52
       },
       {
         "id": 30046,
@@ -809,7 +501,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 49
       },
       {
         "id": 30050,
@@ -822,7 +515,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 24
       },
       {
         "id": 30057,
@@ -834,7 +528,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 46
       },
       {
         "id": 30058,
@@ -846,7 +541,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 47
       },
       {
         "id": 40003,
@@ -858,7 +554,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 36
       },
       {
         "id": 40009,
@@ -870,8 +567,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 40010,
@@ -883,8 +582,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 3
       },
       {
         "id": 40012,
@@ -896,8 +597,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 5
       },
       {
         "id": 40015,
@@ -909,7 +612,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 38
       },
       {
         "id": 40018,
@@ -921,7 +625,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 37
       },
       {
         "id": 40024,
@@ -933,7 +638,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 39
       },
       {
         "id": 40025,
@@ -945,7 +651,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 40
       },
       {
         "id": 40026,
@@ -958,7 +665,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 17
       },
       {
         "id": 40033,
@@ -971,7 +679,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 18
       },
       {
         "id": 40035,
@@ -983,7 +692,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 41
       },
       {
         "id": 40036,
@@ -994,8 +704,10 @@
         "atribuido_a": "Idomeneo",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 19
       },
       {
         "id": 40045,
@@ -1007,8 +719,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 9
       },
       {
         "id": 40050,
@@ -1020,7 +734,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 42
       },
       {
         "id": 40054,
@@ -1032,7 +747,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 43
       },
       {
         "id": 40056,
@@ -1045,7 +761,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 21
       },
       {
         "id": 40057,
@@ -1057,8 +774,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 6
       },
       {
         "id": 40061,
@@ -1070,8 +789,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 10
       },
       {
         "id": 40066,
@@ -1082,8 +803,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 20
       },
       {
         "id": 40067,
@@ -1096,7 +819,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 22
       },
       {
         "id": 40074,
@@ -1108,17 +832,20 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 7
       }
     ],
     "candidatos": {
       "entidad: Cástor": 2,
       "entidad: Pólux": 2,
       "entidad: aqueos": 71,
-      "entidad: troyanos": 40
+      "entidad: troyanos": 40,
+      "lexica": 30
     },
-    "hechos_omitidos": 0,
+    "hechos_omitidos": 34,
     "pasajes": [
       {
         "orden_fragmento": 3,
@@ -1172,16 +899,10 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece explícitamente que Cástor y Pólux ya estaban muertos y enterrados en Lacedemonia antes de este punto de la obra. El pasaje los muestra combatiendo, lo cual es imposible según el canon."
+        "explicacion": "El narrador establece explícitamente que Cástor y Pólux ya estaban muertos y que la fértil tierra los tenía en su seno en Lacedemonia. Es imposible que aparezcan combatiendo en el campo de batalla troyano."
       }
     ],
-    "notas": [
-      {
-        "cita": "Cástor, domador de caballos, y su hermano Pólux, excelente púgil, peleaban junto á los aqueos y dieron muerte á muchos teucros.",
-        "hecho": 30029,
-        "explicacion": "Helena, desde la torre, especulaba con que sus hermanos no habrían venido o no querrían combatir; el pasaje los muestra peleando activamente, lo que contradice esa especulación, aunque al tratarse de una afirmación de personaje puede ser simplemente que Helena estaba equivocada o ignorante de su muerte."
-      }
-    ]
+    "notas": []
   },
   "informe": {
     "avisos": [
@@ -1193,19 +914,11 @@
         "tipo": "estado",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece explícitamente que Cástor y Pólux ya estaban muertos y enterrados en Lacedemonia antes de este punto de la obra. El pasaje los muestra combatiendo, lo cual es imposible según el canon."
+        "explicacion": "El narrador establece explícitamente que Cástor y Pólux ya estaban muertos y que la fértil tierra los tenía en su seno en Lacedemonia. Es imposible que aparezcan combatiendo en el campo de batalla troyano."
       }
     ],
-    "notas": [
-      {
-        "cita": "Cástor, domador de caballos, y su hermano Pólux, excelente púgil, peleaban junto á los aqueos y dieron muerte á muchos teucros.",
-        "hecho": 30029,
-        "texto_hecho": "Helena no veía a Cástor, domador de caballos, ni a Pólux, excelente púgil, hermanos carnales suyos nacidos de su madre, y especuló con que no habrían venido o no querían entrar en combate para no hacerse partícipes de su deshonra.",
-        "afirmado_por": "Helena",
-        "explicacion": "Helena, desde la torre, especulaba con que sus hermanos no habrían venido o no querrían combatir; el pasaje los muestra peleando activamente, lo que contradice esa especulación, aunque al tratarse de una afirmación de personaje puede ser simplemente que Helena estaba equivocada o ignorante de su muerte."
-      }
-    ],
+    "notas": [],
     "descartados": [],
-    "hechos_omitidos": 0
+    "hechos_omitidos": 34
   }
 }

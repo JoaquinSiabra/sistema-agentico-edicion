@@ -1,0 +1,20 @@
+{
+  "id": "T04",
+  "pasaje": "Decidme ahora, Musas que poseéis olímpicos palacios, cuál fué el primero de los aqueos que mató á un hombre en la pelea; pues yo no podría saberlo si vosotras no me lo dijerais.",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "dijerais"
+    ]
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

@@ -15,44 +15,23 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 15
       },
       {
-        "id": 10005,
+        "id": 10003,
         "orden_fragmento": 1,
-        "hecho": "Crises suplicó a todos los aqueos y particularmente a los dos Atridas que liberaran a su hija y admitieran el rescate.",
-        "momento_canonico": "verso 17, parlamento de Crises",
+        "hecho": "Apolo causó la peste a causa del ultraje que Agamenón infiriera al sacerdote Crises.",
+        "momento_canonico": "verso 8",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10006,
-        "orden_fragmento": 1,
-        "hecho": "Todos los aqueos aprobaron en voz alta respetar al sacerdote y admitir el rescate.",
-        "momento_canonico": "verso 22",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10010,
-        "orden_fragmento": 1,
-        "hecho": "Crises dirigió una plegaria al soberano Apolo, hijo de Latona, pidiéndole que los dánaos pagaran sus lágrimas con sus flechas.",
-        "momento_canonico": "verso 37, plegaria de Crises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "lexica"
+        ],
+        "puesto": 58
       },
       {
         "id": 10011,
@@ -63,80 +42,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10013,
-        "orden_fragmento": 1,
-        "hecho": "En el décimo día, Juno puso en el corazón de Aquiles la idea de convocar al pueblo a junta, porque se interesaba por los dánaos a quienes veía morir.",
-        "momento_canonico": "verso 53",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10016,
-        "orden_fragmento": 1,
-        "hecho": "Calcas solicitó protección a Aquiles antes de revelar la causa de la ira de Apolo, alegando que temía irritar a un varón de gran poder entre los argivos.",
-        "momento_canonico": "verso 74, parlamento de Calcas",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Calcas",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10019,
-        "orden_fragmento": 1,
-        "hecho": "Calcas declaró que Apolo no liberaría a los dánaos de la peste hasta que Criseida fuera restituida a su padre sin premio ni rescate y se inmolara una hecatombe en Crisa.",
-        "momento_canonico": "verso 92, parlamento de Calcas",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Calcas",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10022,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón aceptó devolver a Criseida si los aqueos le preparaban otra recompensa, alegando que no podía quedarse sin la suya.",
-        "momento_canonico": "verso 106, parlamento de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10023,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles respondió que los aqueos no tenían cosas comunes porque el botín de las ciudades ya estaba repartido, y propuso que Agamenón devolviera a la joven y fuera recompensado el triple o cuádruple si se tomaba Troya.",
-        "momento_canonico": "verso 121, parlamento de Aquiles",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10024,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón amenazó con apropiarse de la recompensa de Aquiles, de Ayax o de Ulises si los aqueos no le daban otra recompensa equivalente.",
-        "momento_canonico": "verso 130, parlamento de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 18
       },
       {
         "id": 10026,
@@ -147,8 +56,10 @@
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 16
       },
       {
         "id": 10035,
@@ -159,80 +70,10 @@
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10053,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles relató a Tetis que fueron a Tebas, la sagrada ciudad de Eetión, la saquearon y el botín fue distribuido por los aqueos, separando a Criseida para el Atrida.",
-        "momento_canonico": "verso 364, parlamento de Aquiles a Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10054,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles pidió a Tetis que fuera al Olimpo a rogar a Júpiter que honrara a su hijo concediendo la victoria a los teucros hasta que los aqueos dieran satisfacción a Aquiles.",
-        "momento_canonico": "verso 364, parlamento de Aquiles a Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10058,
-        "orden_fragmento": 1,
-        "hecho": "Tetis aconsejó a Aquiles que se quedara en las naves, conservara la cólera contra los aqueos y se abstuviera de combatir.",
-        "momento_canonico": "verso 413, parlamento de Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Tetis",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10062,
-        "orden_fragmento": 1,
-        "hecho": "Ulises dijo a Crises que Agamenón le enviaba a traerle la hija y a ofrecer una sacra hecatombe a Apolo en favor de los dánaos.",
-        "momento_canonico": "verso 442, parlamento de Ulises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10064,
-        "orden_fragmento": 1,
-        "hecho": "Crises dirigió una segunda plegaria a Apolo pidiendo que alejara la abominable peste de los dánaos.",
-        "momento_canonico": "verso 451, plegaria de Crises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10066,
-        "orden_fragmento": 1,
-        "hecho": "Durante el día los aqueos aplacaron a Apolo con el canto entonando un peán, y Apolo los oía con el corazón complacido.",
-        "momento_canonico": "verso 457",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 17
       },
       {
         "id": 10067,
@@ -243,176 +84,23 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 14
       },
       {
-        "id": 10072,
+        "id": 10068,
         "orden_fragmento": 1,
-        "hecho": "Tetis suplicó a Júpiter que honrara a su hijo concediendo la victoria a los teucros hasta que los aqueos dieran satisfacción a Aquiles y le colmaran de honores.",
-        "momento_canonico": "verso 503, parlamento de Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Tetis",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20002,
-        "orden_fragmento": 2,
-        "hecho": "Júpiter ordenó al Sueño que dijera a Agamenón que armara a los aqueos y los lanzara al ataque, pues ahora podría tomar Troya porque los inmortales ya no están discordes tras ser persuadidos por Juno.",
-        "momento_canonico": "discurso de Júpiter al Sueño (versos 8-15)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Júpiter",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20004,
-        "orden_fragmento": 2,
-        "hecho": "El Sueño, transfigurado en Néstor, repitió a Agamenón el mensaje de Júpiter: que armara a los aqueos y los sacara al combate, pues podría tomar Troya porque los inmortales ya no están discordes por haberlos persuadido Juno.",
-        "momento_canonico": "discurso del Sueño a Agamenón (versos 23-34)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Sueño",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20007,
-        "orden_fragmento": 2,
-        "hecho": "Cuando la Aurora subía al Olimpo para anunciar el día, Agamenón ordenó que los heraldos convocaran a junta a los aqueos.",
-        "momento_canonico": "narración (versos 48-52)",
+        "hecho": "Al llegar al campamento aqueo, sacaron la negra nave a tierra firme y luego se dispersaron por las tiendas y bajeles.",
+        "momento_canonico": "verso 475",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20010,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón propuso probar a los aqueos aconsejándoles que huyeran en las naves, mientras los próceres del consejo debían hablarles por todos lados para detenerlos.",
-        "momento_canonico": "discurso de Agamenón en el consejo (versos 73-75)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20011,
-        "orden_fragmento": 2,
-        "hecho": "Néstor se levantó tras Agamenón y avaló el sueño ante los próceres, argumentando que si lo hubiera referido otro lo creerían falso, pero lo dice quien se gloría de ser el más poderoso de los aqueos.",
-        "momento_canonico": "discurso de Néstor en el consejo (versos 79-83)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20018,
-        "orden_fragmento": 2,
-        "hecho": "El regreso de los argivos habría ocurrido antes de lo dispuesto por el destino si Juno no hubiera intervenido.",
-        "momento_canonico": "narración (verso 155-156)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20026,
-        "orden_fragmento": 2,
-        "hecho": "Tersites zahirió a Agamenón ante la junta, acusándole de acumular botín y mujeres, de causar males a los aqueos, y de haber ofendido a Aquiles arrebatándole su recompensa.",
-        "momento_canonico": "discurso de Tersites en la junta (versos 225-242)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Tersites",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20028,
-        "orden_fragmento": 2,
-        "hecho": "Ulises golpeó a Tersites con el cetro en la espalda y los hombros; Tersites lloró y le apareció un cardenal en la espalda; los aqueos rieron.",
-        "momento_canonico": "narración tras el discurso de Ulises (versos 265-271)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20029,
-        "orden_fragmento": 2,
-        "hecho": "Minerva, transfigurada en heraldo y junto a Ulises, impuso silencio para que todos los aqueos oyeran el discurso de Ulises.",
-        "momento_canonico": "narración (versos 278-283)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20030,
-        "orden_fragmento": 2,
-        "hecho": "Ulises recordó ante los aqueos el prodigio ocurrido en Áulide: un dragón devoró ocho polluelos y a la madre (nueve en total) y luego fue transformado en piedra por Júpiter; Calcas vaticinó entonces que combatirían durante nueve años y al décimo tomarían Troya.",
-        "momento_canonico": "discurso de Ulises a los aqueos (versos 299-332)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Ulises",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20031,
-        "orden_fragmento": 2,
-        "hecho": "Ulises afirmó que llevan ya nueve años en Troya y que todo lo vaticinado por Calcas se va cumpliendo, instando a los aqueos a quedarse hasta tomar la gran ciudad de Príamo.",
-        "momento_canonico": "discurso de Ulises a los aqueos (versos 328-332)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Ulises",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20032,
-        "orden_fragmento": 2,
-        "hecho": "Néstor arengó a los argivos instando a Agamenón a mandar con firme decisión y a agrupar a los hombres por tribus y familias para conocer quiénes son cobardes y quiénes valerosos.",
-        "momento_canonico": "discurso de Néstor a los argivos (versos 337-368)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20033,
-        "orden_fragmento": 2,
-        "hecho": "Néstor afirmó que el prepotente Saturnio se mostró propicio a los argivos relampagueando por el diestro lado el día en que se embarcaron para traer a los troyanos la muerte.",
-        "momento_canonico": "discurso de Néstor (versos 353-356)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "lexica"
+        ],
+        "puesto": 36
       },
       {
         "id": 20036,
@@ -423,68 +111,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 20040,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón dispuso que los heraldos llamaran a la batalla a los aqueos; Minerva, la de los brillantes ojos, acompañaba a los reyes llevando la preciosa inmortal égida, instigando a los aqueos a salir al campo y poniendo fortaleza en sus corazones.",
-        "momento_canonico": "narración de la reunión del ejército (versos 441-454)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20041,
-        "orden_fragmento": 2,
-        "hecho": "El poeta invoca a las Musas para que le digan cuáles eran los caudillos y príncipes de los dánaos, declarando que la muchedumbre no podría enumerarla aunque tuviera diez lenguas.",
-        "momento_canonico": "invocación a las Musas antes del catálogo (versos 484-493)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20045,
-        "orden_fragmento": 2,
-        "hecho": "Los locrenses eran acaudillados por Ayax de Oileo, menor y mucho menor que Ayax Telamonio; era bajo de cuerpo, llevaba coraza de lino y superaba a todos los helenos y aqueos en el manejo de la lanza. Llegaron en cuarenta negras naves.",
-        "momento_canonico": "catálogo de las naves (versos 527-535)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20051,
-        "orden_fragmento": 2,
-        "hecho": "Los de Lacedemonia y sus ciudades llegaron en sesenta naves al mando de Menelao, valiente en el combate, impulsado por su propio ardor y deseando vengar la huida y los gemidos de Helena.",
-        "momento_canonico": "catálogo de las naves (versos 581-590)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 20061,
-        "orden_fragmento": 2,
-        "hecho": "Nireo condujo desde Sima tres naves bien proporcionadas; era el más hermoso de los dánaos que fueron a Troya, exceptuando al eximio Pelida, pero era tímido y poca la gente que mandaba.",
-        "momento_canonico": "catálogo de las naves (versos 671-675)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 13
       },
       {
         "id": 20063,
@@ -495,32 +125,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20065,
-        "orden_fragmento": 2,
-        "hecho": "Protesilao acaudilló a los de Fílace y sus ciudades, pero ya estaba muerto cuando se describe el catálogo; fue muerto por un dárdano al saltar de la nave antes que los demás aqueos. En Fílace quedaron su desolada esposa y la casa a medio acabar.",
-        "momento_canonico": "catálogo de las naves (versos 695-710)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20068,
-        "orden_fragmento": 2,
-        "hecho": "Filoctetes, hábil arquero, era capitán de los de Metona y sus ciudades; llegaron en siete naves con cincuenta remeros expertos en el arco en cada una. Pero Filoctetes se hallaba en la isla de Lemnos, donde los aqueos lo dejaron al ser mordido por un reptil ponzoñoso. Lo ordenaba para el combate Medonte, hijo bastardo de Oileo, de quien lo tuvo Rena.",
-        "momento_canonico": "catálogo de las naves (versos 716-728)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 12
       },
       {
         "id": 20069,
@@ -532,151 +140,21 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Macaón"
-        ]
+        ],
+        "puesto": 28
       },
       {
-        "id": 20074,
+        "id": 20075,
         "orden_fragmento": 2,
-        "hecho": "Entre los caballos de los dánaos sobresalían las yeguas de Eumelo, criadas por Apolo el del arco de plata en Perea; entre los guerreros el más valiente fue Ayax Telamonio mientras duró la cólera de Aquiles, pues éste le superaba mucho.",
-        "momento_canonico": "cierre del catálogo (versos 760-779)",
+        "hecho": "Aquiles permanecía en las corvas naves irritado contra Agamenón Atrida; su gente se solazaba en la playa tirando discos, venablos o flechas; los corceles comían loto y apio palustre.",
+        "momento_canonico": "cierre del catálogo (versos 771-779)",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 30000,
-        "orden_fragmento": 3,
-        "hecho": "Los teucros avanzaban chillando y gritando, mientras los aqueos marchaban en silencio respirando valor.",
-        "momento_canonico": "al inicio del fragmento, versos 1-9",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 30001,
-        "orden_fragmento": 3,
-        "hecho": "Alejandro apareció en la primera fila de los teucros con una piel de leopardo en los hombros, el corvo arco, la espada y dos lanzas de broncínea punta, desafiando a los argivos al combate singular.",
-        "momento_canonico": "versos 15-20",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 30002,
-        "orden_fragmento": 3,
-        "hecho": "Menelao se alegró al ver a Alejandro y saltó del carro al suelo sin dejar las armas para enfrentarle.",
-        "momento_canonico": "versos 21-29",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30003,
-        "orden_fragmento": 3,
-        "hecho": "Alejandro, al distinguir a Menelao entre los combatientes, retrocedió atemorizado y desapareció entre los teucros.",
-        "momento_canonico": "versos 30-37",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30005,
-        "orden_fragmento": 3,
-        "hecho": "Alejandro propuso un combate singular entre él y Menelao por Helena y sus riquezas, con el vencedor llevándose mujer y bienes, y con los demás jurando paz y amistad.",
-        "momento_canonico": "versos 58-75",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Alejandro",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30007,
-        "orden_fragmento": 3,
-        "hecho": "Agamenón ordenó a los argivos que detuvieran el combate porque Héctor quería hablarles.",
-        "momento_canonico": "versos 82-83",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 30009,
-        "orden_fragmento": 3,
-        "hecho": "Menelao propuso traer un cordero blanco y una cordera negra para la Tierra y el Sol, y otro para Júpiter, y convocar a Príamo para que sancionara los juramentos en persona.",
-        "momento_canonico": "versos 97-110",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Menelao",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30010,
-        "orden_fragmento": 3,
-        "hecho": "Menelao expresó desconfianza en los hijos de Príamo por ser soberbios y fementidos, temiendo que quebraran los juramentos.",
-        "momento_canonico": "versos 105-108",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Menelao",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30011,
-        "orden_fragmento": 3,
-        "hecho": "Aqueos y teucros se alegraron con la esperanza de que iba a terminar la guerra, detuvieron los corceles, bajaron de los carros y dejaron la armadura en el suelo.",
-        "momento_canonico": "versos 111-115",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 30015,
-        "orden_fragmento": 3,
-        "hecho": "Helena estaba en el palacio tejiendo una gran tela doble purpúrea en la que entretejía los trabajos que teucros y aqueos habían padecido por ella.",
-        "momento_canonico": "versos 125-128",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 30016,
-        "orden_fragmento": 3,
-        "hecho": "Iris dijo a Helena que Alejandro y Menelao combatirían por ella con ingentes lanzas y que el vencedor la llamaría su amada esposa.",
-        "momento_canonico": "versos 130-138",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Iris",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
+          "lexica"
+        ],
+        "puesto": 40
       },
       {
         "id": 30020,
@@ -687,80 +165,23 @@
         "atribuido_a": "Príamo",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 11
       },
       {
-        "id": 30023,
+        "id": 30024,
         "orden_fragmento": 3,
-        "hecho": "Príamo declaró haber estado en Frigia y haber visto los pueblos de Otreo y de Migdón acampados a orillas del Sangario, y hallarse entre ellos como aliado cuando llegaron las varoniles amazonas, pero que no eran tantos como los aqueos.",
-        "momento_canonico": "versos 184-189",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Príamo",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 30025,
-        "orden_fragmento": 3,
-        "hecho": "Antenor confirmó que Ulises vino como embajador con Menelao por Helena, y que los hospedó en su palacio.",
-        "momento_canonico": "versos 203-205",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Antenor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30026,
-        "orden_fragmento": 3,
-        "hecho": "Antenor describió que en las reuniones Menelao hablaba de prisa y poco pero claramente, sin apartarse del asunto, mientras Ulises al levantarse permanecía con la vista baja y el cetro inmóvil, pareciendo un ignorante, pero cuando hablaba sus palabras eran tan poderosas que ningún mortal le disputaba.",
-        "momento_canonico": "versos 209-224",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Antenor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30027,
-        "orden_fragmento": 3,
-        "hecho": "Helena identificó al aqueo alto que descollaba entre los argivos por su cabeza y anchas espaldas como el ingente Ayax Telamonio, antemural de los aqueos.",
-        "momento_canonico": "versos 228-229",
+        "hecho": "Helena identificó al aqueo de menor estatura pero más espacioso de espaldas y pecho que recorría las filas como un carnero como el hijo de Laertes, el ingenioso Ulises, criado en la áspera Ítaca, hábil en urdir engaños y dar prudentes consejos.",
+        "momento_canonico": "versos 199-202",
         "atribucion_tipo": "afirmacion_interesada",
         "atribuido_a": "Helena",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 30028,
-        "orden_fragmento": 3,
-        "hecho": "Helena señaló a Idomeneo entre los cretenses rodeado de los capitanes de sus tropas, e indicó que Menelao le hospedó muchas veces en su palacio cuando venía de Creta.",
-        "momento_canonico": "versos 230-233",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Helena",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30032,
-        "orden_fragmento": 3,
-        "hecho": "El heraldo Ideo invitó a Príamo a bajar a la llanura para sancionar los fieles juramentos del combate singular entre Alejandro y Menelao.",
-        "momento_canonico": "versos 250-258",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
+          "lexica"
+        ],
+        "puesto": 44
       },
       {
         "id": 30034,
@@ -772,7 +193,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 60
       },
       {
         "id": 30035,
@@ -784,8 +206,10 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao",
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 30037,
@@ -797,43 +221,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 30038,
-        "orden_fragmento": 3,
-        "hecho": "Príamo declaró que regresaría a Ilión porque no podía ver a su hijo combatir con Menelao, y que Júpiter y los dioses saben para cuál de ellos tiene el destino preparada la muerte.",
-        "momento_canonico": "versos 304-309",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Príamo",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30042,
-        "orden_fragmento": 3,
-        "hecho": "Alejandro arrojó primero la luenga lanza y dio en el escudo de Menelao sin romperlo; la punta se torció.",
-        "momento_canonico": "versos 346-349",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
-      },
-      {
-        "id": 30043,
-        "orden_fragmento": 3,
-        "hecho": "Menelao oró a Júpiter para que le permitiera castigar a Alejandro que le ofendió primero.",
-        "momento_canonico": "versos 351-354",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Menelao",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Menelao"
-        ]
+        ],
+        "puesto": 55
       },
       {
         "id": 30044,
@@ -845,7 +234,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 59
       },
       {
         "id": 30045,
@@ -857,7 +247,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 56
       },
       {
         "id": 30046,
@@ -870,7 +261,8 @@
         "origen": [
           "entidad: Menelao",
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 10
       },
       {
         "id": 30049,
@@ -882,7 +274,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 51
       },
       {
         "id": 30050,
@@ -894,7 +287,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 52
       },
       {
         "id": 30052,
@@ -906,7 +300,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 49
       },
       {
         "id": 30053,
@@ -918,7 +313,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 47
       },
       {
         "id": 30056,
@@ -930,7 +326,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 45
       },
       {
         "id": 30057,
@@ -942,7 +339,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 42
       },
       {
         "id": 30058,
@@ -954,7 +352,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 50
       },
       {
         "id": 40001,
@@ -966,7 +365,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 19
       },
       {
         "id": 40002,
@@ -978,7 +378,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 21
       },
       {
         "id": 40009,
@@ -990,7 +391,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 20
       },
       {
         "id": 40010,
@@ -1002,7 +404,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 22
       },
       {
         "id": 40012,
@@ -1014,7 +417,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 24
       },
       {
         "id": 40015,
@@ -1026,7 +430,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 25
       },
       {
         "id": 40018,
@@ -1038,7 +443,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 26
       },
       {
         "id": 40019,
@@ -1050,7 +456,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 27
       },
       {
         "id": 40020,
@@ -1061,8 +468,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 9
       },
       {
         "id": 40021,
@@ -1073,8 +482,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 5
       },
       {
         "id": 40022,
@@ -1086,7 +497,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 30
       },
       {
         "id": 40023,
@@ -1097,8 +509,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 6
       },
       {
         "id": 40024,
@@ -1110,7 +524,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Menelao"
-        ]
+        ],
+        "puesto": 34
       },
       {
         "id": 40026,
@@ -1123,7 +538,8 @@
         "origen": [
           "entidad: Menelao",
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 7
       },
       {
         "id": 40027,
@@ -1134,8 +550,10 @@
         "atribuido_a": "Menelao",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 40028,
@@ -1147,8 +565,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Macaón",
-          "entidad: Menelao"
-        ]
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 3
       },
       {
         "id": 40029,
@@ -1160,7 +580,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Macaón"
-        ]
+        ],
+        "puesto": 23
       },
       {
         "id": 40030,
@@ -1173,8 +594,10 @@
         "origen": [
           "entidad: Macaón",
           "entidad: Menelao",
-          "entidad: Quirón"
-        ]
+          "entidad: Quirón",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 40031,
@@ -1186,8 +609,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Macaón",
-          "entidad: Quirón"
-        ]
+          "entidad: Quirón",
+          "lexica"
+        ],
+        "puesto": 2
       },
       {
         "id": 40033,
@@ -1199,7 +624,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 29
       },
       {
         "id": 40035,
@@ -1211,7 +637,21 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 31
+      },
+      {
+        "id": 40042,
+        "orden_fragmento": 4,
+        "hecho": "Néstor declaró que habría querido ser como cuando mató al divino Ereutalión, pero que los dioses nunca dieron todo a un mismo tiempo a los hombres, y que siendo joven entonces, ya le llegó la senectud.",
+        "momento_canonico": "verso 317-325, discurso de Néstor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 53
       },
       {
         "id": 40045,
@@ -1223,7 +663,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 33
       },
       {
         "id": 40050,
@@ -1235,7 +676,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 35
       },
       {
         "id": 40054,
@@ -1247,7 +689,21 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 37
+      },
+      {
+        "id": 40055,
+        "orden_fragmento": 4,
+        "hecho": "Diomedes saltó del carro al suelo sin soltar las armas; el resonar del bronce sobre su pecho fue tan terrible que hubiera causado pavor hasta a un hombre muy esforzado.",
+        "momento_canonico": "verso 419-421",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 54
       },
       {
         "id": 40056,
@@ -1259,7 +715,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 38
       },
       {
         "id": 40057,
@@ -1271,7 +728,21 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 39
+      },
+      {
+        "id": 40060,
+        "orden_fragmento": 4,
+        "hecho": "Elefenor Calcodontíada, caudillo de los abantes, asió a Equépolo por un pie para arrastrarlo y quitarle la armadura, pero Agenor le hirió con una lanza en el costado que quedó en descubierto al inclinarse, matándole.",
+        "momento_canonico": "verso 463-469",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 57
       },
       {
         "id": 40061,
@@ -1283,7 +754,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 41
       },
       {
         "id": 40066,
@@ -1295,7 +767,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 43
       },
       {
         "id": 40067,
@@ -1307,7 +780,21 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 46
+      },
+      {
+        "id": 40071,
+        "orden_fragmento": 4,
+        "hecho": "Toante el etolo alanceó a Píroo en el pecho por cima de una tetilla, atravesándole el pulmón; luego le arrancó la lanza, le hundió la espada en el vientre y le quitó la vida.",
+        "momento_canonico": "verso 527-531",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "mismo_fragmento",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 32
       },
       {
         "id": 40074,
@@ -1319,16 +806,18 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 48
       }
     ],
     "candidatos": {
       "entidad: Macaón": 5,
       "entidad: Menelao": 38,
       "entidad: Quirón": 2,
-      "entidad: aqueos": 71
+      "entidad: aqueos": 71,
+      "lexica": 30
     },
-    "hechos_omitidos": 0,
+    "hechos_omitidos": 63,
     "pasajes": [
       {
         "orden_fragmento": 4,
@@ -1382,6 +871,6 @@
     "avisos": [],
     "notas": [],
     "descartados": [],
-    "hechos_omitidos": 0
+    "hechos_omitidos": 63
   }
 }

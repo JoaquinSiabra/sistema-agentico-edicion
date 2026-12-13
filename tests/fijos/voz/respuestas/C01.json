@@ -1,0 +1,23 @@
+{
+  "id": "C01",
+  "pasaje": "264 Cuando hubieron llegado al campo, descendieron del carro al almo suelo y se encaminaron al espacio que mediaba entre los teucros y los aqueos. Levantóse al punto el rey de hombres Agamenón, levantóse también el ingenioso Ulises; y los heraldos conspicuos juntaron las víctimas que debían inmolarse para los sagrados juramentos, mezclaron vinos en la cratera y dieron aguamanos á los reyes. El Atrida, con la daga que llevaba junto á la espada, cortó pelo de la cabeza de los corderos, y los heraldos lo repartieron á los próceres teucros y aquivos. Y, colocándose el Atrida en medio de todos, oró en alta voz con las manos levantadas:",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "almo",
+      "conspicuos",
+      "aguamanos",
+      "daga"
+    ]
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

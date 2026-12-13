@@ -1,0 +1,39 @@
+{
+  "id": "T01",
+  "pasaje": "369 Dice, y arremetiendo á Paris, cógele por el casco adornado con espesas crines de caballo y le arrastra hacia los aqueos de hermosas grebas, medio ahogado por la bordada correa que, atada por debajo de la barba para asegurar el casco, le apretaba el delicado cuello. Y se lo hubiera llevado, consiguiendo inmensa gloria, si al punto no lo hubiese advertido Venus, hija de Júpiter, que rompió la correa hecha del cuero de un buey degollado: el casco vacío siguió á la robusta mano, el héroe lo volteó y arrojó á los aqueos, de hermosas grebas, y sus fieles compañeros lo recogieron. De nuevo asaltó Menelao á Paris para matarle con la broncínea lanza; pero Venus arrebató á su hijo con gran facilidad, por ser diosa, y llevóle, envuelto en densa niebla, al oloroso y perfumado tálamo. Luego fué á llamar á Helena, hallándola en la alta torre con muchas troyanas; tiró suavemente de su perfumado velo, y tomando la figura de una anciana cardadora que allá en Lacedemonia le preparaba á Helena hermosas lanas y era muy querida de ésta, dijo la diosa Venus:",
+  "medida": {
+    "avisos_norma": [],
+    "candidatos": [
+      "cógele",
+      "espesas",
+      "ahogado",
+      "bordada",
+      "atada",
+      "apretaba",
+      "delicado",
+      "consiguiendo",
+      "advertido",
+      "cuero",
+      "vacío",
+      "volteó",
+      "asaltó",
+      "llevóle",
+      "envuelto",
+      "oloroso",
+      "perfumado",
+      "suavemente",
+      "cardadora",
+      "lanas"
+    ]
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "llamadas": 1
+  }
+}

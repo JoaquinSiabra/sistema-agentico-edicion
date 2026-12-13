@@ -7,102 +7,6 @@
     "char": 23624,
     "hechos": [
       {
-        "id": 10000,
-        "orden_fragmento": 1,
-        "hecho": "La cólera de Aquiles causó infinitos males a los aqueos y precipitó al Orco muchas almas valerosas de héroes.",
-        "momento_canonico": "verso 1, al inicio del fragmento",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10005,
-        "orden_fragmento": 1,
-        "hecho": "Crises suplicó a todos los aqueos y particularmente a los dos Atridas que liberaran a su hija y admitieran el rescate.",
-        "momento_canonico": "verso 17, parlamento de Crises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10006,
-        "orden_fragmento": 1,
-        "hecho": "Todos los aqueos aprobaron en voz alta respetar al sacerdote y admitir el rescate.",
-        "momento_canonico": "verso 22",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10010,
-        "orden_fragmento": 1,
-        "hecho": "Crises dirigió una plegaria al soberano Apolo, hijo de Latona, pidiéndole que los dánaos pagaran sus lágrimas con sus flechas.",
-        "momento_canonico": "verso 37, plegaria de Crises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10011,
-        "orden_fragmento": 1,
-        "hecho": "Apolo escuchó la plegaria de Crises, descendió del Olimpo con el arco y el carcaj y disparó flechas mortíferas contra los aqueos, primero contra mulos y perros, luego contra hombres.",
-        "momento_canonico": "verso 43",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10013,
-        "orden_fragmento": 1,
-        "hecho": "En el décimo día, Juno puso en el corazón de Aquiles la idea de convocar al pueblo a junta, porque se interesaba por los dánaos a quienes veía morir.",
-        "momento_canonico": "verso 53",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10016,
-        "orden_fragmento": 1,
-        "hecho": "Calcas solicitó protección a Aquiles antes de revelar la causa de la ira de Apolo, alegando que temía irritar a un varón de gran poder entre los argivos.",
-        "momento_canonico": "verso 74, parlamento de Calcas",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Calcas",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10019,
-        "orden_fragmento": 1,
-        "hecho": "Calcas declaró que Apolo no liberaría a los dánaos de la peste hasta que Criseida fuera restituida a su padre sin premio ni rescate y se inmolara una hecatombe en Crisa.",
-        "momento_canonico": "verso 92, parlamento de Calcas",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Calcas",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
         "id": 10022,
         "orden_fragmento": 1,
         "hecho": "Agamenón aceptó devolver a Criseida si los aqueos le preparaban otra recompensa, alegando que no podía quedarse sin la suya.",
@@ -111,8 +15,10 @@
         "atribuido_a": "Agamenón",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 31
       },
       {
         "id": 10023,
@@ -123,56 +29,10 @@
         "atribuido_a": "Aquiles",
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10024,
-        "orden_fragmento": 1,
-        "hecho": "Agamenón amenazó con apropiarse de la recompensa de Aquiles, de Ayax o de Ulises si los aqueos no le daban otra recompensa equivalente.",
-        "momento_canonico": "verso 130, parlamento de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10026,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles declaró que no había venido a pelear por los troyanos, pues los teucros nunca le habían causado daño personal, sino que seguía a Agamenón para vengar a Menelao y a él.",
-        "momento_canonico": "verso 148, parlamento de Aquiles",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 10035,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles denostó a Agamenón llamándole borracho, cara de perro y corazón de ciervo, y prestó juramento por el cetro de que los aqueos echarían de menos a Aquiles cuando Héctor los hiciera sucumbir.",
-        "momento_canonico": "verso 223, parlamento de Aquiles",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10053,
-        "orden_fragmento": 1,
-        "hecho": "Aquiles relató a Tetis que fueron a Tebas, la sagrada ciudad de Eetión, la saquearon y el botín fue distribuido por los aqueos, separando a Criseida para el Atrida.",
-        "momento_canonico": "verso 364, parlamento de Aquiles a Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Aquiles",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 32
       },
       {
         "id": 10054,
@@ -184,68 +44,10 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 10058,
-        "orden_fragmento": 1,
-        "hecho": "Tetis aconsejó a Aquiles que se quedara en las naves, conservara la cólera contra los aqueos y se abstuviera de combatir.",
-        "momento_canonico": "verso 413, parlamento de Tetis",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Tetis",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10062,
-        "orden_fragmento": 1,
-        "hecho": "Ulises dijo a Crises que Agamenón le enviaba a traerle la hija y a ofrecer una sacra hecatombe a Apolo en favor de los dánaos.",
-        "momento_canonico": "verso 442, parlamento de Ulises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10064,
-        "orden_fragmento": 1,
-        "hecho": "Crises dirigió una segunda plegaria a Apolo pidiendo que alejara la abominable peste de los dánaos.",
-        "momento_canonico": "verso 451, plegaria de Crises",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10066,
-        "orden_fragmento": 1,
-        "hecho": "Durante el día los aqueos aplacaron a Apolo con el canto entonando un peán, y Apolo los oía con el corazón complacido.",
-        "momento_canonico": "verso 457",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 10067,
-        "orden_fragmento": 1,
-        "hecho": "A la mañana siguiente los aqueos se hicieron a la mar para volver al campamento y Apolo les envió próspero viento.",
-        "momento_canonico": "verso 475",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 15
       },
       {
         "id": 10072,
@@ -257,164 +59,23 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 14
       },
       {
-        "id": 20002,
+        "id": 20017,
         "orden_fragmento": 2,
-        "hecho": "Júpiter ordenó al Sueño que dijera a Agamenón que armara a los aqueos y los lanzara al ataque, pues ahora podría tomar Troya porque los inmortales ya no están discordes tras ser persuadidos por Juno.",
-        "momento_canonico": "discurso de Júpiter al Sueño (versos 8-15)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Júpiter",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20004,
-        "orden_fragmento": 2,
-        "hecho": "El Sueño, transfigurado en Néstor, repitió a Agamenón el mensaje de Júpiter: que armara a los aqueos y los sacara al combate, pues podría tomar Troya porque los inmortales ya no están discordes por haberlos persuadido Juno.",
-        "momento_canonico": "discurso del Sueño a Agamenón (versos 23-34)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Sueño",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20007,
-        "orden_fragmento": 2,
-        "hecho": "Cuando la Aurora subía al Olimpo para anunciar el día, Agamenón ordenó que los heraldos convocaran a junta a los aqueos.",
-        "momento_canonico": "narración (versos 48-52)",
+        "hecho": "Tras el discurso de Agamenón, la junta se agitó y los guerreros corrieron hacia los bajeles para botarlos al mar, disponiéndose a regresar a la patria.",
+        "momento_canonico": "narración tras el discurso de Agamenón (versos 142-154)",
         "atribucion_tipo": "narrador_documental",
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20010,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón propuso probar a los aqueos aconsejándoles que huyeran en las naves, mientras los próceres del consejo debían hablarles por todos lados para detenerlos.",
-        "momento_canonico": "discurso de Agamenón en el consejo (versos 73-75)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20011,
-        "orden_fragmento": 2,
-        "hecho": "Néstor se levantó tras Agamenón y avaló el sueño ante los próceres, argumentando que si lo hubiera referido otro lo creerían falso, pero lo dice quien se gloría de ser el más poderoso de los aqueos.",
-        "momento_canonico": "discurso de Néstor en el consejo (versos 79-83)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20015,
-        "orden_fragmento": 2,
-        "hecho": "Agamenón afirmó que el ejército aqueo es numéricamente muy superior a los troyanos que moran en Ilión, pero que los aliados venidos de muchas ciudades se lo impiden.",
-        "momento_canonico": "discurso de Agamenón a los argivos (versos 119-130)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20018,
-        "orden_fragmento": 2,
-        "hecho": "El regreso de los argivos habría ocurrido antes de lo dispuesto por el destino si Juno no hubiera intervenido.",
-        "momento_canonico": "narración (verso 155-156)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20026,
-        "orden_fragmento": 2,
-        "hecho": "Tersites zahirió a Agamenón ante la junta, acusándole de acumular botín y mujeres, de causar males a los aqueos, y de haber ofendido a Aquiles arrebatándole su recompensa.",
-        "momento_canonico": "discurso de Tersites en la junta (versos 225-242)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Tersites",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20028,
-        "orden_fragmento": 2,
-        "hecho": "Ulises golpeó a Tersites con el cetro en la espalda y los hombros; Tersites lloró y le apareció un cardenal en la espalda; los aqueos rieron.",
-        "momento_canonico": "narración tras el discurso de Ulises (versos 265-271)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20029,
-        "orden_fragmento": 2,
-        "hecho": "Minerva, transfigurada en heraldo y junto a Ulises, impuso silencio para que todos los aqueos oyeran el discurso de Ulises.",
-        "momento_canonico": "narración (versos 278-283)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20030,
-        "orden_fragmento": 2,
-        "hecho": "Ulises recordó ante los aqueos el prodigio ocurrido en Áulide: un dragón devoró ocho polluelos y a la madre (nueve en total) y luego fue transformado en piedra por Júpiter; Calcas vaticinó entonces que combatirían durante nueve años y al décimo tomarían Troya.",
-        "momento_canonico": "discurso de Ulises a los aqueos (versos 299-332)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Ulises",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20031,
-        "orden_fragmento": 2,
-        "hecho": "Ulises afirmó que llevan ya nueve años en Troya y que todo lo vaticinado por Calcas se va cumpliendo, instando a los aqueos a quedarse hasta tomar la gran ciudad de Príamo.",
-        "momento_canonico": "discurso de Ulises a los aqueos (versos 328-332)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Ulises",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20032,
-        "orden_fragmento": 2,
-        "hecho": "Néstor arengó a los argivos instando a Agamenón a mandar con firme decisión y a agrupar a los hombres por tribus y familias para conocer quiénes son cobardes y quiénes valerosos.",
-        "momento_canonico": "discurso de Néstor a los argivos (versos 337-368)",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Néstor",
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "lexica"
+        ],
+        "puesto": 46
       },
       {
         "id": 20033,
@@ -427,7 +88,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 30
       },
       {
         "id": 20040,
@@ -438,20 +100,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20041,
-        "orden_fragmento": 2,
-        "hecho": "El poeta invoca a las Musas para que le digan cuáles eran los caudillos y príncipes de los dánaos, declarando que la muchedumbre no podría enumerarla aunque tuviera diez lenguas.",
-        "momento_canonico": "invocación a las Musas antes del catálogo (versos 484-493)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 26
       },
       {
         "id": 20045,
@@ -462,32 +114,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 20051,
-        "orden_fragmento": 2,
-        "hecho": "Los de Lacedemonia y sus ciudades llegaron en sesenta naves al mando de Menelao, valiente en el combate, impulsado por su propio ardor y deseando vengar la huida y los gemidos de Helena.",
-        "momento_canonico": "catálogo de las naves (versos 581-590)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: Helena"
-        ]
-      },
-      {
-        "id": 20061,
-        "orden_fragmento": 2,
-        "hecho": "Nireo condujo desde Sima tres naves bien proporcionadas; era el más hermoso de los dánaos que fueron a Troya, exceptuando al eximio Pelida, pero era tímido y poca la gente que mandaba.",
-        "momento_canonico": "catálogo de las naves (versos 671-675)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 25
       },
       {
         "id": 20063,
@@ -498,8 +128,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 24
       },
       {
         "id": 20065,
@@ -511,7 +143,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 59
       },
       {
         "id": 20068,
@@ -523,7 +156,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 56
       },
       {
         "id": 20074,
@@ -535,7 +169,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 53
       },
       {
         "id": 20076,
@@ -546,20 +181,10 @@
         "atribuido_a": null,
         "direccion": "anterior",
         "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 20077,
-        "orden_fragmento": 2,
-        "hecho": "Los teucros, jóvenes y viejos, se habían reunido en los pórticos del palacio de Príamo y deliberaban cuando llegó Iris.",
-        "momento_canonico": "narración (versos 788-790)",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "anterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 28
       },
       {
         "id": 20078,
@@ -571,7 +196,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 60
       },
       {
         "id": 20079,
@@ -583,7 +209,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 57
       },
       {
         "id": 20080,
@@ -595,7 +222,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 54
       },
       {
         "id": 20081,
@@ -607,7 +235,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 51
       },
       {
         "id": 20082,
@@ -619,7 +248,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 49
       },
       {
         "id": 20084,
@@ -631,7 +261,8 @@
         "direccion": "anterior",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 48
       },
       {
         "id": 30000,
@@ -643,8 +274,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 6
       },
       {
         "id": 30001,
@@ -657,7 +290,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 16
       },
       {
         "id": 30003,
@@ -669,7 +303,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 39
       },
       {
         "id": 30004,
@@ -681,7 +316,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 38
       },
       {
         "id": 30005,
@@ -692,8 +328,10 @@
         "atribuido_a": "Alejandro",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Helena"
-        ]
+          "entidad: Helena",
+          "lexica"
+        ],
+        "puesto": 21
       },
       {
         "id": 30007,
@@ -705,7 +343,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 40
       },
       {
         "id": 30008,
@@ -716,8 +355,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Helena"
-        ]
+          "entidad: Helena",
+          "lexica"
+        ],
+        "puesto": 22
       },
       {
         "id": 30011,
@@ -729,8 +370,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 5
       },
       {
         "id": 30014,
@@ -742,7 +385,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 41
       },
       {
         "id": 30015,
@@ -755,8 +399,10 @@
         "origen": [
           "entidad: Helena",
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 1
       },
       {
         "id": 30016,
@@ -768,7 +414,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 42
       },
       {
         "id": 30017,
@@ -780,7 +427,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 43
       },
       {
         "id": 30018,
@@ -792,7 +440,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 45
       },
       {
         "id": 30020,
@@ -805,8 +454,10 @@
         "origen": [
           "entidad: Helena",
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 3
       },
       {
         "id": 30021,
@@ -817,8 +468,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Helena"
-        ]
+          "entidad: Helena",
+          "lexica"
+        ],
+        "puesto": 19
       },
       {
         "id": 30022,
@@ -830,7 +483,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 47
       },
       {
         "id": 30023,
@@ -842,7 +496,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
+        ],
+        "puesto": 44
       },
       {
         "id": 30024,
@@ -853,8 +508,10 @@
         "atribuido_a": "Helena",
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Helena"
-        ]
+          "entidad: Helena",
+          "lexica"
+        ],
+        "puesto": 23
       },
       {
         "id": 30025,
@@ -866,7 +523,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 50
       },
       {
         "id": 30027,
@@ -878,8 +536,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena",
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 8
       },
       {
         "id": 30028,
@@ -891,7 +551,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 55
       },
       {
         "id": 30029,
@@ -903,7 +564,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena"
-        ]
+        ],
+        "puesto": 58
       },
       {
         "id": 30034,
@@ -916,7 +578,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 20
       },
       {
         "id": 30035,
@@ -929,8 +592,10 @@
         "origen": [
           "entidad: Helena",
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 2
       },
       {
         "id": 30037,
@@ -942,8 +607,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 9
       },
       {
         "id": 30046,
@@ -954,8 +621,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 27
       },
       {
         "id": 30047,
@@ -966,32 +635,10 @@
         "atribuido_a": null,
         "direccion": "mismo_fragmento",
         "origen": [
-          "entidad: Helena"
-        ]
-      },
-      {
-        "id": 30048,
-        "orden_fragmento": 3,
-        "hecho": "Venus dijo a Helena que Alejandro la llamaba para que volviera a casa, que se hallaba en el torneado lecho de la cámara nupcial.",
-        "momento_canonico": "versos 390-394",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Venus",
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: Helena"
-        ]
-      },
-      {
-        "id": 30049,
-        "orden_fragmento": 3,
-        "hecho": "Helena reconoció a Venus por su hermosísimo cuello, sus lindos pechos y sus refulgentes ojos, y se negó a ir con ella, acusándola de venir con engaños porque Menelao había vencido a Alejandro.",
-        "momento_canonico": "versos 395-412",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Helena",
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: Helena"
-        ]
+          "entidad: Helena",
+          "lexica"
+        ],
+        "puesto": 29
       },
       {
         "id": 30050,
@@ -1004,56 +651,10 @@
         "origen": [
           "entidad: Helena",
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 30051,
-        "orden_fragmento": 3,
-        "hecho": "Helena tuvo miedo y siguió a Venus en silencio sin que ninguna de las troyanas lo advirtiera.",
-        "momento_canonico": "versos 418-420",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: Helena"
-        ]
-      },
-      {
-        "id": 30052,
-        "orden_fragmento": 3,
-        "hecho": "Venus colocó una silla delante de Alejandro; Helena se sentó y, apartando la vista de su esposo, le reprendió por haber huido del combate en lugar de haber perecido a manos de Menelao.",
-        "momento_canonico": "versos 421-436",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: Helena"
-        ]
-      },
-      {
-        "id": 30054,
-        "orden_fragmento": 3,
-        "hecho": "Paris declaró que jamás la pasión se había apoderado de su espíritu como en ese momento, ni cuando partieron de Lacedemonia en las naves y llegaron a la isla de Cránae donde se unió a Helena en amoroso consorcio.",
-        "momento_canonico": "versos 441-446",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Alejandro",
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: Helena"
-        ]
-      },
-      {
-        "id": 30055,
-        "orden_fragmento": 3,
-        "hecho": "Paris y Helena se acostaron juntos en el torneado lecho.",
-        "momento_canonico": "versos 447-448",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "mismo_fragmento",
-        "origen": [
-          "entidad: Helena"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 4
       },
       {
         "id": 30057,
@@ -1065,8 +666,10 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: Helena",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 11
       },
       {
         "id": 30058,
@@ -1078,31 +681,8 @@
         "direccion": "mismo_fragmento",
         "origen": [
           "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 40002,
-        "orden_fragmento": 4,
-        "hecho": "Júpiter propuso deliberar sobre si promover nuevamente el combate o reconciliar a ambos pueblos, sugiriendo que si agradara a todos, Troya continuaría poblada y Menelao se llevaría a Helena.",
-        "momento_canonico": "verso 7, discurso de Júpiter",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Júpiter",
-        "direccion": "posterior",
-        "origen": [
-          "entidad: Helena"
-        ]
-      },
-      {
-        "id": 40003,
-        "orden_fragmento": 4,
-        "hecho": "Minerva y Juno tenían asientos contiguos y pensaban en causar daño a los teucros; Minerva guardó silencio pese a su cólera, pero Juno no pudo contener la ira.",
-        "momento_canonico": "verso 20",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "posterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
+        ],
+        "puesto": 52
       },
       {
         "id": 40009,
@@ -1114,8 +694,10 @@
         "direccion": "posterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 12
       },
       {
         "id": 40010,
@@ -1127,8 +709,10 @@
         "direccion": "posterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 10
       },
       {
         "id": 40012,
@@ -1140,56 +724,10 @@
         "direccion": "posterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 40015,
-        "orden_fragmento": 4,
-        "hecho": "Minerva (disfrazada de Laódoco) persuadió a Pándaro para que disparara una flecha contra Menelao, prometiéndole gloria entre los teucros y espléndidos presentes de Alejandro.",
-        "momento_canonico": "verso 93-103, discurso de Minerva disfrazada",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Minerva",
-        "direccion": "posterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 40018,
-        "orden_fragmento": 4,
-        "hecho": "Los compañeros de Pándaro le cubrieron con los escudos mientras él tendía el arco, para protegerle de los aqueos hasta que disparara.",
-        "momento_canonico": "verso 113-115",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "posterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 40024,
-        "orden_fragmento": 4,
-        "hecho": "Agamenón lamentó haber puesto a Menelao a luchar solo con los troyanos en el jurado convenio y le reprochó que los troyanos pisotearon los juramentos al herirle.",
-        "momento_canonico": "verso 155-182, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "posterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 40025,
-        "orden_fragmento": 4,
-        "hecho": "Agamenón afirmó que el Olímpico castigará a los troyanos por violar los juramentos, que perecerán la sagrada Ilión, Príamo y su pueblo, y que Jove agitará su égida contra ellos.",
-        "momento_canonico": "verso 155-182, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "posterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 13
       },
       {
         "id": 40026,
@@ -1202,8 +740,10 @@
         "origen": [
           "entidad: Helena",
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 7
       },
       {
         "id": 40033,
@@ -1216,31 +756,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 40035,
-        "orden_fragmento": 4,
-        "hecho": "Agamenón declaró a Idomeneo que le honraba de modo especial entre los dánaos tanto en la guerra como en el banquete, donde siempre tenía la copa llena como él mismo.",
-        "momento_canonico": "verso 257-264, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "posterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 40036,
-        "orden_fragmento": 4,
-        "hecho": "Idomeneo se declaró amigo fiel de Agamenón y exhortó a pelear cuanto antes con los teucros, señalando que la muerte y las calamidades les aguardan por haber roto los pactos.",
-        "momento_canonico": "verso 265-271, discurso de Idomeneo",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Idomeneo",
-        "direccion": "posterior",
-        "origen": [
-          "entidad: troyanos"
-        ]
+        ],
+        "puesto": 33
       },
       {
         "id": 40045,
@@ -1252,32 +769,10 @@
         "direccion": "posterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 40050,
-        "orden_fragmento": 4,
-        "hecho": "Agamenón relató que los aqueos nombraron embajador a Tideo para ir a Tebas; en el palacio de Eteocles se hallaban muchos cadmeos en banquete, y Tideo solo los desafió y venció en toda clase de luchas, siendo protegido por Minerva.",
-        "momento_canonico": "verso 381-390, discurso de Agamenón",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Agamenón",
-        "direccion": "posterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
-      },
-      {
-        "id": 40054,
-        "orden_fragmento": 4,
-        "hecho": "Diomedes mandó callar a Esténelo y declaró que no se enfadaba con Agamenón por animar a los aqueos antes del combate, y que la gloria de la victoria o el pesar de la derrota corresponde al rey.",
-        "momento_canonico": "verso 411-418, discurso de Diomedes",
-        "atribucion_tipo": "afirmacion_interesada",
-        "atribuido_a": "Diomedes",
-        "direccion": "posterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 17
       },
       {
         "id": 40056,
@@ -1290,7 +785,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 34
       },
       {
         "id": 40057,
@@ -1302,8 +798,10 @@
         "direccion": "posterior",
         "origen": [
           "entidad: aqueos",
-          "entidad: troyanos"
-        ]
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 18
       },
       {
         "id": 40061,
@@ -1316,19 +814,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
-      },
-      {
-        "id": 40066,
-        "orden_fragmento": 4,
-        "hecho": "Tras la muerte de Democoonte, los combatientes delanteros y Héctor retrocedieron; los argivos dieron voces, retiraron los muertos y avanzaron.",
-        "momento_canonico": "verso 504-508",
-        "atribucion_tipo": "narrador_documental",
-        "atribuido_a": null,
-        "direccion": "posterior",
-        "origen": [
-          "entidad: aqueos"
-        ]
+        ],
+        "puesto": 35
       },
       {
         "id": 40067,
@@ -1341,7 +828,8 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 36
       },
       {
         "id": 40074,
@@ -1354,15 +842,17 @@
         "origen": [
           "entidad: aqueos",
           "entidad: troyanos"
-        ]
+        ],
+        "puesto": 37
       }
     ],
     "candidatos": {
       "entidad: Helena": 29,
       "entidad: aqueos": 71,
-      "entidad: troyanos": 40
+      "entidad: troyanos": 40,
+      "lexica": 30
     },
-    "hechos_omitidos": 0,
+    "hechos_omitidos": 51,
     "pasajes": [
       {
         "orden_fragmento": 3,
@@ -1416,7 +906,7 @@
         "tipo": "hecho",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece explícitamente que Júpiter no ratificó el voto de aqueos y teucros, lo que impide que el acuerdo del combate singular se cumpla tal como fue jurado. El pasaje afirma que la guerra terminó con la devolución de Helena, hecho imposible en este punto dado que el pacto quedó sin sanción divina y la guerra continuará."
+        "explicacion": "El narrador establece expresamente que Júpiter no ratificó el voto de aqueos y teucros, con lo que el acuerdo de paz nunca tuvo sanción divina. Además, los hechos posteriores muestran que la guerra continúa con nuevos combates, por lo que el pasaje nuevo es imposible en este punto."
       },
       {
         "cita": "Así terminó la guerra: los teucros devolvieron á Helena con sus riquezas, y los aqueos se embarcaron hacia sus patrias.",
@@ -1424,19 +914,14 @@
         "tipo": "hecho",
         "gravedad": "contradiccion",
         "direccion": "posterior",
-        "explicacion": "El narrador establece que Júpiter ordena a Minerva provocar que los teucros rompan los juramentos atacando a los aqueos, lo que hace imposible que la guerra haya terminado con una devolución pacífica de Helena en este punto de la obra."
+        "explicacion": "El narrador indica que Júpiter ordena a Minerva provocar que los teucros violen los juramentos y rompan la tregua, lo que contradice directamente que la guerra hubiera terminado y los aqueos embarcado."
       }
     ],
     "notas": [
       {
         "cita": "Así terminó la guerra: los teucros devolvieron á Helena con sus riquezas, y los aqueos se embarcaron hacia sus patrias.",
         "hecho": 30057,
-        "explicacion": "Agamenón exige ante los ejércitos la devolución de Helena y el pago de indemnización, pero se trata de una declaración del personaje tras el combate singular, no de un hecho consumado; el pasaje presenta como cumplido lo que Agamenón solo proclama como exigencia."
-      },
-      {
-        "cita": "Así terminó la guerra: los teucros devolvieron á Helena con sus riquezas, y los aqueos se embarcaron hacia sus patrias.",
-        "hecho": 40002,
-        "explicacion": "Júpiter mismo plantea como mera posibilidad a deliberar que Troya siga poblada y Menelao se lleve a Helena, lo que indica que ese desenlace no está decidido ni ocurrido en este punto de la obra."
+        "explicacion": "Agamenón exige la devolución de Helena y sus riquezas, pero lo hace como personaje con intereses propios; que esa exigencia se cumpla y la guerra termine es precisamente lo que los hechos canónicos posteriores desmienten."
       }
     ]
   },
@@ -1450,7 +935,7 @@
         "tipo": "hecho",
         "gravedad": "contradiccion",
         "direccion": "anterior",
-        "explicacion": "El narrador establece explícitamente que Júpiter no ratificó el voto de aqueos y teucros, lo que impide que el acuerdo del combate singular se cumpla tal como fue jurado. El pasaje afirma que la guerra terminó con la devolución de Helena, hecho imposible en este punto dado que el pacto quedó sin sanción divina y la guerra continuará."
+        "explicacion": "El narrador establece expresamente que Júpiter no ratificó el voto de aqueos y teucros, con lo que el acuerdo de paz nunca tuvo sanción divina. Además, los hechos posteriores muestran que la guerra continúa con nuevos combates, por lo que el pasaje nuevo es imposible en este punto."
       },
       {
         "cita": "Así terminó la guerra: los teucros devolvieron á Helena con sus riquezas, y los aqueos se embarcaron hacia sus patrias.",
@@ -1460,7 +945,7 @@
         "tipo": "hecho",
         "gravedad": "contradiccion",
         "direccion": "posterior",
-        "explicacion": "El narrador establece que Júpiter ordena a Minerva provocar que los teucros rompan los juramentos atacando a los aqueos, lo que hace imposible que la guerra haya terminado con una devolución pacífica de Helena en este punto de la obra."
+        "explicacion": "El narrador indica que Júpiter ordena a Minerva provocar que los teucros violen los juramentos y rompan la tregua, lo que contradice directamente que la guerra hubiera terminado y los aqueos embarcado."
       }
     ],
     "notas": [
@@ -1469,17 +954,10 @@
         "hecho": 30057,
         "texto_hecho": "Agamenón declaró ante troyanos, dardanios y aliados que la victoria había quedado por Menelao y exigió que le entregaran a Helena con sus riquezas y pagaran una indemnización justa.",
         "afirmado_por": "Agamenón",
-        "explicacion": "Agamenón exige ante los ejércitos la devolución de Helena y el pago de indemnización, pero se trata de una declaración del personaje tras el combate singular, no de un hecho consumado; el pasaje presenta como cumplido lo que Agamenón solo proclama como exigencia."
-      },
-      {
-        "cita": "Así terminó la guerra: los teucros devolvieron á Helena con sus riquezas, y los aqueos se embarcaron hacia sus patrias.",
-        "hecho": 40002,
-        "texto_hecho": "Júpiter propuso deliberar sobre si promover nuevamente el combate o reconciliar a ambos pueblos, sugiriendo que si agradara a todos, Troya continuaría poblada y Menelao se llevaría a Helena.",
-        "afirmado_por": "Júpiter",
-        "explicacion": "Júpiter mismo plantea como mera posibilidad a deliberar que Troya siga poblada y Menelao se lleve a Helena, lo que indica que ese desenlace no está decidido ni ocurrido en este punto de la obra."
+        "explicacion": "Agamenón exige la devolución de Helena y sus riquezas, pero lo hace como personaje con intereses propios; que esa exigencia se cumpla y la guerra termine es precisamente lo que los hechos canónicos posteriores desmienten."
       }
     ],
     "descartados": [],
-    "hechos_omitidos": 0
+    "hechos_omitidos": 51
   }
 }
