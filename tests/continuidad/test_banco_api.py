@@ -2,7 +2,8 @@
 
     pytest --db --api tests/continuidad
 
-27 llamadas a Claude, una por caso. Con NOVELA_BANCO_SOLO_CAMBIADOS=1,
+Una llamada a Claude por caso: 27 en el banco de los Cantos I-IV y 20 en el
+de V-VI (NOVELA_MEDIDA=M3; ver medidas.py). Con NOVELA_BANCO_SOLO_CAMBIADOS=1,
 solo las de los casos cuyo contexto ha cambiado respecto a su respuesta
 grabada; el informe dice cuántas se hicieron. Escribe en .cache/continuidad/ (o en
 NOVELA_SALIDA_CONTINUIDAD) el informe del banco (banco.json y banco.txt),
@@ -13,7 +14,8 @@ tras revisarlas.
 
 Umbral de aceptación (docs/agente_continuidad.md, «Cómo se mide»): al
 menos 13 de los 16 casos con contradicción detectados, como mucho 1 aviso
-entre controles y trampas, y todos los avisos cumplen las garantías.
+entre controles y trampas, y todos los avisos cumplen las garantías. En
+M3, al menos 10 de 12 (docs/cantos_v_vi.md).
 """
 
 import os
@@ -70,15 +72,15 @@ def test_ninguna_llamada_falla(resultados):
     assert [r["id"] for r in resultados if r.get("error")] == []
 
 
-def test_detecta_al_menos_13_de_16(resultados):
+def test_detecta_al_menos_el_minimo(resultados):
     con = [r for r in resultados if r["categoria"] in CON_CONTRADICCION]
-    assert len(con) == 16
+    assert len(con) == sum(c["categoria"] in CON_CONTRADICCION for c in cargar_casos())
     assert sum(bool(r["resultado"].get("detectado")) for r in con) >= MINIMO_DETECTADOS
 
 
 def test_como_mucho_un_aviso_en_controles_y_trampas(resultados):
     sin = [r for r in resultados if r["categoria"] in SIN_CONTRADICCION]
-    assert len(sin) == 11
+    assert len(sin) == sum(c["categoria"] in SIN_CONTRADICCION for c in cargar_casos())
     assert sum(r["resultado"]["avisos"] for r in sin) <= MAXIMO_AVISOS_EN_LIMPIOS
 
 

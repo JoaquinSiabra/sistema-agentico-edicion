@@ -12,6 +12,7 @@ a Claude no dan siempre la misma salida, así que sus specs son
 | Base de datos | `pytest --db` (desde WSL) | ~20 s (4-5 min la 1ª vez) | Postgres + pgvector |
 | API real | `uv run pytest --api tests/api` | ~1-2 min | `ANTHROPIC_API_KEY`; 3 llamadas, con coste |
 | Banco de Continuidad | `pytest --db --api tests/continuidad` (desde WSL, con `WSLENV=ANTHROPIC_API_KEY`) | minutos | Postgres + pgvector y `ANTHROPIC_API_KEY`; 27 llamadas, con coste (con `NOVELA_BANCO_SOLO_CAMBIADOS=1`, solo las de los casos cuyo contexto cambió) |
+| Medidas con los Cantos V y VI | `NOVELA_MEDIDA=M1\|M2\|M3` delante del banco de Continuidad (ver [`docs/cantos_v_vi.md`](../docs/cantos_v_vi.md)) | minutos | lo mismo; M1 sin API, M2 27 llamadas y M3 20 |
 | Banco de Voz y edición | `pytest --api tests/voz` | ~1 min | `ANTHROPIC_API_KEY` (sin base de datos); una llamada por caso con candidatos léxicos, con coste |
 
 Leyenda de la columna «Prueba»: **R** rápido · **D** base de datos ·
@@ -156,6 +157,9 @@ descartados por la validación y hechos omitidos por el tope.
 | La consulta es una sola llamada, con el modelo del resto de fases, y acepta el JSON envuelto en ```` ```json ```` | S | [test_continuidad.py](test_continuidad.py) |
 | Cada hecho del contexto indica por qué vía llegó | R, D | [test_continuidad.py](test_continuidad.py), [continuidad/test_contexto_db.py](continuidad/test_contexto_db.py) |
 | Cada caso del banco se construye sobre el texto de su fragmento, y sus tramos esperados citan texto que está en él (ver *Posición de los hechos*) | R | [continuidad/test_banco_casos.py](continuidad/test_banco_casos.py) |
+| La dirección esperada de cada caso es la de sus tramos en el texto | R | [continuidad/test_banco_casos.py](continuidad/test_banco_casos.py) |
+| Cada medida (`NOVELA_MEDIDA`) usa el glosario, los cantos y el banco de su especificación, y no mezcla sus informes con los de otra | R | [test_medidas.py](test_medidas.py) |
+| Banco de los Cantos V-VI: ≥ 10/12 detectados, ≤ 1 aviso en controles y trampas | A + D | [continuidad/test_banco_api.py](continuidad/test_banco_api.py) |
 | Con respuestas grabadas del banco, el informe se reproduce igual | S | [continuidad/test_banco_casos.py](continuidad/test_banco_casos.py) |
 | Cobertura del contexto en el banco (informativa, sin umbral en v1), con el motivo de cada hecho que no llega | D | [continuidad/test_contexto_db.py](continuidad/test_contexto_db.py) |
 | Banco: ≥ 13/16 detectados, ≤ 1 aviso en controles y trampas; cada fallo clasificado como del buscador o del agente | A + D | [continuidad/test_banco_api.py](continuidad/test_banco_api.py) (puntuación y clasificación también en R: [continuidad/test_banco_casos.py](continuidad/test_banco_casos.py)) |

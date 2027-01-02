@@ -4,19 +4,23 @@ rangos de frases (docs/posicion_hechos.md, paso 6)."""
 
 import pytest
 
-from banco_posiciones import (MINIMO_RAICES, UMBRAL, canon_situado, cargar_entradas,
+from banco_posiciones import (CANON_DE_V_VI, CASOS_V_VI, GLOSARIO_V_VI, MINIMO_RAICES, UMBRAL, canon_situado, cargar_entradas,
                               en_comun, escribir, es_escena, medir, medir_entrada, resumen,
                               zona)
 from tramos import verso_del_parrafo
 
 ENTRADAS = cargar_entradas()
-por_entrada = pytest.mark.parametrize("entrada", ENTRADAS, ids=[e["id"] for e in ENTRADAS])
+ENTRADAS_V_VI = cargar_entradas(CASOS_V_VI)
+TODAS = ENTRADAS + ENTRADAS_V_VI
+por_entrada = pytest.mark.parametrize("entrada", TODAS, ids=[e["id"] for e in TODAS])
 
 
 def test_el_banco_tiene_los_tramos_y_las_escenas_de_la_especificacion():
     assert sum(not es_escena(e) for e in ENTRADAS) == 43
     assert sum(es_escena(e) for e in ENTRADAS) == 5
-    assert len({e["id"] for e in ENTRADAS}) == len(ENTRADAS)
+    assert sum(not es_escena(e) for e in ENTRADAS_V_VI) == 18
+    assert sum(es_escena(e) for e in ENTRADAS_V_VI) == 2
+    assert len({e["id"] for e in TODAS}) == len(TODAS)
 
 
 @por_entrada
@@ -81,3 +85,13 @@ def test_banco_de_precision_sobre_respuestas_canon():
     ruta = escribir(medida)
     print("\n" + resumen(medida) + f"\n(en {ruta})")
     assert medida["proporcion"] >= UMBRAL
+
+
+@pytest.mark.skipif(not all((r / "respuestas_canon" / f"{o:04d}.json").exists()
+                            for o, r in CANON_DE_V_VI.items()),
+                    reason="aún no se han extraído los Cantos V y VI")
+def test_banco_de_precision_de_los_cantos_v_y_vi():
+    medida = medir(canon_situado(CANON_DE_V_VI, GLOSARIO_V_VI), ENTRADAS_V_VI)
+    ruta = escribir(medida, "precision_v_vi")
+    print("\n" + resumen(medida) + f"\n(en {ruta})")
+    assert medida["proporcion"] >= UMBRAL    # 18 de 20

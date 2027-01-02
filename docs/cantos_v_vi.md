@@ -65,3 +65,27 @@ corrige: se mide el sistema, no nuestras correcciones.
 
 Entre 5 y 7 $ de API. Si el gasto llega a 8 $, se para. La repetición de
 M2, si hace falta, cuesta entre 1 y 2 $ más y se decide aparte.
+
+## Cómo se ejecuta
+
+La variable `NOVELA_MEDIDA` elige el almacén, el glosario y el banco
+(`tests/medidas.py`); sin ella se mide M0, como hasta ahora. Cada medida
+escribe sus informes en su carpeta: `.cache/continuidad_M2/`, por ejemplo.
+
+```bash
+# 1. Extracción: 8 llamadas
+python tests/fijar_cantos.py preparar
+python src/calibrar_glosario.py --obra=iliada_v_vi --n=3 tests/fijos/textos/iliada_canto_v.txt
+python src/extraer_canon.py --obra=iliada_v_vi --orden=5 tests/fijos/textos/iliada_canto_v.txt
+python src/calibrar_glosario.py --obra=iliada_v_vi --n=3 tests/fijos/textos/iliada_canto_vi.txt
+python src/extraer_canon.py --obra=iliada_v_vi --orden=6 tests/fijos/textos/iliada_canto_vi.txt
+python tests/fijar_cantos.py recoger
+
+# 2. Posiciones de V-VI: sin API ni base de datos
+python -m pytest tests/posiciones -s
+
+# 3. Medidas
+NOVELA_MEDIDA=M1 python -m pytest --db tests/continuidad tests/lector -s
+NOVELA_MEDIDA=M2 python -m pytest --db --api tests/continuidad tests/lector -s   # 27 llamadas
+NOVELA_MEDIDA=M3 python -m pytest --db --api tests/continuidad -s                # 20 llamadas
+```

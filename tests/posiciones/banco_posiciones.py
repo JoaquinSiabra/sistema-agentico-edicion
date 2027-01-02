@@ -1,5 +1,7 @@
 """Banco de precisión de la posición de los hechos
-(tests/fijos/posiciones/casos.json, docs/posicion_hechos.md, «Cómo se mide»).
+(tests/fijos/posiciones/casos.json, docs/posicion_hechos.md, «Cómo se mide») y
+banco nuevo de los Cantos V y VI (tests/fijos/iliada_cantos_v_vi/posiciones.json,
+docs/cantos_v_vi.md).
 
 Sin API ni base de datos: se sitúa el canon grabado (respuestas_canon) con
 extraer_canon.situar_hechos y el glosario actual, y cada entrada acierta si
@@ -19,22 +21,25 @@ import os
 import statistics
 from pathlib import Path
 
-from almacen_prueba import FIJOS, FIJOS_III_IV
 from extraer_canon import cargar_config_obra, raices, situar_hechos
+from medidas import CANON_I_IV, CANON_V_VI, III_IV, V_VI
 from tramos import intervalo, intervalo_escena, solapa, texto
 
 RAIZ = Path(__file__).resolve().parents[2]
 CASOS = RAIZ / "tests" / "fijos" / "posiciones" / "casos.json"
 SALIDA = Path(os.environ.get("NOVELA_SALIDA_POSICIONES", RAIZ / ".cache" / "posiciones"))
-CANON_DE = {1: FIJOS, 2: FIJOS, 3: FIJOS_III_IV, 4: FIJOS_III_IV}
-GLOSARIO = FIJOS_III_IV    # el glosario actual (tras el Canto IV)
+CASOS_V_VI = V_VI / "posiciones.json"
+CANON_DE = CANON_I_IV
+CANON_DE_V_VI = CANON_V_VI
+GLOSARIO = III_IV          # el glosario tras el Canto IV
+GLOSARIO_V_VI = V_VI       # y tras el Canto VI
 
 UMBRAL = 0.9               # entradas que aciertan
 MINIMO_RAICES = 0.4        # parte de las raíces de la referencia en común
 
 
-def cargar_entradas() -> list[dict]:
-    return json.loads(CASOS.read_text(encoding="utf-8"))["entradas"]
+def cargar_entradas(ruta: Path = CASOS) -> list[dict]:
+    return json.loads(ruta.read_text(encoding="utf-8"))["entradas"]
 
 
 def es_escena(entrada: dict) -> bool:
@@ -47,10 +52,11 @@ def zona(entrada: dict) -> tuple[int, int, int]:
     return intervalo(entrada["tramo"])
 
 
-def canon_situado(canon_de: dict[int, Path] = CANON_DE) -> dict[int, dict]:
+def canon_situado(canon_de: dict[int, Path] = CANON_DE,
+                  glosario: Path = GLOSARIO) -> dict[int, dict]:
     """{orden: canon con posiciones}, como lo dejaría extraer_canon.py; cada
     canon lleva además su informe de posiciones en "_informe"."""
-    config = cargar_config_obra(str(GLOSARIO))
+    config = cargar_config_obra(str(glosario))
     resultado = {}
     for orden, carpeta in canon_de.items():
         canon = json.loads((carpeta / "respuestas_canon" / f"{orden:04d}.json")
@@ -123,10 +129,10 @@ def resumen(medida: dict) -> str:
     return "\n".join(lineas)
 
 
-def escribir(medida: dict) -> Path:
+def escribir(medida: dict, nombre: str = "precision") -> Path:
     SALIDA.mkdir(parents=True, exist_ok=True)
-    (SALIDA / "precision.json").write_text(json.dumps(medida, ensure_ascii=False, indent=2),
+    (SALIDA / f"{nombre}.json").write_text(json.dumps(medida, ensure_ascii=False, indent=2),
                                            encoding="utf-8")
-    ruta = SALIDA / "precision.txt"
+    ruta = SALIDA / f"{nombre}.txt"
     ruta.write_text(resumen(medida) + "\n", encoding="utf-8")
     return ruta

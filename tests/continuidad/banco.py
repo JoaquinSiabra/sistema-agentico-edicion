@@ -1,4 +1,5 @@
-"""Banco de casos del agente de Continuidad (tests/fijos/continuidad/casos.json).
+"""Banco de casos del agente de Continuidad (tests/fijos/continuidad/casos.json
+o, con NOVELA_MEDIDA=M3, tests/fijos/iliada_cantos_v_vi/continuidad.json).
 
 Lo que comparten las pruebas del banco: construir cada caso sobre el texto
 del fragmento, medir la cobertura del contexto (¿llegó algún hecho que
@@ -28,19 +29,20 @@ from contextlib import contextmanager
 from dataclasses import asdict
 from pathlib import Path
 
-from almacen_prueba import FIJOS, FIJOS_III_IV, exports_de_prueba, obra_aparte
+from almacen_prueba import exports_de_prueba, obra_aparte
 from continuidad import Contexto, Informe, consultar_modelo, normalizar
+from medidas import MEDIDA
 from tramos import cubre_alguno
 
 RAIZ = Path(__file__).resolve().parents[2]
-CASOS = RAIZ / "tests" / "fijos" / "continuidad" / "casos.json"
-GRABADAS = RAIZ / "tests" / "fijos" / "continuidad" / "respuestas"
-GLOSARIO = FIJOS_III_IV
-SALIDA = Path(os.environ.get("NOVELA_SALIDA_CONTINUIDAD", RAIZ / ".cache" / "continuidad"))
+GRABADAS = MEDIDA.grabadas
+GLOSARIO = MEDIDA.glosario
+SALIDA = Path(os.environ.get("NOVELA_SALIDA_CONTINUIDAD", MEDIDA.salida("continuidad")))
 OBRA = "iliada_continuidad"
 
-# Umbral de aceptación (docs/agente_continuidad.md, «Cómo se mide»).
-MINIMO_DETECTADOS = 13
+# Umbral de aceptación (docs/agente_continuidad.md, «Cómo se mide»;
+# para los Cantos V-VI, docs/cantos_v_vi.md).
+MINIMO_DETECTADOS = MEDIDA.minimo_detectados
 MAXIMO_AVISOS_EN_LIMPIOS = 1
 
 CON_CONTRADICCION = {"sembrado", "direccion"}
@@ -62,16 +64,16 @@ PUESTO_MAXIMO = 60
 
 @contextmanager
 def obra_del_banco(bd, modelo, destino: Path):
-    """Los Cantos I-IV con el glosario tras el Canto IV, como una obra
-    aparte en la base de prueba (se borra al terminar)."""
-    exports = exports_de_prueba(destino, glosario=FIJOS_III_IV, canon_de={
-        1: FIJOS, 2: FIJOS, 3: FIJOS_III_IV, 4: FIJOS_III_IV})
+    """Los cantos y el glosario de la medida (por defecto, los Cantos I-IV
+    con el glosario tras el Canto IV), como una obra aparte en la base de
+    prueba (se borra al terminar)."""
+    exports = exports_de_prueba(destino, glosario=MEDIDA.glosario, canon_de=MEDIDA.canon_de)
     with obra_aparte(bd, modelo, OBRA, exports) as con:
         yield con
 
 
-def cargar_casos() -> list[dict]:
-    return json.loads(CASOS.read_text(encoding="utf-8"))["casos"]
+def cargar_casos(ruta: Path = MEDIDA.casos) -> list[dict]:
+    return json.loads(ruta.read_text(encoding="utf-8"))["casos"]
 
 
 def tramos(caso: dict) -> list[dict]:
