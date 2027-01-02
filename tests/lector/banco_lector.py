@@ -16,14 +16,15 @@ import re
 from contextlib import contextmanager
 from pathlib import Path
 
-from almacen_prueba import FIJOS, FIJOS_III_IV, exports_de_prueba, obra_aparte
+from almacen_prueba import exports_de_prueba, obra_aparte
+from medidas import MEDIDA
 from tramos import cubre_alguno
 
 RAIZ = Path(__file__).resolve().parents[2]
 CASOS = RAIZ / "tests" / "fijos" / "lector" / "casos.json"
 TEXTOS = RAIZ / "tests" / "fijos" / "textos"
 CANTOS = {1: "i", 2: "ii", 3: "iii", 4: "iv"}
-SALIDA = Path(os.environ.get("NOVELA_SALIDA_LECTOR", RAIZ / ".cache" / "lector"))
+SALIDA = Path(os.environ.get("NOVELA_SALIDA_LECTOR", MEDIDA.salida("lector")))
 OBRA = "iliada_lector"
 
 # Umbral (docs/buscador_lector.md, «Cómo se mide»): sin fugas, y todas las
@@ -57,10 +58,10 @@ def control_de(caso: dict, casos: list[dict]) -> dict | None:
 
 @contextmanager
 def obra_del_banco(bd, modelo, destino: Path):
-    """Los Cantos I-IV con el glosario tras el Canto IV, como una obra
-    aparte en la base de prueba (se borra al terminar)."""
-    exports = exports_de_prueba(destino, glosario=FIJOS_III_IV, canon_de={
-        1: FIJOS, 2: FIJOS, 3: FIJOS_III_IV, 4: FIJOS_III_IV})
+    """Los cantos y el glosario de la medida (por defecto, los Cantos I-IV
+    con el glosario tras el Canto IV), como una obra aparte en la base de
+    prueba (se borra al terminar)."""
+    exports = exports_de_prueba(destino, glosario=MEDIDA.glosario, canon_de=MEDIDA.canon_de)
     with obra_aparte(bd, modelo, OBRA, exports) as con:
         yield con
 

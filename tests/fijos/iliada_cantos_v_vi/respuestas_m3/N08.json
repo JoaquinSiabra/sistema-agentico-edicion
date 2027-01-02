@@ -1,0 +1,769 @@
+{
+  "id": "N08",
+  "pasaje": "Andrómaca, que no había vuelto al palacio, seguía en la torre con el niño, mirando á la llanura.",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 6,
+    "char": 27565,
+    "hechos": [
+      {
+        "id": 10038,
+        "orden_fragmento": 1,
+        "hecho": "Minerva regresó al Olimpo, al palacio donde mora Júpiter entre las demás deidades.",
+        "momento_canonico": "tras la obediencia de Aquiles",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 11590,
+        "char_fin": 11697,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10075,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles, el de los pies ligeros, seguía irritado en las veleras naves; ni frecuentaba las juntas ni cooperaba a la guerra, sino que consumía su corazón permaneciendo en los bajeles.",
+        "momento_canonico": "al regresar la nave al campamento aqueo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 16,
+        "char_inicio": 25768,
+        "char_fin": 26074,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10082,
+        "orden_fragmento": 1,
+        "hecho": "Después de deliberar, Tetis saltó al profundo mar desde el Olimpo y Júpiter volvió a su palacio.",
+        "momento_canonico": "tras el asentimiento de Júpiter",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 17,
+        "char_inicio": 28103,
+        "char_fin": 28235,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10087,
+        "orden_fragmento": 1,
+        "hecho": "Juno veneranda temió, refrenó el coraje y se sentó en silencio. Los dioses celestiales se indignaron en el palacio de Jove.",
+        "momento_canonico": "tras la amenaza de Júpiter a Juno",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 18,
+        "char_inicio": 30028,
+        "char_fin": 30179,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10093,
+        "orden_fragmento": 1,
+        "hecho": "Los palacios de los dioses habían sido construidos por Vulcano, el ilustre cojo de ambos pies, con sabia inteligencia.",
+        "momento_canonico": "al retirarse los dioses a sus palacios",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 20,
+        "char_inicio": 31844,
+        "char_fin": 32041,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20039,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón oró a Júpiter pidiendo destruir el palacio de Príamo antes de que se pusiera el sol y matar a Héctor.",
+        "momento_canonico": "durante el sacrificio de Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 22,
+        "char_inicio": 21747,
+        "char_fin": 22141,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20043,
+        "orden_fragmento": 2,
+        "hecho": "El ejército aqueo marchó hacia la llanura escamandria y el narrador invocó a las Musas para enumerar los caudillos y sus naves.",
+        "momento_canonico": "al iniciar el catálogo de las naves",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 24,
+        "char_inicio": 24308,
+        "char_fin": 26116,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20060,
+        "orden_fragmento": 2,
+        "hecho": "Ulises acaudillaba a los magnánimos cefalenios de Ítaca y zonas vecinas; le seguían doce naves de rojas proas.",
+        "momento_canonico": "en el catálogo de las naves, contingente cefalenio",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 25,
+        "char_inicio": 32751,
+        "char_fin": 33152,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20061,
+        "orden_fragmento": 2,
+        "hecho": "Toante, hijo de Andremón, regía a los etolos; Meleagro ya había muerto y los hijos del magnánimo Eneo tampoco existían. Le seguían cuarenta naves.",
+        "momento_canonico": "en el catálogo de las naves, contingente etolo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 26,
+        "char_inicio": 33152,
+        "char_fin": 33475,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20062,
+        "orden_fragmento": 2,
+        "hecho": "Idomeneo, famoso por su lanza, mandaba a los cretenses compartiendo el mando con Meriones, igual al homicida Marte; les seguían ochenta naves.",
+        "momento_canonico": "en el catálogo de las naves, contingente cretense",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 28,
+        "char_inicio": 33475,
+        "char_fin": 33857,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20075,
+        "orden_fragmento": 2,
+        "hecho": "Los magnetes eran gobernados por Protoo, hijo de Tentredón; les seguían cuarenta naves.",
+        "momento_canonico": "en el catálogo de las naves",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30,
+        "char_inicio": 39000,
+        "char_fin": 39198,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20078,
+        "orden_fragmento": 2,
+        "hecho": "Júpiter envió a Iris de los pies ligeros a dar la triste noticia a los teucros, quienes estaban reunidos en los pórticos del palacio de Príamo deliberando.",
+        "momento_canonico": "tras la descripción del avance aqueo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 32,
+        "char_inicio": 40539,
+        "char_fin": 40787,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20082,
+        "orden_fragmento": 2,
+        "hecho": "Los troyanos y sus auxiliares se pusieron en orden de batalla en la llanura en la colina llamada por los hombres Batiea y por los inmortales tumba de la ágil Mirina.",
+        "momento_canonico": "al formarse el ejército troyano",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 33,
+        "char_inicio": 41973,
+        "char_fin": 42243,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30017,
+        "orden_fragmento": 3,
+        "hecho": "Iris halló a Helena en el palacio tejiendo una gran tela doble, purpúrea, en la que entretejía los trabajos que teucros y aqueos habían padecido por ella.",
+        "momento_canonico": "tras acudir Iris al palacio en busca de Helena",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 34,
+        "char_inicio": 6744,
+        "char_fin": 6971,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30028,
+        "orden_fragmento": 3,
+        "hecho": "Antenor dijo que Ulises había venido como embajador junto con Menelao, y que él los hospedó y agasajó en su palacio.",
+        "momento_canonico": "en la intervención de Antenor tras la identificación de Ulises",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Antenor",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 35,
+        "char_inicio": 10768,
+        "char_fin": 10932,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30031,
+        "orden_fragmento": 3,
+        "hecho": "Helena identificó a Idomeneo como un dios entre los cretenses, rodeado de los capitanes de sus tropas, y dijo que Menelao le había hospedado muchas veces en su palacio cuando venía de Creta.",
+        "momento_canonico": "en la identificación de personajes desde la torre",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Helena",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 36,
+        "char_inicio": 11978,
+        "char_fin": 12168,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30035,
+        "orden_fragmento": 3,
+        "hecho": "Ideo invitó a Príamo a bajar a la llanura para sancionar los juramentos del combate singular entre Alejandro y Menelao.",
+        "momento_canonico": "cuando el heraldo Ideo se acercó a Príamo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 37,
+        "char_inicio": 12994,
+        "char_fin": 13495,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30036,
+        "orden_fragmento": 3,
+        "hecho": "Príamo mandó enganchar los caballos, subió al carro con Antenor y guiaron los corceles hacia la llanura por las puertas Esceas.",
+        "momento_canonico": "tras la invitación del heraldo Ideo a Príamo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 38,
+        "char_inicio": 13509,
+        "char_fin": 13782,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30039,
+        "orden_fragmento": 3,
+        "hecho": "Agamenón pronunció el juramento invocando a Júpiter, el Sol, los ríos, la Tierra y los dioses infernales: si Alejandro mata a Menelao, Helena y las riquezas son suyas y los aqueos vuelven; si Menelao mata a Alejandro, los troyanos devuelven a Helena y las riquezas y pagan indemnización; y si Príamo y sus hijos se niegan a pagar, Agamenón seguirá combatiendo hasta terminar la guerra.",
+        "momento_canonico": "en la plegaria-juramento de Agamenón ante ambos ejércitos",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 39,
+        "char_inicio": 14422,
+        "char_fin": 15140,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30055,
+        "orden_fragmento": 3,
+        "hecho": "Venus fue a llamar a Helena, que estaba en la alta torre con muchas troyanas, tomando la figura de una anciana cardadora querida de Helena que le preparaba hermosas lanas en Lacedemonia.",
+        "momento_canonico": "tras llevar a Alejandro al tálamo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 40,
+        "char_inicio": 19842,
+        "char_fin": 20113,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30061,
+        "orden_fragmento": 3,
+        "hecho": "Venus colocó una silla delante de Alejandro en el palacio y Helena se sentó frente a su esposo.",
+        "momento_canonico": "al llegar al palacio de Alejandro",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 41,
+        "char_inicio": 21761,
+        "char_fin": 21937,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40002,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter afirma que Juno y Minerva protegen a Menelao pero se contentan con mirarlo desde lejos, mientras Venus acompaña constantemente a Alejandro y lo libra de las Parcas.",
+        "momento_canonico": "en el discurso de Júpiter",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 42,
+        "char_inicio": 368,
+        "char_fin": 643,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60053,
+        "orden_fragmento": 6,
+        "hecho": "Mientras las mujeres invocaban a Minerva, Héctor se encaminó al magnífico palacio que Alejandro se había labrado con los más hábiles constructores de Troya, con cámara nupcial, sala y patio, en la acrópolis cerca de los palacios de Príamo y Héctor.",
+        "momento_canonico": "mientras las matronas oran en el templo de Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 16268,
+        "char_fin": 16572,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60061,
+        "orden_fragmento": 6,
+        "hecho": "Héctor llegó a su palacio lleno de gente pero no encontró a Andrómaca, que estaba en la torre con el niño y una criada, llorando.",
+        "momento_canonico": "al llegar Héctor a su palacio",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 19129,
+        "char_fin": 19397,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60062,
+        "orden_fragmento": 6,
+        "hecho": "Héctor preguntó a las esclavas adónde había ido Andrómaca.",
+        "momento_canonico": "al no encontrar a Andrómaca en el palacio",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca"
+        ],
+        "puesto": 8,
+        "char_inicio": 19397,
+        "char_fin": 19762,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60063,
+        "orden_fragmento": 6,
+        "hecho": "La fiel despensera informó a Héctor de que Andrómaca había subido a la gran torre de Ilión porque supo que los teucros llevaban la peor parte y era grande el ímpetu de los aqueos, llevando consigo a la nodriza con el niño.",
+        "momento_canonico": "respuesta de la despensera a Héctor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Teano",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca",
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 19762,
+        "char_fin": 20230,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60064,
+        "orden_fragmento": 6,
+        "hecho": "Héctor salió presuroso y llegó a las puertas Esceas, donde le salió al encuentro Andrómaca, hija del magnánimo Eetión, que era rey de los cilicios y vivía al pie del Placo en Tebas de Hipoplacia.",
+        "momento_canonico": "al salir Héctor en busca de Andrómaca",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca"
+        ],
+        "puesto": 10,
+        "char_inicio": 20230,
+        "char_fin": 20717,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60065,
+        "orden_fragmento": 6,
+        "hecho": "Acompañaba a Andrómaca una doncella llevando en brazos al hijo de Héctor, a quien su padre llamaba Escamandrio y los demás Astianacte, porque solo por Héctor se salvaba Ilión.",
+        "momento_canonico": "al encontrarse Héctor con Andrómaca ante las puertas Esceas",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca"
+        ],
+        "puesto": 11,
+        "char_inicio": 20717,
+        "char_fin": 20932,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60066,
+        "orden_fragmento": 6,
+        "hecho": "Héctor vio al niño y sonrió silenciosamente; Andrómaca, llorosa, se detuvo a su vera y le asió de la mano.",
+        "momento_canonico": "encuentro de Héctor con Andrómaca y el niño",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca",
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 20932,
+        "char_fin": 21053,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60067,
+        "orden_fragmento": 6,
+        "hecho": "Andrómaca lamentó a Héctor que su valor lo perdería, que los aqueos lo acometerían todos a una, y que si moría no habría consuelo para ella pues ya no tenía padre ni madre.",
+        "momento_canonico": "discurso de Andrómaca a Héctor ante las puertas Esceas",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Andrómaca",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca"
+        ],
+        "puesto": 12,
+        "char_inicio": 21191,
+        "char_fin": 21529,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60068,
+        "orden_fragmento": 6,
+        "hecho": "Aquiles mató al padre de Andrómaca, Eetión, cuando tomó Tebas la de altas puertas, ciudad populosa de los cilicios; no lo despoló por temor religioso, sino que quemó el cadáver con las armas y le erigió un túmulo, alrededor del cual plantaron álamos las ninfas Oréades.",
+        "momento_canonico": "relato de Andrómaca sobre su familia",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Andrómaca",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca"
+        ],
+        "puesto": 13,
+        "char_inicio": 21529,
+        "char_fin": 21884,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60069,
+        "orden_fragmento": 6,
+        "hecho": "Aquiles mató a los siete hermanos de Andrómaca el mismo día, entre los bueyes y las ovejas.",
+        "momento_canonico": "relato de Andrómaca sobre su familia",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Andrómaca",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca"
+        ],
+        "puesto": 15,
+        "char_inicio": 21884,
+        "char_fin": 22093,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60070,
+        "orden_fragmento": 6,
+        "hecho": "Aquiles trajo a la madre de Andrómaca como botín y la puso en libertad por un inmenso rescate, pero Diana la hirió luego en el palacio de su padre.",
+        "momento_canonico": "relato de Andrómaca sobre su familia",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Andrómaca",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca",
+          "lexica"
+        ],
+        "puesto": 4,
+        "char_inicio": 22093,
+        "char_fin": 22297,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60071,
+        "orden_fragmento": 6,
+        "hecho": "Andrómaca suplicó a Héctor que se quedara en la torre y pusiera el ejército junto al cabrahigo, señalando ese punto como el más accesible de la muralla.",
+        "momento_canonico": "discurso de Andrómaca a Héctor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Andrómaca",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca",
+          "lexica"
+        ],
+        "puesto": 5,
+        "char_inicio": 22297,
+        "char_fin": 22589,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60072,
+        "orden_fragmento": 6,
+        "hecho": "Andrómaca informó a Héctor de que los dos Ayaces, Idomeneo, los Atridas y el fuerte hijo de Tideo ya por tres veces se habían encaminado al sitio del cabrahigo para intentar el asalto.",
+        "momento_canonico": "discurso de Andrómaca a Héctor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Andrómaca",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca"
+        ],
+        "puesto": 19,
+        "char_inicio": 22589,
+        "char_fin": 22869,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60073,
+        "orden_fragmento": 6,
+        "hecho": "Héctor respondió a Andrómaca que le preocupan esas cosas pero que mucho se sonrojaría ante los troyanos si huyera del combate, y que siempre supo ser valiente y pelear en primera fila.",
+        "momento_canonico": "respuesta de Héctor a Andrómaca",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca"
+        ],
+        "puesto": 21,
+        "char_inicio": 22869,
+        "char_fin": 23221,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60075,
+        "orden_fragmento": 6,
+        "hecho": "Héctor expresó que lo que más le duele no es la futura desgracia de Troya sino que algún aqueo se lleve a Andrómaca llorosa como esclava para tejer en Argos o ir por agua a la fuente Meseida o Hiperea.",
+        "momento_canonico": "discurso de Héctor a Andrómaca",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca"
+        ],
+        "puesto": 23,
+        "char_inicio": 23372,
+        "char_fin": 24235,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60077,
+        "orden_fragmento": 6,
+        "hecho": "Héctor y Andrómaca sonrieron; Héctor dejó el casco en el suelo, besó y meció al niño, y rogó a Júpiter y a los dioses que su hijo fuera ilustre entre los teucros y más valiente que él.",
+        "momento_canonico": "tras el llanto del niño",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca",
+          "lexica"
+        ],
+        "puesto": 6,
+        "char_inicio": 24535,
+        "char_fin": 25065,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60079,
+        "orden_fragmento": 6,
+        "hecho": "Héctor puso el niño en brazos de Andrómaca, que lo recibió sonriendo todavía con el rostro bañado en lágrimas.",
+        "momento_canonico": "tras la plegaria de Héctor",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca",
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 25065,
+        "char_fin": 25212,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60080,
+        "orden_fragmento": 6,
+        "hecho": "Héctor dijo a Andrómaca que nadie lo enviaría al Orco antes de lo dispuesto por el hado, y que ningún hombre puede librarse de su suerte una vez nacido; le ordenó volver a casa a ocuparse en las labores del telar.",
+        "momento_canonico": "palabras finales de Héctor a Andrómaca antes de separarse",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca"
+        ],
+        "puesto": 27,
+        "char_inicio": 25281,
+        "char_fin": 25685,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60081,
+        "orden_fragmento": 6,
+        "hecho": "Héctor se puso el yelmo y Andrómaca regresó a su casa volviendo la cabeza de cuando en cuando y vertiendo copiosas lágrimas.",
+        "momento_canonico": "separación de Héctor y Andrómaca",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca"
+        ],
+        "puesto": 29,
+        "char_inicio": 25685,
+        "char_fin": 25888,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60083,
+        "orden_fragmento": 6,
+        "hecho": "Paris, en cuanto vistió las armas de bronce, salió presuroso de la ciudad y alcanzó a Héctor cerca del lugar del coloquio con Andrómaca.",
+        "momento_canonico": "al retomar la narración sobre Paris tras la despedida de Héctor y Andrómaca",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Andrómaca"
+        ],
+        "puesto": 31,
+        "char_inicio": 26172,
+        "char_fin": 26957,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "entidad: Andrómaca": 19,
+      "lexica": 30
+    },
+    "hechos_omitidos": 0,
+    "pasajes": [
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 18,
+        "inicio_char": 19129,
+        "fin_char": 20349,
+        "texto": "369 Apenas hubo dicho estas palabras, Héctor, de tremolante casco, se fué. Llegó en seguida á su palacio que abundaba de gente, mas no encontró á Andrómaca, la de níveos brazos, pues con el niño y la criada de hermoso peplo estaba en la torre llorando y lamentándose. Héctor, como no hallara á su excelente esposa, detúvose en el umbral y habló con las esclavas:\n\n376 «¡Ea, esclavas! Decidme la verdad: ¿Adónde ha ido Andrómaca, la de níveos brazos, desde el palacio? ¿Á visitar á mis hermanas ó á mis cuñadas de hermosos peplos? ¿Ó, acaso, al templo de Minerva, donde las troyanas, de lindas trenzas, aplacan á la terrible diosa?»\n\n381 Respondióle la fiel despensera: «¡Héctor! Ya que nos mandas decir la verdad, no fué á visitar á tus hermanas ni á tus cuñadas de hermosos peplos, ni al templo de Minerva, donde las troyanas, de lindas trenzas, aplacan á la terrible diosa, sino que subió á la gran torre de Ilión, porque supo que los teucros llevaban la peor parte y era grande el ímpetu de los aqueos. Partió hacia la muralla, ansiosa, como loca, y con ella se fué la nodriza que lleva el niño.»\n\n390 Así habló la despensera, y Héctor, saliendo presuroso de la casa, desanduvo el camino por las bien trazadas calles.",
+        "similitud": 0.8038039803504944
+      },
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 23,
+        "inicio_char": 25065,
+        "fin_char": 26341,
+        "texto": "482 Esto dicho, puso el niño en brazos de la esposa amada, que al recibirlo en el perfumado seno sonreía con el rostro todavía bañado en lágrimas. Notólo Héctor y compadecido, acaricióla con la mano y así le habló:\n\n486 «¡Esposa querida! No en demasía tu corazón se acongoje, que nadie me enviará al Orco antes de lo dispuesto por el hado; y de su suerte ningún hombre, sea cobarde ó valiente, puede librarse una vez nacido. Vuelve á casa, ocúpate en las labores del telar y la rueca, y ordena á las esclavas que se apliquen al trabajo; y de la guerra nos cuidaremos cuantos varones nacimos en Ilión, y yo el primero.»\n\n494 Dichas estas palabras, el preclaro Héctor se puso el yelmo adornado con crines de caballo, y la esposa amada regresó á su casa, volviendo la cabeza de cuando en cuando y vertiendo copiosas lágrimas. Pronto llegó Andrómaca al palacio, lleno de gente, de Héctor, matador de hombres; halló en él á muchas esclavas, y á todas las movió á lágrimas. Lloraban en el palacio á Héctor vivo aún, porque no esperaban que volviera del combate librándose del valor y de las manos de los aqueos.\n\n503 Paris no demoró en el alto palacio; pues así que hubo vestido las magníficas armas de labrado bronce, atravesó presuroso la ciudad haciendo gala de sus pies ligeros.",
+        "similitud": 0.797971653817396
+      },
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 19,
+        "inicio_char": 20230,
+        "fin_char": 21528,
+        "texto": "390 Así habló la despensera, y Héctor, saliendo presuroso de la casa, desanduvo el camino por las bien trazadas calles. Tan luego como, después de atravesar la gran ciudad, llegó á las puertas Esceas—por allí había de salir al campo,—corrió á su encuentro su rica esposa Andrómaca, hija del magnánimo Eetión, que vivía al pie del Placo en Tebas de Hipoplacia y era rey de los cilicios. Hija de éste era, pues, la esposa de Héctor, de broncínea armadura, que entonces le salió al camino. Acompañábale una doncella llevando en brazos al tierno infante, hijo amado de Héctor, hermoso como una estrella, á quien su padre llamaba Escamandrio y los demás Astianacte, porque sólo por Héctor se salvaba Ilión. Vió el héroe al niño y sonrió silenciosamente. Andrómaca, llorosa, se detuvo á su vera, y asiéndole de la mano le dijo:\n\n¡Esposa querida! No se acongoje tu corazón, que nadie me enviará al Orco antes de lo dispuesto por el hado\n(Canto VI, versos 486 y 487.)\n\n407 «¡Desgraciado! Tu valor te perderá. No te apiadas del tierno infante ni de mí, infortunada, que pronto seré viuda; pues los aqueos te acometerán todos á una y acabarán contigo. Preferible sería que, al perderte, la tierra me tragara, porque si mueres no habrá consuelo para mí, sino pesares; que ya no tengo padre ni venerable madre.",
+        "similitud": 0.7890362269260762
+      },
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 0,
+        "inicio_char": 0,
+        "fin_char": 1084,
+        "texto": "CANTO VI\nCOLOQUIO DE HÉCTOR Y ANDRÓMACA\n\n1 Quedaron solos en la batalla horrenda teucros y aqueos, que se arrojaban unos á otros broncíneas lanzas; y la pelea se extendía, acá y allá de la llanura, entre las corrientes del Símois y del Janto.\n\n5 Ayax Telamonio, antemural de los aqueos, rompió el primero la falange troyana é hizo aparecer la aurora de la salvación entre los suyos, hiriendo de muerte al tracio más denodado, al alto y valiente Acamante, hijo de Eusoro. Acertóle en la cimera del casco guarnecido con crines de caballo, la lanza se clavó en la frente, la broncínea punta atravesó el hueso y las tinieblas cubrieron los ojos del guerrero.\n\n12 Diomedes, valiente en el combate, mató á Axilo Teutránida, que, abastado de bienes, moraba en la bien construída Arisbe; y era muy amigo de los hombres, porque en su casa, situada cerca del camino, á todos les daba hospitalidad. Pero ninguno de ellos vino entonces á librarle de la lúgubre muerte, y Diomedes le quitó la vida á él y á su escudero Calesio, que gobernaba los caballos. Ambos penetraron en el seno de la tierra.",
+        "similitud": 0.7835453982217732
+      },
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 24,
+        "inicio_char": 26172,
+        "fin_char": 27354,
+        "texto": "503 Paris no demoró en el alto palacio; pues así que hubo vestido las magníficas armas de labrado bronce, atravesó presuroso la ciudad haciendo gala de sus pies ligeros. Como el corcel avezado á bañarse en la cristalina corriente de un río, cuando se ve atado en el establo, come la cebada del pesebre y rompiendo el ronzal sale trotando por la llanura, yergue orgulloso la cerviz, ondean las crines sobre su cuello, y ufano de su lozanía mueve ligero las rodillas encaminándose al sitio donde los caballos pacen; de aquel modo, Paris, hijo de Príamo, cuya armadura brillaba como un sol, descendía gozoso de la excelsa Pérgamo por sus ágiles pies llevado. El deiforme Alejandro alcanzó á Héctor cuando regresaba del lugar en que había pasado el coloquio con su esposa, y así le dijo:\n\n518 «¡Mi buen hermano! Mucho te hice esperar y estarás impaciente, porque no vine con la prontitud que ordenaste.»\n\n520 Respondióle Héctor, de tremolante casco: «¡Hermano querido! Nadie que sea justo reprochará tu faena en el combate, pues eres valiente; pero á veces te abandonas y no quieres pelear, y mi corazón se aflige cuando oigo murmurar á los troyanos que tantos trabajos por ti soportan.",
+        "similitud": 0.7829661965370178
+      }
+    ],
+    "entorno_antes": "vivo aún, porque no esperaban que volviera del combate librándose del valor y de las manos de los aqueos.\n\n503 Paris no demoró en el alto palacio; pues así que hubo vestido las magníficas armas de labrado bronce, atravesó presuroso la ciudad haciendo gala de sus pies ligeros. Como el corcel avezado á bañarse en la cristalina corriente de un río, cuando se ve atado en el establo, come la cebada del pesebre y rompiendo el ronzal sale trotando por la llanura, yergue orgulloso la cerviz, ondean las crines sobre su cuello, y ufano de su lozanía mueve ligero las rodillas encaminándose al sitio donde los caballos pacen; de aquel modo, Paris, hijo de Príamo, cuya armadura brillaba como un sol, descendía gozoso de la excelsa Pérgamo por sus ágiles pies llevado. El deiforme Alejandro alcanzó á Héctor cuando regresaba del lugar en que había pasado el coloquio con su esposa, y así le dijo:\n\n518 «¡Mi buen hermano! Mucho te hice esperar y estarás impaciente, porque no vine con la prontitud que ordenaste.»\n\n520 Respondióle Héctor, de tremolante casco: «¡Hermano querido! Nadie que sea justo reprochará tu faena en el combate, pues eres valiente; pero á veces te abandonas y no quieres pelear, y mi corazón se aflige cuando oigo murmurar á los troyanos que tantos trabajos por ti soportan. Pero vayamos y luego lo arreglaremos todo, si Júpiter nos permite ofrecer en nuestro palacio la copa de la libertad á los celestes sempiternos dioses, por haber echado de Troya á los aqueos de hermosas grebas.»",
+    "entorno_despues": ""
+  },
+  "respuesta": {
+    "avisos": [
+      {
+        "cita": "Andrómaca, que no había vuelto al palacio, seguía en la torre con el niño, mirando á la llanura.",
+        "hecho": 60081,
+        "tipo": "estado",
+        "gravedad": "contradiccion",
+        "direccion": "anterior",
+        "explicacion": "El narrador afirma que Andrómaca regresó a su casa tras el coloquio y que llegó al palacio lleno de gente. El pasaje la sitúa aún en la torre, contradiciendo ese regreso ya narrado."
+      }
+    ],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [
+      {
+        "cita": "Andrómaca, que no había vuelto al palacio, seguía en la torre con el niño, mirando á la llanura.",
+        "hecho": 60081,
+        "texto_hecho": "Héctor se puso el yelmo y Andrómaca regresó a su casa volviendo la cabeza de cuando en cuando y vertiendo copiosas lágrimas.",
+        "afirmado_por": "narrador",
+        "tipo": "estado",
+        "gravedad": "contradiccion",
+        "direccion": "anterior",
+        "explicacion": "El narrador afirma que Andrómaca regresó a su casa tras el coloquio y que llegó al palacio lleno de gente. El pasaje la sitúa aún en la torre, contradiciendo ese regreso ya narrado."
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "hechos_omitidos": 0
+  }
+}

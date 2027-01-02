@@ -6,21 +6,25 @@ fallos, y (S) que con las respuestas grabadas el informe se reproduce igual.
 """
 
 import json
+from collections import Counter
 from dataclasses import asdict
 from pathlib import Path
 
 import pytest
 
-from banco import (CON_CONTRADICCION, GRABADAS, RAIZ, cargar_casos, construir_caso,
+from banco import (CON_CONTRADICCION, RAIZ, cargar_casos, construir_caso,
                    medir_buscador, motivo_fallo_buscador, obtener_respuesta, puntuar,
                    tabla_buscador, tramos)
 from continuidad import Aviso, Contexto, Informe, combinar, validar
+from medidas import CASOS_I_IV, CASOS_V_VI, MEDIDAS
 from recuperar import Hecho
 from tramos import intervalo, verso_del_parrafo
 
 TEXTOS = RAIZ / "tests" / "fijos" / "textos"
-CANTOS = {3: "iii", 4: "iv"}
-CASOS = cargar_casos()
+CANTOS = {3: "iii", 4: "iv", 5: "v", 6: "vi"}
+BANCO_I_IV, BANCO_V_VI = cargar_casos(CASOS_I_IV), cargar_casos(CASOS_V_VI)
+CASOS = BANCO_I_IV + BANCO_V_VI    # los dos, sea cual sea la medida
+GRABADAS = MEDIDAS["M0"].grabadas
 por_caso = pytest.mark.parametrize("caso", CASOS, ids=[c["id"] for c in CASOS])
 
 
@@ -29,9 +33,27 @@ def texto(orden: int) -> str:
 
 
 def test_el_banco_tiene_los_casos_de_la_especificacion():
-    categorias = [c["categoria"] for c in CASOS]
-    assert {k: categorias.count(k) for k in set(categorias)} == {
+    assert Counter(c["categoria"] for c in BANCO_I_IV) == {
         "sembrado": 12, "direccion": 4, "control": 6, "trampa": 5}
+    assert Counter(c["categoria"] for c in BANCO_V_VI) == {
+        "sembrado": 10, "direccion": 2, "control": 4, "trampa": 4}
+    assert len({c["id"] for c in CASOS}) == len(CASOS)
+
+
+def test_el_banco_nuevo_depende_tambien_de_los_cantos_anteriores():
+    ordenes = [{t["orden"] for t in tramos(c)} for c in BANCO_V_VI if tramos(c)]
+    assert sum(min(o) <= 4 for o in ordenes) >= 3
+    assert sum(min(o) <= 2 for o in ordenes) >= 1
+
+
+@por_caso
+def test_la_direccion_esperada_es_la_de_sus_tramos(caso):
+    _, char = construir_caso(caso, texto(caso["orden"]))
+    for esperado in caso["esperado"]:
+        for tramo in esperado["tramos"]:
+            orden, inicio, _ = intervalo(tramo)
+            anterior = (orden, inicio) < (caso["orden"], char)
+            assert esperado["direccion"] == ("anterior" if anterior else "posterior"), tramo
 
 
 @por_caso
@@ -134,10 +156,11 @@ def test_motivo_observable_de_cada_fallo_del_buscador():
 # --- Respuestas grabadas del banco (S) ---------------------------------------
 
 GRABADOS = sorted(GRABADAS.glob("*.json")) if GRABADAS.exists() else []
+DE_TODAS = [r for m in MEDIDAS.values() for r in sorted(m.grabadas.glob("*.json"))]
 
 
 @pytest.mark.skipif(not GRABADOS, reason=f"aún no hay respuestas grabadas en {GRABADAS}")
-@pytest.mark.parametrize("ruta", GRABADOS, ids=[r.stem for r in GRABADOS])
+@pytest.mark.parametrize("ruta", DE_TODAS, ids=[f"{r.parent.name}/{r.stem}" for r in DE_TODAS])
 def test_con_respuestas_grabadas_el_informe_se_reproduce_igual(ruta: Path):
     grabado = json.loads(ruta.read_text(encoding="utf-8"))
     contexto = Contexto.desde_dict(grabado["contexto"])
@@ -163,7 +186,8 @@ def test_con_el_mismo_contexto_no_se_llama_a_la_api(api):
     contexto = Contexto.desde_dict(g["contexto"])
     # Mismos hechos aunque cambie el orden o el puesto en la fusión.
     contexto.hechos = list(reversed(contexto.hechos))
-    respuesta, llamada = obtener_respuesta(g["id"], contexto, g["pasaje"], solo_cambiados=True)
+    respuesta, llamada = obtener_respuesta(g["id"], contexto, g["pasaje"], solo_cambiados=True,
+                                          grabadas=GRABADAS)
     assert (respuesta, llamada) == (g["respuesta"], False)
     assert cliente.peticiones == []
 
@@ -175,11 +199,14 @@ def test_con_otro_contexto_o_sin_la_opcion_si_se_llama(api):
     g = next(grabado(r.stem) for r in GRABADOS if grabado(r.stem)["contexto"]["hechos"])
     distinto = Contexto.desde_dict(g["contexto"])
     distinto.hechos = distinto.hechos[1:]
-    assert obtener_respuesta(g["id"], distinto, g["pasaje"], solo_cambiados=True) == (nueva, True)
+    assert obtener_respuesta(g["id"], distinto, g["pasaje"], solo_cambiados=True,
+                                          grabadas=GRABADAS) == (nueva, True)
     igual = Contexto.desde_dict(g["contexto"])
-    assert obtener_respuesta(g["id"], igual, g["pasaje"], solo_cambiados=False) == (nueva, True)
+    assert obtener_respuesta(g["id"], igual, g["pasaje"], solo_cambiados=False,
+                                          grabadas=GRABADAS) == (nueva, True)
     # Un caso sin respuesta grabada también llama.
-    assert obtener_respuesta("X99", igual, g["pasaje"], solo_cambiados=True) == (nueva, True)
+    assert obtener_respuesta("X99", igual, g["pasaje"], solo_cambiados=True,
+                                          grabadas=GRABADAS) == (nueva, True)
     assert len(cliente.peticiones) == 3
 
 

@@ -1,0 +1,1079 @@
+{
+  "id": "N02",
+  "pasaje": "Aquiles oía desde su tienda el estruendo del combate, mientras Briseida, la de hermosas mejillas, le servía el vino.",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 5,
+    "char": 47858,
+    "hechos": [
+      {
+        "id": 10000,
+        "orden_fragmento": 1,
+        "hecho": "El canto trata sobre la cólera del Pelida Aquiles, que causó infinitos males a los aqueos y precipitó al Orco muchas almas valerosas de héroes.",
+        "momento_canonico": "al inicio del fragmento, en la invocación",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 19,
+        "char_inicio": 29,
+        "char_fin": 349,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10001,
+        "orden_fragmento": 1,
+        "hecho": "La disputa entre Agamenón y Aquiles fue el origen de la cólera funesta.",
+        "momento_canonico": "al inicio del fragmento, en la invocación",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 20,
+        "char_inicio": 29,
+        "char_fin": 349,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10008,
+        "orden_fragmento": 1,
+        "hecho": "El anciano Crises sintió temor, obedeció el mandato de Agamenón y se fue por la orilla del estruendoso mar sin desplegar los labios.",
+        "momento_canonico": "tras el discurso de Agamenón a Crises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 50,
+        "char_inicio": 1737,
+        "char_fin": 1970,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10012,
+        "orden_fragmento": 1,
+        "hecho": "En el décimo día, Aquiles convocó al pueblo a junta, impulsado por Juno, que se interesaba por los dánaos a quienes veía morir.",
+        "momento_canonico": "al décimo día de la peste",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 21,
+        "char_inicio": 2859,
+        "char_fin": 3116,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10013,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles propuso consultar a un adivino, sacerdote o intérprete de sueños para averiguar por qué se irritó Apolo y cómo aplacarlo.",
+        "momento_canonico": "en la junta convocada por Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 22,
+        "char_inicio": 3116,
+        "char_fin": 3605,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10015,
+        "orden_fragmento": 1,
+        "hecho": "Calcas pidió a Aquiles que jurara defenderle antes de revelar la causa de la cólera de Apolo, pues temía irritar a un varón de gran poder entre los argivos.",
+        "momento_canonico": "en el discurso de Calcas en la junta",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Calcas",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 24,
+        "char_inicio": 3873,
+        "char_fin": 4362,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10016,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles prometió proteger a Calcas, jurando por Apolo que ningún dánao pondría las manos en él mientras Aquiles viviera, aunque hablara de Agamenón.",
+        "momento_canonico": "tras la petición de Calcas",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 13,
+        "char_inicio": 4362,
+        "char_fin": 4806,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10023,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles respondió a Agamenón que no sabía que existieran cosas de la comunidad disponibles para darle otra recompensa, pues las del saqueo de las ciudades estaban repartidas.",
+        "momento_canonico": "en la respuesta de Aquiles a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 23,
+        "char_inicio": 6371,
+        "char_fin": 6866,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10028,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles se quejó de que su botín nunca igualaba al de Agamenón pese a sostener la mayor parte del combate, y anunció que se iría a Ptía.",
+        "momento_canonico": "en el discurso de Aquiles acusando a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 18,
+        "char_inicio": 8547,
+        "char_fin": 9024,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10030,
+        "orden_fragmento": 1,
+        "hecho": "Agamenón amenazó con ir a la tienda de Aquiles a llevarse a Briseida, la de hermosas mejillas, como recompensa sustitutiva de Criseida.",
+        "momento_canonico": "en la amenaza final de Agamenón a Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "entidad: Briseida",
+          "lexica"
+        ],
+        "puesto": 4,
+        "char_inicio": 9382,
+        "char_fin": 9834,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10032,
+        "orden_fragmento": 1,
+        "hecho": "Mientras Aquiles sacaba la espada de la vaina, Minerva descendió del cielo enviada por Juno, que amaba a ambos y por ellos se preocupaba.",
+        "momento_canonico": "mientras Aquiles deliberaba sobre matar a Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 17,
+        "char_inicio": 10059,
+        "char_fin": 10292,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10036,
+        "orden_fragmento": 1,
+        "hecho": "Minerva prometió a Aquiles que por el ultraje se le ofrecerían un día triples y espléndidos presentes.",
+        "momento_canonico": "en el discurso de Minerva a Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 60,
+        "char_inicio": 11133,
+        "char_fin": 11238,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10037,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles obedeció la orden de Minerva, envainó la enorme espada y puso la robusta mano en el argénteo puño.",
+        "momento_canonico": "tras el discurso de Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 59,
+        "char_inicio": 11471,
+        "char_fin": 11590,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10039,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles, sin amainar su ira, continuó denuestando a Agamenón con injuriosas voces, llamándole borracho, con cara de perro y corazón de ciervo.",
+        "momento_canonico": "tras la partida de Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 58,
+        "char_inicio": 11697,
+        "char_fin": 12243,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10040,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles juró sobre el cetro que algún día los aqueos echarían de menos a Aquiles, y que Agamenón no podría socorrerles cuando cayeran a manos de Héctor, matador de hombres.",
+        "momento_canonico": "en el juramento de Aquiles ante la junta",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 15,
+        "char_inicio": 12243,
+        "char_fin": 12854,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10041,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles tiró a tierra el cetro tachonado con clavos de oro y tomó asiento.",
+        "momento_canonico": "tras el juramento de Aquiles",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 57,
+        "char_inicio": 12854,
+        "char_fin": 12955,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10043,
+        "orden_fragmento": 1,
+        "hecho": "Néstor afirmó haber conocido a héroes más esforzados que Aquiles y Agamenón, como Pirítoo, Driante, Ceneo, Exadio, Polifemo y Teseo Egida, que combatieron con los montaraces Centauros y los exterminaron.",
+        "momento_canonico": "en el discurso de Néstor como mediador",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 13652,
+        "char_fin": 14077,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10045,
+        "orden_fragmento": 1,
+        "hecho": "Néstor pidió a Agamenón que no quitara la moza a Aquiles y a Aquiles que no altercara de igual a igual con el rey.",
+        "momento_canonico": "en el discurso mediador de Néstor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 16,
+        "char_inicio": 14385,
+        "char_fin": 15035,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10046,
+        "orden_fragmento": 1,
+        "hecho": "Agamenón acusó a Aquiles de querer sobreponerse a todos los demás, dominar a todos y dar órdenes.",
+        "momento_canonico": "en la respuesta de Agamenón a Néstor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 56,
+        "char_inicio": 15035,
+        "char_fin": 15368,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10047,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles declaró que no combatiría con sus manos por la moza ni obedecería a Agamenón, pero advirtió que si alguien tomara de su nave algo contra su voluntad, su sangre correría en torno de la lanza de Aquiles.",
+        "momento_canonico": "en la réplica final de Aquiles a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 15368,
+        "char_fin": 15938,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10049,
+        "orden_fragmento": 1,
+        "hecho": "El hijo de Peleo se fue hacia sus tiendas y bien proporcionados bajeles con Patroclo y otros amigos.",
+        "momento_canonico": "al disolverse la junta",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 55,
+        "char_inicio": 16072,
+        "char_fin": 16176,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10052,
+        "orden_fragmento": 1,
+        "hecho": "Agamenón ordenó a sus heraldos Taltibio y Euríbates que fueran a la tienda de Aquiles y trajeran a Briseida, amenazando con ir él mismo con otros si no se la daban.",
+        "momento_canonico": "mientras el ejército se ocupaba de la purificación",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "entidad: Briseida",
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 16784,
+        "char_fin": 17110,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10053,
+        "orden_fragmento": 1,
+        "hecho": "Los heraldos fueron contra su voluntad por la orilla del estéril mar, llegaron a las tiendas y naves de los mirmidones y hallaron a Aquiles cerca de su tienda y de su negra nave.",
+        "momento_canonico": "tras la orden de Agamenón a los heraldos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 10,
+        "char_inicio": 17177,
+        "char_fin": 17356,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10054,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles, al ver a los heraldos, no se alegró; ellos se turbaron y pararon sin decir ni preguntar nada.",
+        "momento_canonico": "al llegar los heraldos a la tienda de Aquiles",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 54,
+        "char_inicio": 17356,
+        "char_fin": 17475,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10055,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles dijo a los heraldos que él no los culpaba sino a Agamenón que los enviaba, y ordenó a Patroclo sacar a la moza y entregársela.",
+        "momento_canonico": "al recibir Aquiles a los heraldos",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 53,
+        "char_inicio": 17517,
+        "char_fin": 18117,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10056,
+        "orden_fragmento": 1,
+        "hecho": "Patroclo sacó de la tienda a Briseida, la de hermosas mejillas, y la entregó a los heraldos.",
+        "momento_canonico": "tras la orden de Aquiles a Patroclo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Briseida",
+          "lexica"
+        ],
+        "puesto": 5,
+        "char_inicio": 18140,
+        "char_fin": 18267,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10057,
+        "orden_fragmento": 1,
+        "hecho": "Los heraldos partieron hacia las naves aqueas con Briseida, que iba de mala gana.",
+        "momento_canonico": "tras la entrega de Briseida",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Briseida"
+        ],
+        "puesto": 27,
+        "char_inicio": 18267,
+        "char_fin": 18353,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10058,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles rompió en llanto, se alejó de los compañeros y se sentó a orillas del espumoso mar dirigiendo ruegos a su madre Tetis.",
+        "momento_canonico": "tras la partida de Briseida con los heraldos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 52,
+        "char_inicio": 18353,
+        "char_fin": 18555,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10059,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles se lamentó ante Tetis de que Agamenón le había ultrajado arrebatándole su recompensa, y le pidió que fuera al Olimpo a rogar a Júpiter para que los teucros obtuvieran la victoria y los aqueos dieran satisfacción a Aquiles.",
+        "momento_canonico": "en el lamento de Aquiles dirigido a Tetis",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 12,
+        "char_inicio": 18353,
+        "char_fin": 21787,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10060,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles relató a Tetis que los aqueos fueron a Tebas, la sagrada ciudad de Eetión, la saquearon y el botín fue repartido equitativamente, dando al Atrida a Criseida.",
+        "momento_canonico": "en el relato de Aquiles a Tetis",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 51,
+        "char_inicio": 19380,
+        "char_fin": 19573,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10061,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles relató a Tetis que se gloriaba de haber oído en casa de su padre que Tetis sola entre los inmortales libró a Júpiter de las cadenas cuando Juno, Neptuno y Palas Minerva quisieron atarle, llamando al centímano Briáreo.",
+        "momento_canonico": "en el relato de Aquiles a Tetis, apelando a los servicios de ella",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 49,
+        "char_inicio": 20874,
+        "char_fin": 21479,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10062,
+        "orden_fragmento": 1,
+        "hecho": "Tetis emergió del fondo del mar, se sentó al lado de Aquiles, le acarició con la mano y le habló.",
+        "momento_canonico": "tras los ruegos de Aquiles",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 48,
+        "char_inicio": 18885,
+        "char_fin": 19132,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10063,
+        "orden_fragmento": 1,
+        "hecho": "Tetis respondió a Aquiles que ella misma iría al nevado Olimpo a hablar a Júpiter, y le mandó quedarse en las naves conservando la cólera y absteniéndose de combatir.",
+        "momento_canonico": "en la respuesta de Tetis a Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tetis",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 11,
+        "char_inicio": 21787,
+        "char_fin": 22624,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10064,
+        "orden_fragmento": 1,
+        "hecho": "Tetis informó a Aquiles de que Júpiter había ido al Océano, al país de los etíopes, para asistir a un banquete, y que todos los dioses le siguieron; volvería al Olimpo de allí a doce días.",
+        "momento_canonico": "en la respuesta de Tetis a Aquiles",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tetis",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 45,
+        "char_inicio": 22338,
+        "char_fin": 22499,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10065,
+        "orden_fragmento": 1,
+        "hecho": "Tetis partió dejando a Aquiles con el corazón irritado a causa de la mujer de bella cintura que le habían arrebatado.",
+        "momento_canonico": "al concluir el diálogo entre Aquiles y Tetis",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 43,
+        "char_inicio": 22624,
+        "char_fin": 22799,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10075,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles, el de los pies ligeros, seguía irritado en las veleras naves; ni frecuentaba las juntas ni cooperaba a la guerra, sino que consumía su corazón permaneciendo en los bajeles.",
+        "momento_canonico": "al regresar la nave al campamento aqueo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 41,
+        "char_inicio": 25768,
+        "char_fin": 26074,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10078,
+        "orden_fragmento": 1,
+        "hecho": "Tetis se acomodó junto a Júpiter, abrazó sus rodillas con la mano izquierda, le tocó la barba con la diestra y le dirigió una súplica pidiendo que honrara a Aquiles y diera la victoria a los teucros hasta que los aqueos dieran satisfacción a su hijo.",
+        "momento_canonico": "al encontrar Tetis a Júpiter en el Olimpo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tetis",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 39,
+        "char_inicio": 26453,
+        "char_fin": 27003,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10084,
+        "orden_fragmento": 1,
+        "hecho": "Juno, que había visto hablar a Tetis con Júpiter, dirigió injuriosas palabras a Jove Saturnio, sospechando que Tetis le había prometido honrar a Aquiles y causar gran matanza junto a las naves aqueas.",
+        "momento_canonico": "al sentarse Júpiter tras el encuentro con Tetis",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 38,
+        "char_inicio": 28350,
+        "char_fin": 29600,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20000,
+        "orden_fragmento": 2,
+        "hecho": "Júpiter no durmió durante la noche porque meditaba cómo honrar a Aquiles y causar gran matanza junto a las naves aqueas.",
+        "momento_canonico": "al inicio del fragmento narrativo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 37,
+        "char_inicio": 56,
+        "char_fin": 287,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20028,
+        "orden_fragmento": 2,
+        "hecho": "Tersites era odiado especialmente por Aquiles y Ulises, a quienes zahería.",
+        "momento_canonico": "en la descripción de Tersites",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 36,
+        "char_inicio": 11653,
+        "char_fin": 11790,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20029,
+        "orden_fragmento": 2,
+        "hecho": "Tersites insultó a Agamenón ante la junta, reprochándole que tenía las tiendas repletas de bronce y mujeres, que había ofendido a Aquiles arrebatándole su recompensa, y animando a los aqueos a volver a la patria.",
+        "momento_canonico": "en el discurso de Tersites a la junta",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tersites",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 8,
+        "char_inicio": 11895,
+        "char_fin": 12774,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20036,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón respondió a Néstor reconociendo que él y Aquiles habían peleado por una muchacha y que fue el primero en irritarse.",
+        "momento_canonico": "en la respuesta de Agamenón a Néstor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 35,
+        "char_inicio": 19507,
+        "char_fin": 20777,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20064,
+        "orden_fragmento": 2,
+        "hecho": "Nireo condujo desde Sima tres naves; era hijo de Aglaya y el rey Cáropo, el más hermoso de los dánaos que fueron a Troya excepto el eximio Pelida, pero era tímido y mandaba poca gente.",
+        "momento_canonico": "en el catálogo de las naves",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 34,
+        "char_inicio": 34767,
+        "char_fin": 35002,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20066,
+        "orden_fragmento": 2,
+        "hecho": "Los mirmidones, helenos y aqueos del Argos pelásgico tenían por capitán a Aquiles y habían llegado en cincuenta naves, pero no participaban en el combate porque Aquiles estaba enojado por Briseida.",
+        "momento_canonico": "en el catálogo de las naves, contingente de Aquiles",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "entidad: Briseida",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 35211,
+        "char_fin": 35956,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20067,
+        "orden_fragmento": 2,
+        "hecho": "Aquiles capturó a Briseida en Lirneso cuando destruyó esa ciudad y las murallas de Tebas, dando muerte a Mines y Epístrofo, hijos del rey Eveno Selepíada.",
+        "momento_canonico": "en el catálogo de las naves, contingente de Aquiles",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "entidad: Briseida",
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 35459,
+        "char_fin": 35881,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20076,
+        "orden_fragmento": 2,
+        "hecho": "Entre los corceles aqueos sobresalían las yeguas del Feretíada Eumelo, criadas por Apolo en Perea; entre los guerreros, el más valiente fue Ayax Telamonio mientras duró la cólera de Aquiles, pues Aquiles le superaba mucho.",
+        "momento_canonico": "al concluir el catálogo de las naves",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 6,
+        "char_inicio": 39254,
+        "char_fin": 39786,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20077,
+        "orden_fragmento": 2,
+        "hecho": "Aquiles permanecía en las naves irritado contra Agamenón; su gente se solazaba en la playa y los caballos comían loto y apio palustre cerca de los carros.",
+        "momento_canonico": "al concluir el catálogo de las naves",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 33,
+        "char_inicio": 39786,
+        "char_fin": 40219,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20094,
+        "orden_fragmento": 2,
+        "hecho": "Los misios eran regidos por Cromis y el augur Énomo, quien no pudo librarse de la muerte a pesar de sus agüeros y sucumbió a manos de Aquiles en el río.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 32,
+        "char_inicio": 44484,
+        "char_fin": 44713,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20097,
+        "orden_fragmento": 2,
+        "hecho": "Los carios de bárbaro lenguaje eran acaudillados por Nastes y Anfímaco, preclaros hijos de Nomión; Anfímaco iba al combate cubierto de oro como una doncella pero sucumbió en el río a manos de Aquiles, quien se apoderó del oro.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles",
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 45018,
+        "char_fin": 45507,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30006,
+        "orden_fragmento": 3,
+        "hecho": "Alejandro propuso que él y Menelao combatieran en solitario por Helena y sus riquezas, y que el vencedor se lleve a la mujer y las riquezas, mientras los demás juren paz y amistad.",
+        "momento_canonico": "en la respuesta de Alejandro a Héctor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Alejandro",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 40,
+        "char_inicio": 3607,
+        "char_fin": 4022,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40058,
+        "orden_fragmento": 4,
+        "hecho": "Las falanges de los dánaos avanzaron en silencio y ordenadas al combate, mientras los teucros avanzaban con confuso vocerío porque procedían de diferentes países con lenguas distintas.",
+        "momento_canonico": "al iniciarse el avance de ambos ejércitos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 42,
+        "char_inicio": 21790,
+        "char_fin": 22714,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40069,
+        "orden_fragmento": 4,
+        "hecho": "Apolo, que presenciaba la batalla desde Pérgamo, se indignó y exhortó a los teucros a atacar, afirmando que Aquiles se había quedado en las naves rumiando su cólera.",
+        "momento_canonico": "tras el retroceso de los teucros",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Apolo",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 26,
+        "char_inicio": 26334,
+        "char_fin": 26747,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50081,
+        "orden_fragmento": 5,
+        "hecho": "Sarpedón reprendió a Héctor por no defender la ciudad y estar parado mientras los aliados combatían; afirmó haber venido de la Licia, a orillas del voraginoso Janto, dejando esposa, hijo y riquezas.",
+        "momento_canonico": "verso 472",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Sarpedón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 44,
+        "char_inicio": 24917,
+        "char_fin": 26073,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50118,
+        "orden_fragmento": 5,
+        "hecho": "Juno tomó el aspecto del magnánimo Esténtor, que tenía vozarrón de bronce y gritaba tanto como cincuenta hombres, y exhortó a los argivos recordando que antes, con Aquiles en las batallas, los teucros no pasaban de las puertas dardanias.",
+        "momento_canonico": "verso 778",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 25,
+        "char_inicio": 41165,
+        "char_fin": 41812,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60017,
+        "orden_fragmento": 6,
+        "hecho": "Heleno Priámida consideraba a Diomedes el más esforzado de todos los aqueos, más temible incluso que Aquiles.",
+        "momento_canonico": "discurso de Heleno Priámida a Eneas y Héctor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Heleno Priámida",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 28,
+        "char_inicio": 4434,
+        "char_fin": 5282,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60050,
+        "orden_fragmento": 6,
+        "hecho": "Teano, la de hermosas mejillas, hija de Ciseo y esposa de Antenor, era sacerdotisa de Minerva elegida por los troyanos, y abrió las puertas del templo cuando llegaron las matronas.",
+        "momento_canonico": "al llegar las matronas a la acrópolis",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 46,
+        "char_inicio": 15435,
+        "char_fin": 15653,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60056,
+        "orden_fragmento": 6,
+        "hecho": "Héctor increpó a Alejandro reprochándole que guardara rencor mientras los hombres perecen combatiendo por su causa y amenazándole con que la ciudad podría ser pasto de las llamas.",
+        "momento_canonico": "discurso de Héctor a Alejandro",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 47,
+        "char_inicio": 16962,
+        "char_fin": 17327,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60068,
+        "orden_fragmento": 6,
+        "hecho": "Aquiles mató al padre de Andrómaca, Eetión, cuando tomó Tebas la de altas puertas, ciudad populosa de los cilicios; no lo despoló por temor religioso, sino que quemó el cadáver con las armas y le erigió un túmulo, alrededor del cual plantaron álamos las ninfas Oréades.",
+        "momento_canonico": "relato de Andrómaca sobre su familia",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Andrómaca",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 29,
+        "char_inicio": 21529,
+        "char_fin": 21884,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60069,
+        "orden_fragmento": 6,
+        "hecho": "Aquiles mató a los siete hermanos de Andrómaca el mismo día, entre los bueyes y las ovejas.",
+        "momento_canonico": "relato de Andrómaca sobre su familia",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Andrómaca",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 30,
+        "char_inicio": 21884,
+        "char_fin": 22093,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60070,
+        "orden_fragmento": 6,
+        "hecho": "Aquiles trajo a la madre de Andrómaca como botín y la puso en libertad por un inmenso rescate, pero Diana la hirió luego en el palacio de su padre.",
+        "momento_canonico": "relato de Andrómaca sobre su familia",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Andrómaca",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Aquiles"
+        ],
+        "puesto": 31,
+        "char_inicio": 22093,
+        "char_fin": 22297,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "entidad: Aquiles": 61,
+      "entidad: Briseida": 6,
+      "lexica": 30
+    },
+    "hechos_omitidos": 9,
+    "pasajes": [
+      {
+        "orden_fragmento": 1,
+        "orden_en_fragmento": 15,
+        "inicio_char": 15938,
+        "fin_char": 17176,
+        "texto": "304 Después de altercar así con encontradas razones, se levantaron y disolvieron la junta que cerca de las naves aqueas se celebraba. El hijo de Peleo fuése hacia sus tiendas y sus bien proporcionados bajeles con Patroclo y otros amigos. El Atrida botó al mar una velera nave, escogió veinte remeros, cargó las víctimas de la hecatombe para el dios, y conduciendo á Criseida, la de hermosas mejillas, la embarcó también; fué capitán el ingenioso Ulises.\n\n312 Así que se hubieron embarcado, empezaron á navegar por la líquida llanura. El Atrida mandó que los hombres se purificaran, y ellos hicieron lustraciones, echando al mar las impurezas, y sacrificaron en la playa hecatombes perfectas de toros y de cabras en honor de Apolo. El vapor de la grasa llegaba al cielo, enroscándose alrededor del humo.\n\n318 En tales cosas ocupábase el ejército. Agamenón no olvidó la amenaza que en la contienda hiciera á Aquiles, y dijo á Taltibio y Euríbates, sus heraldos y diligentes servidores: «Id á la tienda del Pelida Aquiles, y asiendo de la mano á Briseida, la de hermosas mejillas, traedla acá; y si no os la diere, iré yo con otros á quitársela y todavía le será más duro.»\n\n326 Hablándoles de tal suerte y con altaneras voces, los despidió.",
+        "similitud": 0.8187414839884081
+      },
+      {
+        "orden_fragmento": 1,
+        "orden_en_fragmento": 9,
+        "inicio_char": 9215,
+        "fin_char": 10525,
+        "texto": "Me eres más odioso que ningún otro de los reyes, alumnos de Jove, porque siempre te han gustado las riñas, luchas y peleas. Si es grande tu fuerza, un dios te la dió. Vete á la patria, llevándote las naves y los compañeros, y reina sobre los mirmidones; no me cuido de que estés irritado, ni por ello me preocupo, pero te haré una amenaza: Puesto que Febo Apolo me quita á Criseida, la mandaré en mi nave con mis amigos; y encaminándome yo mismo á tu tienda, me llevaré á Briseida, la de hermosas mejillas, tu recompensa, para que sepas cuánto más poderoso soy y otro tema decir que es mi igual y compararse conmigo.»\n\n188 Tal dijo. Acongojóse el Pelida, y dentro del velludo pecho su corazón discurrió dos cosas: ó, desnudando la aguda espada que llevaba junto al muslo, abrirse paso y matar al Atrida, ó calmar su cólera y reprimir su furor. Mientras tales pensamientos revolvía en su mente y en su corazón y sacaba de la vaina la gran espada, vino Minerva del cielo: envióla Juno, la diosa de los níveos brazos, que amaba cordialmente á entrambos y por ellos se preocupaba. Púsose detrás del Pelida y le tiró de la blonda cabellera, apareciéndose á él tan sólo; de los demás, ninguno la veía. Aquiles, sorprendido, volvióse y al instante conoció á Palas Minerva, cuyos ojos centelleaban de un modo terrible.",
+        "similitud": 0.8176076873295678
+      },
+      {
+        "orden_fragmento": 1,
+        "orden_en_fragmento": 7,
+        "inicio_char": 7218,
+        "fin_char": 8395,
+        "texto": "Y si no me la dieren, yo mismo me apoderaré de la tuya ó de la de Ayax, ó me llevaré la de Ulises, y montará en cólera aquel á quien me llegue. Mas sobre esto deliberaremos otro día. Ahora, ea, botemos una negra nave al mar divino, reunamos los convenientes remeros, embarquemos víctimas para una hecatombe y á la misma Criseida, la de hermosas mejillas, y sea capitán cualquiera de los jefes: Ayax, Idomeneo, el divino Ulises ó tú, Pelida, el más portentoso de los hombres, para que aplaques al Flechador con sacrificios.»\n\n148 Mirándole con torva faz, exclamó Aquiles, el de los pies ligeros: «¡Ah, impudente y codicioso! ¿Cómo puede estar dispuesto á obedecer tus órdenes ni un aqueo siquiera, para emprender la marcha ó para combatir valerosamente con otros hombres? No he venido á pelear obligado por los belicosos teucros, pues en nada se me hicieron culpables—no se llevaron nunca mis vacas ni mis caballos, ni destruyeron jamás la cosecha en la fértil Ptía, criadora de hombres, porque muchas umbrías montañas y el ruidoso mar nos separan,—sino que te seguimos á ti, grandísimo insolente, para darte el gusto de vengaros de los troyanos á Menelao y á ti, cara de perro.",
+        "similitud": 0.8164756030185947
+      },
+      {
+        "orden_fragmento": 3,
+        "orden_en_fragmento": 3,
+        "inicio_char": 3455,
+        "fin_char": 4698,
+        "texto": "No me reproches los amables dones de la dorada Venus, que no son despreciables los eximios presentes de los dioses y nadie puede escogerlos á su gusto. Y si ahora quieres que luche y combata, detén á los demás teucros y á los aqueos todos, y dejadnos en medio á Menelao, caro á Marte, y á mí para que peleemos por Helena y sus riquezas: el que venza, por ser más valiente, lleve á su casa mujer y riquezas; y después de jurar paz y amistad, seguid vosotros en la fértil Troya y vuelvan aquéllos á la Argólide, criadora de caballos, y á la Acaya, de lindas mujeres.»\n\n76 Así habló. Oyóle Héctor con intenso placer, y corriendo al centro de ambos ejércitos con la lanza cogida por el medio, detuvo las falanges troyanas, que al momento se quedaron quietas. Los aqueos, de larga cabellera, le arrojaban flechas, dardos y piedras. Pero Agamenón, rey de hombres, gritóles con recias voces:\n\n82 «Deteneos, argivos; no tiréis, jóvenes aqueos; pues Héctor, de tremolante casco, quiere decirnos algo.»\n\n84 Así se expresó. Abstuviéronse de combatir y pronto quedaron silenciosos. Y Héctor, colocándose entre unos y otros, dijo:\n\n86 «Oíd de mis labios, teucros y aqueos, de hermosas grebas, el ofrecimiento de Alejandro por quien se suscitó la contienda.",
+        "similitud": 0.8130080922832437
+      },
+      {
+        "orden_fragmento": 2,
+        "orden_en_fragmento": 10,
+        "inicio_char": 10943,
+        "fin_char": 12217,
+        "texto": "Anda, pernicioso Sueño, introdúcete en la tienda de Agamenón y dile lo que voy á encargarte\n(Canto II, versos 8 á 10.)\ncon gran vocerío, como cuando el olaje del estruendoso mar brama en la anchurosa playa y el ponto resuena.\n\n211 Todos se sentaron y permanecieron quietos en su sitio, á excepción de Tersites, que, sin poner freno á la lengua, alborotaba. Ése sabía muchas palabras groseras para disputar temerariamente, no de un modo decoroso, con los reyes; y lo que á él le pareciera, hacerlo ridículo para los argivos. Fué el hombre más feo que llegó á Troya, pues era bizco y cojo de un pie; sus hombros corcovados se contraían sobre el pecho, y tenía la cabeza puntiaguda y cubierta por rala cabellera. Aborrecíanle de un modo especial Aquiles y Ulises, á quienes zahería; y entonces, dando estridentes voces, insultaba al divino Agamenón. Y por más que los aqueos se indignaban é irritaban mucho contra él, seguía increpándole á voz en grito:\n\n225 «¡Atrida! ¿De qué te quejas ó de qué careces? Tus tiendas están repletas de bronce y tienes muchas y escogidas mujeres que los aqueos te ofrecemos antes que á nadie cuando tomamos alguna ciudad. ¿Necesitas, acaso, el oro que un troyano te traiga de Ilión para redimir al hijo que yo ú otro aqueo haya hecho prisionero?",
+        "similitud": 0.8122946955630742
+      }
+    ],
+    "entorno_antes": "ales dioses. Primero hirió á Ciprina en el puño, y después, cual si fuese un dios, arremetió contra mí. Si no llegan á salvarme mis ligeros pies, hubiera tenido que sufrir horrores entre espantosos montones de cadáveres, ó quedar inválido, aunque vivo, á causa de las heridas que me hiciera el bronce.»\n\n888 Mirándole con torva faz, respondió Júpiter, que amontona las nubes: «¡Inconstante! No te lamentes, sentado á mi vera, pues me eres más odioso que ningún otro de los dioses del Olimpo. Siempre te han gustado las riñas, luchas y peleas, y tienes el espíritu soberbio, que nunca cede, de tu madre Juno, á quien apenas puedo dominar con mis palabras. Creo que cuanto te ha ocurrido, lo debes á sus consejos. Pero no permitiré que los dolores te atormenten, porque eres de mi linaje y para mí te parió tu madre. Si, siendo tan perverso, hubieses nacido de algún otro dios, tiempo ha que estarías en un abismo más profundo que el de los hijos de Urano.»\n\n899 Dijo, y mandó á Peón que lo curara. Éste le sanó, aplicándole drogas calmantes; que nada mortal en él había. Como el jugo cuaja la blanca y líquida leche cuando se le mueve rápidamente con ella; con igual presteza curó aquél al furibundo Marte, á quien Hebe lavó y puso magníficas vestiduras. Y el dios se sentó al lado del Saturnio Jove, ufano de su gloria.\n\n907 Juno argiva y Minerva alalcomenia regresaron también al palacio del gran Júpiter, cuando hubieron conseguido que Marte, funesto á los mortales, de matar hombres se abstuviera.",
+    "entorno_despues": ""
+  },
+  "respuesta": {
+    "avisos": [
+      {
+        "cita": "Briseida, la de hermosas mejillas, le servía el vino",
+        "hecho": 10057,
+        "tipo": "estado",
+        "gravedad": "contradiccion",
+        "direccion": "anterior",
+        "explicacion": "El narrador establece que los heraldos partieron con Briseida hacia las naves aqueas, alejándola de Aquiles. En el momento del pasaje, Briseida ya no está con Aquiles sino en poder de Agamenón."
+      }
+    ],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [
+      {
+        "cita": "Briseida, la de hermosas mejillas, le servía el vino",
+        "hecho": 10057,
+        "texto_hecho": "Los heraldos partieron hacia las naves aqueas con Briseida, que iba de mala gana.",
+        "afirmado_por": "narrador",
+        "tipo": "estado",
+        "gravedad": "contradiccion",
+        "direccion": "anterior",
+        "explicacion": "El narrador establece que los heraldos partieron con Briseida hacia las naves aqueas, alejándola de Aquiles. En el momento del pasaje, Briseida ya no está con Aquiles sino en poder de Agamenón."
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "hechos_omitidos": 9
+  }
+}

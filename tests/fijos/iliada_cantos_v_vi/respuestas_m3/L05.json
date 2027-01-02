@@ -1,0 +1,549 @@
+{
+  "id": "L05",
+  "pasaje": "284 «Atravesado tienes el ijar y no creo que resistas largo tiempo. Inmensa es la gloria que acabas de darme.»",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 5,
+    "char": 14820,
+    "hechos": [
+      {
+        "id": 10004,
+        "orden_fragmento": 1,
+        "hecho": "Crises se presentó en las naves aqueas con un inmenso rescate y las ínfulas del flechador Apolo en la mano para redimir a su hija.",
+        "momento_canonico": "al presentarse Crises ante los aqueos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 596,
+        "char_fin": 876,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10061,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles relató a Tetis que se gloriaba de haber oído en casa de su padre que Tetis sola entre los inmortales libró a Júpiter de las cadenas cuando Juno, Neptuno y Palas Minerva quisieron atarle, llamando al centímano Briáreo.",
+        "momento_canonico": "en el relato de Aquiles a Tetis, apelando a los servicios de ella",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 4,
+        "char_inicio": 20874,
+        "char_fin": 21479,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20011,
+        "orden_fragmento": 2,
+        "hecho": "Néstor apoyó el sueño de Agamenón ante el consejo, argumentando que si lo hubiera tenido otro aqueo lo creerían falso, pero que lo ha tenido quien se gloría de ser el más poderoso de los aqueos.",
+        "momento_canonico": "en el discurso de Néstor tras Agamenón en el consejo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 5,
+        "char_inicio": 4345,
+        "char_fin": 4628,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20015,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón declaró en la junta que Júpiter le había prometido destruir Troya pero que todo había sido engaño funesto, y que ahora le ordenaba regresar a Argos sin gloria tras perder muchos hombres.",
+        "momento_canonico": "en el discurso de Agamenón a la junta general",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 6,
+        "char_inicio": 5933,
+        "char_fin": 7470,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20068,
+        "orden_fragmento": 2,
+        "hecho": "Protesilao fue el primer aqueo en saltar de la nave y un dárdano lo mató; en Fílace quedaron su desolada esposa y la casa a medio acabar. Podarces, su hermano menor, lo reemplazó al mando de cuarenta naves.",
+        "momento_canonico": "en el catálogo de las naves, contingente de Protesilao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 35956,
+        "char_fin": 36751,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30008,
+        "orden_fragmento": 3,
+        "hecho": "Los aqueos de larga cabellera arrojaron flechas, dardos y piedras a Héctor mientras estaba en el centro.",
+        "momento_canonico": "mientras Héctor detenía las falanges troyanas",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 8,
+        "char_inicio": 4210,
+        "char_fin": 4282,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30026,
+        "orden_fragmento": 3,
+        "hecho": "Príamo dijo que en otro tiempo fue a la Frigia, en viñas abundosa, y vio a los pueblos de Otreo y de Migdón acampados a orillas del Sangario; entre ellos se hallaba como aliado el día en que llegaron las varoniles amazonas, y no eran tantos como los aqueos.",
+        "momento_canonico": "tras la identificación de Agamenón por Helena",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Príamo",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 9803,
+        "char_fin": 10138,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30034,
+        "orden_fragmento": 3,
+        "hecho": "Los heraldos atravesaban la ciudad con los dos corderos y el vino para los juramentos; el heraldo Ideo llevaba además una reluciente cratera y copas de oro.",
+        "momento_canonico": "mientras se desarrollaba la escena en la torre",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 10,
+        "char_inicio": 12693,
+        "char_fin": 12994,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30050,
+        "orden_fragmento": 3,
+        "hecho": "La lanza de Menelao atravesó el escudo de Alejandro, se clavó en la coraza y rasgó la túnica sobre el ijar; Alejandro se inclinó y evitó la muerte.",
+        "momento_canonico": "durante el combate singular",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 18394,
+        "char_fin": 18631,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30058,
+        "orden_fragmento": 3,
+        "hecho": "Helena se negó a ir con Alejandro, acusando a Venus de querer engañarla y reprochándole que le pida volver con un hombre que acaba de perder el combate.",
+        "momento_canonico": "en la respuesta de Helena a Venus disfrazada",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Helena",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 11,
+        "char_inicio": 20546,
+        "char_fin": 21149,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40016,
+        "orden_fragmento": 4,
+        "hecho": "Minerva disfrazada instó a Pándaro a disparar una flecha contra Menelao, prometiéndole gloria entre los teucros y presentes de Alejandro, y sugiriéndole que votara una hecatombe de corderos a Apolo Licio en Zelea.",
+        "momento_canonico": "en el discurso de Minerva disfrazada a Pándaro",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 12,
+        "char_inicio": 4686,
+        "char_fin": 5229,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40031,
+        "orden_fragmento": 4,
+        "hecho": "Macaón y Taltibio atravesaron el campamento aqueo y llegaron donde estaba Menelao herido; Macaón arrancó la flecha del cinturón, desató el cinturón y quitó la faja y la chapa.",
+        "momento_canonico": "al llegar Macaón junto a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 13,
+        "char_inicio": 10384,
+        "char_fin": 10872,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40067,
+        "orden_fragmento": 4,
+        "hecho": "Ulises, irritado por la muerte de Leuco, atravesó las primeras filas y mató a Democoonte, hijo bastardo de Príamo, que había venido de Abido, perforándole las sienes con su lanza.",
+        "momento_canonico": "tras la muerte de Leuco",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 25716,
+        "char_fin": 26182,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40072,
+        "orden_fragmento": 4,
+        "hecho": "Toante el etolo alanceó a Píroo en el pecho por encima de una tetilla, atravesándole el pulmón, le arrancó la lanza y le hundió la espada en el vientre matándole, aunque no pudo despojarle de la armadura por verse rodeado de los tracios.",
+        "momento_canonico": "tras la muerte de Diores",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 15,
+        "char_inicio": 27405,
+        "char_fin": 27942,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50012,
+        "orden_fragmento": 5,
+        "hecho": "Menelao mató con la aguda pica a Escamandrio, hijo de Estrofio, ejercitado en la caza, dándole un picazo en la espalda entre los hombros que le atravesó el pecho.",
+        "momento_canonico": "verso 49",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 16,
+        "char_inicio": 2670,
+        "char_fin": 3168,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50020,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes andaba furioso por la llanura como un torrente que derriba puentes y destruye los campos, y las densas falanges teucras no se atrevían a resistirle.",
+        "momento_canonico": "verso 84",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 17,
+        "char_inicio": 4549,
+        "char_fin": 5063,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50025,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes rogó a Minerva que le concediera matar al que le hirió y se gloriaba de haberle enviado a la muerte.",
+        "momento_canonico": "verso 115",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 18,
+        "char_inicio": 6153,
+        "char_fin": 6475,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50044,
+        "orden_fragmento": 5,
+        "hecho": "Esténelo advirtió a Diomedes que Pándaro era hábil arquero e hijo de Licaón, y que Eneas se gloriaba de ser hijo de Anquises y Venus, instándole a retirarse.",
+        "momento_canonico": "verso 243",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Esténelo",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 19,
+        "char_inicio": 12702,
+        "char_fin": 13137,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50047,
+        "orden_fragmento": 5,
+        "hecho": "Pándaro lanzó su gran lanza contra el escudo de Diomedes; la punta broncínea atravesó la rodela y llegó muy cerca de la loriga.",
+        "momento_canonico": "verso 280",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 20,
+        "char_inicio": 14627,
+        "char_fin": 14774,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50048,
+        "orden_fragmento": 5,
+        "hecho": "Pándaro afirmó que había atravesado el ijar de Diomedes y que éste no resistiría largo tiempo.",
+        "momento_canonico": "verso 284",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Pándaro",
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 14820,
+        "char_fin": 14932,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50049,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes arrojó la lanza dirigida por Minerva a la nariz de Pándaro junto al ojo, atravesándole los blancos dientes y cortando la punta de la lengua, que apareció por debajo de la barba.",
+        "momento_canonico": "verso 286",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 21,
+        "char_inicio": 15139,
+        "char_fin": 15329,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50050,
+        "orden_fragmento": 5,
+        "hecho": "Pándaro cayó del carro, sus armas resonaron y allí acabaron su vida y su valor.",
+        "momento_canonico": "verso 290",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 22,
+        "char_inicio": 15329,
+        "char_fin": 15487,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50056,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes alcanzó a Venus y con la afilada pica rasguñó la tierna mano de la diosa, atravesando el peplo divino obra de las Gracias y rompiendo la piel de la palma.",
+        "momento_canonico": "verso 318",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 23,
+        "char_inicio": 17360,
+        "char_fin": 17601,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50087,
+        "orden_fragmento": 5,
+        "hecho": "Agamenón hirió a Deicoonte Pergásida, compañero del magnánimo Eneas, venerado por los troyanos como prole de Príamo por su arrojo, clavándole el dardo en el empeine tras atravesar el escudo.",
+        "momento_canonico": "verso 529",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 24,
+        "char_inicio": 28279,
+        "char_fin": 28716,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50100,
+        "orden_fragmento": 5,
+        "hecho": "Sarpedón hirió a Tlepólemo: la punta atravesó el cuello y las tinieblas velaron los ojos del guerrero.",
+        "momento_canonico": "verso 655",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 25,
+        "char_inicio": 34758,
+        "char_fin": 34881,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50114,
+        "orden_fragmento": 5,
+        "hecho": "Juno picó con el látigo a los bridones y las puertas del cielo se abrieron solas; las diosas atravesaron el Olimpo y encontraron al Saturnio sentado aparte en la cumbre más alta.",
+        "momento_canonico": "verso 733",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 26,
+        "char_inicio": 39437,
+        "char_fin": 39852,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60002,
+        "orden_fragmento": 6,
+        "hecho": "La lanza de Ayax Telamonio acertó a Acamante en la cimera del casco, la punta broncínea atravesó el hueso y las tinieblas cubrieron sus ojos.",
+        "momento_canonico": "al inicio del fragmento narrativo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 27,
+        "char_inicio": 471,
+        "char_fin": 656,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60010,
+        "orden_fragmento": 6,
+        "hecho": "Adrasto suplicó a Menelao que lo hiciera prisionero y prometió un inmenso rescate en bronce, oro y hierro labrado que su opulento padre guardaría en casa.",
+        "momento_canonico": "durante la súplica de Adrasto a Menelao",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Adrasto",
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 28,
+        "char_inicio": 2323,
+        "char_fin": 2551,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60013,
+        "orden_fragmento": 6,
+        "hecho": "Agamenón cambió la mente de Menelao con su exhortación; Menelao repelió a Adrasto, Agamenón lo hirió en el ijar y le arrancó la lanza poniéndole el pie en el pecho.",
+        "momento_canonico": "tras el discurso de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 29,
+        "char_inicio": 3100,
+        "char_fin": 3331,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60024,
+        "orden_fragmento": 6,
+        "hecho": "Diomedes narró que Licurgo, hijo de Driante, persiguió a las nodrizas de Baco en los montes de Nisa; el dios, espantado, se arrojó al mar y Tetis lo recibió; los dioses se irritaron contra Licurgo, el Saturnio lo cegó y su vida no fue larga.",
+        "momento_canonico": "discurso de Diomedes antes del combate con Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30,
+        "char_inicio": 6760,
+        "char_fin": 7324,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "lexica": 30
+    },
+    "hechos_omitidos": 0,
+    "pasajes": [
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 21,
+        "inicio_char": 22589,
+        "fin_char": 23840,
+        "texto": "Los más valientes—los dos Ayaces, el célebre Idomeneo, los Atridas y el fuerte hijo de Tideo con los suyos respectivos—ya por tres veces se han encaminado á aquel sitio para intentar el asalto: alguien que conoce los oráculos se lo indicó, ó su mismo arrojo los impele y anima.»\n\n440 Contestó el gran Héctor, de tremolante casco: «Todo esto me preocupa, mujer, pero mucho me sonrojaría ante los troyanos y las troyanas de rozagantes peplos, si como un cobarde huyera del combate; y tampoco mi corazón me incita á ello, que siempre supe ser valiente y pelear en primera fila, manteniendo la inmensa gloria de mi padre y de mí mismo. Bien lo conoce mi inteligencia y lo presiente mi corazón: día vendrá en que perezcan la sagrada Ilión, Príamo y su pueblo armado con lanzas de fresno. Pero la futura desgracia de los troyanos, de la misma Hécuba, del rey Príamo y de muchos de mis valientes hermanos que caerán en el polvo á manos de los enemigos, no me importa tanto como la que padecerás tú cuando alguno de los aqueos, de broncíneas lorigas, se te lleve llorosa, privándote de libertad, y luego tejas tela en Argos, á las órdenes de otra mujer, ó vayas por agua á la fuente Meseida ó Hiperea, muy contrariada porque la dura necesidad pesará sobre ti.",
+        "similitud": 0.8327283562311504
+      },
+      {
+        "orden_fragmento": 2,
+        "orden_en_fragmento": 13,
+        "inicio_char": 14444,
+        "fin_char": 15696,
+        "texto": "278 De tal modo hablaba la multitud. Levantóse Ulises, asolador de ciudades, con el cetro en la mano (Minerva, la de los brillantes ojos, que, transfigurada en heraldo, junto á él estaba, impuso silencio para que todos los aqueos, desde los primeros hasta los últimos, oyeran el discurso y meditaran los consejos), y benévolo les arengó diciendo:\n\n284 «¡Atrida! Los aqueos, oh rey, quieren cubrirte de baldón ante todos los mortales de voz articulada y no cumplen lo que te prometieron al venir de la Argólide, criadora de caballos: que no te irías sin destruir la bien murada Ilión. Cual si fuesen niños ó viudas, se lamentan unos con otros y desean regresar á su casa. Y es, en verdad, penoso que hayamos de volver afligidos. Cierto que cualquiera se impacienta al mes de estar separado de su mujer, cuando ve detenida su nave de muchos bancos por las borrascas invernales y el mar alborotado; y nosotros hace ya nueve años, con el presente, que aquí permanecemos. No me enfado, pues, porque los aqueos se impacienten junto á las cóncavas naves; pero sería bochornoso haber estado aquí tanto tiempo y volvernos sin conseguir nuestro propósito. Tened paciencia, amigos, y aguardad un poco más, para que sepamos si fué verídica la predicción de Calcas.",
+        "similitud": 0.8324888648112673
+      },
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 16,
+        "inicio_char": 16905,
+        "fin_char": 18194,
+        "texto": "Y en viendo á aquél, increpóle con injuriosas palabras:\n\n326 «¡Desgraciado! No es decoroso que guardes en el corazón ese rencor. Los hombres perecen combatiendo al pie de los altos muros de la ciudad; el bélico clamor y la lucha se encendieron por tu causa alrededor de nosotros, y tú mismo reconvendrías á quien cejara en la pelea horrenda. Ea, levántate. No sea que la ciudad llegue á ser pasto de las voraces llamas.»\n\n332 Respondióle el deiforme Alejandro: «¡Héctor! Justos y no excesivos son tus reproches, y por lo mismo voy á contestarte. Atiende y óyeme. Permanecía aquí, no tanto por estar airado ó resentido con los troyanos, cuanto porque deseaba entregarme al dolor. En este instante mi esposa me exhortaba con blandas palabras á volver al combate; y también á mí me parece preferible, porque la victoria tiene sus alternativas para los guerreros. Ea, pues, aguarda y visto las marciales armas; ó vete y te sigo, y creo que lograré alcanzarte.»\n\n342 Así dijo. Héctor, de tremolante casco, nada contestó. Y Helena hablóle con dulces palabras:\n\n344 «¡Cuñado mío, de esta perra maléfica y abominable! ¡Ojalá que cuando mi madre me dió á luz, un viento proceloso me hubiese llevado al monte ó al estruendoso mar, para hacerme juguete de las olas, antes que tales hechos ocurrieran!",
+        "similitud": 0.830749889522804
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 13,
+        "inicio_char": 14266,
+        "fin_char": 15485,
+        "texto": "Si los cogiéramos, alcanzaríamos gloria no pequeña.»\n\n274 Así éstos conversaban. Pronto Eneas y Pándaro, picando á los ágiles corceles, se les acercaron. Y el preclaro hijo de Licaón exclamó el primero:\n\n277 «¡Corazón fuerte, hombre belicoso, hijo del ilustre Tideo! Ya que la veloz y dañosa flecha no te hizo sucumbir, voy á probar si te hiero con la lanza.»\n\n280 Dijo; y blandiendo la ingente arma, dió un bote en el escudo del Tidida: la broncínea punta atravesó la rodela y llegó muy cerca de la loriga. El preclaro hijo de Licaón gritó en seguida:\n\n284 «Atravesado tienes el ijar y no creo que resistas largo tiempo. Inmensa es la gloria que acabas de darme.»\n\n286 Sin turbarse, le replicó el fuerte Diomedes: «Erraste el golpe, no has acertado; y creo que no dejaréis de combatir, hasta que uno de vosotros caiga y sacie de sangre á Marte, el infatigable luchador.»\n\n290 Dijo, y le arrojó la lanza que, dirigida por Minerva á la nariz junto al ojo, atravesó los blancos dientes: el duro bronce cortó la punta de la lengua y apareció por debajo de la barba. Pándaro cayó del carro, sus lucientes y labradas armas resonaron, espantáronse los corceles de ágiles pies, y allí acabaron la vida y el valor del guerrero.",
+        "similitud": 0.8292034617303803
+      },
+      {
+        "orden_fragmento": 2,
+        "orden_en_fragmento": 12,
+        "inicio_char": 13122,
+        "fin_char": 14442,
+        "texto": "Por tanto, no tomes en boca á los reyes, ni los injuries, ni pienses en el regreso. No sabemos aún con certeza cómo esto acabará y si la vuelta de los aqueos será feliz ó desgraciada. Mas tú denuestas al Atrida Agamenón, porque los héroes dánaos le dan muchas cosas; por esto le zahieres. Lo que voy á decir se cumplirá: Si vuelvo á encontrarte delirando como ahora, que Ulises no conserve la cabeza sobre los hombros ni sea llamado padre de Telémaco si, echándote mano, no te despojo del vestido (el manto y la túnica que cubren tus vergüenzas) y no te envío lloroso de la junta á las veleras naves después de castigarte con afrentosos azotes.»\n\n265 Tal dijo, y con el cetro dióle un golpe en la espalda y los hombros. Tersites se encorvó, mientras una gruesa lágrima caía de sus ojos y un cruento cardenal aparecía en su espalda por bajo del áureo cetro. Sentóse, turbado y dolorido; miró á todos con aire de simple, y se enjugó las lágrimas. Ellos, aunque afligidos, rieron con gusto y no faltó quien dijera á su vecino:\n\n272 «¡Oh dioses! Muchas cosas buenas hizo Ulises, ya dando consejos saludables, ya preparando la guerra; pero esto es lo mejor que ha realizado entre los argivos: hacer callar al insolente charlatán, cuyo ánimo osado no le impulsará en lo sucesivo á zaherir con injuriosas palabras á los reyes.»",
+        "similitud": 0.8274874399624887
+      }
+    ],
+    "entorno_antes": "as aún siguen sin menoscabo. Desdeño subir al carro, y tal como estoy iré á encontrarlos, pues Palas Minerva no me deja temblar. Sus ágiles corceles no los llevarán lejos de aquí, si es que alguno de aquéllos puede escapar. Otra cosa voy á decir que tendrás muy presente: Si la sabia Minerva me concede la gloria de matar á entrambos, sujeta estos veloces caballos, amarrando las bridas al barandal, y apodérate de los corceles de Eneas para sacarlos de los teucros y traerlos á los aqueos de hermosas grebas; pues pertenecen á la raza de aquéllos que el longividente Júpiter dió á Tros en pago de su hijo Ganimedes, y son, por tanto, los mejores de cuantos viven debajo del sol y de la aurora. Anquises, rey de hombres, logró adquirir, á hurto, caballos de esta raza ayuntando yeguas con aquéllos sin que Laomedonte lo advirtiera; naciéronle seis en el palacio, crió cuatro en su pesebre y dió esos dos á Eneas, que pone en fuga á sus enemigos. Si los cogiéramos, alcanzaríamos gloria no pequeña.»\n\n274 Así éstos conversaban. Pronto Eneas y Pándaro, picando á los ágiles corceles, se les acercaron. Y el preclaro hijo de Licaón exclamó el primero:\n\n277 «¡Corazón fuerte, hombre belicoso, hijo del ilustre Tideo! Ya que la veloz y dañosa flecha no te hizo sucumbir, voy á probar si te hiero con la lanza.»\n\n280 Dijo; y blandiendo la ingente arma, dió un bote en el escudo del Tidida: la broncínea punta atravesó la rodela y llegó muy cerca de la loriga. El preclaro hijo de Licaón gritó en seguida:\n\n",
+    "entorno_despues": "284 «Atravesado tienes el ijar y no creo que resistas largo tiempo. Inmensa es la gloria que acabas de darme.»\n\n286 Sin turbarse, le replicó el fuerte Diomedes: «Erraste el golpe, no has acertado; y creo que no dejaréis de combatir, hasta que uno de vosotros caiga y sacie de sangre á Marte, el infatigable luchador.»\n\n290 Dijo, y le arrojó la lanza que, dirigida por Minerva á la nariz junto al ojo, atravesó los blancos dientes: el duro bronce cortó la punta de la lengua y apareció por debajo de la barba. Pándaro cayó del carro, sus lucientes y labradas armas resonaron, espantáronse los corceles de ágiles pies, y allí acabaron la vida y el valor del guerrero.\n\n297 Saltó Eneas del carro con el escudo y la larga pica; y temiendo que los aqueos le quitaran el cadáver, defendíalo como un león que confía en su bravura: púsose delante del muerto, enhiesta la lanza y embrazado el liso escudo, y profiriendo horribles gritos se disponía á matar á quien se le opusiera. Mas el Tidida, cogiendo una gran piedra que dos de los actuales hombres no podrían llevar y que él manejaba fácilmente, hirió á Eneas en la articulación del isquion con el fémur que se llama cótyla; la áspera piedra rompió la cótila, desgarró ambos tendones y arrancó la piel. El héroe cayó de rodillas, apoyó la robusta mano en el suelo y la noche obscura cubrió sus ojos.\n\n311 Y allí pereciera el rey de hombres Eneas, si no lo hubiese advertido su madre Venus, hija de Júpiter, que lo había concebido de Anquises, pastor de b"
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "hechos_omitidos": 0
+  }
+}

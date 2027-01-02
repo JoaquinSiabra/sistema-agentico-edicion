@@ -291,6 +291,11 @@ Con la posición y el canon reextraído (27 llamadas), cumple:
   contexto y no lo citó. S12 cita un hecho vecino, el de Macaón
   arrancando la flecha, que no cubre el tramo esperado.
 
+**Cantos V y VI (2027-01-02).** En un banco nuevo, con cantos que no se
+habían usado para desarrollar, detecta 12 de 12 sin avisos falsos. El banco
+de esta página, con los seis cantos en el almacén, da 13/16 en dos pasadas.
+Detalle en [`cantos_v_vi.md`](cantos_v_vi.md).
+
 ## Límites conocidos (para versiones siguientes)
 
 - **Reescritura**: si el pasaje sustituye a texto existente, el canon

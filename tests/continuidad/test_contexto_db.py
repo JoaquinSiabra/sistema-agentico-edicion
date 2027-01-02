@@ -17,10 +17,15 @@ from banco import (CON_CONTRADICCION, COMBINACIONES, OBRA, SALIDA, cargar_casos,
                    construir_caso, escribir, medir_buscador, obra_del_banco,
                    resumen_cobertura, tabla_buscador, tramos)
 from continuidad import reunir_contexto, texto_fragmento
+from medidas import MEDIDA
 from recuperar import hechos_hasta
 from tramos import cubre_alguno
 
 pytestmark = pytest.mark.db
+
+# Pruebas del código, no de una medida: dependen de casos del banco de los
+# Cantos I-IV o de lo que solo hay cargado en M0.
+solo_m0 = pytest.mark.skipif(MEDIDA.nombre != "M0", reason="solo con la medida M0")
 
 
 @pytest.fixture(scope="module", autouse=True)
@@ -44,6 +49,7 @@ def del_tramo(hechos, identificador):
     return [h for h in hechos if cubre_alguno(h, tramos(caso(identificador)))]
 
 
+@solo_m0
 def test_epiteto_o_forma_compartida_no_trae_entidades(cur):
     ctx = contexto(cur, "Llegó el domador de caballos, valiente en la pelea.", vias=("entidades",))
     assert ctx.candidatos == {} and ctx.hechos == []
@@ -52,6 +58,7 @@ def test_epiteto_o_forma_compartida_no_trae_entidades(cur):
     assert del_tramo(control.hechos, "S04")     # Cástor y Pólux ya estaban muertos
 
 
+@solo_m0
 def test_el_contexto_incluye_hechos_posteriores_con_su_direccion(cur):
     # Desde el Canto III: Macaón sale en el catálogo del II y cura a
     # Menelao en el IV.
@@ -65,6 +72,7 @@ def test_el_contexto_incluye_hechos_posteriores_con_su_direccion(cur):
     assert castor_en_iii and {h.direccion for h in castor_en_iii} == {"posterior"}
 
 
+@solo_m0
 def test_entre_fragmentos_la_direccion_es_correcta(cur):
     for orden in (1, 2, 3, 4):
         for h in contexto(cur, "Menelao y Agamenón.", orden=orden).hechos:
@@ -76,6 +84,7 @@ def test_entre_fragmentos_la_direccion_es_correcta(cur):
             assert h.direccion == esperada
 
 
+@solo_m0
 def test_mismo_criterio_que_hechos_hasta_sin_limite_de_posicion(cur):
     ctx = contexto(cur, "Pándaro hirió al rey de hombres Agamenón.", tope=10**6,
                    vias=("entidades",))
@@ -88,17 +97,20 @@ def test_mismo_criterio_que_hechos_hasta_sin_limite_de_posicion(cur):
         assert n == len(esperados)
 
 
+@solo_m0
 def test_cada_hecho_indica_por_que_via_llego(cur):
     ctx = contexto(cur, "Menelao, Helena y los aqueos.")
     assert ctx.hechos
     assert all(h.origen and all(o in ctx.candidatos for o in h.origen) for h in ctx.hechos)
 
 
+@solo_m0
 def test_el_tope_omite_y_lo_informa(cur):
     ctx = contexto(cur, "Los aqueos y los troyanos.", tope=20)
     assert len(ctx.hechos) == 20 and ctx.hechos_omitidos > 0
 
 
+@solo_m0
 def test_pasajes_parecidos_de_toda_la_obra_y_entorno(cur, modelo):
     texto = texto_fragmento(cur, OBRA, 1)
     ctx = contexto(cur, "Pándaro dispara una flecha contra Menelao y rompe los juramentos.",
@@ -108,6 +120,7 @@ def test_pasajes_parecidos_de_toda_la_obra_y_entorno(cur, modelo):
     assert ctx.entorno_antes == texto[1500:3000] and ctx.entorno_despues == texto[3000:4500]
 
 
+@solo_m0
 def test_posicion_fuera_del_fragmento(cur):
     with pytest.raises(ValueError):
         contexto(cur, "Menelao.", orden=9)
@@ -124,7 +137,7 @@ def test_cobertura_del_contexto_en_el_banco(cur):
         filas.append(cobertura(caso, pasaje, contexto(cur, pasaje, caso["orden"], char)))
     ruta = escribir("cobertura.json", filas)
     print("\n" + resumen_cobertura(filas) + f"\n(detalle en {ruta})")
-    assert len(filas) == 16
+    assert len(filas) == sum(c["categoria"] in CON_CONTRADICCION for c in cargar_casos())
     assert all(f["llegaron"] or f["motivo"] for f in filas)
 
 
@@ -135,6 +148,7 @@ def contexto_del_caso(cur, c, **opciones):
     return contexto(cur, pasaje, c["orden"], char, **opciones)
 
 
+@solo_m0
 def test_la_via_lexica_encuentra_la_espada_rota_para_s11(cur):
     ctx = contexto_del_caso(cur, caso("S11"), vias=("lexica",))
     espada = del_tramo(ctx.hechos, "S11")
@@ -142,6 +156,7 @@ def test_la_via_lexica_encuentra_la_espada_rota_para_s11(cur):
     assert 0 < ctx.candidatos["lexica"] <= 30
 
 
+@solo_m0
 def test_la_via_de_entorno_detecta_a_menelao_para_s11(cur):
     ctx = contexto_del_caso(cur, caso("S11"), vias=("entidades", "entorno"))
     assert "entorno: Menelao" in ctx.candidatos
@@ -150,11 +165,13 @@ def test_la_via_de_entorno_detecta_a_menelao_para_s11(cur):
     assert del_tramo(ctx.hechos, "S11")
 
 
+@solo_m0
 def test_la_via_de_entorno_no_repite_lo_que_nombra_el_pasaje(cur):
     ctx = contexto_del_caso(cur, caso("S02"), vias=("entidades", "entorno"))
     assert "entidad: Menelao" in ctx.candidatos and "entorno: Menelao" not in ctx.candidatos
 
 
+@solo_m0
 def test_un_pasaje_solo_de_palabras_vacias_no_trae_hechos_lexicos(cur):
     ctx = contexto(cur, "y de la que en el", vias=("lexica",))
     assert ctx.hechos == []
@@ -172,7 +189,8 @@ def test_informe_del_buscador(cur):
     (SALIDA / "buscador.txt").write_text(tabla + "\n", encoding="utf-8")
     print("\n" + tabla + f"\n(en {SALIDA / 'buscador.txt'})")
     assert all(len(m) == len(casos) for m in medidas.values())
-    # La combinación actual reproduce la medida del banco (15/16, falla S11).
-    con = [c for c in casos if c["categoria"] in CON_CONTRADICCION]
-    assert [c["id"] for c in con if not medidas["actual"][c["id"]]["llega"]] == ["S11"]
+    if MEDIDA.nombre == "M0":
+        # La combinación actual reproduce la medida del banco (15/16, falla S11).
+        con = [c for c in casos if c["categoria"] in CON_CONTRADICCION]
+        assert [c["id"] for c in con if not medidas["actual"][c["id"]]["llega"]] == ["S11"]
 

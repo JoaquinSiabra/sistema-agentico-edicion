@@ -1,0 +1,1150 @@
+{
+  "id": "L02",
+  "pasaje": "668 Á su vez, los aqueos, de hermosas grebas, se llevaron del campo á Tlepólemo. El divino Ulises, de ánimo paciente, viólo, sintió que se le enardecía el corazón, y revolvió en su mente y en su espíritu si debía perseguir al hijo de Júpiter tonante ó privar de la vida á muchos licios. No le había concedido el hado matar con el agudo bronce al esforzado hijo de Júpiter, y por esto Minerva le inspiró que acometiera á los licios. Mató entonces á Cérano, Alástor, Cromio, Alcandro, Halio, Noemón y Prítanis, y aun á más licios hiciera morir el divino Ulises, si no lo hubiese notado el gran Héctor, de tremolante casco; el cual, cubierto de luciente bronce, se abrió calle por los combatientes delanteros é infundió terror á los dánaos. Holgóse de su llegada Sarpedón, hijo de Júpiter, y profirió estas lastimeras palabras:",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 5,
+    "char": 35320,
+    "hechos": [
+      {
+        "id": 20021,
+        "orden_fragmento": 2,
+        "hecho": "Minerva bajó del Olimpo, llegó a las naves y halló a Ulises inmóvil sin tocar su nave porque el pesar le llegaba al corazón.",
+        "momento_canonico": "tras la orden de Juno a Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Minerva",
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 21,
+        "char_inicio": 8698,
+        "char_fin": 9006,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20022,
+        "orden_fragmento": 2,
+        "hecho": "Minerva ordenó a Ulises que fuera al ejército aqueo, detuviera a cada guerrero con suaves palabras y no permitiera que botaran al mar los bajeles.",
+        "momento_canonico": "en el parlamento de Minerva a Ulises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Minerva",
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 26,
+        "char_inicio": 9074,
+        "char_fin": 9515,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20025,
+        "orden_fragmento": 2,
+        "hecho": "Ulises dijo a los soldados del pueblo que la soberanía de muchos no es un bien y que uno solo debe ser rey, aquel a quien Júpiter dio cetro y leyes.",
+        "momento_canonico": "durante la arenga de Ulises a los soldados",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Ulises",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Ulises"
+        ],
+        "puesto": 56,
+        "char_inicio": 10596,
+        "char_fin": 10807,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20026,
+        "orden_fragmento": 2,
+        "hecho": "Los aqueos volvieron de las naves y tiendas a la junta por obra de Ulises.",
+        "momento_canonico": "tras la intervención de Ulises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Ulises",
+          "entidad: aqueos"
+        ],
+        "puesto": 59,
+        "char_inicio": 10807,
+        "char_fin": 11170,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20031,
+        "orden_fragmento": 2,
+        "hecho": "Los aqueos, aunque afligidos, rieron al ver callar a Tersites y alabaron la acción de Ulises.",
+        "momento_canonico": "tras el castigo de Tersites",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Ulises",
+          "entidad: aqueos"
+        ],
+        "puesto": 58,
+        "char_inicio": 14067,
+        "char_fin": 14444,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20032,
+        "orden_fragmento": 2,
+        "hecho": "Minerva, transfigurada en heraldo, impuso silencio junto a Ulises para que todos los aqueos oyeran su discurso.",
+        "momento_canonico": "antes del discurso de Ulises a la junta",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Minerva",
+          "entidad: Ulises",
+          "entidad: aqueos"
+        ],
+        "puesto": 35,
+        "char_inicio": 14481,
+        "char_fin": 14792,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20034,
+        "orden_fragmento": 2,
+        "hecho": "Los argivos aplaudieron el discurso de Ulises con gritos que hacían retumbar las naves.",
+        "momento_canonico": "tras el discurso de Ulises a la junta",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Ulises",
+          "entidad: aqueos"
+        ],
+        "puesto": 55,
+        "char_inicio": 17486,
+        "char_fin": 17630,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20042,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón mandó a los heraldos llamar a la batalla; Minerva acompañaba a los reyes llevando la égida inmortal que no envejece, con cien áureos borlones del valor de cien bueyes cada uno, e instigaba a los aqueos a salir al campo.",
+        "momento_canonico": "al formarse el ejército aqueo para el combate",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Minerva",
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 34,
+        "char_inicio": 23370,
+        "char_fin": 23967,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20063,
+        "orden_fragmento": 2,
+        "hecho": "Tlepólemo Heraclida condujo en nueve buques a los rodios; era hijo de Hércules y Astioquía. Mató al anciano tío materno de su padre, Licimnio, huyó por mar y se estableció en Rodas, donde formaron tres tribus. Júpiter les dio abundante riqueza.",
+        "momento_canonico": "en el catálogo de las naves, contingente rodio",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Tlepólemo",
+          "lexica"
+        ],
+        "puesto": 18,
+        "char_inicio": 33857,
+        "char_fin": 34767,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20098,
+        "orden_fragmento": 2,
+        "hecho": "Sarpedón y el eximio Glauco mandaban a los licios procedentes de la remota Licia, a orillas del voraginoso Janto.",
+        "momento_canonico": "al final del catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Sarpedón",
+          "entidad: licios"
+        ],
+        "puesto": 36,
+        "char_inicio": 45507,
+        "char_fin": 45625,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30039,
+        "orden_fragmento": 3,
+        "hecho": "Agamenón pronunció el juramento invocando a Júpiter, el Sol, los ríos, la Tierra y los dioses infernales: si Alejandro mata a Menelao, Helena y las riquezas son suyas y los aqueos vuelven; si Menelao mata a Alejandro, los troyanos devuelven a Helena y las riquezas y pagan indemnización; y si Príamo y sus hijos se niegan a pagar, Agamenón seguirá combatiendo hasta terminar la guerra.",
+        "momento_canonico": "en la plegaria-juramento de Agamenón ante ambos ejércitos",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 20,
+        "char_inicio": 14422,
+        "char_fin": 15140,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30045,
+        "orden_fragmento": 3,
+        "hecho": "Héctor y Ulises midieron el campo y echando dos suertes en un casco de bronce lo meneaban para decidir quién arrojaría primero la lanza.",
+        "momento_canonico": "tras la partida de Príamo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 17,
+        "char_inicio": 16193,
+        "char_fin": 16383,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40002,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter afirma que Juno y Minerva protegen a Menelao pero se contentan con mirarlo desde lejos, mientras Venus acompaña constantemente a Alejandro y lo libra de las Parcas.",
+        "momento_canonico": "en el discurso de Júpiter",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Minerva"
+        ],
+        "puesto": 57,
+        "char_inicio": 368,
+        "char_fin": 643,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40011,
+        "orden_fragmento": 4,
+        "hecho": "Juno pide a Júpiter que mande a Minerva al campo de batalla para que los teucros sean los primeros en violar los juramentos contra los aqueos.",
+        "momento_canonico": "al final del discurso de Juno",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Minerva",
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 3154,
+        "char_fin": 3339,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40012,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter ordenó a Minerva que fuera al campo de los teucros y los aqueos y procurara que los teucros empezaran a ofender contra lo jurado a los aqueos.",
+        "momento_canonico": "tras el acuerdo entre Júpiter y Juno",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Minerva",
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 6,
+        "char_inicio": 3352,
+        "char_fin": 3614,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40013,
+        "orden_fragmento": 4,
+        "hecho": "Minerva bajó en raudo vuelo del Olimpo y cayó en medio del campo como una fúlgida estrella, asombrando a teucros y aqueos.",
+        "momento_canonico": "tras la orden de Júpiter a Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Minerva",
+          "entidad: aqueos"
+        ],
+        "puesto": 53,
+        "char_inicio": 3614,
+        "char_fin": 4119,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40027,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón predice que Júpiter castigará a los troyanos por violar los juramentos, con sus vidas, mujeres e hijos, e Ilión perecerá.",
+        "momento_canonico": "en el discurso de Agamenón a Menelao tras la herida",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "lexica"
+        ],
+        "puesto": 48,
+        "char_inicio": 8020,
+        "char_fin": 8478,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40039,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a Néstor ordenando a sus hombres junto con Pelagonte, Alástor, Cromio, Hemón y Biante.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Alástor",
+          "entidad: Cromio"
+        ],
+        "puesto": 28,
+        "char_inicio": 14993,
+        "char_fin": 15180,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40059,
+        "orden_fragmento": 4,
+        "hecho": "Marte excitaba a los teucros y Minerva a los aqueos, acompañados por el Terror, la Fuga y la Discordia, hermana del homicida Marte.",
+        "momento_canonico": "al iniciarse el avance de ambos ejércitos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Minerva",
+          "entidad: Terror",
+          "entidad: aqueos"
+        ],
+        "puesto": 15,
+        "char_inicio": 22714,
+        "char_fin": 23169,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40068,
+        "orden_fragmento": 4,
+        "hecho": "Ante la muerte de Democoonte, Héctor y los combatientes delanteros retrocedieron y los argivos avanzaron retirando los muertos.",
+        "momento_canonico": "tras la muerte de Democoonte",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: aqueos"
+        ],
+        "puesto": 41,
+        "char_inicio": 26182,
+        "char_fin": 26334,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50000,
+        "orden_fragmento": 5,
+        "hecho": "Palas Minerva infundió a Diomedes valor y audacia para que brillara entre todos los argivos, e hizo salir de su casco y escudo una llama incesante parecida a una estrella de otoño.",
+        "momento_canonico": "al inicio del fragmento, verso 1",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Minerva",
+          "entidad: aqueos"
+        ],
+        "puesto": 25,
+        "char_inicio": 33,
+        "char_fin": 313,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50007,
+        "orden_fragmento": 5,
+        "hecho": "Minerva tomó por la mano al furibundo Marte y le habló para que ambos se retiraran y dejaran pelear solos a teucros y aqueos.",
+        "momento_canonico": "verso 31",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Minerva",
+          "entidad: aqueos"
+        ],
+        "puesto": 29,
+        "char_inicio": 1563,
+        "char_fin": 1922,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50028,
+        "orden_fragmento": 5,
+        "hecho": "Minerva ordenó a Diomedes que no combatiera con inmortales, salvo con Venus, hija de Jove, a quien debía herir con el bronce si se presentaba en la lid.",
+        "momento_canonico": "verso 124",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Minerva",
+          "lexica"
+        ],
+        "puesto": 8,
+        "char_inicio": 6891,
+        "char_fin": 7055,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50053,
+        "orden_fragmento": 5,
+        "hecho": "Venus, hija de Júpiter y madre de Eneas concebido de Anquises, tendió sus brazos al hijo y le cubrió con un doblez de su manto para defenderle de los tiros.",
+        "momento_canonico": "verso 311",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Minerva"
+        ],
+        "puesto": 33,
+        "char_inicio": 16167,
+        "char_fin": 16563,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50068,
+        "orden_fragmento": 5,
+        "hecho": "Dione relató que el hijo de Júpiter que lleva la égida disparó a Plutón una veloz saeta en la puerta del infierno, y que Peón le curó con drogas calmantes en el palacio de Júpiter.",
+        "momento_canonico": "verso 381",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Dione",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "lexica"
+        ],
+        "puesto": 40,
+        "char_inicio": 20810,
+        "char_fin": 21268,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50072,
+        "orden_fragmento": 5,
+        "hecho": "Minerva y Juno intentaron zaherir a Jove Saturnio con mordaces palabras; Minerva sugirió irónicamente que Ciprina quiso persuadir a una aquea a que se fuera con los troyanos y se rasguñó la mano con un broche de oro.",
+        "momento_canonico": "verso 421",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Minerva",
+          "lexica"
+        ],
+        "puesto": 13,
+        "char_inicio": 22067,
+        "char_fin": 22472,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50073,
+        "orden_fragmento": 5,
+        "hecho": "Júpiter sonrió y dijo a Venus que a ella no le estaban asignadas las acciones bélicas, que debía dedicarse a los trabajos del himeneo y que Marte y Minerva cuidarían de la guerra.",
+        "momento_canonico": "verso 428",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Minerva"
+        ],
+        "puesto": 38,
+        "char_inicio": 22496,
+        "char_fin": 22753,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50081,
+        "orden_fragmento": 5,
+        "hecho": "Sarpedón reprendió a Héctor por no defender la ciudad y estar parado mientras los aliados combatían; afirmó haber venido de la Licia, a orillas del voraginoso Janto, dejando esposa, hijo y riquezas.",
+        "momento_canonico": "verso 472",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Sarpedón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: Sarpedón",
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 24917,
+        "char_fin": 26073,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50086,
+        "orden_fragmento": 5,
+        "hecho": "Los dos Ayaces, Ulises y Diomedes enardecían a los dánaos en la pelea, quienes esperaban a los teucros firmes sin pensar en la fuga.",
+        "momento_canonico": "verso 519",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Ulises",
+          "entidad: aqueos"
+        ],
+        "puesto": 32,
+        "char_inicio": 27523,
+        "char_fin": 27958,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50098,
+        "orden_fragmento": 5,
+        "hecho": "El hado llevó contra Sarpedón a Tlepólemo Heraclida; Tlepólemo habló primero cuestionando el valor de Sarpedón y afirmando que desmerecía de Hércules, quien con seis naves y pocos hombres saqueó Troya por los caballos de Laomedonte.",
+        "momento_canonico": "verso 627",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tlepólemo",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Sarpedón",
+          "entidad: Tlepólemo",
+          "lexica"
+        ],
+        "puesto": 5,
+        "char_inicio": 33218,
+        "char_fin": 34193,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50099,
+        "orden_fragmento": 5,
+        "hecho": "Sarpedón respondió que Hércules destruyó Ilión por la perfidia de Laomedonte que no quiso entregarle los caballos, y anunció que la muerte de su mano vendría a Tlepólemo.",
+        "momento_canonico": "verso 647",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Sarpedón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Sarpedón",
+          "entidad: Tlepólemo"
+        ],
+        "puesto": 30,
+        "char_inicio": 34193,
+        "char_fin": 34638,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50100,
+        "orden_fragmento": 5,
+        "hecho": "Sarpedón hirió a Tlepólemo: la punta atravesó el cuello y las tinieblas velaron los ojos del guerrero.",
+        "momento_canonico": "verso 655",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Sarpedón",
+          "entidad: Tlepólemo"
+        ],
+        "puesto": 31,
+        "char_inicio": 34758,
+        "char_fin": 34881,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50101,
+        "orden_fragmento": 5,
+        "hecho": "Tlepólemo hirió a Sarpedón en el muslo derecho con su gran lanza; el bronce penetró hasta el hueso, pero Jove libró a su hijo de la muerte.",
+        "momento_canonico": "verso 655",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Sarpedón",
+          "entidad: Tlepólemo",
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 34881,
+        "char_fin": 35040,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50103,
+        "orden_fragmento": 5,
+        "hecho": "Los aqueos se llevaron del campo a Tlepólemo.",
+        "momento_canonico": "verso 668",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Tlepólemo",
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 12,
+        "char_inicio": 35320,
+        "char_fin": 35401,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50104,
+        "orden_fragmento": 5,
+        "hecho": "Ulises vio lo ocurrido y deliberó si perseguir al hijo de Júpiter o matar a muchos licios; el hado no le concedía matar a Sarpedón y Minerva le inspiró que acometiera a los licios.",
+        "momento_canonico": "verso 668",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Minerva",
+          "entidad: Sarpedón",
+          "entidad: Ulises",
+          "entidad: licios",
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 35401,
+        "char_fin": 35752,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50105,
+        "orden_fragmento": 5,
+        "hecho": "Ulises mató a Cérano, Alástor, Cromio, Alcandro, Halio, Noemón y Prítanis, y habría matado a más licios si no lo hubiese notado Héctor, quien infundió terror a los dánaos.",
+        "momento_canonico": "verso 668",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Alcandro",
+          "entidad: Alástor",
+          "entidad: Cromio",
+          "entidad: Cérano",
+          "entidad: Halio",
+          "entidad: Héctor",
+          "entidad: Noemón",
+          "entidad: Prítanis",
+          "entidad: Terror",
+          "entidad: Ulises",
+          "entidad: aqueos",
+          "entidad: licios",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 35752,
+        "char_fin": 36058,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50106,
+        "orden_fragmento": 5,
+        "hecho": "Sarpedón pidió a Héctor que no le dejara ser presa de los dánaos y le socorriera, afirmando que no volvería a ver a su esposa ni al tierno infante.",
+        "momento_canonico": "verso 684",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Sarpedón",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: Sarpedón",
+          "entidad: aqueos"
+        ],
+        "puesto": 10,
+        "char_inicio": 36146,
+        "char_fin": 36397,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50107,
+        "orden_fragmento": 5,
+        "hecho": "Héctor pasó corriendo sin responder a Sarpedón porque ardía en deseos de rechazar a los argivos.",
+        "momento_canonico": "verso 689",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: Sarpedón",
+          "entidad: aqueos"
+        ],
+        "puesto": 11,
+        "char_inicio": 36423,
+        "char_fin": 36584,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50108,
+        "orden_fragmento": 5,
+        "hecho": "Los camaradas de Sarpedón le llevaron al pie de una encina consagrada a Júpiter; Pelagonte le arrancó la lanza del muslo. Sarpedón se amortiguó pero el soplo del Bóreas le reanimó.",
+        "momento_canonico": "verso 689",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Sarpedón",
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 36584,
+        "char_fin": 36961,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50111,
+        "orden_fragmento": 5,
+        "hecho": "Juno vio que Marte y Héctor mataban a muchos argivos y dijo a Minerva que vana sería su promesa a Menelao de que destruiría la bien murada Ilión si dejaban que Marte ejerciera sus furores.",
+        "momento_canonico": "verso 711",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: Minerva",
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 4,
+        "char_inicio": 37575,
+        "char_fin": 37998,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50113,
+        "orden_fragmento": 5,
+        "hecho": "Minerva dejó caer su peplo bordado, vistió la loriga de Júpiter, se puso la égida floqueada con Discordia, Fuerza, Persecución y la cabeza de la Gorgona, y se cubrió con el áureo casco de doble cimera.",
+        "momento_canonico": "verso 733",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Minerva"
+        ],
+        "puesto": 42,
+        "char_inicio": 38668,
+        "char_fin": 39259,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50116,
+        "orden_fragmento": 5,
+        "hecho": "Júpiter respondió a Juno que aguijara contra Marte a Minerva, que era quien solía causarle más vivos dolores.",
+        "momento_canonico": "verso 764",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Minerva"
+        ],
+        "puesto": 44,
+        "char_inicio": 40330,
+        "char_fin": 40490,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50121,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes respondió a Minerva que la reconocía, que no le dominaba el terror sino que recordaba sus órdenes de no combatir con los dioses salvo con Venus, y que retrocedía porque comprendía que Marte imperaba en la batalla.",
+        "momento_canonico": "verso 814",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Minerva",
+          "entidad: Terror"
+        ],
+        "puesto": 39,
+        "char_inicio": 42999,
+        "char_fin": 43519,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50122,
+        "orden_fragmento": 5,
+        "hecho": "Minerva dijo a Diomedes que no temiera a Marte ni a ningún inmortal, que ella le ayudaría; le ordenó enderezar los caballos hacia Marte y herirle de cerca, indicando que Marte había prometido combatir contra los teucros en favor de los argivos pero estaba con aquéllos.",
+        "momento_canonico": "verso 825",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Minerva",
+          "entidad: aqueos"
+        ],
+        "puesto": 45,
+        "char_inicio": 43519,
+        "char_fin": 43968,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50129,
+        "orden_fragmento": 5,
+        "hecho": "Marte se quejó a Júpiter de que su hija loca (Minerva) había movido a Diomedes a combatir con los inmortales, que primero hirió a Ciprina y luego arremetió contra él.",
+        "momento_canonico": "verso 872",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Marte",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Minerva"
+        ],
+        "puesto": 49,
+        "char_inicio": 45794,
+        "char_fin": 46662,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50132,
+        "orden_fragmento": 5,
+        "hecho": "Juno y Minerva regresaron al palacio del gran Júpiter cuando hubieron conseguido que Marte dejara de matar hombres.",
+        "momento_canonico": "verso 907",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Minerva",
+          "lexica"
+        ],
+        "puesto": 22,
+        "char_inicio": 47679,
+        "char_fin": 47858,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60007,
+        "orden_fragmento": 6,
+        "hecho": "Polipetes dejó sin vida a Astíalo; Ulises, con la broncínea lanza, mató a Pidites percosio; y Teucro mató a Aretaón divino.",
+        "momento_canonico": "continuación de la enumeración de bajas troyanas",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Ulises",
+          "lexica"
+        ],
+        "puesto": 37,
+        "char_inicio": 1531,
+        "char_fin": 1659,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60015,
+        "orden_fragmento": 6,
+        "hecho": "Los teucros hubieran vuelto a entrar en Ilión acosados por los aqueos si Heleno Priámida, el mejor de los augures, no se hubiera presentado a Eneas y Héctor.",
+        "momento_canonico": "tras la arenga de Néstor",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: aqueos"
+        ],
+        "puesto": 47,
+        "char_inicio": 3696,
+        "char_fin": 3912,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60016,
+        "orden_fragmento": 6,
+        "hecho": "Heleno Priámida ordenó a Eneas y Héctor quedarse a reanimar las falanges y ordenó a Héctor ir a la ciudad a pedir a su madre que llevara a las matronas al templo de Minerva para ofrecer el peplo más hermoso del palacio y votar sacrificar doce vacas de un año si Minerva apartaba de Ilión a Diomedes.",
+        "momento_canonico": "discurso de Heleno Priámida a Eneas y Héctor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Heleno Priámida",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: Minerva",
+          "lexica"
+        ],
+        "puesto": 16,
+        "char_inicio": 3912,
+        "char_fin": 5282,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60034,
+        "orden_fragmento": 6,
+        "hecho": "La esposa de Belerofonte le dio tres hijos: Isandro, Hipóloco y Laodamia; Laodamia, amada por Júpiter, parió al deiforme Sarpedón.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Sarpedón"
+        ],
+        "puesto": 46,
+        "char_inicio": 10300,
+        "char_fin": 10484,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60045,
+        "orden_fragmento": 6,
+        "hecho": "Hécuba ofreció a Héctor vino dulce para que libara a Júpiter y a los inmortales y recobrase fuerzas.",
+        "momento_canonico": "discurso de Hécuba a Héctor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Hécuba",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: Júpiter"
+        ],
+        "puesto": 50,
+        "char_inicio": 13477,
+        "char_fin": 13722,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60046,
+        "orden_fragmento": 6,
+        "hecho": "Héctor rechazó el vino declarando que no se atrevía a libar sin lavarse las manos ni es lícito orar al Saturnio manchado de sangre y polvo.",
+        "momento_canonico": "respuesta de Héctor a Hécuba",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: Júpiter"
+        ],
+        "puesto": 51,
+        "char_inicio": 13722,
+        "char_fin": 14062,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60047,
+        "orden_fragmento": 6,
+        "hecho": "Héctor ordenó a Hécuba congregar a las matronas, llevar perfumes, entrar al templo de Minerva, poner sobre las rodillas de la diosa el peplo mayor y más bello, y votar sacrificar doce vacas de un año si Minerva apartaba de Ilión a Diomedes.",
+        "momento_canonico": "instrucciones de Héctor a Hécuba",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: Minerva",
+          "lexica"
+        ],
+        "puesto": 19,
+        "char_inicio": 14062,
+        "char_fin": 14566,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60050,
+        "orden_fragmento": 6,
+        "hecho": "Teano, la de hermosas mejillas, hija de Ciseo y esposa de Antenor, era sacerdotisa de Minerva elegida por los troyanos, y abrió las puertas del templo cuando llegaron las matronas.",
+        "momento_canonico": "al llegar las matronas a la acrópolis",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Minerva",
+          "lexica"
+        ],
+        "puesto": 52,
+        "char_inicio": 15435,
+        "char_fin": 15653,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60053,
+        "orden_fragmento": 6,
+        "hecho": "Mientras las mujeres invocaban a Minerva, Héctor se encaminó al magnífico palacio que Alejandro se había labrado con los más hábiles constructores de Troya, con cámara nupcial, sala y patio, en la acrópolis cerca de los palacios de Príamo y Héctor.",
+        "momento_canonico": "mientras las matronas oran en el templo de Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: Minerva"
+        ],
+        "puesto": 54,
+        "char_inicio": 16268,
+        "char_fin": 16572,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60063,
+        "orden_fragmento": 6,
+        "hecho": "La fiel despensera informó a Héctor de que Andrómaca había subido a la gran torre de Ilión porque supo que los teucros llevaban la peor parte y era grande el ímpetu de los aqueos, llevando consigo a la nodriza con el niño.",
+        "momento_canonico": "respuesta de la despensera a Héctor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Teano",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 23,
+        "char_inicio": 19762,
+        "char_fin": 20230,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60064,
+        "orden_fragmento": 6,
+        "hecho": "Héctor salió presuroso y llegó a las puertas Esceas, donde le salió al encuentro Andrómaca, hija del magnánimo Eetión, que era rey de los cilicios y vivía al pie del Placo en Tebas de Hipoplacia.",
+        "momento_canonico": "al salir Héctor en busca de Andrómaca",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: licios"
+        ],
+        "puesto": 43,
+        "char_inicio": 20230,
+        "char_fin": 20717,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60067,
+        "orden_fragmento": 6,
+        "hecho": "Andrómaca lamentó a Héctor que su valor lo perdería, que los aqueos lo acometerían todos a una, y que si moría no habría consuelo para ella pues ya no tenía padre ni madre.",
+        "momento_canonico": "discurso de Andrómaca a Héctor ante las puertas Esceas",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Andrómaca",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 24,
+        "char_inicio": 21191,
+        "char_fin": 21529,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60077,
+        "orden_fragmento": 6,
+        "hecho": "Héctor y Andrómaca sonrieron; Héctor dejó el casco en el suelo, besó y meció al niño, y rogó a Júpiter y a los dioses que su hijo fuera ilustre entre los teucros y más valiente que él.",
+        "momento_canonico": "tras el llanto del niño",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: Júpiter",
+          "lexica"
+        ],
+        "puesto": 27,
+        "char_inicio": 24535,
+        "char_fin": 25065,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60078,
+        "orden_fragmento": 6,
+        "hecho": "Héctor rogó a Júpiter y a los demás dioses que su hijo reinara poderosamente en Ilión y que al volver de la batalla cargado de despojos regocijara el alma de su madre.",
+        "momento_canonico": "plegaria de Héctor a Júpiter",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Héctor",
+          "entidad: Júpiter"
+        ],
+        "puesto": 60,
+        "char_inicio": 24731,
+        "char_fin": 25065,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "entidad: Alcandro": 1,
+      "entidad: Alástor": 2,
+      "entidad: Cromio": 3,
+      "entidad: Cérano": 1,
+      "entidad: Halio": 1,
+      "entidad: Héctor": 66,
+      "entidad: Júpiter": 83,
+      "entidad: Minerva": 67,
+      "entidad: Noemón": 1,
+      "entidad: Prítanis": 1,
+      "entidad: Sarpedón": 12,
+      "entidad: Terror": 3,
+      "entidad: Tlepólemo": 7,
+      "entidad: Ulises": 34,
+      "entidad: aqueos": 93,
+      "entidad: licios": 6,
+      "lexica": 30
+    },
+    "hechos_omitidos": 228,
+    "pasajes": [
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 33,
+        "inicio_char": 35607,
+        "fin_char": 36794,
+        "texto": "No le había concedido el hado matar con el agudo bronce al esforzado hijo de Júpiter, y por esto Minerva le inspiró que acometiera á los licios. Mató entonces á Cérano, Alástor, Cromio, Alcandro, Halio, Noemón y Prítanis, y aun á más licios hiciera morir el divino Ulises, si no lo hubiese notado el gran Héctor, de tremolante casco; el cual, cubierto de luciente bronce, se abrió calle por los combatientes delanteros é infundió terror á los dánaos. Holgóse de su llegada Sarpedón, hijo de Júpiter, y profirió estas lastimeras palabras:\n\n684 «¡Priámida! No permitas que yo, tendido en el suelo, llegue á ser presa de los dánaos; socórreme y pierda la vida en vuestra ciudad, ya que no he de alegrar, volviendo á mi casa y á la patria tierra, ni á mi esposa querida ni al tierno infante.»\n\n689 De esta suerte habló. Héctor, de tremolante casco, pasó corriendo, sin responderle, porque ardía en deseos de rechazar cuanto antes á los argivos y quitar la vida á muchos guerreros. Los ilustres camaradas de Sarpedón, igual á un dios, lleváronle al pie de una hermosa encina consagrada á Júpiter, que lleva la égida; y el valeroso Pelagonte, su compañero amado, le arrancó la lanza de fresno.",
+        "similitud": 0.9102290975774475
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 32,
+        "inicio_char": 34638,
+        "fin_char": 35751,
+        "texto": "655 Así dijo Sarpedón y Tlepólemo alzó la lanza de fresno. Las luengas lanzas partieron á un mismo tiempo de las manos. Sarpedón hirió á Tlepólemo: la dañosa punta atravesó el cuello, y las tinieblas de la noche velaron los ojos del guerrero. Tlepólemo dió con su gran lanza en el muslo derecho de Sarpedón: el bronce penetró con ímpetu hasta el hueso, pero todavía Jove libró á su hijo de la muerte.\n\n663 Los ilustres compañeros de Sarpedón, igual á un dios, sacáronle del combate, con la gran lanza que, arrastrando, le apesgaba; pues con la prisa nadie la advirtió ni pensó en arrancársela del muslo, para que pudiera subir al carro. Tanta era la fatiga con que de él cuidaban.\n\n668 Á su vez, los aqueos, de hermosas grebas, se llevaron del campo á Tlepólemo. El divino Ulises, de ánimo paciente, viólo, sintió que se le enardecía el corazón, y revolvió en su mente y en su espíritu si debía perseguir al hijo de Júpiter tonante ó privar de la vida á muchos licios. No le había concedido el hado matar con el agudo bronce al esforzado hijo de Júpiter, y por esto Minerva le inspiró que acometiera á los licios.",
+        "similitud": 0.9059062116257957
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 31,
+        "inicio_char": 33470,
+        "fin_char": 34757,
+        "texto": "633 «¡Sarpedón, príncipe de los licios! ¿Qué necesidad tienes, no estando ejercitado en la guerra, de venir á temblar? Mienten cuantos afirman que eres hijo de Júpiter, que lleva la égida, pues desmereces mucho de los varones engendrados en tiempos anteriores por este dios, como dicen que fué mi intrépido padre, el fornido Hércules, de corazón de león; el cual, habiendo venido por los caballos de Laomedonte, con seis solas naves y pocos hombres, consiguió saquear la ciudad y despoblar sus calles. Pero tú eres de ánimo apocado, dejas que las tropas perezcan, y no creo que tu venida de la Licia sirva para la defensa de los troyanos por muy vigoroso que seas; pues vencido por mí, entrarás por las puertas del Orco.»\n\n647 Respondióle Sarpedón, caudillo de los licios: «¡Tlepólemo! Aquél destruyó, con efecto, la sacra Ilión á causa de la perfidia del ilustre Laomedonte, que pagó con injuriosas palabras sus beneficios y no quiso entregarle los caballos por los que viniera de tan lejos. Pero yo te digo que la perdición y la negra muerte de mi mano te vendrán; y muriendo, herido por mi lanza, me darás gloria, y á Plutón, el de los famosos corceles, el alma.»\n\n655 Así dijo Sarpedón y Tlepólemo alzó la lanza de fresno. Las luengas lanzas partieron á un mismo tiempo de las manos.",
+        "similitud": 0.8817111253738403
+      },
+      {
+        "orden_fragmento": 2,
+        "orden_en_fragmento": 8,
+        "inicio_char": 8674,
+        "fin_char": 9914,
+        "texto": "166 De este modo habló. Minerva, la diosa de los brillantes ojos, no fué desobediente. Bajando en raudo vuelo de las cumbres del Olimpo, llegó presto á las naves aqueas y halló á Ulises, igual á Júpiter en prudencia, que permanecía inmóvil y sin tocar la negra nave de muchos bancos porque el pesar le llegaba al corazón y al alma. Y poniéndose á su lado, díjole Minerva, la de los brillantes ojos:\n\n173 «¡Hijo de Laertes, de jovial linaje! ¡Ulises, fecundo en recursos! ¿Huiréis á vuestras casas, á la patria tierra, embarcados en las naves de muchos bancos, y dejaréis como trofeo á Príamo y á los troyanos la argiva Helena, por la cual tantos aqueos perecieron en Troya, lejos de su patria? Ve en seguida al ejército de los aqueos y no cejes: detén con suaves palabras á cada guerrero y no permitas que boten al mar los corvos bajeles.»\n\n182 Dijo. Ulises conoció la voz de la diosa; tiró el manto, que recogió el heraldo Euríbates de Ítaca, que le acompañaba; corrió hacia el Atrida Agamenón, para que le diera el imperecedero cetro paterno; y con éste en la mano, enderezó á las naves de los aqueos, de broncíneas lorigas.\n\n188 Cuando encontraba á un rey ó á un capitán eximio, parábase y le detenía con suaves palabras:\n\n190 «¡Ilustre!",
+        "similitud": 0.8778378963470459
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 24,
+        "inicio_char": 26073,
+        "fin_char": 27156,
+        "texto": "493 Así habló Sarpedón. Sus palabras royéronle el ánimo á Héctor, que saltó del carro al suelo, sin dejar las armas; y blandiendo un par de afiladas picas, recorrió el ejército, animóle á combatir y promovió una terrible pelea. Los teucros volvieron la cara á los aqueos para embestirlos, y los argivos sostuvieron apiñados la acometida y no se arredraron. Como en el abaleo, cuando la rubia Ceres separa el grano de la paja al soplo del viento, el aire lleva el tamo por las sagradas eras y los montones de paja blanquean; del mismo modo los aqueos se tornaban blanquecinos por el polvo que levantaban hasta el cielo de bronce los corceles de cuantos volvían á encontrarse en la refriega. Los aurigas guiaban los caballos al combate y los guerreros acometían de frente con toda la fuerza de sus brazos. El furibundo Marte cubrió el campo de espesa niebla para socorrer á los teucros y á todas partes iba; cumpliendo así el encargo que le hizo Febo Apolo, el de la áurea espada, de que excitara el ánimo de aquéllos, cuando vió que Minerva, la protectora de los dánaos, se ausentaba.",
+        "similitud": 0.8772424459457397
+      }
+    ],
+    "entorno_antes": "eón; el cual, habiendo venido por los caballos de Laomedonte, con seis solas naves y pocos hombres, consiguió saquear la ciudad y despoblar sus calles. Pero tú eres de ánimo apocado, dejas que las tropas perezcan, y no creo que tu venida de la Licia sirva para la defensa de los troyanos por muy vigoroso que seas; pues vencido por mí, entrarás por las puertas del Orco.»\n\n647 Respondióle Sarpedón, caudillo de los licios: «¡Tlepólemo! Aquél destruyó, con efecto, la sacra Ilión á causa de la perfidia del ilustre Laomedonte, que pagó con injuriosas palabras sus beneficios y no quiso entregarle los caballos por los que viniera de tan lejos. Pero yo te digo que la perdición y la negra muerte de mi mano te vendrán; y muriendo, herido por mi lanza, me darás gloria, y á Plutón, el de los famosos corceles, el alma.»\n\n655 Así dijo Sarpedón y Tlepólemo alzó la lanza de fresno. Las luengas lanzas partieron á un mismo tiempo de las manos. Sarpedón hirió á Tlepólemo: la dañosa punta atravesó el cuello, y las tinieblas de la noche velaron los ojos del guerrero. Tlepólemo dió con su gran lanza en el muslo derecho de Sarpedón: el bronce penetró con ímpetu hasta el hueso, pero todavía Jove libró á su hijo de la muerte.\n\n663 Los ilustres compañeros de Sarpedón, igual á un dios, sacáronle del combate, con la gran lanza que, arrastrando, le apesgaba; pues con la prisa nadie la advirtió ni pensó en arrancársela del muslo, para que pudiera subir al carro. Tanta era la fatiga con que de él cuidaban.\n\n",
+    "entorno_despues": "668 Á su vez, los aqueos, de hermosas grebas, se llevaron del campo á Tlepólemo. El divino Ulises, de ánimo paciente, viólo, sintió que se le enardecía el corazón, y revolvió en su mente y en su espíritu si debía perseguir al hijo de Júpiter tonante ó privar de la vida á muchos licios. No le había concedido el hado matar con el agudo bronce al esforzado hijo de Júpiter, y por esto Minerva le inspiró que acometiera á los licios. Mató entonces á Cérano, Alástor, Cromio, Alcandro, Halio, Noemón y Prítanis, y aun á más licios hiciera morir el divino Ulises, si no lo hubiese notado el gran Héctor, de tremolante casco; el cual, cubierto de luciente bronce, se abrió calle por los combatientes delanteros é infundió terror á los dánaos. Holgóse de su llegada Sarpedón, hijo de Júpiter, y profirió estas lastimeras palabras:\n\n684 «¡Priámida! No permitas que yo, tendido en el suelo, llegue á ser presa de los dánaos; socórreme y pierda la vida en vuestra ciudad, ya que no he de alegrar, volviendo á mi casa y á la patria tierra, ni á mi esposa querida ni al tierno infante.»\n\n689 De esta suerte habló. Héctor, de tremolante casco, pasó corriendo, sin responderle, porque ardía en deseos de rechazar cuanto antes á los argivos y quitar la vida á muchos guerreros. Los ilustres camaradas de Sarpedón, igual á un dios, lleváronle al pie de una hermosa encina consagrada á Júpiter, que lleva la égida; y el valeroso Pelagonte, su compañero amado, le arrancó la lanza de fresno. Amortecido quedó el héroe"
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "hechos_omitidos": 228
+  }
+}

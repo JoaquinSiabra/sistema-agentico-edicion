@@ -1,0 +1,792 @@
+{
+  "id": "N07",
+  "pasaje": "Y en lo más recio de la pelea brillaba Glauco, vestido aún con la armadura de oro que trajo de la Licia.",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 6,
+    "char": 26170,
+    "hechos": [
+      {
+        "id": 10041,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles tiró a tierra el cetro tachonado con clavos de oro y tomó asiento.",
+        "momento_canonico": "tras el juramento de Aquiles",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 19,
+        "char_inicio": 12854,
+        "char_fin": 12955,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10049,
+        "orden_fragmento": 1,
+        "hecho": "El hijo de Peleo se fue hacia sus tiendas y bien proporcionados bajeles con Patroclo y otros amigos.",
+        "momento_canonico": "al disolverse la junta",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 21,
+        "char_inicio": 16072,
+        "char_fin": 16176,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10069,
+        "orden_fragmento": 1,
+        "hecho": "Crises oró a Apolo pidiéndole que alejara la abominable peste de los dánaos, recordándole que le había escuchado y honrado oprimiendo al ejército aqueo.",
+        "momento_canonico": "en la plegaria de Crises tras recuperar a su hija",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 22,
+        "char_inicio": 23765,
+        "char_fin": 24101,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20039,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón oró a Júpiter pidiendo destruir el palacio de Príamo antes de que se pusiera el sol y matar a Héctor.",
+        "momento_canonico": "durante el sacrificio de Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 24,
+        "char_inicio": 21747,
+        "char_fin": 22141,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20097,
+        "orden_fragmento": 2,
+        "hecho": "Los carios de bárbaro lenguaje eran acaudillados por Nastes y Anfímaco, preclaros hijos de Nomión; Anfímaco iba al combate cubierto de oro como una doncella pero sucumbió en el río a manos de Aquiles, quien se apoderó del oro.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 45018,
+        "char_fin": 45507,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20098,
+        "orden_fragmento": 2,
+        "hecho": "Sarpedón y el eximio Glauco mandaban a los licios procedentes de la remota Licia, a orillas del voraginoso Janto.",
+        "momento_canonico": "al final del catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco",
+          "entidad: Licia",
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 45507,
+        "char_fin": 45625,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30013,
+        "orden_fragmento": 3,
+        "hecho": "Aqueos y teucros se gozaron con la esperanza de que iba a terminar la guerra; detuvieron los corceles, bajaron de los carros y dejaron la armadura en el suelo.",
+        "momento_canonico": "tras el discurso de Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 26,
+        "char_inicio": 5891,
+        "char_fin": 6287,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30034,
+        "orden_fragmento": 3,
+        "hecho": "Los heraldos atravesaban la ciudad con los dos corderos y el vino para los juramentos; el heraldo Ideo llevaba además una reluciente cratera y copas de oro.",
+        "momento_canonico": "mientras se desarrollaba la escena en la torre",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 28,
+        "char_inicio": 12693,
+        "char_fin": 12994,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30049,
+        "orden_fragmento": 3,
+        "hecho": "Menelao oró a Júpiter para que le permitiera castigar a Alejandro que le ofendió primero.",
+        "momento_canonico": "antes de arrojar su lanza en el combate singular",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Menelao",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 29,
+        "char_inicio": 18179,
+        "char_fin": 18394,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40016,
+        "orden_fragmento": 4,
+        "hecho": "Minerva disfrazada instó a Pándaro a disparar una flecha contra Menelao, prometiéndole gloria entre los teucros y presentes de Alejandro, y sugiriéndole que votara una hecatombe de corderos a Apolo Licio en Zelea.",
+        "momento_canonico": "en el discurso de Minerva disfrazada a Pándaro",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30,
+        "char_inicio": 4686,
+        "char_fin": 5229,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40018,
+        "orden_fragmento": 4,
+        "hecho": "El arco de Pándaro estaba hecho con cuernos de dieciséis palmos ajustados y pulidos por hábil artífice y adornados con anillos de oro.",
+        "momento_canonico": "al describirse el arco de Pándaro",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 31,
+        "char_inicio": 5251,
+        "char_fin": 5586,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40020,
+        "orden_fragmento": 4,
+        "hecho": "Pándaro votó sacrificar a Apolo Licio una hecatombe de corderos primogénitos al volver a Zelea.",
+        "momento_canonico": "al preparar Pándaro el disparo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 33,
+        "char_inicio": 5812,
+        "char_fin": 6076,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40062,
+        "orden_fragmento": 4,
+        "hecho": "Elefenor Calcodontíada asió del pie a Equépolo para arrastrarlo fuera del alcance de los dardos y quitarle la armadura.",
+        "momento_canonico": "tras la muerte de Equépolo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 34,
+        "char_inicio": 24116,
+        "char_fin": 24290,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40072,
+        "orden_fragmento": 4,
+        "hecho": "Toante el etolo alanceó a Píroo en el pecho por encima de una tetilla, atravesándole el pulmón, le arrancó la lanza y le hundió la espada en el vientre matándole, aunque no pudo despojarle de la armadura por verse rodeado de los tracios.",
+        "momento_canonico": "tras la muerte de Diores",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 35,
+        "char_inicio": 27405,
+        "char_fin": 27942,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50000,
+        "orden_fragmento": 5,
+        "hecho": "Palas Minerva infundió a Diomedes valor y audacia para que brillara entre todos los argivos, e hizo salir de su casco y escudo una llama incesante parecida a una estrella de otoño.",
+        "momento_canonico": "al inicio del fragmento, verso 1",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 36,
+        "char_inicio": 33,
+        "char_fin": 313,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50022,
+        "orden_fragmento": 5,
+        "hecho": "Pándaro se jactó de haber herido al más fuerte de los aqueos y atribuyó su decisión de venir a la Licia a la inspiración de Apolo.",
+        "momento_canonico": "verso 102",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Pándaro",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Licia",
+          "lexica"
+        ],
+        "puesto": 10,
+        "char_inicio": 5419,
+        "char_fin": 5669,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50033,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes alcanzó a Equemón y Cromio, hijos de Príamo, que iban en el mismo carro, los derribó violentamente, les quitó la armadura y entregó los corceles a sus camaradas.",
+        "momento_canonico": "verso 159",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 37,
+        "char_inicio": 8504,
+        "char_fin": 8875,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50072,
+        "orden_fragmento": 5,
+        "hecho": "Minerva y Juno intentaron zaherir a Jove Saturnio con mordaces palabras; Minerva sugirió irónicamente que Ciprina quiso persuadir a una aquea a que se fuera con los troyanos y se rasguñó la mano con un broche de oro.",
+        "momento_canonico": "verso 421",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 38,
+        "char_inicio": 22067,
+        "char_fin": 22472,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50077,
+        "orden_fragmento": 5,
+        "hecho": "Apolo formó un simulacro de Eneas con su armadura, alrededor del cual teucros y aqueos combatieron.",
+        "momento_canonico": "verso 443",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 39,
+        "char_inicio": 23731,
+        "char_fin": 23950,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50081,
+        "orden_fragmento": 5,
+        "hecho": "Sarpedón reprendió a Héctor por no defender la ciudad y estar parado mientras los aliados combatían; afirmó haber venido de la Licia, a orillas del voraginoso Janto, dejando esposa, hijo y riquezas.",
+        "momento_canonico": "verso 472",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Sarpedón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Licia",
+          "lexica"
+        ],
+        "puesto": 11,
+        "char_inicio": 24917,
+        "char_fin": 26073,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50082,
+        "orden_fragmento": 5,
+        "hecho": "Héctor saltó del carro al suelo sin dejar las armas, recorrió el ejército animándole a combatir y promovió una terrible pelea.",
+        "momento_canonico": "verso 493",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 40,
+        "char_inicio": 26097,
+        "char_fin": 26301,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50086,
+        "orden_fragmento": 5,
+        "hecho": "Los dos Ayaces, Ulises y Diomedes enardecían a los dánaos en la pelea, quienes esperaban a los teucros firmes sin pensar en la fuga.",
+        "momento_canonico": "verso 519",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 41,
+        "char_inicio": 27523,
+        "char_fin": 27958,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50097,
+        "orden_fragmento": 5,
+        "hecho": "Ayax Telamonio intentó despojar a Anfio de las armas pero no pudo quitarle la armadura por el diluvio de dardos teucros y tuvo que retroceder.",
+        "momento_canonico": "verso 610",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 42,
+        "char_inicio": 32624,
+        "char_fin": 33172,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50104,
+        "orden_fragmento": 5,
+        "hecho": "Ulises vio lo ocurrido y deliberó si perseguir al hijo de Júpiter o matar a muchos licios; el hado no le concedía matar a Sarpedón y Minerva le inspiró que acometiera a los licios.",
+        "momento_canonico": "verso 668",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 15,
+        "char_inicio": 35401,
+        "char_fin": 35752,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50105,
+        "orden_fragmento": 5,
+        "hecho": "Ulises mató a Cérano, Alástor, Cromio, Alcandro, Halio, Noemón y Prítanis, y habría matado a más licios si no lo hubiese notado Héctor, quien infundió terror a los dánaos.",
+        "momento_canonico": "verso 668",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 43,
+        "char_inicio": 35752,
+        "char_fin": 36058,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60022,
+        "orden_fragmento": 6,
+        "hecho": "Glauco, vástago de Hipóloco, y Diomedes, hijo de Tideo, salieron al espacio entre ambos ejércitos deseosos de combatir.",
+        "momento_canonico": "mientras Héctor se dirige a la ciudad",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco"
+        ],
+        "puesto": 12,
+        "char_inicio": 6150,
+        "char_fin": 6376,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60023,
+        "orden_fragmento": 6,
+        "hecho": "Diomedes preguntó a Glauco quién era, declarando que nunca lo había visto en batalla y advirtiéndole que si era inmortal no quería luchar con dioses.",
+        "momento_canonico": "encuentro entre Glauco y Diomedes",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco"
+        ],
+        "puesto": 13,
+        "char_inicio": 6376,
+        "char_fin": 7512,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60025,
+        "orden_fragmento": 6,
+        "hecho": "Glauco respondió a Diomedes comparando la generación de los hombres a las hojas y le relató su linaje: descendiente de Sísifo Eólida a través de Glauco y Belerofonte, criado en Éfira en la Argólide.",
+        "momento_canonico": "respuesta de Glauco al interrogatorio de Diomedes",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco",
+          "lexica"
+        ],
+        "puesto": 4,
+        "char_inicio": 7512,
+        "char_fin": 8065,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60026,
+        "orden_fragmento": 6,
+        "hecho": "Sísifo Eólida engendró a Glauco, y éste al eximio Belerofonte, a quien los dioses concedieron gentileza y valor.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco"
+        ],
+        "puesto": 16,
+        "char_inicio": 8065,
+        "char_fin": 8182,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60027,
+        "orden_fragmento": 6,
+        "hecho": "Preto, muy poderoso entre los argivos, tramó contra Belerofonte y lo echó de la ciudad porque la divina Antea, mujer de Preto, le había acusado falsamente de querer juntarse con ella.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco"
+        ],
+        "puesto": 17,
+        "char_inicio": 8182,
+        "char_fin": 8966,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60028,
+        "orden_fragmento": 6,
+        "hecho": "Antea mintió al rey Preto acusando a Belerofonte de haber querido juntarse con ella sin que ella lo deseara, cuando en realidad fue ella quien lo había deseado y no pudo persuadirle.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco"
+        ],
+        "puesto": 18,
+        "char_inicio": 8336,
+        "char_fin": 8647,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60029,
+        "orden_fragmento": 6,
+        "hecho": "Preto envió a Belerofonte a Licia con un díptico que contenía mortíferas señales para que su suegro lo hiciera perecer.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco",
+          "entidad: Licia"
+        ],
+        "puesto": 3,
+        "char_inicio": 8663,
+        "char_fin": 8966,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60030,
+        "orden_fragmento": 6,
+        "hecho": "Belerofonte llegó a la vasta Licia; el rey lo hospedó nueve días matando bueyes, y al décimo le mostró la nota de Preto y le ordenó matar a la Quimera, ser de cabeza de león, cola de dragón y cuerpo de cabra que respiraba llamas.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco",
+          "entidad: Licia"
+        ],
+        "puesto": 5,
+        "char_inicio": 8966,
+        "char_fin": 9627,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60031,
+        "orden_fragmento": 6,
+        "hecho": "Belerofonte mató a la Quimera alentado por divinales indicaciones, luego luchó con los afamados Solimos, luego con las varoniles Amazonas.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco"
+        ],
+        "puesto": 20,
+        "char_inicio": 9317,
+        "char_fin": 9795,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60032,
+        "orden_fragmento": 6,
+        "hecho": "Al regresar a la ciudad, el rey de Licia le tendió una celada con los varones más fuertes, pero Belerofonte los mató a todos; el rey comprendió que era vástago de una deidad, lo retuvo, lo casó con su hija y compartió con él la realeza.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco",
+          "entidad: Licia"
+        ],
+        "puesto": 6,
+        "char_inicio": 9795,
+        "char_fin": 10300,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60033,
+        "orden_fragmento": 6,
+        "hecho": "Los licios acotaron a Belerofonte un hermoso campo de frutales y sembradío para que lo cultivara.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco"
+        ],
+        "puesto": 23,
+        "char_inicio": 10032,
+        "char_fin": 10300,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60034,
+        "orden_fragmento": 6,
+        "hecho": "La esposa de Belerofonte le dio tres hijos: Isandro, Hipóloco y Laodamia; Laodamia, amada por Júpiter, parió al deiforme Sarpedón.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco"
+        ],
+        "puesto": 25,
+        "char_inicio": 10300,
+        "char_fin": 10484,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60035,
+        "orden_fragmento": 6,
+        "hecho": "Cuando Belerofonte se atrajo el odio de las deidades, vagaba solo por los campos de Ale; Marte hizo morir a Isandro en combate con los Solimos, y Diana mató a su hija.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco"
+        ],
+        "puesto": 27,
+        "char_inicio": 10484,
+        "char_fin": 10777,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60036,
+        "orden_fragmento": 6,
+        "hecho": "Hipóloco engendró a Glauco y lo envió a Troya recomendándole que descollara entre todos y no deshonrase el linaje de sus antepasados, los hombres más valientes de Éfira y la extensa Licia.",
+        "momento_canonico": "final del relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco",
+          "entidad: Licia",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 10777,
+        "char_fin": 11073,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60037,
+        "orden_fragmento": 6,
+        "hecho": "Diomedes se alegró al oír el linaje de Glauco y le reveló que el divino Eneo había hospedado al eximio Belerofonte veinte días, intercambiando magníficos presentes: Eneo dio un tahalí de púrpura y Belerofonte una copa doble de oro.",
+        "momento_canonico": "respuesta de Diomedes a Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco",
+          "lexica"
+        ],
+        "puesto": 8,
+        "char_inicio": 11087,
+        "char_fin": 11546,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60039,
+        "orden_fragmento": 6,
+        "hecho": "Diomedes propuso a Glauco que no se acometieran con la lanza y que trocaran sus armaduras para que todos supieran que eran huéspedes paternos.",
+        "momento_canonico": "final del discurso de Diomedes a Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco",
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 11640,
+        "char_fin": 12124,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60040,
+        "orden_fragmento": 6,
+        "hecho": "Diomedes y Glauco descendieron de los carros y se estrecharon la mano en prueba de amistad.",
+        "momento_canonico": "tras el acuerdo entre ambos guerreros",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco"
+        ],
+        "puesto": 32,
+        "char_inicio": 12124,
+        "char_fin": 12225,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60041,
+        "orden_fragmento": 6,
+        "hecho": "Júpiter Saturnio hizo perder la razón a Glauco, que permutó sus armas de oro por las de bronce de Diomedes: las de Glauco valían cien bueyes y las de Diomedes nueve.",
+        "momento_canonico": "tras el apretón de manos entre Glauco y Diomedes",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Glauco",
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 12225,
+        "char_fin": 12429,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "entidad: Glauco": 19,
+      "entidad: Licia": 7,
+      "lexica": 30
+    },
+    "hechos_omitidos": 0,
+    "pasajes": [
+      {
+        "orden_fragmento": 3,
+        "orden_en_fragmento": 15,
+        "inicio_char": 16724,
+        "fin_char": 18099,
+        "texto": "El gran Héctor, de tremolante casco, agitaba las suertes volviendo el rostro atrás: pronto saltó la de Paris. Sentáronse los guerreros, sin romper las filas, donde cada uno tenía los briosos corceles y las labradas armas. El divino Alejandro, esposo de Helena, la de hermosa cabellera, vistió una magnífica armadura: púsose en las piernas elegantes grebas ajustadas con broches de plata; protegió el pecho con la coraza de su hermano Licaón, que se le acomodaba bien; colgó del hombro una espada de bronce guarnecida con clavos de plata; embrazó el grande y fuerte escudo; cubrió la robusta cabeza con un hermoso casco, cuyo terrible penacho de crines de caballo ondeaba en la cimera, y asió una fornida lanza que su mano pudiera manejar. De igual manera vistió las armas el aguerrido Menelao.\n\n340 Cuando hubieron acabado de armarse separadamente de la muchedumbre, aparecieron en el lugar que mediaba entre ambos ejércitos, mirándose de un modo terrible; y así los teucros, domadores de caballos, como los aqueos, de hermosas grebas, se quedaron atónitos al contemplarlos. Encontráronse aquéllos en el medido campo, y se detuvieron blandiendo las lanzas y mostrando el odio que recíprocamente se tenían. Alejandro arrojó el primero la luenga lanza y dió un bote en el escudo liso del Atrida, sin que el bronce lo rompiera: la punta se torció al chocar con el fuerte escudo.",
+        "similitud": 0.8331170181562308
+      },
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 24,
+        "inicio_char": 26172,
+        "fin_char": 27354,
+        "texto": "503 Paris no demoró en el alto palacio; pues así que hubo vestido las magníficas armas de labrado bronce, atravesó presuroso la ciudad haciendo gala de sus pies ligeros. Como el corcel avezado á bañarse en la cristalina corriente de un río, cuando se ve atado en el establo, come la cebada del pesebre y rompiendo el ronzal sale trotando por la llanura, yergue orgulloso la cerviz, ondean las crines sobre su cuello, y ufano de su lozanía mueve ligero las rodillas encaminándose al sitio donde los caballos pacen; de aquel modo, Paris, hijo de Príamo, cuya armadura brillaba como un sol, descendía gozoso de la excelsa Pérgamo por sus ágiles pies llevado. El deiforme Alejandro alcanzó á Héctor cuando regresaba del lugar en que había pasado el coloquio con su esposa, y así le dijo:\n\n518 «¡Mi buen hermano! Mucho te hice esperar y estarás impaciente, porque no vine con la prontitud que ordenaste.»\n\n520 Respondióle Héctor, de tremolante casco: «¡Hermano querido! Nadie que sea justo reprochará tu faena en el combate, pues eres valiente; pero á veces te abandonas y no quieres pelear, y mi corazón se aflige cuando oigo murmurar á los troyanos que tantos trabajos por ti soportan.",
+        "similitud": 0.8212773310376819
+      },
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 23,
+        "inicio_char": 25123,
+        "fin_char": 26333,
+        "texto": "Cayó el guerrero en el polvo como el terso álamo nacido en la orilla de una espaciosa laguna y coronado de ramas que corta el carretero con el hierro reluciente para hacer las pinas de un hermoso carro, dejando que el tronco se seque en la ribera; de igual modo, Ayax, del linaje de Jove, despojó á Simoísio Antémida.—Ántifo Priámida, que de labrada coraza iba revestido, lanzó á través de la muchedumbre su agudo dardo contra Ayax y no le tocó; pero hirió en la ingle á Leuco, compañero valiente de Ulises, mientras arrastraba un cadáver: desprendióse éste y el guerrero cayó junto al mismo.—Ulises, muy irritado por tal muerte, atravesó las primeras filas cubierto de fulgente bronce, detúvose cerca del matador, y revolviendo el rostro á todas partes arrojó la reluciente lanza. Al verle, huyeron los teucros. No fué vano el tiro, pues la broncínea lanza perforó las sienes á Democoonte, hijo bastardo de Príamo, que había venido de Abido, país de corredoras yeguas: la obscuridad veló los ojos del guerrero, cayó éste con estrépito y sus armas resonaron.—Arredráronse los combatientes delanteros y el esclarecido Héctor; y los argivos dieron grandes voces, retiraron los muertos y avanzaron un buen trecho.",
+        "similitud": 0.8167935828216574
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 24,
+        "inicio_char": 26073,
+        "fin_char": 27156,
+        "texto": "493 Así habló Sarpedón. Sus palabras royéronle el ánimo á Héctor, que saltó del carro al suelo, sin dejar las armas; y blandiendo un par de afiladas picas, recorrió el ejército, animóle á combatir y promovió una terrible pelea. Los teucros volvieron la cara á los aqueos para embestirlos, y los argivos sostuvieron apiñados la acometida y no se arredraron. Como en el abaleo, cuando la rubia Ceres separa el grano de la paja al soplo del viento, el aire lleva el tamo por las sagradas eras y los montones de paja blanquean; del mismo modo los aqueos se tornaban blanquecinos por el polvo que levantaban hasta el cielo de bronce los corceles de cuantos volvían á encontrarse en la refriega. Los aurigas guiaban los caballos al combate y los guerreros acometían de frente con toda la fuerza de sus brazos. El furibundo Marte cubrió el campo de espesa niebla para socorrer á los teucros y á todas partes iba; cumpliendo así el encargo que le hizo Febo Apolo, el de la áurea espada, de que excitara el ánimo de aquéllos, cuando vió que Minerva, la protectora de los dánaos, se ausentaba.",
+        "similitud": 0.8127058260020136
+      },
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 5,
+        "inicio_char": 5812,
+        "fin_char": 6953,
+        "texto": "Destapó el carcaj y sacó una flecha nueva, alada, causadora de acerbos dolores; adaptó á la cuerda del arco la amarga saeta, y votó á Apolo Licio sacrificarle una hecatombe perfecta de corderos primogénitos cuando volviera á su patria, la sagrada ciudad de Zelea. Y cogiendo á la vez las plumas y el bovino nervio, tiró hacia su pecho y acercó la punta de hierro al arco. Armado así, rechinó el gran arco circular, crujió la cuerda, y saltó la puntiaguda flecha deseosa de volar sobre la multitud.\n\n127 No se olvidaron de ti, oh Menelao, los felices é inmortales dioses y especialmente la hija de Júpiter, que impera en las batallas; la cual, poniéndose delante, desvió la amarga flecha: apartóla del cuerpo como la madre ahuyenta una mosca de su niño que duerme plácidamente, y la dirigió al lugar donde los anillos de oro sujetaban el cinturón y la coraza era doble. La amarga saeta atravesó el ajustado cinturón, obra de artífice; se clavó en la magnífica coraza, y rompiendo la chapa que el héroe llevaba para proteger el cuerpo contra las flechas y que le defendió mucho, rasguñó la piel y al momento brotó de la herida la negra sangre.",
+        "similitud": 0.8109469639126106
+      }
+    ],
+    "entorno_antes": "s al hijo amado, y rogó así á Júpiter y á los demás dioses:\n\n476 «¡Júpiter y demás dioses! Concededme que este hijo mío sea, como yo, ilustre entre los teucros y muy esforzado; que reine poderosamente en Ilión; que digan de él cuando vuelva de la batalla: ¡es mucho más valiente que su padre!; y que, cargado de cruentos despojos del enemigo á quien haya muerto, regocije de su madre el alma.»\n\n482 Esto dicho, puso el niño en brazos de la esposa amada, que al recibirlo en el perfumado seno sonreía con el rostro todavía bañado en lágrimas. Notólo Héctor y compadecido, acaricióla con la mano y así le habló:\n\n486 «¡Esposa querida! No en demasía tu corazón se acongoje, que nadie me enviará al Orco antes de lo dispuesto por el hado; y de su suerte ningún hombre, sea cobarde ó valiente, puede librarse una vez nacido. Vuelve á casa, ocúpate en las labores del telar y la rueca, y ordena á las esclavas que se apliquen al trabajo; y de la guerra nos cuidaremos cuantos varones nacimos en Ilión, y yo el primero.»\n\n494 Dichas estas palabras, el preclaro Héctor se puso el yelmo adornado con crines de caballo, y la esposa amada regresó á su casa, volviendo la cabeza de cuando en cuando y vertiendo copiosas lágrimas. Pronto llegó Andrómaca al palacio, lleno de gente, de Héctor, matador de hombres; halló en él á muchas esclavas, y á todas las movió á lágrimas. Lloraban en el palacio á Héctor vivo aún, porque no esperaban que volviera del combate librándose del valor y de las manos de los aqueos.",
+    "entorno_despues": "\n\n503 Paris no demoró en el alto palacio; pues así que hubo vestido las magníficas armas de labrado bronce, atravesó presuroso la ciudad haciendo gala de sus pies ligeros. Como el corcel avezado á bañarse en la cristalina corriente de un río, cuando se ve atado en el establo, come la cebada del pesebre y rompiendo el ronzal sale trotando por la llanura, yergue orgulloso la cerviz, ondean las crines sobre su cuello, y ufano de su lozanía mueve ligero las rodillas encaminándose al sitio donde los caballos pacen; de aquel modo, Paris, hijo de Príamo, cuya armadura brillaba como un sol, descendía gozoso de la excelsa Pérgamo por sus ágiles pies llevado. El deiforme Alejandro alcanzó á Héctor cuando regresaba del lugar en que había pasado el coloquio con su esposa, y así le dijo:\n\n518 «¡Mi buen hermano! Mucho te hice esperar y estarás impaciente, porque no vine con la prontitud que ordenaste.»\n\n520 Respondióle Héctor, de tremolante casco: «¡Hermano querido! Nadie que sea justo reprochará tu faena en el combate, pues eres valiente; pero á veces te abandonas y no quieres pelear, y mi corazón se aflige cuando oigo murmurar á los troyanos que tantos trabajos por ti soportan. Pero vayamos y luego lo arreglaremos todo, si Júpiter nos permite ofrecer en nuestro palacio la copa de la libertad á los celestes sempiternos dioses, por haber echado de Troya á los aqueos de hermosas grebas.»"
+  },
+  "respuesta": {
+    "avisos": [
+      {
+        "cita": "brillaba Glauco, vestido aún con la armadura de oro que trajo de la Licia",
+        "hecho": 60041,
+        "tipo": "estado",
+        "gravedad": "contradiccion",
+        "direccion": "anterior",
+        "explicacion": "El narrador establece que Glauco permutó sus armas de oro por las de bronce de Diomedes, de modo que ya no porta la armadura de oro: ésta pasó a manos de Diomedes antes del punto de inserción."
+      }
+    ],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [
+      {
+        "cita": "brillaba Glauco, vestido aún con la armadura de oro que trajo de la Licia",
+        "hecho": 60041,
+        "texto_hecho": "Júpiter Saturnio hizo perder la razón a Glauco, que permutó sus armas de oro por las de bronce de Diomedes: las de Glauco valían cien bueyes y las de Diomedes nueve.",
+        "afirmado_por": "narrador",
+        "tipo": "estado",
+        "gravedad": "contradiccion",
+        "direccion": "anterior",
+        "explicacion": "El narrador establece que Glauco permutó sus armas de oro por las de bronce de Diomedes, de modo que ya no porta la armadura de oro: ésta pasó a manos de Diomedes antes del punto de inserción."
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "hechos_omitidos": 0
+  }
+}

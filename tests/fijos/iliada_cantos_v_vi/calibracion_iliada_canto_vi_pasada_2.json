@@ -1,0 +1,437 @@
+{
+  "glosario": [
+    {
+      "termino": "Andrómaca",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "la de níveos brazos"
+      ],
+      "evidencia": "Se le habla directamente ('¡Esposa querida!'), habla ella misma, y es nombrada repetidamente como esposa de Héctor; 'Andrómaca, la de níveos brazos'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Hécuba",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "veneranda madre"
+      ],
+      "evidencia": "Habla con Héctor, le ofrece vino; nombrada como madre de Héctor y esposa de Príamo: 'Dijo; y Héctor obedeció á su hermano [...] le salió al encuentro su alma madre [...] Hécuba, volviendo al palacio'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Teano",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "la de hermosas mejillas",
+        "hija de Ciseo",
+        "esposa de Antenor",
+        "sacerdotisa de Minerva"
+      ],
+      "evidencia": "'abrióles las puertas del templo Teano, la de hermosas mejillas, hija de Ciseo y esposa de Antenor [...] á la cual habían elegido los troyanos sacerdotisa de Minerva'; ora a Minerva",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Belerofonte",
+      "categoria": "persona",
+      "variantes": [
+        "eximio Belerofonte"
+      ],
+      "epitetos": [
+        "aguerrido Belerofonte",
+        "vástago ilustre de alguna deidad"
+      ],
+      "evidencia": "Protagonista del relato genealógico de Glauco: 'Sísifo engendró á Glauco, y éste al eximio Belerofonte'; realiza acciones (mata a la Quimera, lucha con los Solimos, etc.)",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Astianacte",
+      "categoria": "persona",
+      "variantes": [
+        "Escamandrio"
+      ],
+      "epitetos": [
+        "hijo amado de Héctor",
+        "hermoso como una estrella"
+      ],
+      "evidencia": "'á quien su padre llamaba Escamandrio y los demás Astianacte, porque sólo por Héctor se salvaba Ilión'; es el hijo de Héctor y Andrómaca",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Eetión",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "magnánimo Eetión",
+        "rey de los cilicios"
+      ],
+      "evidencia": "'hija del magnánimo Eetión, que vivía al pie del Placo en Tebas de Hipoplacia y era rey de los cilicios'; padre de Andrómaca, muerto por Aquiles",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Heleno Priámida",
+      "categoria": "persona",
+      "variantes": [
+        "Heleno"
+      ],
+      "epitetos": [
+        "el mejor de los augures"
+      ],
+      "evidencia": "En el glosario fijado 'Heleno Enópida' ya existe. Sin embargo, aquí se dice explícitamente 'Heleno Priámida, el mejor de los augures', presentándolo como hijo de Príamo, lo cual es distinto del epónimo 'Enópida'. Se devuelve solo para registrar la variante 'Priámida' asociada a este Heleno. NOTA: podría ser el mismo referente con distinto patronímico; evidencia contradictoria con el fijado 'Heleno Enópida'.",
+      "confianza": "baja"
+    },
+    {
+      "termino": "Axilo Teutránida",
+      "categoria": "persona",
+      "variantes": [
+        "Axilo"
+      ],
+      "epitetos": [
+        "abastado de bienes",
+        "muy amigo de los hombres"
+      ],
+      "evidencia": "'Diomedes, valiente en el combate, mató á Axilo Teutránida, que, abastado de bienes, moraba en la bien construída Arisbe'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Calesio",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "escudero de Axilo",
+        "gobernaba los caballos"
+      ],
+      "evidencia": "'Diomedes le quitó la vida á él y á su escudero Calesio, que gobernaba los caballos'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Euríalo",
+      "categoria": "persona",
+      "variantes": [
+        "Mecistíada"
+      ],
+      "epitetos": [],
+      "evidencia": "'Euríalo dió muerte á Dreso y Ofeltio [...] el Mecistíada acabó con el valor de ambos'; actúa como guerrero aqueo",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Bucolión",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "hijo primogénito y bastardo del ilustre Laomedonte"
+      ],
+      "evidencia": "'á quienes la náyade Abarbarea concibiera en otro tiempo del eximio Bucolión, hijo primogénito y bastardo del ilustre Laomedonte'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Abarbarea",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "náyade"
+      ],
+      "evidencia": "'á quienes la náyade Abarbarea concibiera en otro tiempo del eximio Bucolión'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Teucro",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Ulises, con la broncínea lanza, á Pidites percosio; y Teucro, á Aretaón divino'; actúa como guerrero aqueo que mata a un enemigo",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Antíloco Nestórida",
+      "categoria": "persona",
+      "variantes": [
+        "Antíloco"
+      ],
+      "epitetos": [],
+      "evidencia": "'Antíloco Nestórida mató con la pica reluciente á Ablero'; se añade variante 'Nestórida' al término ya fijado 'Antíloco'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Glauco",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "vástago de Hipóloco",
+        "preclaro hijo de Hipóloco"
+      ],
+      "evidencia": "'Glauco, vástago de Hipóloco, y el hijo de Tideo, deseosos de combatir, fueron á encontrarse'; dialoga con Diomedes; ya fijado, se añaden epítetos nuevos",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Hipóloco",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Á mí me engendró Hipóloco—de éste, pues, soy hijo—y envióme á Troya'; padre de Glauco, hijo de Belerofonte",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Sarpedón",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "deiforme Sarpedón"
+      ],
+      "evidencia": "'parió al deiforme Sarpedón, que lleva armadura de bronce'; ya fijado, se añade epíteto nuevo 'deiforme'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Laodamia",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "amada por el próvido Júpiter",
+        "hija de Belerofonte"
+      ],
+      "evidencia": "'Tres hijos dió á luz la esposa del aguerrido Belerofonte: Isandro, Hipóloco y Laodamia; y ésta, amada por el próvido Júpiter, parió al deiforme Sarpedón'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Isandro",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "hijo de Belerofonte"
+      ],
+      "evidencia": "'Tres hijos dió á luz la esposa del aguerrido Belerofonte: Isandro, Hipóloco y Laodamia [...] Marte, insaciable de pelea, hizo morir á Isandro en un combate con los afamados Solimos'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Sísifo Eólida",
+      "categoria": "persona",
+      "variantes": [
+        "Sísifo"
+      ],
+      "epitetos": [
+        "el más ladino de los hombres"
+      ],
+      "evidencia": "'en ella vivía Sísifo Eólida, que fué el más ladino de los hombres. Sísifo engendró á Glauco'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Preto",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "muy poderoso entre los argivos"
+      ],
+      "evidencia": "'Mas Preto, que era muy poderoso entre los argivos [...] hízole blanco de sus maquinaciones'; recibe carta de Antea y envía a Belerofonte a Licia",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Antea",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "divina Antea",
+        "mujer de Preto"
+      ],
+      "evidencia": "'La divina Antea, mujer de Preto, había deseado con locura juntarse clandestinamente con Belerofonte'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Eneo",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "divino Eneo"
+      ],
+      "evidencia": "'el divino Eneo hospedó en su palacio al eximio Belerofonte, le tuvo consigo veinte días'; anfitrión paterno de Glauco",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Licurgo",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "el fuerte Licurgo",
+        "hijo de Driante"
+      ],
+      "evidencia": "'Poco vivió el fuerte Licurgo, hijo de Driante, que contendía con las celestes deidades: persiguió en los sacros montes de Nisa á las nodrizas del furente Baco'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Baco",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "furente Baco"
+      ],
+      "evidencia": "'las nodrizas del furente Baco, las cuales tiraron al suelo los tirsos [...] el dios, espantado, se arrojó al mar y Tetis le recibió en su regazo'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Quimera",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "ineluctable Quimera",
+        "ser de naturaleza no humana sino divina"
+      ],
+      "evidencia": "'ordenó á Belerofonte que lo primero de todo matara á la ineluctable Quimera, ser de naturaleza no humana, sino divina, con cabeza de león, cola de dragón y cuerpo de cabra, que respiraba encendidas y horribles llamas'",
+      "confianza": "media"
+    },
+    {
+      "termino": "Arisbe",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [
+        "bien construída"
+      ],
+      "evidencia": "'moraba en la bien construída Arisbe'; ubicación donde vivía Axilo Teutránida",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Éfira",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Hay una ciudad llamada Éfira en el riñón de la Argólide, criadora de caballos, y en ella vivía Sísifo Eólida'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Nisa",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [
+        "sacros montes de Nisa"
+      ],
+      "evidencia": "'persiguió en los sacros montes de Nisa á las nodrizas del furente Baco'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Ale",
+      "categoria": "lugar",
+      "variantes": [
+        "campos de Ale"
+      ],
+      "epitetos": [],
+      "evidencia": "'vagaba solo por los campos de Ale, royendo su ánimo y apartándose de los hombres'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Tebas de Hipoplacia",
+      "categoria": "lugar",
+      "variantes": [
+        "Tebas"
+      ],
+      "epitetos": [
+        "la de altas puertas",
+        "populosa ciudad de los cilicios"
+      ],
+      "evidencia": "'hija del magnánimo Eetión, que vivía al pie del Placo en Tebas de Hipoplacia y era rey de los cilicios'; ya fijado 'Tebas' como lugar (sagrada ciudad de Eetión), se añade la forma completa y epítetos nuevos",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Placo",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [
+        "selvoso Placo"
+      ],
+      "evidencia": "'que vivía al pie del Placo en Tebas de Hipoplacia'; 'mi madre, que reinaba al pie del selvoso Placo'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Sátniois",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [
+        "de hermosa corriente"
+      ],
+      "evidencia": "'Élato, que habitaba en la excelsa Pédaso, á orillas del Sátniois, de hermosa corriente'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Pédaso",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [
+        "excelsa"
+      ],
+      "evidencia": "'Élato, que habitaba en la excelsa Pédaso, á orillas del Sátniois'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Sidón",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'peplos bordados, obra de las mujeres que se llevara de Sidón el deiforme Alejandro'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Hiperea",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'ó vayas por agua á la fuente Meseida ó Hiperea'; fuente mencionada como destino de esclavitud",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Meseida",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'ó vayas por agua á la fuente Meseida ó Hiperea'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "cilicios",
+      "categoria": "pueblo",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'era rey de los cilicios'; pueblo al que pertenece el reino de Eetión en Tebas de Hipoplacia; se habla de ellos en plural como colectivo étnico",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Solimos",
+      "categoria": "pueblo",
+      "variantes": [
+        "afamados Solimos"
+      ],
+      "epitetos": [],
+      "evidencia": "'luego tuvo que luchar con los afamados Solimos [...] Marte hizo morir á Isandro en un combate con los afamados Solimos'; pueblo con el que Belerofonte combate",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Oréades",
+      "categoria": "pueblo",
+      "variantes": [],
+      "epitetos": [
+        "hijas de Júpiter"
+      ],
+      "evidencia": "'á cuyo alrededor plantaron álamos las ninfas Oréades, hijas de Júpiter, que lleva la égida'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "peplo",
+      "categoria": "objeto",
+      "variantes": [],
+      "epitetos": [
+        "mayor y más hermoso por sus bordaduras",
+        "que resplandecía como un astro"
+      ],
+      "evidencia": "El peplo es ofrecido ritualmente a Minerva: 'ponga sobre las rodillas de la deidad [...] el peplo que mayor sea'; Hécuba elige el más hermoso; Teano lo deposita en las rodillas de la diosa",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Pérgamo",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [
+        "excelsa"
+      ],
+      "evidencia": "'Paris, hijo de Príamo [...] descendía gozoso de la excelsa Pérgamo'; ya fijado como lugar, se añade epíteto 'excelsa'",
+      "confianza": "alta"
+    }
+  ]
+}

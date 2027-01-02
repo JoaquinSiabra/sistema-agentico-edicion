@@ -389,7 +389,8 @@ def extraer_canon(fragmento: str, config: dict, directorio_debug: str = ".") -> 
 
     respuesta = cliente.messages.create(
         model=MODELO,
-        max_tokens=16000,
+        # Cerca del máximo que admite el SDK sin streaming.
+        max_tokens=20000,
         system=[
             {
                 "type": "text",

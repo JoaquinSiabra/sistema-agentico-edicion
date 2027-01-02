@@ -1,0 +1,1742 @@
+{
+  "tipo_documental": "Narración épica en tercera persona con numeración de versos",
+  "personajes": [
+    "Diomedes",
+    "Minerva",
+    "Fegeo",
+    "Ideo",
+    "Dares",
+    "Vulcano",
+    "Marte",
+    "Agamenón",
+    "Odio",
+    "Idomeneo",
+    "Festo",
+    "Menelao",
+    "Escamandrio",
+    "Diana",
+    "Meriones",
+    "Fereclo",
+    "Alejandro",
+    "Meges",
+    "Pedeo",
+    "Antenor",
+    "Teano",
+    "Eurípilo",
+    "Hipsenor",
+    "Dolopión",
+    "Pándaro",
+    "Eneas",
+    "Esténelo",
+    "Apolo",
+    "Venus",
+    "Iris",
+    "Dione",
+    "Juno",
+    "Júpiter",
+    "Sarpedón",
+    "Tlepólemo",
+    "Hércules",
+    "Laomedonte",
+    "Ulises",
+    "Héctor",
+    "Ayax Telamonio",
+    "Antíloco",
+    "Néstor",
+    "Pilémenes",
+    "Midón Atimníada",
+    "Belona",
+    "Discordia",
+    "Latona",
+    "Peón",
+    "Hebe",
+    "Aquiles",
+    "Esténtor",
+    "Perifante",
+    "Deicoonte Pergásida",
+    "Cretón",
+    "Orsíloco",
+    "Diocles",
+    "Anfio",
+    "Pelagonte",
+    "Marte",
+    "Acamante",
+    "Saturno",
+    "Gorgona",
+    "Eribea",
+    "Mercurio",
+    "Efialtes",
+    "Oto",
+    "Aloeo",
+    "Plutón",
+    "Anquises",
+    "Ganimedes",
+    "Tros",
+    "Príamo",
+    "Egialea",
+    "Adrasto",
+    "Teutrante",
+    "Orestes",
+    "Treco",
+    "Enomao",
+    "Heleno Enópida",
+    "Oresbio",
+    "Cérano",
+    "Alástor",
+    "Cromio",
+    "Alcandro",
+    "Halio",
+    "Noemón",
+    "Prítanis",
+    "Menestes",
+    "Anquíalo",
+    "Selago",
+    "Ascálafo",
+    "Terror",
+    "Fuerza",
+    "Persecución"
+  ],
+  "lugares": [
+    "Olimpo",
+    "Troya",
+    "Escamandro",
+    "Licia",
+    "Ptía",
+    "Pilos",
+    "Pérgamo",
+    "Orco",
+    "Janto",
+    "Símois",
+    "Tebas",
+    "Hila",
+    "lago Cefisis",
+    "Feras",
+    "Alfeo",
+    "Océano"
+  ],
+  "organizaciones": [
+    "licios",
+    "teucros",
+    "aqueos",
+    "argivos",
+    "dánaos",
+    "tracios",
+    "paflagones",
+    "etolos",
+    "beocios"
+  ],
+  "objetos": [
+    "égida",
+    "cetro",
+    "casco",
+    "escudo",
+    "lanza",
+    "arco",
+    "flecha",
+    "loriga",
+    "carro",
+    "corceles",
+    "brida",
+    "látigo",
+    "espada",
+    "peplo"
+  ],
+  "hechos_canonicos": [
+    {
+      "hecho": "Palas Minerva infundió a Diomedes valor y audacia para que brillara entre todos los argivos, e hizo salir de su casco y escudo una llama incesante parecida a una estrella de otoño.",
+      "momento_canonico": "al inicio del fragmento, verso 1",
+      "frases": [
+        3,
+        3
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Minerva llevó a Diomedes al centro de la batalla donde era mayor el número de guerreros.",
+      "momento_canonico": "al inicio del fragmento, verso 1",
+      "frases": [
+        4,
+        4
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Dares era un varón rico e irreprensible en Troya, sacerdote de Vulcano, y tenía dos hijos llamados Fegeo e Ideo.",
+      "momento_canonico": "al inicio del fragmento, verso 9",
+      "frases": [
+        5,
+        5
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Fegeo e Ideo iban en un mismo carro y se separaron de los suyos para enfrentarse a Diomedes, quien los esperó desde tierra y en pie.",
+      "momento_canonico": "verso 9",
+      "frases": [
+        6,
+        6
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Fegeo tiró primero su lanza, que pasó por encima del hombro izquierdo de Diomedes sin herirle; Diomedes arrojó la suya y se la clavó a Fegeo en el pecho entre las tetillas, derribándole.",
+      "momento_canonico": "verso 9",
+      "frases": [
+        7,
+        7
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Ideo saltó al suelo abandonando el carro sin atreverse a defender el cadáver de su hermano; Vulcano le salvó envolviéndole en densa nube para que el anciano padre no se afligiera.",
+      "momento_canonico": "verso 9",
+      "frases": [
+        8,
+        8
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes se apoderó de los corceles de Fegeo e Ideo y los entregó a sus compañeros para llevarlos a las naves.",
+      "momento_canonico": "verso 9",
+      "frases": [
+        9,
+        9
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Minerva tomó por la mano al furibundo Marte y le habló para que ambos se retiraran y dejaran pelear solos a teucros y aqueos.",
+      "momento_canonico": "verso 31",
+      "frases": [
+        11,
+        13
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Minerva sacó a Marte de la liza y le hizo sentar en la herbosa ribera del Escamandro.",
+      "momento_canonico": "verso 35",
+      "frases": [
+        14,
+        14
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Los dánaos pusieron en fuga a los teucros y cada uno de sus caudillos mató a un hombre.",
+      "momento_canonico": "verso 35",
+      "frases": [
+        15,
+        15
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Agamenón derribó del carro al corpulento Odio, caudillo de los halizones, envasándole la pica en la espalda entre los hombros al volverse para huir, y la punta salió por el pecho.",
+      "momento_canonico": "verso 38",
+      "frases": [
+        16,
+        17
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Idomeneo mató a Festo, hijo de Boro el meonio, venido de la fértil Tarne, introduciéndole la lanza en el hombro derecho cuando subía al carro.",
+      "momento_canonico": "verso 43",
+      "frases": [
+        18,
+        18
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Menelao mató con la aguda pica a Escamandrio, hijo de Estrofio, ejercitado en la caza, dándole un picazo en la espalda entre los hombros que le atravesó el pecho.",
+      "momento_canonico": "verso 49",
+      "frases": [
+        19,
+        22
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diana había enseñado a Escamandrio a tirar a cuantas fieras crían las selvas de los montes.",
+      "momento_canonico": "verso 49",
+      "frases": [
+        20,
+        20
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Meriones mató a Fereclo, hijo de Tectón Harmónida, hábil artesano muy caro a Minerva, hundiéndole la pica en la nalga derecha y saliendo la punta al otro lado.",
+      "momento_canonico": "verso 59",
+      "frases": [
+        23,
+        26
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Fereclo, sin conocer los oráculos de los dioses, construyó las naves de Alejandro, que fueron causa primera de todas las desgracias y un mal para los teucros.",
+      "momento_canonico": "verso 59",
+      "frases": [
+        24,
+        24
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Meges mató a Pedeo, hijo bastardo de Antenor, clavándole la lanza en la nuca; el hierro cortó la lengua y asomó por los dientes.",
+      "momento_canonico": "verso 69",
+      "frases": [
+        27,
+        29
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Teano, la divina, crió a Pedeo con igual solicitud que a sus propios hijos para complacer a su esposo Antenor.",
+      "momento_canonico": "verso 69",
+      "frases": [
+        27,
+        27
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Eurípilo mató al divino Hipsenor, hijo del animoso Dolopión, sacerdote de Escamandro, cercenándole de un tajo en el hombro el robusto brazo.",
+      "momento_canonico": "verso 76",
+      "frases": [
+        30,
+        32
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Hipsenor era sacerdote de Escamandro y el pueblo le veneraba como a un dios.",
+      "momento_canonico": "verso 76",
+      "frases": [
+        30,
+        30
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes andaba furioso por la llanura como un torrente que derriba puentes y destruye los campos, y las densas falanges teucras no se atrevían a resistirle.",
+      "momento_canonico": "verso 84",
+      "frases": [
+        34,
+        35
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "El hijo de Licaón (Pándaro) vio a Diomedes correr furioso y le hirió con una flecha en el hombro derecho por el hueco de la loriga.",
+      "momento_canonico": "verso 95",
+      "frases": [
+        36,
+        37
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Pándaro se jactó de haber herido al más fuerte de los aqueos y atribuyó su decisión de venir a la Licia a la inspiración de Apolo.",
+      "momento_canonico": "verso 102",
+      "frases": [
+        39,
+        40
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Pándaro"
+      }
+    },
+    {
+      "hecho": "La flecha de Pándaro no postró a Diomedes; éste retrocedió hasta el carro y pidió a Esténelo que le arrancara la flecha del hombro.",
+      "momento_canonico": "verso 106",
+      "frases": [
+        42,
+        43
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Esténelo saltó a tierra y sacó del hombro de Diomedes la aguda flecha; la sangre salía a borbotones contra las mallas de la loriga.",
+      "momento_canonico": "verso 111",
+      "frases": [
+        45,
+        45
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes rogó a Minerva que le concediera matar al que le hirió y se gloriaba de haberle enviado a la muerte.",
+      "momento_canonico": "verso 115",
+      "frases": [
+        47,
+        49
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Diomedes"
+      }
+    },
+    {
+      "hecho": "Minerva oyó el ruego de Diomedes, agilitó sus miembros especialmente pies y manos, y se puso a su lado.",
+      "momento_canonico": "verso 121",
+      "frases": [
+        51,
+        51
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Minerva dijo a Diomedes que había infundido en su pecho el paterno valor de Tideo y apartado la niebla de sus ojos para que conociera a dioses y hombres en batalla.",
+      "momento_canonico": "verso 124",
+      "frases": [
+        52,
+        52
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Minerva"
+      }
+    },
+    {
+      "hecho": "Minerva ordenó a Diomedes que no combatiera con inmortales, salvo con Venus, hija de Jove, a quien debía herir con el bronce si se presentaba en la lid.",
+      "momento_canonico": "verso 124",
+      "frases": [
+        53,
+        53
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Minerva"
+      }
+    },
+    {
+      "hecho": "Diomedes volvió a mezclarse con los combatientes delanteros con el triple de brío que antes.",
+      "momento_canonico": "verso 133",
+      "frases": [
+        55,
+        56
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes mató a Astinoo hundiéndole la lanza en el pecho y a Hipirón separándole el hombro del cuello y la espalda de un tajo de espada.",
+      "momento_canonico": "verso 144",
+      "frases": [
+        57,
+        58
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes mató a Abante y Poliido, hijos del anciano intérprete de sueños Euridamante, y les despojó de las armas.",
+      "momento_canonico": "verso 144",
+      "frases": [
+        59,
+        59
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes mató a Janto y Toón, hijos de Fénope, quien los había tenido en la vejez y no tenía otro hijo heredero; causó llanto al anciano y más tarde los parientes se repartieron la herencia.",
+      "momento_canonico": "verso 144",
+      "frases": [
+        60,
+        60
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes alcanzó a Equemón y Cromio, hijos de Príamo, que iban en el mismo carro, los derribó violentamente, les quitó la armadura y entregó los corceles a sus camaradas.",
+      "momento_canonico": "verso 159",
+      "frases": [
+        61,
+        62
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Eneas advirtió que Diomedes destruía las hileras de los teucros y fue en busca de Pándaro por la liza.",
+      "momento_canonico": "verso 166",
+      "frases": [
+        63,
+        64
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Eneas pidió a Pándaro que disparara una flecha contra Diomedes, advirtiendo que podría ser un dios airado con los teucros.",
+      "momento_canonico": "verso 171",
+      "frases": [
+        65,
+        69
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Eneas"
+      }
+    },
+    {
+      "hecho": "Pándaro reconoció el escudo y casco de Diomedes pero no pudo asegurar si era un dios.",
+      "momento_canonico": "verso 179",
+      "frases": [
+        71,
+        71
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Pándaro"
+      }
+    },
+    {
+      "hecho": "Pándaro afirmó haber disparado una saeta que hirió a Diomedes en el hombro derecho por el hueco de la loriga, creyendo enviarlo a Plutón, pero sin matarle.",
+      "momento_canonico": "verso 179",
+      "frases": [
+        73,
+        73
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Pándaro"
+      }
+    },
+    {
+      "hecho": "Pándaro afirmó que en el palacio de Licaón quedaron once carros hermosos y sólidos con sus respectivos pares de caballos, y que vino a pie a Ilión confiando en el arco.",
+      "momento_canonico": "verso 179",
+      "frases": [
+        74,
+        76
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Pándaro"
+      }
+    },
+    {
+      "hecho": "Pándaro afirmó haber disparado el arco contra el Atrida y el hijo de Tideo, causando heridas a ambos, pero solo consiguió excitarlos más.",
+      "momento_canonico": "verso 179",
+      "frases": [
+        77,
+        77
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Pándaro"
+      }
+    },
+    {
+      "hecho": "Pándaro afirmó haber venido a Ilión para complacer al divino Héctor y prometió romper y arrojar al fuego el arco si lograba regresar a su patria.",
+      "momento_canonico": "verso 179",
+      "frases": [
+        78,
+        79
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Pándaro"
+      }
+    },
+    {
+      "hecho": "Eneas propuso a Pándaro subir a su carro para acometer juntos a Diomedes, describiéndole los corceles de Tros como capaces de perseguir y huir con igual ligereza.",
+      "momento_canonico": "verso 217",
+      "frases": [
+        80,
+        83
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Eneas"
+      }
+    },
+    {
+      "hecho": "Pándaro propuso que Eneas guiara los corceles, pues tirarían mejor obedeciendo al auriga al que estaban acostumbrados, mientras él esperaría la acometida de Diomedes con la lanza.",
+      "momento_canonico": "verso 229",
+      "frases": [
+        84,
+        87
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Pándaro"
+      }
+    },
+    {
+      "hecho": "Eneas y Pándaro subieron al carro y guiaron los corceles hacia Diomedes.",
+      "momento_canonico": "verso 239",
+      "frases": [
+        88,
+        88
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Esténelo advirtió a Diomedes que Pándaro era hábil arquero e hijo de Licaón, y que Eneas se gloriaba de ser hijo de Anquises y Venus, instándole a retirarse.",
+      "momento_canonico": "verso 243",
+      "frases": [
+        90,
+        92
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Esténelo"
+      }
+    },
+    {
+      "hecho": "Diomedes rechazó huir, afirmó que sus fuerzas seguían sin menoscabo y que Minerva no le dejaba temblar; ordenó a Esténelo que si mataba a ambos tomara los corceles de Eneas.",
+      "momento_canonico": "verso 251",
+      "frases": [
+        93,
+        100
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Diomedes"
+      }
+    },
+    {
+      "hecho": "Diomedes afirmó que los corceles de Eneas pertenecían a la raza que Júpiter dio a Tros en pago de su hijo Ganimedes, y que Anquises adquirió caballos de esa raza a hurto sin que Laomedonte lo advirtiera, de los cuales nacieron seis, criando cuatro y dando dos a Eneas.",
+      "momento_canonico": "verso 251",
+      "frases": [
+        98,
+        99
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Diomedes"
+      }
+    },
+    {
+      "hecho": "Pándaro lanzó su gran lanza contra el escudo de Diomedes; la punta broncínea atravesó la rodela y llegó muy cerca de la loriga.",
+      "momento_canonico": "verso 280",
+      "frases": [
+        106,
+        106
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Pándaro afirmó que había atravesado el ijar de Diomedes y que éste no resistiría largo tiempo.",
+      "momento_canonico": "verso 284",
+      "frases": [
+        108,
+        109
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Pándaro"
+      }
+    },
+    {
+      "hecho": "Diomedes arrojó la lanza dirigida por Minerva a la nariz de Pándaro junto al ojo, atravesándole los blancos dientes y cortando la punta de la lengua, que apareció por debajo de la barba.",
+      "momento_canonico": "verso 286",
+      "frases": [
+        111,
+        111
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Pándaro cayó del carro, sus armas resonaron y allí acabaron su vida y su valor.",
+      "momento_canonico": "verso 290",
+      "frases": [
+        112,
+        112
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Eneas saltó del carro con escudo y lanza para defender el cadáver de Pándaro como un león.",
+      "momento_canonico": "verso 297",
+      "frases": [
+        113,
+        113
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes cogió una gran piedra que dos hombres actuales no podrían llevar e hirió a Eneas en la articulación del isquion con el fémur, rompiendo la cótila y desgarrando tendones y piel.",
+      "momento_canonico": "verso 297",
+      "frases": [
+        114,
+        115
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Venus, hija de Júpiter y madre de Eneas concebido de Anquises, tendió sus brazos al hijo y le cubrió con un doblez de su manto para defenderle de los tiros.",
+      "momento_canonico": "verso 311",
+      "frases": [
+        116,
+        117
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Mientras Venus sacaba a Eneas de la liza, Esténelo sujetó los caballos de Diomedes, tomó los corceles de Eneas y los entregó a Deípilo para que los llevara a las naves.",
+      "momento_canonico": "verso 318",
+      "frases": [
+        118,
+        119
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes persiguió a Venus sabiendo que era una deidad débil, no de las que imperan en el combate como Minerva o Belona.",
+      "momento_canonico": "verso 318",
+      "frases": [
+        120,
+        120
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes alcanzó a Venus y con la afilada pica rasguñó la tierna mano de la diosa, atravesando el peplo divino obra de las Gracias y rompiendo la piel de la palma.",
+      "momento_canonico": "verso 318",
+      "frases": [
+        121,
+        121
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "De la herida de Venus brotó icor, no sangre, pues los dioses bienaventurados no comen pan ni beben vino negro y por eso carecen de sangre y son inmortales.",
+      "momento_canonico": "verso 318",
+      "frases": [
+        122,
+        122
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Venus, dando una gran voz, apartó a Eneas, que Febo Apolo recibió en sus brazos y envolvió en espesa nube.",
+      "momento_canonico": "verso 318",
+      "frases": [
+        123,
+        123
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes dijo a Venus que se retirara del combate y que si intervenía en la batalla le daría horror la guerra aunque estuviese a gran distancia.",
+      "momento_canonico": "verso 348",
+      "frases": [
+        125,
+        127
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Diomedes"
+      }
+    },
+    {
+      "hecho": "Iris, asiendo a Venus por la mano, la sacó del tumulto; encontró al furibundo Marte sentado a la izquierda de la batalla con la lanza y los caballos envueltos en una nube.",
+      "momento_canonico": "tras las palabras de Diomedes a Venus",
+      "frases": [
+        129,
+        129
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Venus pidió a Marte sus corceles para poder volver al Olimpo, afirmando que la había herido un hombre, el Tidida, capaz de pelear con el padre Júpiter.",
+      "momento_canonico": "verso 359",
+      "frases": [
+        132,
+        134
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Venus"
+      }
+    },
+    {
+      "hecho": "Marte cedió a Venus los corceles de áureas bridas; Iris tomó las riendas y guió el carro hasta el Olimpo.",
+      "momento_canonico": "verso 359",
+      "frases": [
+        135,
+        137
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Venus se refugió en el regazo de su madre Dione.",
+      "momento_canonico": "verso 359",
+      "frases": [
+        138,
+        138
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Venus afirmó que Diomedes la hirió porque ella sacaba de la liza a su hijo Eneas, y que los dánaos se atrevían a combatir con los inmortales.",
+      "momento_canonico": "verso 375",
+      "frases": [
+        140,
+        141
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Venus"
+      }
+    },
+    {
+      "hecho": "Dione consoló a Venus recordándole que muchos dioses del Olimpo habían tolerado ofensas de los hombres.",
+      "momento_canonico": "verso 381",
+      "frases": [
+        142,
+        142
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Dione"
+      }
+    },
+    {
+      "hecho": "Dione relató que Marte estuvo trece meses atado con fuertes cadenas en una cárcel de bronce por Oto y Efialtes, hijos de Aloeo, y que Eribea lo comunicó a Mercurio, quien sacó furtivamente a Marte casi exánime.",
+      "momento_canonico": "verso 381",
+      "frases": [
+        143,
+        143
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Dione"
+      }
+    },
+    {
+      "hecho": "Dione relató que el vigoroso hijo de Anfitrión (Hércules) hirió a Juno en el pecho diestro con trifurcada flecha causándole vehementísimo dolor.",
+      "momento_canonico": "verso 381",
+      "frases": [
+        144,
+        144
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Dione"
+      }
+    },
+    {
+      "hecho": "Dione relató que el hijo de Júpiter que lleva la égida disparó a Plutón una veloz saeta en la puerta del infierno, y que Peón le curó con drogas calmantes en el palacio de Júpiter.",
+      "momento_canonico": "verso 381",
+      "frases": [
+        145,
+        145
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Dione"
+      }
+    },
+    {
+      "hecho": "Dione afirmó que Minerva excitó a Diomedes contra Venus, y que quien lucha con los inmortales no llega a viejo ni es recibido por sus hijos de vuelta del combate.",
+      "momento_canonico": "verso 381",
+      "frases": [
+        149,
+        152
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Dione"
+      }
+    },
+    {
+      "hecho": "Dione advirtió que la prudente Egialea, hija de Adrasto y esposa de Diomedes, podría despertar con su llanto a los domésticos por la soledad de su esposo.",
+      "momento_canonico": "verso 381",
+      "frases": [
+        153,
+        153
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Dione"
+      }
+    },
+    {
+      "hecho": "Dione restañó el icor de Venus con ambas manos; curóse la herida y los dolores se calmaron.",
+      "momento_canonico": "verso 416",
+      "frases": [
+        154,
+        154
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Minerva y Juno intentaron zaherir a Jove Saturnio con mordaces palabras; Minerva sugirió irónicamente que Ciprina quiso persuadir a una aquea a que se fuera con los troyanos y se rasguñó la mano con un broche de oro.",
+      "momento_canonico": "verso 421",
+      "frases": [
+        155,
+        158
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Minerva"
+      }
+    },
+    {
+      "hecho": "Júpiter sonrió y dijo a Venus que a ella no le estaban asignadas las acciones bélicas, que debía dedicarse a los trabajos del himeneo y que Marte y Minerva cuidarían de la guerra.",
+      "momento_canonico": "verso 428",
+      "frases": [
+        160,
+        161
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Júpiter"
+      }
+    },
+    {
+      "hecho": "Diomedes cerró tres veces con Eneas para matarle y tres veces Apolo agitó el refulgente escudo protegiéndole.",
+      "momento_canonico": "verso 431",
+      "frases": [
+        163,
+        164
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Cuando Diomedes atacó por cuarta vez, Apolo le increpó ordenándole retirarse y no igualarse a las deidades.",
+      "momento_canonico": "verso 431",
+      "frases": [
+        165,
+        167
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "El Tidida retrocedió para no atraerse la cólera de Apolo; el dios sacó a Eneas del combate y le llevó al templo de la sacra Pérgamo, donde Latona y Diana le curaron y aumentaron su vigor y belleza.",
+      "momento_canonico": "verso 443",
+      "frases": [
+        169,
+        169
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Apolo formó un simulacro de Eneas con su armadura, alrededor del cual teucros y aqueos combatieron.",
+      "momento_canonico": "verso 443",
+      "frases": [
+        170,
+        170
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Febo Apolo pidió a Marte que entrara en la liza para sacar al Tidida, quien había herido primero a Ciprina y luego había cerrado con el propio Apolo.",
+      "momento_canonico": "verso 455",
+      "frases": [
+        172,
+        174
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Apolo"
+      }
+    },
+    {
+      "hecho": "Marte tomó la figura del ágil Acamante, caudillo de los tracios, y enardeció a los troyanos y a los hijos de Príamo.",
+      "momento_canonico": "verso 460",
+      "frases": [
+        176,
+        176
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Marte, disfrazado de Acamante, dijo a los hijos de Príamo que Eneas, hijo del magnánimo Anquises, yacía en tierra y les exhortó a sacarlo del tumulto.",
+      "momento_canonico": "verso 464",
+      "frases": [
+        177,
+        181
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Marte"
+      }
+    },
+    {
+      "hecho": "Sarpedón reprendió a Héctor por no defender la ciudad y estar parado mientras los aliados combatían; afirmó haber venido de la Licia, a orillas del voraginoso Janto, dejando esposa, hijo y riquezas.",
+      "momento_canonico": "verso 472",
+      "frases": [
+        183,
+        191
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Sarpedón"
+      }
+    },
+    {
+      "hecho": "Héctor saltó del carro al suelo sin dejar las armas, recorrió el ejército animándole a combatir y promovió una terrible pelea.",
+      "momento_canonico": "verso 493",
+      "frases": [
+        193,
+        193
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Los teucros volvieron la cara a los aqueos para embestirlos y los argivos sostuvieron apiñados la acometida sin arredrarse.",
+      "momento_canonico": "verso 493",
+      "frases": [
+        194,
+        194
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "El furibundo Marte cubrió el campo de espesa niebla para socorrer a los teucros, cumpliendo el encargo de Febo Apolo de excitar el ánimo de aquéllos cuando vio que Minerva se ausentaba.",
+      "momento_canonico": "verso 493",
+      "frases": [
+        197,
+        197
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Apolo sacó a Eneas del suntuoso templo, le infundió valor y le dejó entre sus compañeros, que se alegraron de verle vivo y sano pero no le preguntaron nada por el combate.",
+      "momento_canonico": "verso 512",
+      "frases": [
+        198,
+        198
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Los dos Ayaces, Ulises y Diomedes enardecían a los dánaos en la pelea, quienes esperaban a los teucros firmes sin pensar en la fuga.",
+      "momento_canonico": "verso 519",
+      "frases": [
+        199,
+        199
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Agamenón hirió a Deicoonte Pergásida, compañero del magnánimo Eneas, venerado por los troyanos como prole de Príamo por su arrojo, clavándole el dardo en el empeine tras atravesar el escudo.",
+      "momento_canonico": "verso 529",
+      "frases": [
+        204,
+        206
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Eneas mató a Cretón y Orsíloco, hijos mellizos de Diocles de Feras, descendiente del anchuroso Alfeo, quienes habían ido a Troya en negras naves para vengar a los Atridas.",
+      "momento_canonico": "verso 541",
+      "frases": [
+        207,
+        209
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Menelao se dirigió a primera fila para vengar a los caídos, pero Antíloco, hijo del magnánimo Néstor, le siguió temiendo que le ocurriera algo.",
+      "momento_canonico": "verso 561",
+      "frases": [
+        210,
+        211
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Antíloco se colocó al lado de Menelao; Eneas no se atrevió a esperarlos y ellos llevaron los cadáveres de Cretón y Orsíloco a sus amigos.",
+      "momento_canonico": "verso 561",
+      "frases": [
+        212,
+        212
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Menelao mató a Pilémenes, caudillo de los paflagones, envasándole la lanza junto a la clavícula.",
+      "momento_canonico": "verso 576",
+      "frases": [
+        213,
+        213
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Antíloco hirió de una pedrada en el codo al escudero Midón Atimníada, derribándole del carro y hundiéndosele la cabeza con el cuello en la arena; luego Antíloco se apoderó del carro y los corceles.",
+      "momento_canonico": "verso 576",
+      "frases": [
+        214,
+        215
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Héctor atisbó a Menelao y Antíloco en las filas, arremetió a ellos gritando con las fuertes falanges troyanas que capitaneaban Marte y Belona.",
+      "momento_canonico": "verso 590",
+      "frases": [
+        216,
+        216
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes retrocedió al ver a Héctor con Marte y gritó a los suyos que se batieran en retirada porque un dios acompañaba a Héctor.",
+      "momento_canonico": "verso 596",
+      "frases": [
+        217,
+        222
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Héctor mató a Menestes y Anquíalo, dos varones diestros que iban en el mismo carro.",
+      "momento_canonico": "verso 607",
+      "frases": [
+        224,
+        224
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Ayax Telamonio arrojó la pica reluciente a Anfio, hijo de Selago, que moraba en Peso y había ido impulsado por el hado a ayudar a Príamo; la pica se clavó en el empeine y el guerrero cayó.",
+      "momento_canonico": "verso 610",
+      "frases": [
+        225,
+        226
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Ayax Telamonio intentó despojar a Anfio de las armas pero no pudo quitarle la armadura por el diluvio de dardos teucros y tuvo que retroceder.",
+      "momento_canonico": "verso 610",
+      "frases": [
+        227,
+        228
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "El hado llevó contra Sarpedón a Tlepólemo Heraclida; Tlepólemo habló primero cuestionando el valor de Sarpedón y afirmando que desmerecía de Hércules, quien con seis naves y pocos hombres saqueó Troya por los caballos de Laomedonte.",
+      "momento_canonico": "verso 627",
+      "frases": [
+        230,
+        235
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Tlepólemo"
+      }
+    },
+    {
+      "hecho": "Sarpedón respondió que Hércules destruyó Ilión por la perfidia de Laomedonte que no quiso entregarle los caballos, y anunció que la muerte de su mano vendría a Tlepólemo.",
+      "momento_canonico": "verso 647",
+      "frases": [
+        236,
+        238
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Sarpedón"
+      }
+    },
+    {
+      "hecho": "Sarpedón hirió a Tlepólemo: la punta atravesó el cuello y las tinieblas velaron los ojos del guerrero.",
+      "momento_canonico": "verso 655",
+      "frases": [
+        241,
+        241
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Tlepólemo hirió a Sarpedón en el muslo derecho con su gran lanza; el bronce penetró hasta el hueso, pero Jove libró a su hijo de la muerte.",
+      "momento_canonico": "verso 655",
+      "frases": [
+        242,
+        242
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Los compañeros de Sarpedón le sacaron del combate con la lanza que arrastraba clavada en el muslo, pues con la prisa nadie pensó en arrancársela.",
+      "momento_canonico": "verso 663",
+      "frases": [
+        243,
+        244
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Los aqueos se llevaron del campo a Tlepólemo.",
+      "momento_canonico": "verso 668",
+      "frases": [
+        245,
+        245
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Ulises vio lo ocurrido y deliberó si perseguir al hijo de Júpiter o matar a muchos licios; el hado no le concedía matar a Sarpedón y Minerva le inspiró que acometiera a los licios.",
+      "momento_canonico": "verso 668",
+      "frases": [
+        246,
+        247
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Ulises mató a Cérano, Alástor, Cromio, Alcandro, Halio, Noemón y Prítanis, y habría matado a más licios si no lo hubiese notado Héctor, quien infundió terror a los dánaos.",
+      "momento_canonico": "verso 668",
+      "frases": [
+        248,
+        248
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Sarpedón pidió a Héctor que no le dejara ser presa de los dánaos y le socorriera, afirmando que no volvería a ver a su esposa ni al tierno infante.",
+      "momento_canonico": "verso 684",
+      "frases": [
+        250,
+        251
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Sarpedón"
+      }
+    },
+    {
+      "hecho": "Héctor pasó corriendo sin responder a Sarpedón porque ardía en deseos de rechazar a los argivos.",
+      "momento_canonico": "verso 689",
+      "frases": [
+        253,
+        253
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Los camaradas de Sarpedón le llevaron al pie de una encina consagrada a Júpiter; Pelagonte le arrancó la lanza del muslo. Sarpedón se amortiguó pero el soplo del Bóreas le reanimó.",
+      "momento_canonico": "verso 689",
+      "frases": [
+        254,
+        255
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Los argivos, al saber que Marte estaba con los teucros, ni se volvían hacia las naves ni rechazaban el ataque, sino que se batían en retirada.",
+      "momento_canonico": "verso 699",
+      "frases": [
+        256,
+        256
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Héctor y el férreo Marte mataron a Teutrante, Orestes, Treco, Enomao, Heleno Enópida y Oresbio.",
+      "momento_canonico": "verso 703",
+      "frases": [
+        257,
+        258
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Juno vio que Marte y Héctor mataban a muchos argivos y dijo a Minerva que vana sería su promesa a Menelao de que destruiría la bien murada Ilión si dejaban que Marte ejerciera sus furores.",
+      "momento_canonico": "verso 711",
+      "frases": [
+        259,
+        264
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Juno"
+      }
+    },
+    {
+      "hecho": "Juno preparó el carro con corceles de áureas bridas; Hebe puso las ruedas de bronce en el eje; el carro era de oro, bronce y plata.",
+      "momento_canonico": "verso 719",
+      "frases": [
+        266,
+        269
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Minerva dejó caer su peplo bordado, vistió la loriga de Júpiter, se puso la égida floqueada con Discordia, Fuerza, Persecución y la cabeza de la Gorgona, y se cubrió con el áureo casco de doble cimera.",
+      "momento_canonico": "verso 733",
+      "frases": [
+        270,
+        272
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Juno picó con el látigo a los bridones y las puertas del cielo se abrieron solas; las diosas atravesaron el Olimpo y encontraron al Saturnio sentado aparte en la cumbre más alta.",
+      "momento_canonico": "verso 733",
+      "frases": [
+        274,
+        275
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Juno preguntó a Júpiter si no se indignaba ante los hechos de Marte y le pidió permiso para ahuyentarle del combate causándole graves heridas.",
+      "momento_canonico": "verso 757",
+      "frases": [
+        277,
+        281
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Juno"
+      }
+    },
+    {
+      "hecho": "Júpiter respondió a Juno que aguijara contra Marte a Minerva, que era quien solía causarle más vivos dolores.",
+      "momento_canonico": "verso 764",
+      "frases": [
+        282,
+        282
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Júpiter"
+      }
+    },
+    {
+      "hecho": "Juno obedeció a Júpiter y picó a los corceles; ambas diosas llegaron a Troya y Juno paró el carro donde el Símois y el Escamandro juntan sus aguas, desunció los corceles y el Símois hizo nacer ambrosía para que pacieran.",
+      "momento_canonico": "verso 767",
+      "frases": [
+        284,
+        286
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Juno tomó el aspecto del magnánimo Esténtor, que tenía vozarrón de bronce y gritaba tanto como cincuenta hombres, y exhortó a los argivos recordando que antes, con Aquiles en las batallas, los teucros no pasaban de las puertas dardanias.",
+      "momento_canonico": "verso 778",
+      "frases": [
+        288,
+        290
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Juno"
+      }
+    },
+    {
+      "hecho": "Minerva fue en busca de Diomedes y le halló junto a su carro refrescando la herida que Pándaro con una flecha le causara; el sudor le molestaba debajo de la abrazadera del escudo.",
+      "momento_canonico": "verso 792",
+      "frases": [
+        292,
+        293
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Minerva reprochó a Diomedes que poco se parecía a su padre Tideo, que era de pequeña estatura pero belicoso y vencía con espíritu valeroso a los cadmeos en toda clase de luchas.",
+      "momento_canonico": "verso 800",
+      "frases": [
+        295,
+        301
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Minerva"
+      }
+    },
+    {
+      "hecho": "Diomedes respondió a Minerva que la reconocía, que no le dominaba el terror sino que recordaba sus órdenes de no combatir con los dioses salvo con Venus, y que retrocedía porque comprendía que Marte imperaba en la batalla.",
+      "momento_canonico": "verso 814",
+      "frases": [
+        302,
+        306
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Diomedes"
+      }
+    },
+    {
+      "hecho": "Minerva dijo a Diomedes que no temiera a Marte ni a ningún inmortal, que ella le ayudaría; le ordenó enderezar los caballos hacia Marte y herirle de cerca, indicando que Marte había prometido combatir contra los teucros en favor de los argivos pero estaba con aquéllos.",
+      "momento_canonico": "verso 825",
+      "frases": [
+        307,
+        309
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Minerva"
+      }
+    },
+    {
+      "hecho": "Minerva asió de la mano a Esténelo, que saltó del carro; la diosa subió al lado de Diomedes y el eje de encina recrujió por el peso de una diosa terrible y un varón fortísimo.",
+      "momento_canonico": "verso 835",
+      "frases": [
+        310,
+        311
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Minerva guió los caballos hacia Marte, quien mataba al gigantesco Perifante, hijo de Oquesio y el más valiente de los etolos.",
+      "momento_canonico": "verso 835",
+      "frases": [
+        312,
+        313
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Minerva se puso el casco de Plutón para que Marte no la conociera.",
+      "momento_canonico": "verso 835",
+      "frases": [
+        314,
+        314
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Marte dirigió la broncínea lanza hacia Diomedes por cima del yugo y las riendas, pero Minerva la cogió y la alejó del carro haciendo que el golpe fuera en vano.",
+      "momento_canonico": "verso 846",
+      "frases": [
+        316,
+        316
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes atacó a Marte con la broncínea pica, y Minerva apuntándola a la ijada del dios le hirió y desgarró el hermoso cutis; Marte bramó como gritarían nueve o diez mil hombres.",
+      "momento_canonico": "verso 846",
+      "frases": [
+        317,
+        319
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Marte herido se dirigió al Olimpo, se sentó al lado de Júpiter y mostró la sangre inmortal que manaba de la herida.",
+      "momento_canonico": "verso 864",
+      "frases": [
+        321,
+        321
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Marte se quejó a Júpiter de que su hija loca (Minerva) había movido a Diomedes a combatir con los inmortales, que primero hirió a Ciprina y luego arremetió contra él.",
+      "momento_canonico": "verso 872",
+      "frases": [
+        322,
+        327
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Marte"
+      }
+    },
+    {
+      "hecho": "Júpiter respondió a Marte con torva faz que le era más odioso que ningún otro dios por gustarle siempre riñas y peleas; afirmó que lo ocurrido se debía a los consejos de su madre Juno.",
+      "momento_canonico": "verso 888",
+      "frases": [
+        328,
+        331
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Júpiter"
+      }
+    },
+    {
+      "hecho": "Júpiter mandó a Peón que curara a Marte; éste le sanó aplicándole drogas calmantes, pues nada mortal había en él; Hebe le lavó y puso magníficas vestiduras y Marte se sentó al lado de Júpiter.",
+      "momento_canonico": "verso 899",
+      "frases": [
+        334,
+        337
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Juno y Minerva regresaron al palacio del gran Júpiter cuando hubieron conseguido que Marte dejara de matar hombres.",
+      "momento_canonico": "verso 907",
+      "frases": [
+        338,
+        338
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    }
+  ]
+}

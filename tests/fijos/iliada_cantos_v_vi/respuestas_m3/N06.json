@@ -1,0 +1,1079 @@
+{
+  "id": "N06",
+  "pasaje": "Eneas subió á su carro y se alejó del Atrida al galope de los corceles de Tros, los mismos que le había dado Anquises.",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 5,
+    "char": 30331,
+    "hechos": [
+      {
+        "id": 10005,
+        "orden_fragmento": 1,
+        "hecho": "Crises suplicó a todos los aqueos, y particularmente a los dos Atridas, que pusieran en libertad a su hija y recibieran el rescate, venerando a Apolo.",
+        "momento_canonico": "en la súplica de Crises ante los aqueos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 18,
+        "char_inicio": 876,
+        "char_fin": 1145,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10049,
+        "orden_fragmento": 1,
+        "hecho": "El hijo de Peleo se fue hacia sus tiendas y bien proporcionados bajeles con Patroclo y otros amigos.",
+        "momento_canonico": "al disolverse la junta",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Tros"
+        ],
+        "puesto": 28,
+        "char_inicio": 16072,
+        "char_fin": 16176,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10052,
+        "orden_fragmento": 1,
+        "hecho": "Agamenón ordenó a sus heraldos Taltibio y Euríbates que fueran a la tienda de Aquiles y trajeran a Briseida, amenazando con ir él mismo con otros si no se la daban.",
+        "momento_canonico": "mientras el ejército se ocupaba de la purificación",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Tros"
+        ],
+        "puesto": 17,
+        "char_inicio": 16784,
+        "char_fin": 17110,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20084,
+        "orden_fragmento": 2,
+        "hecho": "Eneas, valiente hijo de Anquises y la divina Venus, era caudillo de los dardanios; compartían el mando con él Arquéloco y Acamante, hijos de Antenor.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Anquises",
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 5,
+        "char_inicio": 42419,
+        "char_fin": 42693,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30013,
+        "orden_fragmento": 3,
+        "hecho": "Aqueos y teucros se gozaron con la esperanza de que iba a terminar la guerra; detuvieron los corceles, bajaron de los carros y dejaron la armadura en el suelo.",
+        "momento_canonico": "tras el discurso de Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 37,
+        "char_inicio": 5891,
+        "char_fin": 6287,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30036,
+        "orden_fragmento": 3,
+        "hecho": "Príamo mandó enganchar los caballos, subió al carro con Antenor y guiaron los corceles hacia la llanura por las puertas Esceas.",
+        "momento_canonico": "tras la invitación del heraldo Ideo a Príamo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 23,
+        "char_inicio": 13509,
+        "char_fin": 13782,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30044,
+        "orden_fragmento": 3,
+        "hecho": "Príamo colocó los corderos en el carro, subió con Antenor y volvieron a Ilión.",
+        "momento_canonico": "tras el discurso de Príamo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 39,
+        "char_inicio": 16003,
+        "char_fin": 16193,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40034,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón dejó sus caballos y carro al cuidado de Eurimedonte, hijo de Ptolomeo Piraída, y recorrió a pie las filas animando a los guerreros.",
+        "momento_canonico": "al iniciar Agamenón la revista de tropas",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 60,
+        "char_inicio": 11359,
+        "char_fin": 11955,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40035,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a los cretenses armándose con Idomeneo en las primeras filas y a Meriones enardeciendo a las últimas falanges.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 57,
+        "char_inicio": 12827,
+        "char_fin": 13080,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40036,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón afirmó a Idomeneo que lo honra de modo especial entre los dánaos en la guerra y en el banquete, y que tiene siempre la copa llena como él.",
+        "momento_canonico": "en el discurso de Agamenón a Idomeneo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 56,
+        "char_inicio": 13165,
+        "char_fin": 13516,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40037,
+        "orden_fragmento": 4,
+        "hecho": "Idomeneo prometió ser fiel aliado de Agamenón y pidió que se exhortara a los demás aqueos a pelear cuanto antes contra los teucros por haber roto los pactos.",
+        "momento_canonico": "en la respuesta de Idomeneo a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Idomeneo",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 55,
+        "char_inicio": 13582,
+        "char_fin": 13955,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40038,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a los dos Ayaces armándose, seguidos por una densa nube de infantes.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 53,
+        "char_inicio": 14024,
+        "char_fin": 14520,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40039,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a Néstor ordenando a sus hombres junto con Pelagonte, Alástor, Cromio, Hemón y Biante.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 52,
+        "char_inicio": 14993,
+        "char_fin": 15180,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40041,
+        "orden_fragmento": 4,
+        "hecho": "Néstor afirmó que él mismo quiso ser como cuando mató al divino Ereutalión, pero que la vejez le había llegado y su misión era acompañar y aconsejar desde los carros.",
+        "momento_canonico": "en la respuesta de Néstor a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 41,
+        "char_inicio": 16321,
+        "char_fin": 16797,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40042,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a Menesteo, hijo de Peteo, entre los atenienses, y cerca de ellos a Ulises con las huestes de los cefalenios.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 50,
+        "char_inicio": 16861,
+        "char_fin": 17323,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40044,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón increpó a Menesteo y Ulises acusándoles de ser medrosos y de abstenerse de pelear esperando que otros tomaran la ofensiva, recordándoles que siempre son los primeros en los banquetes.",
+        "momento_canonico": "en la increpación de Agamenón a Menesteo y Ulises",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Tros"
+        ],
+        "puesto": 11,
+        "char_inicio": 17390,
+        "char_fin": 17885,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40045,
+        "orden_fragmento": 4,
+        "hecho": "Ulises se encaró con Agamenón y negó ser remiso en el combate, afirmando que el padre de Telémaco penetraría en las primeras filas enemigas.",
+        "momento_canonico": "en la respuesta de Ulises a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Ulises",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 45,
+        "char_inicio": 17885,
+        "char_fin": 18285,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40046,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón, al ver que Ulises se irritaba, se sonrió y se retractó, afirmando no haber querido reprenderle ni darle órdenes.",
+        "momento_canonico": "tras la réplica de Ulises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 43,
+        "char_inicio": 18285,
+        "char_fin": 18755,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40047,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a Diomedes, hijo de Tideo, de pie entre los corceles y los carros, junto a Esténelo, hijo de Capaneo.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "lexica"
+        ],
+        "puesto": 15,
+        "char_inicio": 18808,
+        "char_fin": 18939,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40048,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón reprendió a Diomedes acusándole de temblar, y comparó su actitud desfavorablemente con la de su padre Tideo, que siempre se adelantaba a pelear.",
+        "momento_canonico": "en la increpación de Agamenón a Diomedes",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 40,
+        "char_inicio": 18939,
+        "char_fin": 19377,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40049,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón narra que Tideo estuvo en Micenas como huésped junto con Polínice para reclutar tropas para atacar Tebas.",
+        "momento_canonico": "en la increpación de Agamenón a Diomedes",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 38,
+        "char_inicio": 19377,
+        "char_fin": 19535,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40050,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón afirma que los ciudadanos de Micenas querían dar auxiliares a Tideo y Polínice, pero Júpiter los disuadió con funestas señales.",
+        "momento_canonico": "en la increpación de Agamenón a Diomedes",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 35,
+        "char_inicio": 19535,
+        "char_fin": 19736,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40051,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón narra que Tideo fue enviado como embajador a Tebas, donde encontró a muchos cadmeos reunidos en banquete en el palacio de Eteocles, los desafió y venció en toda clase de luchas, protegido por Minerva.",
+        "momento_canonico": "en la increpación de Agamenón a Diomedes",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 33,
+        "char_inicio": 19736,
+        "char_fin": 20170,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40052,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón narra que los cadmeos pusieron una emboscada de cincuenta jóvenes a Tideo al marcharse, al mando de Meón Hemónida y Polifonte, y que Tideo los mató a todos menos a Meón, a quien permitió volver.",
+        "momento_canonico": "en la increpación de Agamenón a Diomedes",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 31,
+        "char_inicio": 20170,
+        "char_fin": 20518,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40053,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón afirma que Diomedes es inferior a Tideo en el combate aunque superior en las juntas.",
+        "momento_canonico": "al final de la increpación de Agamenón a Diomedes",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 29,
+        "char_inicio": 20518,
+        "char_fin": 20619,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40055,
+        "orden_fragmento": 4,
+        "hecho": "Esténelo, hijo de Capaneo, replicó a Agamenón afirmando que él y Diomedes son más valientes que sus padres, pues tomaron Tebas de siete puertas con ejército menor, confiando en Júpiter.",
+        "momento_canonico": "en la réplica de Esténelo a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Esténelo",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 27,
+        "char_inicio": 20775,
+        "char_fin": 21222,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40056,
+        "orden_fragmento": 4,
+        "hecho": "Diomedes ordenó a Esténelo que callara y obedeciese, y aceptó que Agamenón animara a los aqueos antes del combate.",
+        "momento_canonico": "en la respuesta de Diomedes a Esténelo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 25,
+        "char_inicio": 21222,
+        "char_fin": 21619,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40073,
+        "orden_fragmento": 4,
+        "hecho": "El caudillo de los tracios y el de los epeos de broncíneas lorigas cayeron juntos en el polvo, y a su alrededor murieron otros muchos.",
+        "momento_canonico": "tras las muertes de Diores y Píroo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Tros"
+        ],
+        "puesto": 24,
+        "char_inicio": 27942,
+        "char_fin": 28090,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50003,
+        "orden_fragmento": 5,
+        "hecho": "Fegeo e Ideo iban en un mismo carro y se separaron de los suyos para enfrentarse a Diomedes, quien los esperó desde tierra y en pie.",
+        "momento_canonico": "verso 9",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 46,
+        "char_inicio": 658,
+        "char_fin": 778,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50010,
+        "orden_fragmento": 5,
+        "hecho": "Agamenón derribó del carro al corpulento Odio, caudillo de los halizones, envasándole la pica en la espalda entre los hombros al volverse para huir, y la punta salió por el pecho.",
+        "momento_canonico": "verso 38",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 19,
+        "char_inicio": 2115,
+        "char_fin": 2379,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50011,
+        "orden_fragmento": 5,
+        "hecho": "Idomeneo mató a Festo, hijo de Boro el meonio, venido de la fértil Tarne, introduciéndole la lanza en el hombro derecho cuando subía al carro.",
+        "momento_canonico": "verso 43",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 48,
+        "char_inicio": 2379,
+        "char_fin": 2670,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50033,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes alcanzó a Equemón y Cromio, hijos de Príamo, que iban en el mismo carro, los derribó violentamente, les quitó la armadura y entregó los corceles a sus camaradas.",
+        "momento_canonico": "verso 159",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 26,
+        "char_inicio": 8504,
+        "char_fin": 8875,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50034,
+        "orden_fragmento": 5,
+        "hecho": "Eneas advirtió que Diomedes destruía las hileras de los teucros y fue en busca de Pándaro por la liza.",
+        "momento_canonico": "verso 166",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 20,
+        "char_inicio": 8875,
+        "char_fin": 9111,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50035,
+        "orden_fragmento": 5,
+        "hecho": "Eneas pidió a Pándaro que disparara una flecha contra Diomedes, advirtiendo que podría ser un dios airado con los teucros.",
+        "momento_canonico": "verso 171",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Eneas",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 21,
+        "char_inicio": 9111,
+        "char_fin": 9557,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50039,
+        "orden_fragmento": 5,
+        "hecho": "Pándaro afirmó haber disparado el arco contra el Atrida y el hijo de Tideo, causando heridas a ambos, pero solo consiguió excitarlos más.",
+        "momento_canonico": "verso 179",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Pándaro",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 22,
+        "char_inicio": 10950,
+        "char_fin": 11116,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50041,
+        "orden_fragmento": 5,
+        "hecho": "Eneas propuso a Pándaro subir a su carro para acometer juntos a Diomedes, describiéndole los corceles de Tros como capaces de perseguir y huir con igual ligereza.",
+        "momento_canonico": "verso 217",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Eneas",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas",
+          "entidad: Tros",
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 11458,
+        "char_fin": 12022,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50042,
+        "orden_fragmento": 5,
+        "hecho": "Pándaro propuso que Eneas guiara los corceles, pues tirarían mejor obedeciendo al auriga al que estaban acostumbrados, mientras él esperaría la acometida de Diomedes con la lanza.",
+        "momento_canonico": "verso 229",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Pándaro",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 10,
+        "char_inicio": 12022,
+        "char_fin": 12500,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50043,
+        "orden_fragmento": 5,
+        "hecho": "Eneas y Pándaro subieron al carro y guiaron los corceles hacia Diomedes.",
+        "momento_canonico": "verso 239",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 8,
+        "char_inicio": 12500,
+        "char_fin": 12622,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50044,
+        "orden_fragmento": 5,
+        "hecho": "Esténelo advirtió a Diomedes que Pándaro era hábil arquero e hijo de Licaón, y que Eneas se gloriaba de ser hijo de Anquises y Venus, instándole a retirarse.",
+        "momento_canonico": "verso 243",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Esténelo",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Anquises",
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 12702,
+        "char_fin": 13137,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50045,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes rechazó huir, afirmó que sus fuerzas seguían sin menoscabo y que Minerva no le dejaba temblar; ordenó a Esténelo que si mataba a ambos tomara los corceles de Eneas.",
+        "momento_canonico": "verso 251",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 13137,
+        "char_fin": 14320,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50046,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes afirmó que los corceles de Eneas pertenecían a la raza que Júpiter dio a Tros en pago de su hijo Ganimedes, y que Anquises adquirió caballos de esa raza a hurto sin que Laomedonte lo advirtiera, de los cuales nacieron seis, criando cuatro y dando dos a Eneas.",
+        "momento_canonico": "verso 251",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Anquises",
+          "entidad: Eneas",
+          "entidad: Tros",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 13544,
+        "char_fin": 14266,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50051,
+        "orden_fragmento": 5,
+        "hecho": "Eneas saltó del carro con escudo y lanza para defender el cadáver de Pándaro como un león.",
+        "momento_canonico": "verso 297",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 16,
+        "char_inicio": 15487,
+        "char_fin": 15792,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50052,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes cogió una gran piedra que dos hombres actuales no podrían llevar e hirió a Eneas en la articulación del isquion con el fémur, rompiendo la cótila y desgarrando tendones y piel.",
+        "momento_canonico": "verso 297",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 36,
+        "char_inicio": 15792,
+        "char_fin": 16167,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50053,
+        "orden_fragmento": 5,
+        "hecho": "Venus, hija de Júpiter y madre de Eneas concebido de Anquises, tendió sus brazos al hijo y le cubrió con un doblez de su manto para defenderle de los tiros.",
+        "momento_canonico": "verso 311",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Anquises",
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 4,
+        "char_inicio": 16167,
+        "char_fin": 16563,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50054,
+        "orden_fragmento": 5,
+        "hecho": "Mientras Venus sacaba a Eneas de la liza, Esténelo sujetó los caballos de Diomedes, tomó los corceles de Eneas y los entregó a Deípilo para que los llevara a las naves.",
+        "momento_canonico": "verso 318",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 16563,
+        "char_fin": 17170,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50058,
+        "orden_fragmento": 5,
+        "hecho": "Venus, dando una gran voz, apartó a Eneas, que Febo Apolo recibió en sus brazos y envolvió en espesa nube.",
+        "momento_canonico": "verso 318",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 42,
+        "char_inicio": 17801,
+        "char_fin": 18019,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50062,
+        "orden_fragmento": 5,
+        "hecho": "Marte cedió a Venus los corceles de áureas bridas; Iris tomó las riendas y guió el carro hasta el Olimpo.",
+        "momento_canonico": "verso 359",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 58,
+        "char_inicio": 19079,
+        "char_fin": 19477,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50064,
+        "orden_fragmento": 5,
+        "hecho": "Venus afirmó que Diomedes la hirió porque ella sacaba de la liza a su hijo Eneas, y que los dánaos se atrevían a combatir con los inmortales.",
+        "momento_canonico": "verso 375",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Venus",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 44,
+        "char_inicio": 19739,
+        "char_fin": 20021,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50074,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes cerró tres veces con Eneas para matarle y tres veces Apolo agitó el refulgente escudo protegiéndole.",
+        "momento_canonico": "verso 431",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 47,
+        "char_inicio": 22785,
+        "char_fin": 23121,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50076,
+        "orden_fragmento": 5,
+        "hecho": "El Tidida retrocedió para no atraerse la cólera de Apolo; el dios sacó a Eneas del combate y le llevó al templo de la sacra Pérgamo, donde Latona y Diana le curaron y aumentaron su vigor y belleza.",
+        "momento_canonico": "verso 443",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 49,
+        "char_inicio": 23431,
+        "char_fin": 23731,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50077,
+        "orden_fragmento": 5,
+        "hecho": "Apolo formó un simulacro de Eneas con su armadura, alrededor del cual teucros y aqueos combatieron.",
+        "momento_canonico": "verso 443",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 51,
+        "char_inicio": 23731,
+        "char_fin": 23950,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50080,
+        "orden_fragmento": 5,
+        "hecho": "Marte, disfrazado de Acamante, dijo a los hijos de Príamo que Eneas, hijo del magnánimo Anquises, yacía en tierra y les exhortó a sacarlo del tumulto.",
+        "momento_canonico": "verso 464",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Marte",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Anquises",
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 6,
+        "char_inicio": 24522,
+        "char_fin": 24853,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50085,
+        "orden_fragmento": 5,
+        "hecho": "Apolo sacó a Eneas del suntuoso templo, le infundió valor y le dejó entre sus compañeros, que se alegraron de verle vivo y sano pero no le preguntaron nada por el combate.",
+        "momento_canonico": "verso 512",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 54,
+        "char_inicio": 27158,
+        "char_fin": 27523,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50087,
+        "orden_fragmento": 5,
+        "hecho": "Agamenón hirió a Deicoonte Pergásida, compañero del magnánimo Eneas, venerado por los troyanos como prole de Príamo por su arrojo, clavándole el dardo en el empeine tras atravesar el escudo.",
+        "momento_canonico": "verso 529",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Eneas"
+        ],
+        "puesto": 12,
+        "char_inicio": 28279,
+        "char_fin": 28716,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50088,
+        "orden_fragmento": 5,
+        "hecho": "Eneas mató a Cretón y Orsíloco, hijos mellizos de Diocles de Feras, descendiente del anchuroso Alfeo, quienes habían ido a Troya en negras naves para vengar a los Atridas.",
+        "momento_canonico": "verso 541",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 28716,
+        "char_fin": 29589,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50090,
+        "orden_fragmento": 5,
+        "hecho": "Antíloco se colocó al lado de Menelao; Eneas no se atrevió a esperarlos y ellos llevaron los cadáveres de Cretón y Orsíloco a sus amigos.",
+        "momento_canonico": "verso 561",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "solapa",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 59,
+        "char_inicio": 29986,
+        "char_fin": 30333,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50092,
+        "orden_fragmento": 5,
+        "hecho": "Antíloco hirió de una pedrada en el codo al escudero Midón Atimníada, derribándole del carro y hundiéndosele la cabeza con el cuello en la arena; luego Antíloco se apoderó del carro y los corceles.",
+        "momento_canonico": "verso 576",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30,
+        "char_inicio": 30524,
+        "char_fin": 31061,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50095,
+        "orden_fragmento": 5,
+        "hecho": "Héctor mató a Menestes y Anquíalo, dos varones diestros que iban en el mismo carro.",
+        "momento_canonico": "verso 607",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Tros",
+          "lexica"
+        ],
+        "puesto": 13,
+        "char_inicio": 32081,
+        "char_fin": 32221,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50112,
+        "orden_fragmento": 5,
+        "hecho": "Juno preparó el carro con corceles de áureas bridas; Hebe puso las ruedas de bronce en el eje; el carro era de oro, bronce y plata.",
+        "momento_canonico": "verso 719",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 32,
+        "char_inicio": 38068,
+        "char_fin": 38668,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50117,
+        "orden_fragmento": 5,
+        "hecho": "Juno obedeció a Júpiter y picó a los corceles; ambas diosas llegaron a Troya y Juno paró el carro donde el Símois y el Escamandro juntan sus aguas, desunció los corceles y el Símois hizo nacer ambrosía para que pacieran.",
+        "momento_canonico": "verso 767",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 34,
+        "char_inicio": 40510,
+        "char_fin": 41050,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "entidad: Agamenón": 109,
+      "entidad: Anquises": 5,
+      "entidad: Eneas": 25,
+      "entidad: Tros": 7,
+      "lexica": 30
+    },
+    "hechos_omitidos": 90,
+    "pasajes": [
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 10,
+        "inicio_char": 11116,
+        "fin_char": 12232,
+        "texto": "Con mala suerte descolgué del clavo el corvo arco el día en que vine con mis teucros á la amena Ilión para complacer al divino Héctor. Si logro regresar y ver con estos ojos mi patria, á mi mujer y mi casa espaciosa y alta, córteme la cabeza un enemigo si no rompo y tiro al relumbrante fuego el arco, ya que su compañía me resulta inútil.»\n\n217 Replicóle Eneas, caudillo de los teucros: «No hables así. Las cosas no cambiarán hasta que, montados nosotros en el carro, acometamos á ese hombre y probemos la suerte de las armas. Sube á mi carro, para que veas cuáles son los corceles de Tros y cómo saben lo mismo perseguir acá y allá de la llanura que huir ligeros; ellos nos llevarán salvos á la ciudad, si Júpiter concede de nuevo la victoria á Diomedes Tidida. Ea, toma el látigo y las lustrosas riendas, y me pondré á tu lado para combatir; ó encárgate tú de pelear, y yo me cuidaré de los caballos.»\n\n229 Contestó el preclaro hijo de Licaón: «¡Eneas! Recoge tú las riendas y guía los corceles, porque tirarán mejor del carro obedeciendo al auriga á que están acostumbrados, si nos pone en fuga el hijo de Tideo.",
+        "similitud": 0.8505898892176343
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 12,
+        "inicio_char": 13137,
+        "fin_char": 14419,
+        "texto": "251 Mirándole con torva faz, le respondió el fuerte Diomedes: «No me hables de huir, pues no creo que me persuadas. Sería impropio de mí, batirme en retirada ó amedrentarme. Mis fuerzas aún siguen sin menoscabo. Desdeño subir al carro, y tal como estoy iré á encontrarlos, pues Palas Minerva no me deja temblar. Sus ágiles corceles no los llevarán lejos de aquí, si es que alguno de aquéllos puede escapar. Otra cosa voy á decir que tendrás muy presente: Si la sabia Minerva me concede la gloria de matar á entrambos, sujeta estos veloces caballos, amarrando las bridas al barandal, y apodérate de los corceles de Eneas para sacarlos de los teucros y traerlos á los aqueos de hermosas grebas; pues pertenecen á la raza de aquéllos que el longividente Júpiter dió á Tros en pago de su hijo Ganimedes, y son, por tanto, los mejores de cuantos viven debajo del sol y de la aurora. Anquises, rey de hombres, logró adquirir, á hurto, caballos de esta raza ayuntando yeguas con aquéllos sin que Laomedonte lo advirtiera; naciéronle seis en el palacio, crió cuatro en su pesebre y dió esos dos á Eneas, que pone en fuga á sus enemigos. Si los cogiéramos, alcanzaríamos gloria no pequeña.»\n\n274 Así éstos conversaban. Pronto Eneas y Pándaro, picando á los ágiles corceles, se les acercaron.",
+        "similitud": 0.8478124141693115
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 11,
+        "inicio_char": 12072,
+        "fin_char": 13310,
+        "texto": "Recoge tú las riendas y guía los corceles, porque tirarán mejor del carro obedeciendo al auriga á que están acostumbrados, si nos pone en fuga el hijo de Tideo. No sea que, no oyendo tu voz, se espanten y desboquen y no quieran sacarnos de la liza, y el hijo del magnánimo Tideo nos embista y mate y se lleve los solípedos caballos. Guía, pues, el carro y los corceles, y yo con la aguda lanza esperaré de aquél la acometida.»\n\n239 Así hablaron; y subidos en el labrado carro, guiaron animosamente los briosos corceles en derechura al hijo de Tideo. Advirtiólo Esténelo, hijo de Capaneo, y dijo á Diomedes estas aladas palabras:\n\n243 «¡Diomedes Tidida, carísimo á mi corazón! Veo que dos robustos varones, cuya fuerza es grandísima, desean combatir contigo: el uno, Pándaro, es hábil arquero y se jacta de ser hijo de Licaón; el otro, Eneas, se gloría de haber sido engendrado por el magnánimo Anquises y tener por madre á Venus. Ea, subamos al carro, retirémonos, y cesa de revolverte furioso entre los combatientes delanteros para que no pierdas la dulce vida.»\n\n251 Mirándole con torva faz, le respondió el fuerte Diomedes: «No me hables de huir, pues no creo que me persuadas. Sería impropio de mí, batirme en retirada ó amedrentarme.",
+        "similitud": 0.8391067481573389
+      },
+      {
+        "orden_fragmento": 3,
+        "orden_en_fragmento": 12,
+        "inicio_char": 13584,
+        "fin_char": 14619,
+        "texto": "Obedeciéronle solícitos. Subió Príamo y cogió las riendas; á su lado, en el magnífico carro, se puso Antenor. É inmediatamente guiaron los ligeros corceles hacia la llanura por las puertas Esceas.\n\n264 Cuando hubieron llegado al campo, descendieron del carro al almo suelo y se encaminaron al espacio que mediaba entre los teucros y los aqueos. Levantóse al punto el rey de hombres Agamenón, levantóse también el ingenioso Ulises; y los heraldos conspicuos juntaron las víctimas que debían inmolarse para los sagrados juramentos, mezclaron vinos en la cratera y dieron aguamanos á los reyes. El Atrida, con la daga que llevaba junto á la espada, cortó pelo de la cabeza de los corderos, y los heraldos lo repartieron á los próceres teucros y aquivos. Y, colocándose el Atrida en medio de todos, oró en alta voz con las manos levantadas:\n\n276 «¡Padre Júpiter, que reinas desde el Ida, gloriosísimo, máximo! ¡Sol, que todo lo ves y todo lo oyes! ¡Ríos! ¡Tierra! ¡Y vosotros que en lo profundo castigáis á los muertos que fueron perjuros!",
+        "similitud": 0.8357438445091248
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 15,
+        "inicio_char": 16563,
+        "fin_char": 17800,
+        "texto": "318 Mientras Venus sacaba á Eneas de la liza, el hijo de Capaneo no echó en olvido las órdenes que le diera Diomedes, valiente en el combate: sujetó allí, separadamente de la refriega, sus solípedos caballos, amarrando las bridas al barandal; y apoderándose de los corceles, de lindas crines, de Eneas, hízolos pasar de los teucros á los aqueos de hermosas grebas y entrególos á Deípilo, el compañero á quien más honraba á causa de su prudencia, para que los llevara á las cóncavas naves. Acto continuo subió al carro, asió las lustrosas riendas y guió solícito hacia Diomedes los caballos de duros cascos. El héroe perseguía con el cruel bronce á Ciprina, conociendo que era una deidad débil, no de aquéllas que imperan en el combate de los hombres, como Minerva ó Belona, asoladora de ciudades. Tan pronto como llegó á alcanzarla por entre la multitud, el hijo del magnánimo Tideo, calando la afilada pica, rasguñó la tierna mano de la diosa: la punta atravesó el peplo divino, obra de las mismas Gracias, y rompió la piel de la palma. Brotó la sangre divina, ó por mejor decir, el icor; que tal es lo que tienen los bienaventurados dioses, pues no comen pan ni beben vino negro, y por esto carecen de sangre y son llamados inmortales.",
+        "similitud": 0.8349633812904358
+      }
+    ],
+    "entorno_antes": "da Feras, abastado de bienes, y era descendiente del anchuroso Alfeo que riega el país de los pilios. El Alfeo engendró á Orsíloco, que reinó sobre muchos hombres; Orsíloco fué padre del magnánimo Diocles, y de éste nacieron los dos mellizos Cretón y Orsíloco, diestros en toda especie de combates; quienes, apenas llegados á la juventud, fueron en negras naves y junto con los argivos á Troya, para vengar á los Atridas Agamenón y Menelao, y allí la muerte los cubrió con su manto. Como dos leones criados por su madre en la espesa selva de la cumbre de un monte, devastan los establos, robando bueyes y pingües ovejas, hasta que los hombres los matan con el afilado bronce; del mismo modo, aquéllos, que parecían altos abetos, cayeron vencidos por Eneas.\n\n561 Al verlos derribados en el suelo, condolióse Menelao, caro á Marte, y en seguida, revestido de luciente bronce y blandiendo la lanza, se abrió camino por las primeras filas: Marte le excitaba el valor para que sucumbiera á manos de Eneas. Pero Antíloco, hijo del magnánimo Néstor, que lo advirtió, se fué en pos del pastor de hombres temiendo que le ocurriera algo y les frustrara la empresa. Cuando los dos guerreros, deseosos de pelear, calaban las agudas lanzas para acometerse, colocóse Antíloco al lado del pastor de hombres; Eneas, aunque era luchador brioso, no se atrevió á esperarlos; y ellos pudieron llevarse los cadáveres de aquellos infelices, ponerlos en las manos de sus amigos y volver á combatir en el punto más avanzado.",
+    "entorno_despues": "\n\n576 Entonces mataron á Pilémenes, igual á Marte, caudillo de los ardidos paflagones que de escudos van armados: el Atrida Menelao, famoso por su pica, envasóle la lanza junto á la clavícula. Antíloco hirió de una pedrada en el codo al valiente escudero Midón Atimníada, cuando éste revolvía los solípedos caballos—las ebúrneas riendas vinieron de sus manos al polvo,—y acometiéndole con la espada, le dió un tajo en las sienes. Midón, anhelante, cayó del carro: hundióse su cabeza con el cuello y parte de los hombros en la arena que allí abundaba, y así permaneció un buen espacio hasta que los corceles, pataleando, lo tiraron al suelo; Antíloco se apoderó del carro, picó á los corceles, y se los llevó al campamento aqueo.\n\n590 Héctor atisbó á los dos guerreros en las filas, arremetió á ellos, gritando, y le siguieron las fuertes falanges troyanas que capitaneaban Marte y la venerable Belona: ésta promovía el horrible tumulto de la pelea; Marte manejaba una lanza enorme, y ya precedía á Héctor, ya marchaba detrás del mismo.\n\n596 Al verle, estremecióse Diomedes, valiente en el combate. Como el inexperto viajero, después que ha atravesado una gran llanura, se detiene al llegar á un río de rápida corriente que desemboca en el mar, percibe el murmurio de las espumosas aguas y vuelve con presteza atrás; de semejante modo retrocedió el hijo de Tideo, gritando á los suyos:\n\n601 «¡Oh amigos! ¿Cómo nos admiramos de que el divino Héctor sea hábil lancero y audaz luchador? Á su lado hay sie"
+  },
+  "respuesta": {
+    "avisos": [
+      {
+        "cita": "se alejó del Atrida al galope de los corceles de Tros, los mismos que le había dado Anquises",
+        "hecho": 50054,
+        "tipo": "estado",
+        "gravedad": "contradiccion",
+        "direccion": "anterior",
+        "explicacion": "Los corceles de Tros que Anquises dio a Eneas fueron tomados por Esténelo y entregados a Deípilo para llevarlos a las naves aqueas; Eneas no puede disponer de ellos para huir."
+      }
+    ],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [
+      {
+        "cita": "se alejó del Atrida al galope de los corceles de Tros, los mismos que le había dado Anquises",
+        "hecho": 50054,
+        "texto_hecho": "Mientras Venus sacaba a Eneas de la liza, Esténelo sujetó los caballos de Diomedes, tomó los corceles de Eneas y los entregó a Deípilo para que los llevara a las naves.",
+        "afirmado_por": "narrador",
+        "tipo": "estado",
+        "gravedad": "contradiccion",
+        "direccion": "anterior",
+        "explicacion": "Los corceles de Tros que Anquises dio a Eneas fueron tomados por Esténelo y entregados a Deípilo para llevarlos a las naves aqueas; Eneas no puede disponer de ellos para huir."
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "hechos_omitidos": 90
+  }
+}

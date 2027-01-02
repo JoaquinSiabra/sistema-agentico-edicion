@@ -33,7 +33,7 @@ from poblar_almacen import MODELO_EMBEDDING, cargar_modelo, poblar
 RAIZ = Path(__file__).resolve().parents[1]
 FIJOS = RAIZ / "tests" / "fijos" / "iliada_cantos_i_ii"
 FIJOS_III_IV = RAIZ / "tests" / "fijos" / "iliada_cantos_iii_iv"
-CANTOS = {1: "i", 2: "ii", 3: "iii", 4: "iv"}
+CANTOS = {1: "i", 2: "ii", 3: "iii", 4: "iv", 5: "v", 6: "vi"}
 TEXTOS = RAIZ / "tests" / "fijos" / "textos"
 NOMBRE_BD = "almacen_test"
 DSN_ADMIN = os.environ.get(

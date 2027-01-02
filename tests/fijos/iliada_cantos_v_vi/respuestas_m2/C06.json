@@ -1,0 +1,611 @@
+{
+  "id": "C06",
+  "pasaje": "527 Mientras Píroo arremetía, Toante el etolo alanceóle en el pecho, por cima de una tetilla, y el bronce atravesó el pulmón. Acercósele Toante, le arrancó del pecho la ingente lanza, y hundiéndole la aguda espada en medio del vientre, le quitó la vida. Mas no pudo despojarle de la armadura, porque se vió rodeado por los compañeros del muerto, los tracios que dejan crecer la cabellera en lo más alto de la cabeza, quienes le asestaban sus largas picas; y aunque era corpulento, vigoroso é ilustre, fué rechazado y hubo de retroceder. Así cayeron y se juntaron en el polvo el caudillo de los tracios y el de los epeos, de broncíneas lorigas, y á su alrededor murieron otros muchos.",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 4,
+    "char": 27405,
+    "hechos": [
+      {
+        "id": 20027,
+        "orden_fragmento": 2,
+        "hecho": "Tersites era el hombre más feo que llegó a Troya: bizco, cojo de un pie, con hombros corcovados sobre el pecho y cabeza puntiaguda con rala cabellera.",
+        "momento_canonico": "en la descripción de Tersites",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 15,
+        "char_inicio": 11467,
+        "char_fin": 11653,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20058,
+        "orden_fragmento": 2,
+        "hecho": "Los epeos de Élide tenían cuatro caudillos: Anfímaco, Talpio, Diores Amarincida y Polixeno; cada caudillo mandaba diez veleras naves.",
+        "momento_canonico": "en el catálogo de las naves, contingente de los epeos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: epeos",
+          "lexica"
+        ],
+        "puesto": 5,
+        "char_inicio": 31963,
+        "char_fin": 32456,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20061,
+        "orden_fragmento": 2,
+        "hecho": "Toante, hijo de Andremón, regía a los etolos; Meleagro ya había muerto y los hijos del magnánimo Eneo tampoco existían. Le seguían cuarenta naves.",
+        "momento_canonico": "en el catálogo de las naves, contingente etolo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Toante",
+          "lexica"
+        ],
+        "puesto": 6,
+        "char_inicio": 33152,
+        "char_fin": 33475,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20089,
+        "orden_fragmento": 2,
+        "hecho": "Los tracios que viven a orillas del Helesponto eran regidos por Acamante y el héroe Píroo.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Píroo Imbrásida",
+          "entidad: tracios"
+        ],
+        "puesto": 4,
+        "char_inicio": 43699,
+        "char_fin": 43804,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30008,
+        "orden_fragmento": 3,
+        "hecho": "Los aqueos de larga cabellera arrojaron flechas, dardos y piedras a Héctor mientras estaba en el centro.",
+        "momento_canonico": "mientras Héctor detenía las falanges troyanas",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 16,
+        "char_inicio": 4210,
+        "char_fin": 4282,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30047,
+        "orden_fragmento": 3,
+        "hecho": "Alejandro se armó con grebas ajustadas con broches de plata, la coraza de su hermano Licaón, una espada de bronce guarnecida con clavos de plata, el grande y fuerte escudo, un hermoso casco con penacho de crines de caballo y una lanza; Menelao se armó de igual manera.",
+        "momento_canonico": "tras el sorteo, antes del combate singular",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 17,
+        "char_inicio": 16946,
+        "char_fin": 17519,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30050,
+        "orden_fragmento": 3,
+        "hecho": "La lanza de Menelao atravesó el escudo de Alejandro, se clavó en la coraza y rasgó la túnica sobre el ijar; Alejandro se inclinó y evitó la muerte.",
+        "momento_canonico": "durante el combate singular",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 18,
+        "char_inicio": 18394,
+        "char_fin": 18631,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40019,
+        "orden_fragmento": 4,
+        "hecho": "Los compañeros de Pándaro le cubrieron con sus escudos mientras tensaba el arco para que los aqueos no pudieran atacarle antes de que hiriera a Menelao.",
+        "momento_canonico": "al preparar Pándaro el disparo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 19,
+        "char_inicio": 5586,
+        "char_fin": 5812,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40025,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón asió de la mano a Menelao y le habló entre hondos suspiros mientras los compañeros gemían.",
+        "momento_canonico": "tras la herida de Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 20,
+        "char_inicio": 7560,
+        "char_fin": 7669,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40031,
+        "orden_fragmento": 4,
+        "hecho": "Macaón y Taltibio atravesaron el campamento aqueo y llegaron donde estaba Menelao herido; Macaón arrancó la flecha del cinturón, desató el cinturón y quitó la faja y la chapa.",
+        "momento_canonico": "al llegar Macaón junto a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 21,
+        "char_inicio": 10384,
+        "char_fin": 10872,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40062,
+        "orden_fragmento": 4,
+        "hecho": "Elefenor Calcodontíada asió del pie a Equépolo para arrastrarlo fuera del alcance de los dardos y quitarle la armadura.",
+        "momento_canonico": "tras la muerte de Equépolo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 22,
+        "char_inicio": 24116,
+        "char_fin": 24290,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40064,
+        "orden_fragmento": 4,
+        "hecho": "Ayax Telamonio hirió con una lanza a Simoísio Antémida en el pecho junto a la tetilla derecha y la punta salió por la espalda, matándole.",
+        "momento_canonico": "durante los combates singulares",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 24625,
+        "char_fin": 25441,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40067,
+        "orden_fragmento": 4,
+        "hecho": "Ulises, irritado por la muerte de Leuco, atravesó las primeras filas y mató a Democoonte, hijo bastardo de Príamo, que había venido de Abido, perforándole las sienes con su lanza.",
+        "momento_canonico": "tras la muerte de Leuco",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 23,
+        "char_inicio": 25716,
+        "char_fin": 26182,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40068,
+        "orden_fragmento": 4,
+        "hecho": "Ante la muerte de Democoonte, Héctor y los combatientes delanteros retrocedieron y los argivos avanzaron retirando los muertos.",
+        "momento_canonico": "tras la muerte de Democoonte",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 24,
+        "char_inicio": 26182,
+        "char_fin": 26334,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40071,
+        "orden_fragmento": 4,
+        "hecho": "Diores Amarincida fue herido en el tobillo derecho por una piedra lanzada por Píroo Imbrásida, caudillo de los tracios llegado de Eno; la piedra le rompió los tendones y el hueso, y cayó; Píroo le envasó la lanza en el ombligo y lo mató.",
+        "momento_canonico": "durante la batalla",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Píroo Imbrásida",
+          "entidad: tracios",
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 26911,
+        "char_fin": 27405,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40072,
+        "orden_fragmento": 4,
+        "hecho": "Toante el etolo alanceó a Píroo en el pecho por encima de una tetilla, atravesándole el pulmón, le arrancó la lanza y le hundió la espada en el vientre matándole, aunque no pudo despojarle de la armadura por verse rodeado de los tracios.",
+        "momento_canonico": "tras la muerte de Diores",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Píroo Imbrásida",
+          "entidad: Toante",
+          "entidad: tracios",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 27405,
+        "char_fin": 27942,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40073,
+        "orden_fragmento": 4,
+        "hecho": "El caudillo de los tracios y el de los epeos de broncíneas lorigas cayeron juntos en el polvo, y a su alrededor murieron otros muchos.",
+        "momento_canonico": "tras las muertes de Diores y Píroo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: epeos",
+          "entidad: tracios",
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 27942,
+        "char_fin": 28090,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40074,
+        "orden_fragmento": 4,
+        "hecho": "Ese día un gran número de teucros y aqueos cayeron juntos en el polvo.",
+        "momento_canonico": "al final del fragmento",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 25,
+        "char_inicio": 28090,
+        "char_fin": 28373,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50004,
+        "orden_fragmento": 5,
+        "hecho": "Fegeo tiró primero su lanza, que pasó por encima del hombro izquierdo de Diomedes sin herirle; Diomedes arrojó la suya y se la clavó a Fegeo en el pecho entre las tetillas, derribándole.",
+        "momento_canonico": "verso 9",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 26,
+        "char_inicio": 778,
+        "char_fin": 1035,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50010,
+        "orden_fragmento": 5,
+        "hecho": "Agamenón derribó del carro al corpulento Odio, caudillo de los halizones, envasándole la pica en la espalda entre los hombros al volverse para huir, y la punta salió por el pecho.",
+        "momento_canonico": "verso 38",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 10,
+        "char_inicio": 2115,
+        "char_fin": 2379,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50012,
+        "orden_fragmento": 5,
+        "hecho": "Menelao mató con la aguda pica a Escamandrio, hijo de Estrofio, ejercitado en la caza, dándole un picazo en la espalda entre los hombros que le atravesó el pecho.",
+        "momento_canonico": "verso 49",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 12,
+        "char_inicio": 2670,
+        "char_fin": 3168,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50030,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes mató a Astinoo hundiéndole la lanza en el pecho y a Hipirón separándole el hombro del cuello y la espalda de un tajo de espada.",
+        "momento_canonico": "verso 144",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 13,
+        "char_inicio": 7666,
+        "char_fin": 7892,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50047,
+        "orden_fragmento": 5,
+        "hecho": "Pándaro lanzó su gran lanza contra el escudo de Diomedes; la punta broncínea atravesó la rodela y llegó muy cerca de la loriga.",
+        "momento_canonico": "verso 280",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 14627,
+        "char_fin": 14774,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50049,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes arrojó la lanza dirigida por Minerva a la nariz de Pándaro junto al ojo, atravesándole los blancos dientes y cortando la punta de la lengua, que apareció por debajo de la barba.",
+        "momento_canonico": "verso 286",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 27,
+        "char_inicio": 15139,
+        "char_fin": 15329,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50079,
+        "orden_fragmento": 5,
+        "hecho": "Marte tomó la figura del ágil Acamante, caudillo de los tracios, y enardeció a los troyanos y a los hijos de Príamo.",
+        "momento_canonico": "verso 460",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: tracios"
+        ],
+        "puesto": 7,
+        "char_inicio": 24347,
+        "char_fin": 24522,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50091,
+        "orden_fragmento": 5,
+        "hecho": "Menelao mató a Pilémenes, caudillo de los paflagones, envasándole la lanza junto a la clavícula.",
+        "momento_canonico": "verso 576",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 28,
+        "char_inicio": 30333,
+        "char_fin": 30524,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50097,
+        "orden_fragmento": 5,
+        "hecho": "Ayax Telamonio intentó despojar a Anfio de las armas pero no pudo quitarle la armadura por el diluvio de dardos teucros y tuvo que retroceder.",
+        "momento_canonico": "verso 610",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 8,
+        "char_inicio": 32624,
+        "char_fin": 33172,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50101,
+        "orden_fragmento": 5,
+        "hecho": "Tlepólemo hirió a Sarpedón en el muslo derecho con su gran lanza; el bronce penetró hasta el hueso, pero Jove libró a su hijo de la muerte.",
+        "momento_canonico": "verso 655",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 29,
+        "char_inicio": 34881,
+        "char_fin": 35040,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50102,
+        "orden_fragmento": 5,
+        "hecho": "Los compañeros de Sarpedón le sacaron del combate con la lanza que arrastraba clavada en el muslo, pues con la prisa nadie pensó en arrancársela.",
+        "momento_canonico": "verso 663",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30,
+        "char_inicio": 35040,
+        "char_fin": 35320,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50111,
+        "orden_fragmento": 5,
+        "hecho": "Juno vio que Marte y Héctor mataban a muchos argivos y dijo a Minerva que vana sería su promesa a Menelao de que destruiría la bien murada Ilión si dejaban que Marte ejerciera sus furores.",
+        "momento_canonico": "verso 711",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 31,
+        "char_inicio": 37575,
+        "char_fin": 37998,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50113,
+        "orden_fragmento": 5,
+        "hecho": "Minerva dejó caer su peplo bordado, vistió la loriga de Júpiter, se puso la égida floqueada con Discordia, Fuerza, Persecución y la cabeza de la Gorgona, y se cubrió con el áureo casco de doble cimera.",
+        "momento_canonico": "verso 733",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 32,
+        "char_inicio": 38668,
+        "char_fin": 39259,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60000,
+        "orden_fragmento": 6,
+        "hecho": "Teucros y aqueos quedaron solos en la batalla, lanzándose mutuamente broncíneas lanzas, y la pelea se extendía entre las corrientes del Símois y del Janto.",
+        "momento_canonico": "al inicio del fragmento narrativo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 33,
+        "char_inicio": 41,
+        "char_fin": 244,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60001,
+        "orden_fragmento": 6,
+        "hecho": "Ayax Telamonio rompió el primero la falange troyana e hirió de muerte al tracio Acamante, hijo de Eusoro, el más denodado de los tracios.",
+        "momento_canonico": "al inicio del fragmento narrativo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: tracios"
+        ],
+        "puesto": 11,
+        "char_inicio": 244,
+        "char_fin": 471,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "entidad: Píroo Imbrásida": 3,
+      "entidad: Toante": 2,
+      "entidad: epeos": 2,
+      "entidad: tracios": 6,
+      "lexica": 30
+    },
+    "hechos_omitidos": 0,
+    "pasajes": [
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 25,
+        "inicio_char": 27405,
+        "fin_char": 28373,
+        "texto": "527 Mientras Píroo arremetía, Toante el etolo alanceóle en el pecho, por cima de una tetilla, y el bronce atravesó el pulmón. Acercósele Toante, le arrancó del pecho la ingente lanza, y hundiéndole la aguda espada en medio del vientre, le quitó la vida. Mas no pudo despojarle de la armadura, porque se vió rodeado por los compañeros del muerto, los tracios que dejan crecer la cabellera en lo más alto de la cabeza, quienes le asestaban sus largas picas; y aunque era corpulento, vigoroso é ilustre, fué rechazado y hubo de retroceder. Así cayeron y se juntaron en el polvo el caudillo de los tracios y el de los epeos, de broncíneas lorigas, y á su alrededor murieron otros muchos.\n\n539 Y quien, sin estar herido por flecha ó lanza, hubiera recorrido el campo llevado de la mano y protegido de las saetas por Palas Minerva, no habría reprochado los hechos de armas; pues aquel día gran número de teucros y de aqueos dieron, unos junto á otros, de bruces en el polvo.",
+        "similitud": 0.9581912209759688
+      },
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 24,
+        "inicio_char": 26334,
+        "fin_char": 27530,
+        "texto": "Mas Apolo, que desde Pérgamo lo presenciaba, se indignó y con recios gritos exhortó á los teucros:\n\n509 «¡Acometed, teucros domadores de caballos! No cedáis en la batalla á los argivos, porque sus cuerpos no son de piedra ni de hierro para que puedan resistir, si los herís, el tajante bronce; ni pelea Aquiles, hijo de Tetis, la de hermosa cabellera, que se quedó en las naves y allí rumia la dolorosa cólera.»\n\n514 Así hablaba el terrible dios desde la ciudadela. Á su vez, la hija de Júpiter, la gloriosísima Tritogenia, recorría el ejército aqueo y animaba á los remisos.\n\n517 Fué entonces cuando el hado echó los lazos de la muerte á Diores Amarincida. Herido en el tobillo derecho por puntiaguda piedra que le tiró Píroo Imbrásida, caudillo de los tracios, que había llegado de Eno—la insolente piedra rompióle ambos tendones y el hueso,—cayó de espaldas en el polvo, y expirante tendía los brazos á sus camaradas cuando el mismo Píroo acudió presuroso y le envasó la lanza en el ombligo; derramáronse los intestinos y las tinieblas velaron los ojos del guerrero.\n\n527 Mientras Píroo arremetía, Toante el etolo alanceóle en el pecho, por cima de una tetilla, y el bronce atravesó el pulmón.",
+        "similitud": 0.8640399141264065
+      },
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 0,
+        "inicio_char": 0,
+        "fin_char": 1084,
+        "texto": "CANTO VI\nCOLOQUIO DE HÉCTOR Y ANDRÓMACA\n\n1 Quedaron solos en la batalla horrenda teucros y aqueos, que se arrojaban unos á otros broncíneas lanzas; y la pelea se extendía, acá y allá de la llanura, entre las corrientes del Símois y del Janto.\n\n5 Ayax Telamonio, antemural de los aqueos, rompió el primero la falange troyana é hizo aparecer la aurora de la salvación entre los suyos, hiriendo de muerte al tracio más denodado, al alto y valiente Acamante, hijo de Eusoro. Acertóle en la cimera del casco guarnecido con crines de caballo, la lanza se clavó en la frente, la broncínea punta atravesó el hueso y las tinieblas cubrieron los ojos del guerrero.\n\n12 Diomedes, valiente en el combate, mató á Axilo Teutránida, que, abastado de bienes, moraba en la bien construída Arisbe; y era muy amigo de los hombres, porque en su casa, situada cerca del camino, á todos les daba hospitalidad. Pero ninguno de ellos vino entonces á librarle de la lúgubre muerte, y Diomedes le quitó la vida á él y á su escudero Calesio, que gobernaba los caballos. Ambos penetraron en el seno de la tierra.",
+        "similitud": 0.8570756656803027
+      },
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 23,
+        "inicio_char": 25123,
+        "fin_char": 26333,
+        "texto": "Cayó el guerrero en el polvo como el terso álamo nacido en la orilla de una espaciosa laguna y coronado de ramas que corta el carretero con el hierro reluciente para hacer las pinas de un hermoso carro, dejando que el tronco se seque en la ribera; de igual modo, Ayax, del linaje de Jove, despojó á Simoísio Antémida.—Ántifo Priámida, que de labrada coraza iba revestido, lanzó á través de la muchedumbre su agudo dardo contra Ayax y no le tocó; pero hirió en la ingle á Leuco, compañero valiente de Ulises, mientras arrastraba un cadáver: desprendióse éste y el guerrero cayó junto al mismo.—Ulises, muy irritado por tal muerte, atravesó las primeras filas cubierto de fulgente bronce, detúvose cerca del matador, y revolviendo el rostro á todas partes arrojó la reluciente lanza. Al verle, huyeron los teucros. No fué vano el tiro, pues la broncínea lanza perforó las sienes á Democoonte, hijo bastardo de Príamo, que había venido de Abido, país de corredoras yeguas: la obscuridad veló los ojos del guerrero, cayó éste con estrépito y sus armas resonaron.—Arredráronse los combatientes delanteros y el esclarecido Héctor; y los argivos dieron grandes voces, retiraron los muertos y avanzaron un buen trecho.",
+        "similitud": 0.8569378427341172
+      },
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 24,
+        "inicio_char": 26172,
+        "fin_char": 27354,
+        "texto": "503 Paris no demoró en el alto palacio; pues así que hubo vestido las magníficas armas de labrado bronce, atravesó presuroso la ciudad haciendo gala de sus pies ligeros. Como el corcel avezado á bañarse en la cristalina corriente de un río, cuando se ve atado en el establo, come la cebada del pesebre y rompiendo el ronzal sale trotando por la llanura, yergue orgulloso la cerviz, ondean las crines sobre su cuello, y ufano de su lozanía mueve ligero las rodillas encaminándose al sitio donde los caballos pacen; de aquel modo, Paris, hijo de Príamo, cuya armadura brillaba como un sol, descendía gozoso de la excelsa Pérgamo por sus ágiles pies llevado. El deiforme Alejandro alcanzó á Héctor cuando regresaba del lugar en que había pasado el coloquio con su esposa, y así le dijo:\n\n518 «¡Mi buen hermano! Mucho te hice esperar y estarás impaciente, porque no vine con la prontitud que ordenaste.»\n\n520 Respondióle Héctor, de tremolante casco: «¡Hermano querido! Nadie que sea justo reprochará tu faena en el combate, pues eres valiente; pero á veces te abandonas y no quieres pelear, y mi corazón se aflige cuando oigo murmurar á los troyanos que tantos trabajos por ti soportan.",
+        "similitud": 0.8529138056687248
+      }
+    ],
+    "entorno_antes": "Al verle, huyeron los teucros. No fué vano el tiro, pues la broncínea lanza perforó las sienes á Democoonte, hijo bastardo de Príamo, que había venido de Abido, país de corredoras yeguas: la obscuridad veló los ojos del guerrero, cayó éste con estrépito y sus armas resonaron.—Arredráronse los combatientes delanteros y el esclarecido Héctor; y los argivos dieron grandes voces, retiraron los muertos y avanzaron un buen trecho. Mas Apolo, que desde Pérgamo lo presenciaba, se indignó y con recios gritos exhortó á los teucros:\n\n509 «¡Acometed, teucros domadores de caballos! No cedáis en la batalla á los argivos, porque sus cuerpos no son de piedra ni de hierro para que puedan resistir, si los herís, el tajante bronce; ni pelea Aquiles, hijo de Tetis, la de hermosa cabellera, que se quedó en las naves y allí rumia la dolorosa cólera.»\n\n514 Así hablaba el terrible dios desde la ciudadela. Á su vez, la hija de Júpiter, la gloriosísima Tritogenia, recorría el ejército aqueo y animaba á los remisos.\n\n517 Fué entonces cuando el hado echó los lazos de la muerte á Diores Amarincida. Herido en el tobillo derecho por puntiaguda piedra que le tiró Píroo Imbrásida, caudillo de los tracios, que había llegado de Eno—la insolente piedra rompióle ambos tendones y el hueso,—cayó de espaldas en el polvo, y expirante tendía los brazos á sus camaradas cuando el mismo Píroo acudió presuroso y le envasó la lanza en el ombligo; derramáronse los intestinos y las tinieblas velaron los ojos del guerrero.\n\n",
+    "entorno_despues": "527 Mientras Píroo arremetía, Toante el etolo alanceóle en el pecho, por cima de una tetilla, y el bronce atravesó el pulmón. Acercósele Toante, le arrancó del pecho la ingente lanza, y hundiéndole la aguda espada en medio del vientre, le quitó la vida. Mas no pudo despojarle de la armadura, porque se vió rodeado por los compañeros del muerto, los tracios que dejan crecer la cabellera en lo más alto de la cabeza, quienes le asestaban sus largas picas; y aunque era corpulento, vigoroso é ilustre, fué rechazado y hubo de retroceder. Así cayeron y se juntaron en el polvo el caudillo de los tracios y el de los epeos, de broncíneas lorigas, y á su alrededor murieron otros muchos.\n\n539 Y quien, sin estar herido por flecha ó lanza, hubiera recorrido el campo llevado de la mano y protegido de las saetas por Palas Minerva, no habría reprochado los hechos de armas; pues aquel día gran número de teucros y de aqueos dieron, unos junto á otros, de bruces en el polvo."
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "hechos_omitidos": 0
+  }
+}

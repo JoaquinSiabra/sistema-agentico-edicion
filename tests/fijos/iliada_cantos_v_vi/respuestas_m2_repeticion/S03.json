@@ -1,0 +1,1075 @@
+{
+  "id": "S03",
+  "pasaje": "Menelao, caro á Marte, arremetió el primero contra los teucros y peleó sin descanso en las primeras filas hasta la noche, sin acordarse de la herida.",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 4,
+    "char": 11357,
+    "hechos": [
+      {
+        "id": 10027,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles declaró que no había venido a pelear contra los troyanos por culpa propia de éstos, pues no se llevaron sus vacas ni caballos ni destruyeron su cosecha en Ptía, sino que siguió a Agamenón para que éste y Menelao se vengaran de los troyanos.",
+        "momento_canonico": "en el discurso de Aquiles acusando a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: troyanos"
+        ],
+        "puesto": 34,
+        "char_inicio": 7989,
+        "char_fin": 8396,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20055,
+        "orden_fragmento": 2,
+        "hecho": "Los de Lacedemonia y ciudades vecinas llegaron en sesenta naves al mando de Menelao, hermano de Agamenón; Menelao los animaba impulsado por su propio ardor y anhelaba vengar la huída y los gemidos de Helena.",
+        "momento_canonico": "en el catálogo de las naves, contingente lacedemonio",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 32,
+        "char_inicio": 30263,
+        "char_fin": 30756,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20059,
+        "orden_fragmento": 2,
+        "hecho": "Los de Duliquio y las islas Equinas eran mandados por Meges Filida, igual a Marte; llegaron en cuarenta naves.",
+        "momento_canonico": "en el catálogo de las naves",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 29,
+        "char_inicio": 32456,
+        "char_fin": 32751,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30001,
+        "orden_fragmento": 3,
+        "hecho": "Alejandro apareció en la primera fila de los teucros con una piel de leopardo en los hombros, el corvo arco, la espada y dos lanzas de broncínea punta, desafiando a los más valientes argivos a combate singular.",
+        "momento_canonico": "cuando ambos ejércitos se acercaron el uno al otro",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 15,
+        "char_inicio": 846,
+        "char_fin": 1178,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30010,
+        "orden_fragmento": 3,
+        "hecho": "Héctor anunció a teucros y aqueos la propuesta de Alejandro: combate singular entre Alejandro y Menelao por Helena y sus riquezas, con juramento de paz y amistad para los demás.",
+        "momento_canonico": "en el discurso de Héctor ante ambos ejércitos",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 4574,
+        "char_fin": 4963,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30029,
+        "orden_fragmento": 3,
+        "hecho": "Antenor describió que entre los troyanos reunidos Menelao sobresalía por sus anchas espaldas de pie, pero sentado era Ulises más majestuoso; Menelao hablaba poco y claramente sin ser verboso, mientras Ulises permanecía con vista baja y ojos en el suelo, pareciendo un ignorante, pero cuando hablaba nadie le disputaba.",
+        "momento_canonico": "en la descripción de Antenor sobre la embajada anterior",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Antenor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 8,
+        "char_inicio": 10932,
+        "char_fin": 11698,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30039,
+        "orden_fragmento": 3,
+        "hecho": "Agamenón pronunció el juramento invocando a Júpiter, el Sol, los ríos, la Tierra y los dioses infernales: si Alejandro mata a Menelao, Helena y las riquezas son suyas y los aqueos vuelven; si Menelao mata a Alejandro, los troyanos devuelven a Helena y las riquezas y pagan indemnización; y si Príamo y sus hijos se niegan a pagar, Agamenón seguirá combatiendo hasta terminar la guerra.",
+        "momento_canonico": "en la plegaria-juramento de Agamenón ante ambos ejércitos",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 6,
+        "char_inicio": 14422,
+        "char_fin": 15140,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30041,
+        "orden_fragmento": 3,
+        "hecho": "Algunos de los aqueos y de los teucros pronunciaron una maldición sobre quienes quebrantasen los juramentos.",
+        "momento_canonico": "tras el sacrificio de los corderos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 58,
+        "char_inicio": 15365,
+        "char_fin": 15636,
+        "posicion_dudosa": true
+      },
+      {
+        "id": 30048,
+        "orden_fragmento": 3,
+        "hecho": "Alejandro arrojó primero su lanza y dio en el escudo de Menelao sin romperlo; la punta se torció al chocar.",
+        "momento_canonico": "al inicio del combate singular",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 26,
+        "char_inicio": 17930,
+        "char_fin": 18100,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30049,
+        "orden_fragmento": 3,
+        "hecho": "Menelao oró a Júpiter para que le permitiera castigar a Alejandro que le ofendió primero.",
+        "momento_canonico": "antes de arrojar su lanza en el combate singular",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Menelao",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 27,
+        "char_inicio": 18179,
+        "char_fin": 18394,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30059,
+        "orden_fragmento": 3,
+        "hecho": "Venus amenazó a Helena con abandonarla y poner funestos odios entre teucros y dánaos si no obedecía.",
+        "momento_canonico": "en la respuesta colérica de Venus a Helena",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Venus",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 56,
+        "char_inicio": 21149,
+        "char_fin": 21399,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30063,
+        "orden_fragmento": 3,
+        "hecho": "Alejandro respondió que ese día había vencido Menelao con el auxilio de Minerva, pero que otro día le vencería él.",
+        "momento_canonico": "en la respuesta de Alejandro a Helena",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Alejandro",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao"
+        ],
+        "puesto": 60,
+        "char_inicio": 22417,
+        "char_fin": 22537,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30066,
+        "orden_fragmento": 3,
+        "hecho": "Menelao se revolvía entre la muchedumbre buscando a Alejandro, pero ningún troyano ni aliado podía mostrárselo, pues a todos se les había hecho tan odioso como la negra muerte.",
+        "momento_canonico": "tras el final del combate singular",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao"
+        ],
+        "puesto": 59,
+        "char_inicio": 22996,
+        "char_fin": 23278,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30067,
+        "orden_fragmento": 3,
+        "hecho": "Agamenón declaró ante troyanos, dárdanos y aliados que la victoria había quedado por Menelao, y exigió que le entregaran a Helena con sus riquezas y pagaran una indemnización.",
+        "momento_canonico": "tras la desaparición de Alejandro del campo de batalla",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: troyanos"
+        ],
+        "puesto": 19,
+        "char_inicio": 23317,
+        "char_fin": 23569,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40002,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter afirma que Juno y Minerva protegen a Menelao pero se contentan con mirarlo desde lejos, mientras Venus acompaña constantemente a Alejandro y lo libra de las Parcas.",
+        "momento_canonico": "en el discurso de Júpiter",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao"
+        ],
+        "puesto": 35,
+        "char_inicio": 368,
+        "char_fin": 643,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40003,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter propone deliberar si conviene reanudar el combate o reconciliar a ambos pueblos, mencionando la posibilidad de que Troya continúe poblada y Menelao se lleve a Helena.",
+        "momento_canonico": "en el discurso de Júpiter",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao"
+        ],
+        "puesto": 37,
+        "char_inicio": 643,
+        "char_fin": 970,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40004,
+        "orden_fragmento": 4,
+        "hecho": "Minerva y Juno tenían asientos contiguos y pensaban en causar daño a los teucros.",
+        "momento_canonico": "tras el discurso de Júpiter",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 36,
+        "char_inicio": 989,
+        "char_fin": 1105,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40011,
+        "orden_fragmento": 4,
+        "hecho": "Juno pide a Júpiter que mande a Minerva al campo de batalla para que los teucros sean los primeros en violar los juramentos contra los aqueos.",
+        "momento_canonico": "al final del discurso de Juno",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 12,
+        "char_inicio": 3154,
+        "char_fin": 3339,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40012,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter ordenó a Minerva que fuera al campo de los teucros y los aqueos y procurara que los teucros empezaran a ofender contra lo jurado a los aqueos.",
+        "momento_canonico": "tras el acuerdo entre Júpiter y Juno",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 13,
+        "char_inicio": 3352,
+        "char_fin": 3614,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40013,
+        "orden_fragmento": 4,
+        "hecho": "Minerva bajó en raudo vuelo del Olimpo y cayó en medio del campo como una fúlgida estrella, asombrando a teucros y aqueos.",
+        "momento_canonico": "tras la orden de Júpiter a Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 39,
+        "char_inicio": 3614,
+        "char_fin": 4119,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40016,
+        "orden_fragmento": 4,
+        "hecho": "Minerva disfrazada instó a Pándaro a disparar una flecha contra Menelao, prometiéndole gloria entre los teucros y presentes de Alejandro, y sugiriéndole que votara una hecatombe de corderos a Apolo Licio en Zelea.",
+        "momento_canonico": "en el discurso de Minerva disfrazada a Pándaro",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 4686,
+        "char_fin": 5229,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40019,
+        "orden_fragmento": 4,
+        "hecho": "Los compañeros de Pándaro le cubrieron con sus escudos mientras tensaba el arco para que los aqueos no pudieran atacarle antes de que hiriera a Menelao.",
+        "momento_canonico": "al preparar Pándaro el disparo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao"
+        ],
+        "puesto": 40,
+        "char_inicio": 5586,
+        "char_fin": 5812,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40021,
+        "orden_fragmento": 4,
+        "hecho": "Pándaro disparó la flecha contra Menelao, pero Minerva la desvió y la dirigió hacia el cinturón y la coraza, de modo que solo le rasguñó la piel y brotó sangre.",
+        "momento_canonico": "tras el disparo de Pándaro",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao"
+        ],
+        "puesto": 42,
+        "char_inicio": 6311,
+        "char_fin": 6955,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40022,
+        "orden_fragmento": 4,
+        "hecho": "Los muslos, piernas y tobillos de Menelao se tiñeron de sangre negra a causa de la herida.",
+        "momento_canonico": "tras herir la flecha a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 6955,
+        "char_fin": 7329,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40023,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón se estremeció al ver la sangre que manaba de la herida de Menelao.",
+        "momento_canonico": "tras herir la flecha a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 17,
+        "char_inicio": 7329,
+        "char_fin": 7422,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40024,
+        "orden_fragmento": 4,
+        "hecho": "Menelao recobró el ánimo al advertir que el nervio y las plumas de la flecha quedaban fuera de la herida.",
+        "momento_canonico": "tras herir la flecha a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 18,
+        "char_inicio": 7422,
+        "char_fin": 7560,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40025,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón asió de la mano a Menelao y le habló entre hondos suspiros mientras los compañeros gemían.",
+        "momento_canonico": "tras la herida de Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao"
+        ],
+        "puesto": 48,
+        "char_inicio": 7560,
+        "char_fin": 7669,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40026,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón afirma que fue él quien puso a Menelao delante de todos para luchar solo con los troyanos por los aqueos, en el contexto del juramento.",
+        "momento_canonico": "en el discurso de Agamenón a Menelao tras la herida",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: troyanos"
+        ],
+        "puesto": 11,
+        "char_inicio": 7669,
+        "char_fin": 7890,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40027,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón predice que Júpiter castigará a los troyanos por violar los juramentos, con sus vidas, mujeres e hijos, e Ilión perecerá.",
+        "momento_canonico": "en el discurso de Agamenón a Menelao tras la herida",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 45,
+        "char_inicio": 8020,
+        "char_fin": 8478,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40028,
+        "orden_fragmento": 4,
+        "hecho": "Menelao respondió a Agamenón tranquilizándole y afirmando que la flecha no le había herido mortalmente gracias al cinturón, la faja y la chapa.",
+        "momento_canonico": "en la respuesta de Menelao a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Menelao",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 21,
+        "char_inicio": 9150,
+        "char_fin": 9392,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40029,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón ordenó al heraldo Taltibio que llamara a Macaón, hijo de Esculapio, para que reconociera la herida de Menelao.",
+        "momento_canonico": "tras el intercambio entre Agamenón y Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 23,
+        "char_inicio": 9544,
+        "char_fin": 9834,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40031,
+        "orden_fragmento": 4,
+        "hecho": "Macaón y Taltibio atravesaron el campamento aqueo y llegaron donde estaba Menelao herido; Macaón arrancó la flecha del cinturón, desató el cinturón y quitó la faja y la chapa.",
+        "momento_canonico": "al llegar Macaón junto a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 24,
+        "char_inicio": 10384,
+        "char_fin": 10872,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40032,
+        "orden_fragmento": 4,
+        "hecho": "Macaón chupó la sangre de la herida de Menelao y le aplicó drogas calmantes que Quirón había dado a su padre Esculapio en prueba de amistad.",
+        "momento_canonico": "al curar Macaón a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 25,
+        "char_inicio": 10872,
+        "char_fin": 11042,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40033,
+        "orden_fragmento": 4,
+        "hecho": "Mientras curaban a Menelao, las huestes de los teucros avanzaron y se pertrecharon para la batalla.",
+        "momento_canonico": "tras la curación de Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "solapa",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 11180,
+        "char_fin": 11359,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40037,
+        "orden_fragmento": 4,
+        "hecho": "Idomeneo prometió ser fiel aliado de Agamenón y pidió que se exhortara a los demás aqueos a pelear cuanto antes contra los teucros por haber roto los pactos.",
+        "momento_canonico": "en la respuesta de Idomeneo a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Idomeneo",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 49,
+        "char_inicio": 13582,
+        "char_fin": 13955,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40043,
+        "orden_fragmento": 4,
+        "hecho": "Los cefalenios aguardaban sin haber oído el grito de guerra porque las falanges de teucros y aqueos se ponían entonces en movimiento.",
+        "momento_canonico": "al encontrar Agamenón a Menesteo y Ulises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 50,
+        "char_inicio": 16966,
+        "char_fin": 17323,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40058,
+        "orden_fragmento": 4,
+        "hecho": "Las falanges de los dánaos avanzaron en silencio y ordenadas al combate, mientras los teucros avanzaban con confuso vocerío porque procedían de diferentes países con lenguas distintas.",
+        "momento_canonico": "al iniciarse el avance de ambos ejércitos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 51,
+        "char_inicio": 21790,
+        "char_fin": 22714,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40059,
+        "orden_fragmento": 4,
+        "hecho": "Marte excitaba a los teucros y Minerva a los aqueos, acompañados por el Terror, la Fuga y la Discordia, hermana del homicida Marte.",
+        "momento_canonico": "al iniciarse el avance de ambos ejércitos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 22714,
+        "char_fin": 23169,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40069,
+        "orden_fragmento": 4,
+        "hecho": "Apolo, que presenciaba la batalla desde Pérgamo, se indignó y exhortó a los teucros a atacar, afirmando que Aquiles se había quedado en las naves rumiando su cólera.",
+        "momento_canonico": "tras el retroceso de los teucros",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Apolo",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 53,
+        "char_inicio": 26334,
+        "char_fin": 26747,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40074,
+        "orden_fragmento": 4,
+        "hecho": "Ese día un gran número de teucros y aqueos cayeron juntos en el polvo.",
+        "momento_canonico": "al final del fragmento",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 54,
+        "char_inicio": 28090,
+        "char_fin": 28373,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50007,
+        "orden_fragmento": 5,
+        "hecho": "Minerva tomó por la mano al furibundo Marte y le habló para que ambos se retiraran y dejaran pelear solos a teucros y aqueos.",
+        "momento_canonico": "verso 31",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "entidad: troyanos"
+        ],
+        "puesto": 16,
+        "char_inicio": 1563,
+        "char_fin": 1922,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50008,
+        "orden_fragmento": 5,
+        "hecho": "Minerva sacó a Marte de la liza y le hizo sentar en la herbosa ribera del Escamandro.",
+        "momento_canonico": "verso 35",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 38,
+        "char_inicio": 1922,
+        "char_fin": 2026,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50060,
+        "orden_fragmento": 5,
+        "hecho": "Iris, asiendo a Venus por la mano, la sacó del tumulto; encontró al furibundo Marte sentado a la izquierda de la batalla con la lanza y los caballos envueltos en una nube.",
+        "momento_canonico": "tras las palabras de Diomedes a Venus",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 41,
+        "char_inicio": 18320,
+        "char_fin": 18725,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50061,
+        "orden_fragmento": 5,
+        "hecho": "Venus pidió a Marte sus corceles para poder volver al Olimpo, afirmando que la había herido un hombre, el Tidida, capaz de pelear con el padre Júpiter.",
+        "momento_canonico": "verso 359",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Venus",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 43,
+        "char_inicio": 18839,
+        "char_fin": 19079,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50062,
+        "orden_fragmento": 5,
+        "hecho": "Marte cedió a Venus los corceles de áureas bridas; Iris tomó las riendas y guió el carro hasta el Olimpo.",
+        "momento_canonico": "verso 359",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 44,
+        "char_inicio": 19079,
+        "char_fin": 19477,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50066,
+        "orden_fragmento": 5,
+        "hecho": "Dione relató que Marte estuvo trece meses atado con fuertes cadenas en una cárcel de bronce por Oto y Efialtes, hijos de Aloeo, y que Eribea lo comunicó a Mercurio, quien sacó furtivamente a Marte casi exánime.",
+        "momento_canonico": "verso 381",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Dione",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 46,
+        "char_inicio": 20290,
+        "char_fin": 20654,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50073,
+        "orden_fragmento": 5,
+        "hecho": "Júpiter sonrió y dijo a Venus que a ella no le estaban asignadas las acciones bélicas, que debía dedicarse a los trabajos del himeneo y que Marte y Minerva cuidarían de la guerra.",
+        "momento_canonico": "verso 428",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 47,
+        "char_inicio": 22496,
+        "char_fin": 22753,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50078,
+        "orden_fragmento": 5,
+        "hecho": "Febo Apolo pidió a Marte que entrara en la liza para sacar al Tidida, quien había herido primero a Ciprina y luego había cerrado con el propio Apolo.",
+        "momento_canonico": "verso 455",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Apolo",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 10,
+        "char_inicio": 23998,
+        "char_fin": 24288,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50079,
+        "orden_fragmento": 5,
+        "hecho": "Marte tomó la figura del ágil Acamante, caudillo de los tracios, y enardeció a los troyanos y a los hijos de Príamo.",
+        "momento_canonico": "verso 460",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "entidad: troyanos"
+        ],
+        "puesto": 30,
+        "char_inicio": 24347,
+        "char_fin": 24522,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50080,
+        "orden_fragmento": 5,
+        "hecho": "Marte, disfrazado de Acamante, dijo a los hijos de Príamo que Eneas, hijo del magnánimo Anquises, yacía en tierra y les exhortó a sacarlo del tumulto.",
+        "momento_canonico": "verso 464",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Marte",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 52,
+        "char_inicio": 24522,
+        "char_fin": 24853,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50084,
+        "orden_fragmento": 5,
+        "hecho": "El furibundo Marte cubrió el campo de espesa niebla para socorrer a los teucros, cumpliendo el encargo de Febo Apolo de excitar el ánimo de aquéllos cuando vio que Minerva se ausentaba.",
+        "momento_canonico": "verso 493",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "entidad: troyanos"
+        ],
+        "puesto": 31,
+        "char_inicio": 26877,
+        "char_fin": 27158,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50089,
+        "orden_fragmento": 5,
+        "hecho": "Menelao se dirigió a primera fila para vengar a los caídos, pero Antíloco, hijo del magnánimo Néstor, le siguió temiendo que le ocurriera algo.",
+        "momento_canonico": "verso 561",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 28,
+        "char_inicio": 29589,
+        "char_fin": 29986,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50093,
+        "orden_fragmento": 5,
+        "hecho": "Héctor atisbó a Menelao y Antíloco en las filas, arremetió a ellos gritando con las fuertes falanges troyanas que capitaneaban Marte y Belona.",
+        "momento_canonico": "verso 590",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 4,
+        "char_inicio": 31061,
+        "char_fin": 31368,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50094,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes retrocedió al ver a Héctor con Marte y gritó a los suyos que se batieran en retirada porque un dios acompañaba a Héctor.",
+        "momento_canonico": "verso 596",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 55,
+        "char_inicio": 31368,
+        "char_fin": 32055,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50109,
+        "orden_fragmento": 5,
+        "hecho": "Los argivos, al saber que Marte estaba con los teucros, ni se volvían hacia las naves ni rechazaban el ataque, sino que se batían en retirada.",
+        "momento_canonico": "verso 699",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "entidad: troyanos"
+        ],
+        "puesto": 33,
+        "char_inicio": 36961,
+        "char_fin": 37183,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50110,
+        "orden_fragmento": 5,
+        "hecho": "Héctor y el férreo Marte mataron a Teutrante, Orestes, Treco, Enomao, Heleno Enópida y Oresbio.",
+        "momento_canonico": "verso 703",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 57,
+        "char_inicio": 37183,
+        "char_fin": 37575,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50111,
+        "orden_fragmento": 5,
+        "hecho": "Juno vio que Marte y Héctor mataban a muchos argivos y dijo a Minerva que vana sería su promesa a Menelao de que destruiría la bien murada Ilión si dejaban que Marte ejerciera sus furores.",
+        "momento_canonico": "verso 711",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 37575,
+        "char_fin": 37998,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50122,
+        "orden_fragmento": 5,
+        "hecho": "Minerva dijo a Diomedes que no temiera a Marte ni a ningún inmortal, que ella le ayudaría; le ordenó enderezar los caballos hacia Marte y herirle de cerca, indicando que Marte había prometido combatir contra los teucros en favor de los argivos pero estaba con aquéllos.",
+        "momento_canonico": "verso 825",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 5,
+        "char_inicio": 43519,
+        "char_fin": 43968,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50128,
+        "orden_fragmento": 5,
+        "hecho": "Marte herido se dirigió al Olimpo, se sentó al lado de Júpiter y mostró la sangre inmortal que manaba de la herida.",
+        "momento_canonico": "verso 864",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 20,
+        "char_inicio": 45571,
+        "char_fin": 45794,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50129,
+        "orden_fragmento": 5,
+        "hecho": "Marte se quejó a Júpiter de que su hija loca (Minerva) había movido a Diomedes a combatir con los inmortales, que primero hirió a Ciprina y luego arremetió contra él.",
+        "momento_canonico": "verso 872",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Marte",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 22,
+        "char_inicio": 45794,
+        "char_fin": 46662,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "entidad: Marte": 34,
+      "entidad: Menelao": 53,
+      "entidad: troyanos": 65,
+      "lexica": 30
+    },
+    "hechos_omitidos": 79,
+    "pasajes": [
+      {
+        "orden_fragmento": 3,
+        "orden_en_fragmento": 0,
+        "inicio_char": 0,
+        "fin_char": 1176,
+        "texto": "CANTO III\nJURAMENTOS.—DESDE LA MURALLA.—COMBATE SINGULAR DE\nALEJANDRO Y MENELAO\n\n1 Puestos en orden de batalla con sus respectivos jefes, los teucros avanzaban chillando y gritando como aves—así profieren sus voces las grullas en el cielo, cuando, para huir del frío y de las lluvias torrenciales, vuelan gruyendo sobre la corriente del Océano y llevan la ruina y la muerte á los pigmeos, moviéndoles desde el aire cruda guerra—y los aqueos marchaban silenciosos, respirando valor y dispuestos á ayudarse mutuamente.\n\n10 Así como el Noto derrama en las cumbres de un monte la niebla tan poco grata al pastor y más favorable que la noche para el ladrón, y sólo se ve el espacio á que alcanza un tiro de piedra; así también, una densa polvareda se levantaba bajo los pies de los que se ponían en marcha y atravesaban con gran presteza la llanura.\n\n15 Cuando ambos ejércitos se hubieron acercado el uno al otro, apareció en la primera fila de los teucros Alejandro, semejante á un dios, con una piel de leopardo en los hombros, el corvo arco y la espada; y blandiendo dos lanzas de broncínea punta, desafiaba á los más valientes argivos á que con él sostuvieran terrible combate.",
+        "similitud": 0.8380201652026039
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 34,
+        "inicio_char": 36795,
+        "fin_char": 37996,
+        "texto": "Amortecido quedó el héroe y obscura niebla cubrió sus ojos; pero pronto volvió en su acuerdo, porque el soplo del Bóreas le reanimó cuando ya apenas respirar podía.\n\n699 Los argivos, al acometerlos Marte y Héctor armado de bronce, ni se volvían hacia las negras naves, ni rechazaban el ataque, sino que se batían en retirada desde que supieron que aquel dios se hallaba con los teucros.\n\n703 ¿Cuál fué el primero, cuál el último de los que entonces mataron Héctor, hijo de Príamo, y el férreo Marte? Teutrante, igual á un dios; Orestes, aguijador de caballos; Treco, lancero etolo; Enomao; Heleno Enópida y Oresbio, de tremolante mitra; quien, muy ocupado en cuidar de sus bienes, moraba en Hila, á orillas del lago Cefisis, con otros beocios que constituían un opulento pueblo.\n\n711 Cuando Juno, la diosa de los níveos brazos, vió que ambos mataban á muchos argivos en el duro combate, dijo á Minerva estas aladas palabras:\n\n714 «¡Oh dioses! ¡Hija de Júpiter, que lleva la égida! ¡Indómita deidad! Vana será la promesa que hicimos á Menelao de que no se iría sin destruir la bien murada Ilión, si dejamos que el pernicioso Marte ejerza sus furores. Ea, pensemos en prestar al héroe poderoso auxilio.»",
+        "similitud": 0.8368694477910805
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 27,
+        "inicio_char": 29314,
+        "fin_char": 30523,
+        "texto": "Como dos leones criados por su madre en la espesa selva de la cumbre de un monte, devastan los establos, robando bueyes y pingües ovejas, hasta que los hombres los matan con el afilado bronce; del mismo modo, aquéllos, que parecían altos abetos, cayeron vencidos por Eneas.\n\n561 Al verlos derribados en el suelo, condolióse Menelao, caro á Marte, y en seguida, revestido de luciente bronce y blandiendo la lanza, se abrió camino por las primeras filas: Marte le excitaba el valor para que sucumbiera á manos de Eneas. Pero Antíloco, hijo del magnánimo Néstor, que lo advirtió, se fué en pos del pastor de hombres temiendo que le ocurriera algo y les frustrara la empresa. Cuando los dos guerreros, deseosos de pelear, calaban las agudas lanzas para acometerse, colocóse Antíloco al lado del pastor de hombres; Eneas, aunque era luchador brioso, no se atrevió á esperarlos; y ellos pudieron llevarse los cadáveres de aquellos infelices, ponerlos en las manos de sus amigos y volver á combatir en el punto más avanzado.\n\n576 Entonces mataron á Pilémenes, igual á Marte, caudillo de los ardidos paflagones que de escudos van armados: el Atrida Menelao, famoso por su pica, envasóle la lanza junto á la clavícula.",
+        "similitud": 0.8363012270568398
+      },
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 5,
+        "inicio_char": 5812,
+        "fin_char": 6953,
+        "texto": "Destapó el carcaj y sacó una flecha nueva, alada, causadora de acerbos dolores; adaptó á la cuerda del arco la amarga saeta, y votó á Apolo Licio sacrificarle una hecatombe perfecta de corderos primogénitos cuando volviera á su patria, la sagrada ciudad de Zelea. Y cogiendo á la vez las plumas y el bovino nervio, tiró hacia su pecho y acercó la punta de hierro al arco. Armado así, rechinó el gran arco circular, crujió la cuerda, y saltó la puntiaguda flecha deseosa de volar sobre la multitud.\n\n127 No se olvidaron de ti, oh Menelao, los felices é inmortales dioses y especialmente la hija de Júpiter, que impera en las batallas; la cual, poniéndose delante, desvió la amarga flecha: apartóla del cuerpo como la madre ahuyenta una mosca de su niño que duerme plácidamente, y la dirigió al lugar donde los anillos de oro sujetaban el cinturón y la coraza era doble. La amarga saeta atravesó el ajustado cinturón, obra de artífice; se clavó en la magnífica coraza, y rompiendo la chapa que el héroe llevaba para proteger el cuerpo contra las flechas y que le defendió mucho, rasguñó la piel y al momento brotó de la herida la negra sangre.",
+        "similitud": 0.834733575332123
+      },
+      {
+        "orden_fragmento": 2,
+        "orden_en_fragmento": 18,
+        "inicio_char": 20320,
+        "fin_char": 21628,
+        "texto": "Ni un breve descanso ha de haber siquiera, hasta que la noche obligue á los valientes guerreros á separarse. La correa del escudo que al combatiente cubre, se impregnará de sudor en torno del pecho; el brazo se fatigará con el manejo de la lanza, y sudarán los corceles arrastrando los pulimentados carros. Y aquel que se quede voluntariamente en las corvas naves, lejos de la batalla, como yo le vea, no se librará de los perros y de las aves de rapiña.»\n\n394 Así habló. Los argivos promovían gran clamoreo, como cuando las olas, movidas por el Noto, baten un elevado risco que se adelanta sobre el mar y no lo dejan mientras soplan los vientos en contrarias direcciones. Luego, levantándose, se dispersaron por las naves, encendieron lumbre en las tiendas, tomaron la comida y ofrecieron sacrificios, quiénes á uno, quiénes á otro de los sempiternos dioses, para que los librasen de morir en la batalla. Agamenón, rey de hombres, inmoló un pingüe buey de cinco años al prepotente Saturnio, habiendo llamado á su tienda á los principales caudillos de los aqueos todos: á Néstor y al rey Idomeneo, luego á entrambos Ayaces y al hijo de Tideo, y en sexto lugar á Ulises, igual en prudencia á Júpiter. Espontáneamente se presentó Menelao, valiente en la pelea, porque sabía lo que su hermano estaba preparando.",
+        "similitud": 0.8337054450863128
+      }
+    ],
+    "entorno_antes": "labras, y el heraldo al oirle no desobedeció. Fuése por entre los aqueos, de broncíneas lorigas, buscó con la vista al héroe Macaón y le halló en medio de las fuertes filas de hombres escudados que le habían seguido desde Trica, criadora de caballos. Y deteniéndose cerca de él, le dirigió estas aladas palabras:\n\n204 «¡Ven, hijo de Esculapio! Te llama el rey Agamenón para que reconozcas al aguerrido Menelao, caudillo de los aqueos, á quien ha flechado hábil arquero troyano ó licio; gloria para él y llanto para nosotros.»\n\n207 Así dijo, y Macaón sintió que en el pecho se le conmovía el ánimo. Atravesaron, hendiendo por la gente, el espacioso campamento de los aqueos; y llegando al lugar donde fué herido el rubio Menelao (éste aparecía como un dios entre los principales caudillos que en torno de él se habían congregado), Macaón arrancó la flecha del ajustado cíngulo; pero al tirar de ella, rompiéronse las plumas, y entonces desató el vistoso cinturón y quitó la faja y la chapa que hiciera el broncista. Tan pronto como vió la herida causada por la cruel saeta, chupó la sangre y aplicó con pericia drogas calmantes que á su padre había dado Quirón en prueba de amistad.\n\n\n\nCual fúlgida estrella, enviada como señal por Júpiter, Minerva se lanzó á la tierra y cayó en medio del campo\n(Canto IV, versos 75 á 79.)\n220 Mientras se ocupaban en curar á Menelao, valiente en la pelea, llegaron las huestes de los escudados teucros; vistieron aquéllos la armadura, y ya sólo en batallar pensaron.",
+    "entorno_despues": "\n\n223 Entonces no hubieras visto que el divino Agamenón se durmiera, temblara ó rehuyera el combate; pues iba presuroso á la lid, donde los varones alcanzan gloria. Dejó los caballos y el carro de broncíneos adornos—Eurimedonte, hijo de Ptolomeo Piraída, se quedó á cierta distancia con los fogosos corceles,—encargó al auriga que no se alejara por si el cansancio se apoderaba de sus miembros, mientras ejercía el mando sobre aquella multitud de hombres, y empezó á recorrer á pie las hileras de guerreros. Á los dánaos, de ágiles corceles, que se apercibían para la pelea, los animaba diciendo:\n\n234 «¡Argivos! No desmaye vuestro impetuoso valor. El padre Júpiter no protegerá á los pérfidos; como han sido los primeros en faltar á lo jurado, sus tiernas carnes serán pasto de buitres y nosotros nos llevaremos en las naves á sus esposas é hijos cuando tomemos la ciudad.»\n\n240 Á los que veía remisos en marchar al odioso combate, los increpaba con iracundas voces:\n\n242 «¡Argivos que sólo con el arco sabéis combatir, hombres vituperables! ¿No os avergonzáis? ¿Por qué os encuentro atónitos como cervatos que, habiendo corrido por espacioso campo, se detienen cuando ningún vigor queda en su pecho? Así estáis vosotros: pasmados y sin pelear. ¿Aguardáis acaso que los teucros lleguen á la playa donde tenemos las naves de lindas popas, para ver si el Saturnio extiende su mano sobre vosotros?»\n\n250 De tal suerte revistaba, como generalísimo, las filas de guerreros. Andando por entre la muchedumb"
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "hechos_omitidos": 79
+  }
+}

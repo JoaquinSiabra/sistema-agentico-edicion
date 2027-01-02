@@ -16,7 +16,7 @@ from pathlib import Path
 from frases import frase_de, frases
 
 TEXTOS = Path(__file__).resolve().parent / "fijos" / "textos"
-CANTOS = {1: "i", 2: "ii", 3: "iii", 4: "iv"}
+CANTOS = {1: "i", 2: "ii", 3: "iii", 4: "iv", 5: "v", 6: "vi"}
 
 
 @cache
