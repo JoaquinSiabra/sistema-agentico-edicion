@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1130" width="1000" height="1130" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
   <title>Arquitectura del sistema agéntico de evaluación editorial</title>
-  <desc>Dos bloques. Bootstrapping, construido: la obra pasa por el pipeline de calibración y extracción y se carga en el almacén (pasajes, hechos canónicos y entidades), que consultan dos buscadores con las mismas vías (buscador.py): el del lector, con filtro anti-spoiler, y el de Continuidad, sobre toda la obra. Runtime agéntico, en construcción: los agentes de Continuidad y de Voz y edición están construidos y revisar.py reúne sus informes para el autor; Estructura y ritmo, Crítica de conjunto y el grafo LangGraph del informe editorial siguen en diseño.</desc>
+  <desc>Dos bloques. Bootstrapping, construido: la obra pasa por el pipeline de calibración y extracción y se carga en el almacén (pasajes, hechos canónicos y entidades), que consultan dos buscadores con las mismas vías (buscador.py): el del lector, con filtro anti-spoiler, y el de Continuidad, sobre toda la obra. Runtime agéntico: en la v1, los agentes de Continuidad y de Voz y edición están construidos y revisar.py reúne sus informes para el autor; Estructura y ritmo, Crítica de conjunto y el grafo LangGraph del informe editorial quedan como futuro.</desc>
   <defs>
     <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M1 1 L9 5 L1 9" fill="none" stroke="#7a7a7a" stroke-width="1.6"/>
@@ -75,7 +75,7 @@
 
   <rect x="40" y="670" width="920" height="380" rx="18" fill="#ffffff" stroke="#4b3fa0" stroke-width="1.4"/>
   <text x="66" y="704" class="titulo" fill="#33297a">Runtime agéntico</text>
-  <text x="66" y="726" class="sub" fill="#4b3fa0">en construcción · cada agente con su banco de casos fijado antes del código</text>
+  <text x="66" y="726" class="sub" fill="#4b3fa0">v1 · cada agente con su banco de casos fijado antes del código</text>
 
   <g>
     <rect x="70" y="750" width="200" height="96" rx="8" fill="#f3f1fb" stroke="#4b3fa0" stroke-width="1.2"/>
@@ -90,12 +90,12 @@
 
     <rect x="510" y="750" width="200" height="96" rx="8" fill="#ffffff" stroke="#6f64b8" stroke-dasharray="5 4"/>
     <text x="610" y="780" class="caja-t" fill="#4b3fa0">Estructura y ritmo</text>
-    <text x="610" y="802" class="caja-s" fill="#6f64b8">en diseño</text>
+    <text x="610" y="802" class="caja-s" fill="#6f64b8">futuro</text>
 
     <rect x="730" y="750" width="200" height="96" rx="8" fill="#ffffff" stroke="#6f64b8" stroke-dasharray="5 4"/>
     <text x="830" y="780" class="caja-t" fill="#4b3fa0">Crítica de conjunto</text>
     <text x="830" y="802" class="caja-s" fill="#6f64b8">integra lo anterior</text>
-    <text x="830" y="820" class="caja-s" fill="#6f64b8">en diseño</text>
+    <text x="830" y="820" class="caja-s" fill="#6f64b8">futuro</text>
   </g>
 
   <path d="M280 846 V922" class="flecha"/>
@@ -111,13 +111,13 @@
   <rect x="550" y="924" width="340" height="80" rx="8" fill="#ffffff" stroke="#6f64b8" stroke-dasharray="5 4"/>
   <text x="720" y="954" class="caja-t" fill="#4b3fa0">Grafo LangGraph</text>
   <text x="720" y="976" class="caja-s" fill="#6f64b8">informe de análisis editorial</text>
-  <text x="720" y="994" class="caja-s" fill="#6f64b8">en diseño</text>
+  <text x="720" y="994" class="caja-s" fill="#6f64b8">futuro</text>
 
   <!-- Leyenda -->
   <g transform="translate(40 1078)">
     <rect x="0" y="-12" width="30" height="16" rx="3" fill="#ffffff" stroke="#5c5c5c"/>
     <text x="40" y="1" class="sub">construido (borde continuo)</text>
     <rect x="250" y="-12" width="30" height="16" rx="3" fill="#ffffff" stroke="#5c5c5c" stroke-dasharray="5 4"/>
-    <text x="290" y="1" class="sub">en diseño (borde discontinuo)</text>
+    <text x="290" y="1" class="sub">futuro (borde discontinuo)</text>
   </g>
 </svg>

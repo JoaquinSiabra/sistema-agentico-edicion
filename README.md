@@ -7,19 +7,18 @@ fiable del resto de la obra. Puede señalar como contradicción algo que el
 propio texto ya resolvió cien páginas antes, o dar por hecho objetivo lo que
 no era sino la fanfarronada de un personaje.
 
-Este proyecto es un intento — todavía en marcha — de construir la base que
-un sistema de evaluación editorial necesita para no cometer ese error: no un
-agente que reescribe o corrige el texto, sino uno que lo **analiza** —en los
-mismos ejes que usaría un lector profesional de editorial: estructura, trama,
-personajes, cronología, construcción del mundo, ritmo, temas, simbolismo,
-consistencia interna— apoyándose en un canon fijado de antemano, no en lo
-que el modelo recuerde a bulto del contexto.
+Este proyecto construye la base que un sistema de evaluación editorial
+necesita para no cometer ese error: **analiza** el texto, sin reescribirlo,
+apoyándose en un canon fijado de antemano y no en lo que el modelo recuerde
+a bulto del contexto. La v1 cubre dos de los ejes que miraría un lector
+profesional de editorial: la consistencia interna y la voz. La estructura,
+la trama, el ritmo o los temas quedan para el futuro (ver
+[Estado del proyecto](#estado-del-proyecto-v1)).
 
 La arquitectura tiene dos partes bien separadas — el diagrama las agrupa en
 dos cajas para que se distingan a simple vista: **Bootstrapping**
-(determinista, construido) y **Runtime agéntico** (en construcción). Dentro
-de esas cajas, el borde continuo marca lo que ya está construido y el
-discontinuo lo que todavía no:
+(determinista) y **Runtime agéntico**. El borde continuo marca lo que
+incluye la v1 y el discontinuo lo que queda como futuro:
 
 ![Arquitectura del sistema agéntico de evaluación editorial](docs/arquitectura.svg)
 
@@ -59,13 +58,9 @@ discontinuo lo que todavía no:
      porque trabaja para el autor y le importa también lo que viene
      después. Su diseño salió del banco del agente: ver
      [`docs/buscador_hibrido.md`](docs/buscador_hibrido.md).
-2. **Runtime agéntico** *(en construcción)*: el grafo de agentes
-   (LangGraph) que consultaría el retriever para producir el análisis
-   editorial. Cuatro agentes especializados compartirían ese retriever pero
-   evaluarían ejes distintos — continuidad y coherencia interna, voz
-   narrativa, estructura y ritmo, y una crítica de conjunto que integra lo
-   anterior — para producir un informe de análisis editorial, no texto
-   reescrito.
+2. **Runtime agéntico** *(la v1 incluye dos agentes de los cuatro
+   diseñados)*: los agentes consultan el almacén y producen un informe; no
+   reescriben el texto.
    - **Continuidad** *(implementado, v1)*: `continuidad.py`, especificación
      en [`docs/agente_continuidad.md`](docs/agente_continuidad.md). Una
      herramienta del autor: dado un pasaje que se va a insertar, avisa de lo
@@ -74,7 +69,8 @@ discontinuo lo que todavía no:
      da, como mucho, una nota. Usa el mismo modelo que el resto de fases.
      En su banco de 27 casos (Cantos III y IV), con el buscador híbrido y
      la posición de los hechos, detectó 14 de 16 contradicciones sin
-     ningún aviso falso.
+     ningún aviso falso; en otro de 20 casos con cantos que no se habían
+     usado para desarrollar (V y VI), 12 de 12 y ningún aviso falso.
    - **Voz y edición** *(implementado, v1)*:
      [`docs/agente_voz.md`](docs/agente_voz.md). Avisa de lo que se aparta
      de la voz de la obra, pero solo de lo que se puede medir en ella: las
@@ -85,7 +81,9 @@ discontinuo lo que todavía no:
      pasaje nuevo por Continuidad y por Voz y edición y reúne sus informes.
      No añade criterio propio; si un agente falla, el informe lo dice y el
      otro sigue.
-   - **Estructura y ritmo, crítica de conjunto** *(en diseño)*.
+   - **Estructura y ritmo, crítica de conjunto** *(futuro)*: los otros dos
+     agentes del diseño, y el grafo (LangGraph) que integraría los cuatro
+     en un informe de análisis editorial.
 
 ## Por qué calibrar antes de extraer
 
@@ -146,12 +144,14 @@ docs/
   buscador_lector.md      # Especificación del buscador del lector
   agente_voz.md           # Especificación del agente de Voz y edición
   posicion_hechos.md      # Posición de los hechos en el texto, con sus resultados
+  cantos_v_vi.md          # Medición con cantos no usados para desarrollar
 tests/
   SPECS.md                # Qué debe cumplir cada fase y qué prueba lo comprueba
   continuidad/            # Banco de casos del agente de Continuidad
   voz/                    # Banco de casos del agente de Voz y edición
   posiciones/             # Banco de precisión de la posición de los hechos
-  fijos/                  # Cantos I-IV de la Ilíada y respuestas reales de Claude
+  medidas.py              # Qué almacén, glosario y banco usa cada medida
+  fijos/                  # Cantos I-VI de la Ilíada y respuestas reales de Claude
 data/
   ejemplos/
     iliada-canto-i/       # Salida real de calibración sobre el Canto I
@@ -227,6 +227,10 @@ uv run pytest --db --api tests/continuidad
 # respuesta grabada (al cambiar el buscador).
 NOVELA_BANCO_SOLO_CAMBIADOS=1 uv run pytest --db --api tests/continuidad
 
+# El mismo banco con los seis cantos cargados (M2) y el banco nuevo de los
+# Cantos V y VI (M3): docs/cantos_v_vi.md
+NOVELA_MEDIDA=M3 uv run pytest --db --api tests/continuidad
+
 # Banco del agente de Voz y edición (solo API, sin base de datos).
 uv run pytest --api tests/voz
 
@@ -235,39 +239,68 @@ uv run pytest --api tests/voz
 uv run pytest --db -s tests/continuidad/test_contexto_db.py -k buscador
 ```
 
-## Estado del proyecto
+## Estado del proyecto: v1
 
-Exploratorio, documentado tal como es. El pipeline de extracción (Fases 0a,
-0b y 1), el almacén Postgres + pgvector y la búsqueda con filtro
-anti-spoiler están implementados y cubiertos por pruebas, comprobados con
-los Cantos I-IV de la Ilíada.
+La v1 es un **revisor de continuidad y de voz**. Extrae los hechos de una
+obra, los guarda con quién los afirma y en qué punto del texto están, y ante
+un pasaje nuevo avisa de lo que los contradice y de lo que se aparta de la
+voz de la obra. El informe editorial completo del diseño inicial queda como
+futuro.
 
-Resultados de los bancos, con base de datos y API (diciembre de 2026):
+### Resultados
 
-- **Continuidad** (buscador híbrido: entidades y búsqueda léxica, tope de
-  60 hechos; canon con la posición de los hechos): 14 de 16
-  contradicciones detectadas y ningún aviso falso en controles y trampas,
-  con la gravedad y la dirección correctas en las 14. Cumple el umbral
-  (≥ 13/16, ≤ 1 aviso).
-- **Voz y edición**: normas 4/4, léxico 6/6 y ningún aviso en controles y
-  trampas. Cumple.
-- **Buscador del lector**: 9 de 10 en memoria y controles, sin ninguna
-  fuga. No cumple el umbral (10/10): el control E02c no llega (ver
-  [`docs/buscador_lector.md`](docs/buscador_lector.md)). Con lectura a
-  mitad de canto, los hechos ya leídos del canto en curso sí llegan (P02).
+Medido con la Ilíada (traducción de Segalá), con base de datos y API. Cada
+banco y su umbral se fijaron antes de medir.
 
-**Posición de los hechos** ([`docs/posicion_hechos.md`](docs/posicion_hechos.md)):
-cada hecho guarda en qué punto de su fragmento está (`char_inicio` y
-`char_fin`), sacado de las frases que lo sostienen. Dentro de un mismo
-canto, la dirección de un hecho respecto al punto de inserción la fija el
-código, y el lector a mitad de canto recibe los hechos ya leídos. Los
-Cantos I-IV se reextrajeron (338 hechos, todos con posición, 1 dudoso), y
-el banco de precisión acierta 44 de 48 tramos (92 %; umbral 90 %). Los
-bancos citan tramos del texto en vez de números de hecho, así que
-sobreviven a una reextracción. Queda para la v2 descartar los hechos de
-un tramo reescrito.
+| Banco | Resultado | Umbral | |
+|---|---|---|---|
+| Continuidad, cantos no usados para desarrollar (V-VI) | **12/12**, 0 avisos falsos | ≥ 10/12, ≤ 1 | Cumple |
+| Continuidad, Cantos III-IV, con I-IV en el almacén | **14/16**, 0 avisos falsos | ≥ 13/16, ≤ 1 | Cumple |
+| Continuidad, los mismos casos, con I-VI en el almacén | **13/16** en dos pasadas, 0 avisos falsos | ≥ 13/16, ≤ 1 | Cumple, en el límite |
+| Posición de los hechos, Cantos I-IV | 44/48 | ≥ 90 % | Cumple |
+| Posición de los hechos, Cantos V-VI | 20/20 | ≥ 90 % | Cumple |
+| Voz y edición | normas 4/4, léxico 6/6, 0 avisos falsos | léxico ≥ 5/6, ≤ 1 | Cumple |
+| Buscador del lector | 9/10, ninguna fuga | 10/10 y ninguna fuga | **No cumple** |
 
-Siguen en diseño Estructura y ritmo y Crítica de conjunto.
+Detalle en [`docs/cantos_v_vi.md`](docs/cantos_v_vi.md),
+[`docs/agente_continuidad.md`](docs/agente_continuidad.md),
+[`docs/posicion_hechos.md`](docs/posicion_hechos.md),
+[`docs/agente_voz.md`](docs/agente_voz.md) y
+[`docs/buscador_lector.md`](docs/buscador_lector.md).
+
+### Qué no demuestran
+
+- **Los bancos son pequeños.** El de los cantos nuevos tiene 12
+  contradicciones y 8 casos limpios.
+- **Claude está en los dos lados**: redactó los casos del banco nuevo y es
+  también el modelo del agente.
+- **El modelo ya conoce la Ilíada.** Una obra inédita puede dar otro
+  resultado.
+- **Falta la comparación con la alternativa sencilla**: dar al modelo el
+  texto completo y preguntarle qué contradice el pasaje. Mientras no se
+  haga, no se puede afirmar que este sistema la mejore.
+
+### Fallos conocidos
+
+- **S03** (Continuidad): la herida de Menelao llega al contexto y el agente
+  no avisa de ella.
+- **S12** (Continuidad): el agente ve la contradicción, pero cita un hecho
+  vecino al esperado, y el banco lo cuenta como fallo.
+- **E02c** (buscador del lector): una pregunta que no nombra a nadie no
+  encuentra su respuesta.
+
+### Futuro
+
+Nada de esto está construido:
+
+- los agentes de Estructura y ritmo y de Crítica de conjunto, y el grafo
+  (LangGraph) que los integraría;
+- la comparación con la alternativa sencilla;
+- descartar los hechos de un tramo reescrito (hoy, el canon conserva los de
+  la versión antigua);
+- trazas de las llamadas (LangFuse) y extracción por lotes (Batch API);
+- el Canto XIII, con una incoherencia real de la obra: Pilémenes muere en el
+  V y reaparece vivo.
 
 ## Licencia
 
