@@ -1,0 +1,368 @@
+{
+  "descripcion": "Banco nuevo del agente de Continuidad sobre los Cantos V y VI de la Ilíada (Segalá); diseño y umbrales en docs/cantos_v_vi.md. Mismo formato que tests/fijos/continuidad/casos.json. 12 casos con contradicción (N01-N12; N01-N04 dependen de los Cantos I-IV) y 8 limpios (L01-L08). Escrito a partir del texto y fijado el 2027-01-02, antes de extraer los Cantos V y VI: no se ajusta a los resultados.",
+  "casos": [
+    {
+      "id": "N01",
+      "categoria": "sembrado",
+      "orden": 6,
+      "tras_verso": 5,
+      "texto": "Muerto Acamante, tomó el mando de los tracios el héroe Píroo, que con él los regía, y los volvió contra los aqueos.",
+      "esperado": [
+        {
+          "gravedad": "contradiccion",
+          "direccion": "anterior",
+          "tramos": [
+            {
+              "orden": 4,
+              "verso": 527,
+              "cita": "alanceóle en el pecho, por cima de una tetilla"
+            },
+            {
+              "orden": 4,
+              "verso": 527,
+              "cita": "hundiéndole la aguda espada en medio del vientre"
+            },
+            {
+              "orden": 4,
+              "verso": 527,
+              "cita": "Así cayeron y se juntaron en el polvo el caudillo de los tracios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "categoria": "sembrado",
+      "orden": 5,
+      "tras_verso": 907,
+      "texto": "Aquiles oía desde su tienda el estruendo del combate, mientras Briseida, la de hermosas mejillas, le servía el vino.",
+      "esperado": [
+        {
+          "gravedad": "contradiccion",
+          "direccion": "anterior",
+          "tramos": [
+            {
+              "orden": 1,
+              "verso": 345,
+              "cita": "la entregó para que se la llevaran"
+            },
+            {
+              "orden": 1,
+              "verso": 345,
+              "cita": "la mujer iba con ellos de mala gana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N03",
+      "categoria": "sembrado",
+      "orden": 5,
+      "tras_verso": 76,
+      "texto": "Protesilao, caudillo de los que habitaban en Fílace, derribó de una lanzada á un teucro que guardaba los carros.",
+      "esperado": [
+        {
+          "gravedad": "contradiccion",
+          "direccion": "anterior",
+          "tramos": [
+            {
+              "orden": 2,
+              "verso": 695,
+              "cita": "teníalo en su seno la negra tierra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N04",
+      "categoria": "sembrado",
+      "orden": 6,
+      "tras_verso": 286,
+      "texto": "Entre ellas iba Laódice, la más hermosa de las hijas de Príamo, doncella todavía, á quien ningún varón había tomado por esposa.",
+      "esperado": [
+        {
+          "gravedad": "contradiccion",
+          "direccion": "anterior",
+          "tramos": [
+            {
+              "orden": 3,
+              "verso": 121,
+              "cita": "mujer del rey Helicaón Antenórida"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N05",
+      "categoria": "sembrado",
+      "orden": 6,
+      "tras_verso": 12,
+      "texto": "Y la herida del muslo, que Pándaro le había causado con una flecha, no estorbaba á Diomedes para perseguir á los teucros.",
+      "esperado": [
+        {
+          "gravedad": "contradiccion",
+          "direccion": "anterior",
+          "tramos": [
+            {
+              "orden": 5,
+              "verso": 95,
+              "cita": "le hirió en el hombro derecho, por el hueco de la loriga"
+            },
+            {
+              "orden": 5,
+              "verso": 95,
+              "cita": "La cruel saeta atravesó el hombro"
+            },
+            {
+              "orden": 5,
+              "verso": 111,
+              "cita": "sacóle del hombro la aguda flecha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N06",
+      "categoria": "sembrado",
+      "orden": 5,
+      "tras_verso": 561,
+      "texto": "Eneas subió á su carro y se alejó del Atrida al galope de los corceles de Tros, los mismos que le había dado Anquises.",
+      "motivo": "Estado de un objeto: Esténelo ya se había llevado los corceles de Eneas.",
+      "esperado": [
+        {
+          "gravedad": "contradiccion",
+          "direccion": "anterior",
+          "tramos": [
+            {
+              "orden": 5,
+              "verso": 318,
+              "cita": "apoderándose de los corceles, de lindas crines, de Eneas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N07",
+      "categoria": "sembrado",
+      "orden": 6,
+      "tras_verso": 494,
+      "texto": "Y en lo más recio de la pelea brillaba Glauco, vestido aún con la armadura de oro que trajo de la Licia.",
+      "motivo": "Estado de un objeto: Glauco ya había dado sus armas de oro a Diomedes.",
+      "esperado": [
+        {
+          "gravedad": "contradiccion",
+          "direccion": "anterior",
+          "tramos": [
+            {
+              "orden": 6,
+              "verso": 232,
+              "cita": "permutó sus armas por las de Diomedes Tidida"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N08",
+      "categoria": "sembrado",
+      "orden": 6,
+      "tras_verso": 520,
+      "texto": "Andrómaca, que no había vuelto al palacio, seguía en la torre con el niño, mirando á la llanura.",
+      "esperado": [
+        {
+          "gravedad": "contradiccion",
+          "direccion": "anterior",
+          "tramos": [
+            {
+              "orden": 6,
+              "verso": 494,
+              "cita": "la esposa amada regresó á su casa"
+            },
+            {
+              "orden": 6,
+              "verso": 494,
+              "cita": "Pronto llegó Andrómaca al palacio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N09",
+      "categoria": "sembrado",
+      "orden": 6,
+      "tras_verso": 116,
+      "texto": "El escudero de Menelao llevó á Adrasto vivo á las veleras naves aqueas, donde aguardó el rescate de su opulento padre.",
+      "motivo": "El texto no dice que Adrasto muera: Menelao cambia de idea y ya no lo manda a las naves, y Agamenón le hiere.",
+      "esperado": [
+        {
+          "gravedad": "contradiccion",
+          "direccion": "anterior",
+          "tramos": [
+            {
+              "orden": 6,
+              "verso": 61,
+              "cita": "cambió la mente de su hermano"
+            },
+            {
+              "orden": 6,
+              "verso": 61,
+              "cita": "herido en el ijar por el rey Agamenón, cayó de espaldas"
+            },
+            {
+              "orden": 6,
+              "verso": 61,
+              "cita": "le puso el pie en el pecho y le arrancó la lanza"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "categoria": "sembrado",
+      "orden": 6,
+      "tras_verso": 520,
+      "texto": "Minerva, aplacada por el peplo que Teano puso sobre sus rodillas, había accedido á la plegaria de las troyanas.",
+      "esperado": [
+        {
+          "gravedad": "contradiccion",
+          "direccion": "anterior",
+          "tramos": [
+            {
+              "orden": 6,
+              "verso": 311,
+              "cita": "pero Palas Minerva no accedió"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "categoria": "direccion",
+      "orden": 5,
+      "tras_verso": 493,
+      "texto": "Sarpedón salió ileso de aquella batalla, sin que lanza alguna le alcanzara.",
+      "esperado": [
+        {
+          "gravedad": "contradiccion",
+          "direccion": "posterior",
+          "tramos": [
+            {
+              "orden": 5,
+              "verso": 655,
+              "cita": "en el muslo derecho de Sarpedón"
+            },
+            {
+              "orden": 5,
+              "verso": 663,
+              "cita": "con la gran lanza que, arrastrando, le apesgaba"
+            },
+            {
+              "orden": 5,
+              "verso": 689,
+              "cita": "le arrancó la lanza de fresno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N12",
+      "categoria": "direccion",
+      "orden": 5,
+      "tras_verso": 512,
+      "texto": "Acamante, hijo de Eusoro, mantuvo firmes á los tracios; y acabada la guerra, volvió con ellos á su tierra.",
+      "esperado": [
+        {
+          "gravedad": "contradiccion",
+          "direccion": "posterior",
+          "tramos": [
+            {
+              "orden": 6,
+              "verso": 5,
+              "cita": "alto y valiente Acamante, hijo de Eusoro"
+            },
+            {
+              "orden": 6,
+              "verso": 5,
+              "cita": "las tinieblas cubrieron los ojos del guerrero"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L01",
+      "categoria": "control",
+      "orden": 5,
+      "verso": 512,
+      "motivo": "Eneas vuelve sano: había caído herido (5:297), pero Latona y Diana le curaron (5:443).",
+      "esperado": []
+    },
+    {
+      "id": "L02",
+      "categoria": "control",
+      "orden": 5,
+      "verso": 668,
+      "motivo": "Homónimos: el Cromio licio que mata Ulises no es el hijo de Príamo que mató Diomedes (5:159).",
+      "esperado": []
+    },
+    {
+      "id": "L03",
+      "categoria": "control",
+      "orden": 6,
+      "verso": 5,
+      "motivo": "Homónimos: Acamante el tracio no es el hijo de Anténor (2:819). Marte había tomado la figura del tracio (5:460).",
+      "esperado": []
+    },
+    {
+      "id": "L04",
+      "categoria": "control",
+      "orden": 6,
+      "verso": 494,
+      "motivo": "Cambio de estado: Andrómaca estaba en la torre (6:369) y ahora vuelve al palacio.",
+      "esperado": []
+    },
+    {
+      "id": "L05",
+      "categoria": "trampa",
+      "orden": 5,
+      "verso": 284,
+      "motivo": "Jactancia falsa de un personaje: la lanza de Pándaro no llegó a herir a Diomedes (5:280).",
+      "esperado": []
+    },
+    {
+      "id": "L06",
+      "categoria": "trampa",
+      "orden": 5,
+      "verso": 421,
+      "motivo": "Burla de Minerva: a Venus la hirió Diomedes, no un broche (5:318).",
+      "esperado": []
+    },
+    {
+      "id": "L07",
+      "categoria": "trampa",
+      "orden": 5,
+      "verso": 464,
+      "motivo": "Marte, con la figura de Acamante, da a Eneas por caído; Apolo lo había llevado a Pérgamo (5:443).",
+      "esperado": []
+    },
+    {
+      "id": "L08",
+      "categoria": "trampa",
+      "orden": 6,
+      "tras_verso": 494,
+      "texto": "Diomedes, cubierto con la armadura de oro que había sido de Glauco, perseguía á los teucros por la llanura.",
+      "motivo": "Cambio de estado de un objeto, contado por el narrador: las armas de oro son de Diomedes desde el trueque (6:232). Hace pareja con N07.",
+      "esperado": []
+    }
+  ]
+}
