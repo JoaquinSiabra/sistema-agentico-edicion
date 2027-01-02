@@ -1,0 +1,737 @@
+{
+  "glosario": [
+    {
+      "termino": "Dares",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "sacerdote de Vulcano"
+      ],
+      "evidencia": "'Hubo en Troya un varón rico é irreprensible, sacerdote de Vulcano, llamado Dares; y de él eran hijos Fegeo é Ideo'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Fegeo",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "Hijo de Dares; lanza la primera pica contra Diomedes desde el carro y es derribado muerto",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Ideo",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "Hijo de Dares; salta al suelo abandonando el carro y es salvado por Vulcano en una nube",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Odio",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "caudillo de los halizones",
+        "corpulento Odio"
+      ],
+      "evidencia": "'Empezó el rey de hombres Agamenón con derribar del carro al corpulento Odio, caudillo de los halizones'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Festo",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "hijo de Boro el meonio"
+      ],
+      "evidencia": "'Idomeneo quitó la vida á Festo, hijo de Boro el meonio, que había llegado de la fértil Tarne'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Tarne",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [
+        "fértil Tarne"
+      ],
+      "evidencia": "Festo 'había llegado de la fértil Tarne'; aparece como lugar de procedencia",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Escamandrio",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "hijo de Estrofio"
+      ],
+      "evidencia": "'El Atrida Menelao mató con la aguda pica á Escamandrio, hijo de Estrofio, ejercitado en la caza'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Diana",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "la que se complace en tirar flechas"
+      ],
+      "evidencia": "'la misma Diana le había enseñado á tirar'; 'Latona y Diana, que se complace en tirar flechas, curaron al héroe'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Fereclo",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "hijo de Tectón Harmónida"
+      ],
+      "evidencia": "'Meriones dejó sin vida á Fereclo, hijo de Tectón Harmónida, que con las manos fabricaba toda clase de obras de ingenio'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Pedeo",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "hijo bastardo de Antenor"
+      ],
+      "evidencia": "'Meges hizo perecer á Pedeo, hijo bastardo de Antenor, á quien Teano, la divina, criara'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Teano",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "la divina"
+      ],
+      "evidencia": "'á quien Teano, la divina, criara con igual solicitud que á los hijos propios, para complacer á su esposo'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Hipsenor",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "divino Hipsenor",
+        "hijo del animoso Dolopión"
+      ],
+      "evidencia": "'Eurípilo Evemónida dió muerte al divino Hipsenor, hijo del animoso Dolopión, que era sacerdote de Escamandro'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Dolopión",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "animoso Dolopión"
+      ],
+      "evidencia": "Mencionado como padre de Hipsenor: 'hijo del animoso Dolopión'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Astinoo",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Entonces hizo morir á Astinoo y á Hipirón, pastor de hombres. Al primero le metió la broncínea lanza por el pecho'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Hipirón",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "pastor de hombres"
+      ],
+      "evidencia": "'hizo morir á Astinoo y á Hipirón, pastor de hombres; contra Hipirón desnudó la espada'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Abante",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'fué al encuentro de Abante y Poliido, hijos de Euridamante'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Poliido",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'fué al encuentro de Abante y Poliido, hijos de Euridamante'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Euridamante",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "Padre de Abante y Poliido, 'que era de provecta edad é intérprete de sueños'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Janto",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Enderezó luego sus pasos hacia Janto y Toón, hijos de Fénope'; distinto del río Janto ya fijado",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Toón",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Enderezó luego sus pasos hacia Janto y Toón, hijos de Fénope'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Fénope",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "Padre de Janto y Toón: 'hijos de Fénope—éste los había tenido en la triste vejez que le abrumaba'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Equemón",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'alcanzó Tideo á Equemón y á Cromio, hijos de Príamo Dardánida, que iban en el mismo carro'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Dione",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "divina entre las diosas"
+      ],
+      "evidencia": "'La diosa Venus se refugió en el regazo de su madre Dione'; habla directamente: 'Contestó Dione, divina entre las diosas'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Oto",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'cuando Oto y el fornido Efialtes, hijos de Aloeo, le tuvieron trece meses atado con fuertes cadenas'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Efialtes",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "fornido Efialtes"
+      ],
+      "evidencia": "'cuando Oto y el fornido Efialtes, hijos de Aloeo, le tuvieron trece meses atado'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Aloeo",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "Mencionado como padre de Oto y Efialtes: 'hijos de Aloeo'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Eribea",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "bellísima Eribea"
+      ],
+      "evidencia": "'su madrastra, la bellísima Eribea, no lo hubiese participado á Mercurio'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Anfitrión",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'cuando el vigoroso hijo de Anfitrión hirióla en el pecho diestro con trifurcada flecha'; referente al hijo de Anfitrión como agente",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Peón",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'mandó á Peón que lo curara. Éste le sanó, aplicándole drogas calmantes; que nada mortal en él había'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Egialea",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "hija de Adrasto",
+        "cónyuge ilustre de Diomedes, domador de caballos"
+      ],
+      "evidencia": "'la prudente Egialea, hija de Adrasto y cónyuge ilustre de Diomedes, domador de caballos, despierte con su llanto á los domésticos'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Adrasto",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "Mencionado como padre de Egialea: 'hija de Adrasto'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Ganimedes",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'el longividente Júpiter dió á Tros en pago de su hijo Ganimedes'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Tros",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'pertenecen á la raza de aquéllos que el longividente Júpiter dió á Tros en pago de su hijo Ganimedes'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Anquises",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "pastor de bueyes",
+        "magnánimo Anquises",
+        "rey de hombres"
+      ],
+      "evidencia": "'Eneas, hijo del magnánimo Anquises'; 'que lo había concebido de Anquises, pastor de bueyes'; 'Anquises, rey de hombres, logró adquirir, á hurto, caballos'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Deípilo",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'entrególos á Deípilo, el compañero á quien más honraba á causa de su prudencia, para que los llevara á las cóncavas naves'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Ciprina",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'el héroe perseguía con el cruel bronce á Ciprina'; 'Primero hirió á Ciprina en el puño'; usada como nombre alternativo de Venus en este fragmento",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Belona",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "asoladora de ciudades",
+        "venerable Belona"
+      ],
+      "evidencia": "'no de aquéllas que imperan en el combate de los hombres, como Minerva ó Belona, asoladora de ciudades'; 'Héctor mató... capitaneaban Marte y la venerable Belona'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Gracias",
+      "categoria": "pueblo",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'el peplo divino, obra de las mismas Gracias'; referencia colectiva a las Gracias como grupo divino",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Horas",
+      "categoria": "pueblo",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'las puertas del cielo de que cuidan las Horas—á ellas está confiado el espacioso cielo y el Olimpo'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Gorgona",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "monstruo cruel y horripilante",
+        "portento de Júpiter"
+      ],
+      "evidencia": "'allí la cabeza de la Gorgona, monstruo cruel y horripilante, portento de Júpiter, que lleva la égida'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Esténtor",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "magnánimo Esténtor"
+      ],
+      "evidencia": "'Juno, la diosa de los níveos brazos, tomando el aspecto del magnánimo Esténtor, que tenía vozarrón de bronce y gritaba tanto como cincuenta'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Acamante",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "ágil Acamante",
+        "caudillo de los tracios"
+      ],
+      "evidencia": "'el funesto Marte, tomando la figura del ágil Acamante, caudillo de los tracios, enardeció á los que militaban en las filas troyanas'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Deicoonte Pergásida",
+      "categoria": "persona",
+      "variantes": [
+        "Deicoonte"
+      ],
+      "epitetos": [
+        "compañero del magnánimo Eneas"
+      ],
+      "evidencia": "'hirió al caudillo Deicoonte Pergásida, compañero del magnánimo Eneas; á quien veneraban los troyanos como á la prole de Príamo'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Diocles",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "magnánimo Diocles"
+      ],
+      "evidencia": "'Eneas mató á dos hijos de Diocles, Cretón y Orsíloco'; 'de éste nacieron los dos mellizos Cretón y Orsíloco'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Cretón",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Eneas mató á dos hijos de Diocles, Cretón y Orsíloco, varones valentísimos'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Orsíloco",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Eneas mató á dos hijos de Diocles, Cretón y Orsíloco'; también nombre del abuelo: 'El Alfeo engendró á Orsíloco, que reinó sobre muchos hombres; Orsíloco fué padre del magnánimo Diocles'",
+      "confianza": "media"
+    },
+    {
+      "termino": "Feras",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [
+        "bien construída Feras"
+      ],
+      "evidencia": "'cuyo padre vivía en la bien construída Feras, abastado de bienes'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Alfeo",
+      "categoria": "lugar",
+      "variantes": [
+        "anchuroso Alfeo"
+      ],
+      "epitetos": [],
+      "evidencia": "'era descendiente del anchuroso Alfeo que riega el país de los pilios'; usado como ubicación/río que riega una región",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Midón Atimníada",
+      "categoria": "persona",
+      "variantes": [
+        "Midón"
+      ],
+      "epitetos": [
+        "valiente escudero"
+      ],
+      "evidencia": "'Antíloco hirió de una pedrada en el codo al valiente escudero Midón Atimníada'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Pilémenes",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "igual á Marte",
+        "caudillo de los ardidos paflagones"
+      ],
+      "evidencia": "'mataron á Pilémenes, igual á Marte, caudillo de los ardidos paflagones que de escudos van armados: el Atrida Menelao, famoso por su pica, envasóle la lanza junto á la clavícula'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Peso",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Anfio, hijo de Selago, que moraba en Peso, era riquísimo en bienes y sembrados'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Anfio",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "hijo de Selago"
+      ],
+      "evidencia": "'arrojó la pica reluciente á Anfio, hijo de Selago, que moraba en Peso'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Selago",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "Mencionado como padre de Anfio: 'Anfio, hijo de Selago'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Cérano",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Mató entonces á Cérano, Alástor, Cromio, Alcandro, Halio, Noemón y Prítanis' — licios muertos por Ulises",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Alcandro",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Mató entonces á Cérano, Alástor, Cromio, Alcandro, Halio, Noemón y Prítanis'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Halio",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Mató entonces á Cérano, Alástor, Cromio, Alcandro, Halio, Noemón y Prítanis'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Noemón",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Mató entonces á Cérano, Alástor, Cromio, Alcandro, Halio, Noemón y Prítanis'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Prítanis",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Mató entonces á Cérano, Alástor, Cromio, Alcandro, Halio, Noemón y Prítanis'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Teutrante",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "igual á un dios"
+      ],
+      "evidencia": "'¿Cuál fué el primero, cuál el último de los que entonces mataron Héctor, hijo de Príamo, y el férreo Marte? Teutrante, igual á un dios'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Orestes",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "aguijador de caballos"
+      ],
+      "evidencia": "Listado entre los muertos por Héctor y Marte: 'Orestes, aguijador de caballos'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Treco",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "lancero etolo"
+      ],
+      "evidencia": "Listado entre los muertos: 'Treco, lancero etolo'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Enomao",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "Listado entre los muertos por Héctor y Marte: 'Enomao'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Heleno Enópida",
+      "categoria": "persona",
+      "variantes": [
+        "Heleno"
+      ],
+      "epitetos": [],
+      "evidencia": "Listado entre los muertos: 'Heleno Enópida'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Oresbio",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "de tremolante mitra"
+      ],
+      "evidencia": "'Oresbio, de tremolante mitra; quien, muy ocupado en cuidar de sus bienes, moraba en Hila'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Hila",
+      "categoria": "lugar",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'moraba en Hila, á orillas del lago Cefisis'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Cefisis",
+      "categoria": "lugar",
+      "variantes": [
+        "lago Cefisis"
+      ],
+      "epitetos": [],
+      "evidencia": "'moraba en Hila, á orillas del lago Cefisis'; referente lacustre distinto del río Cefiso ya fijado",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Menestes",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Héctor mató á dos varones diestros en la pelea que iban en un mismo carro: Menestes y Anquíalo'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Anquíalo",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'Héctor mató á dos varones diestros en la pelea que iban en un mismo carro: Menestes y Anquíalo'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Perifante",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "gigantesco Perifante",
+        "preclaro hijo de Oquesio",
+        "el más valiente de los etolos"
+      ],
+      "evidencia": "'el cual quitaba la vida al gigantesco Perifante, preclaro hijo de Oquesio y el más valiente de los etolos'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Oquesio",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "Mencionado como padre de Perifante: 'preclaro hijo de Oquesio'",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Bóreas",
+      "categoria": "concepto_abstracto",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'duermen el Bóreas y demás vientos fuertes'; 'porque el soplo del Bóreas le reanimó'; viento personificado usado sin trato de persona directa",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Fuerza",
+      "categoria": "concepto_abstracto",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'allí están la Discordia, la Fuerza y la Persecución horrenda'; listada como atributo de la égida junto a otras personificaciones",
+      "confianza": "media"
+    },
+    {
+      "termino": "Persecución",
+      "categoria": "concepto_abstracto",
+      "variantes": [],
+      "epitetos": [
+        "horrenda"
+      ],
+      "evidencia": "'allí están la Discordia, la Fuerza y la Persecución horrenda'; listada como atributo de la égida",
+      "confianza": "media"
+    },
+    {
+      "termino": "Ceres",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "rubia Ceres"
+      ],
+      "evidencia": "'cuando la rubia Ceres separa el grano de la paja al soplo del viento'; referencia divina en símil",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Urano",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "'estarías en un abismo más profundo que el de los hijos de Urano'; referencia a los hijos de Urano como clase de seres",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Tideo",
+      "categoria": "persona",
+      "variantes": [
+        "Tidida"
+      ],
+      "epitetos": [
+        "aguerrido Tideo",
+        "magnánimo Tideo",
+        "jinete Tideo"
+      ],
+      "evidencia": "'infundí en tu pecho el paterno intrépido valor del jinete Tideo'; 'Tideo á Equemón y á Cromio'; 'el hijo del magnánimo Tideo'; 'hijo de Tideo' usado repetidamente como referencia al padre de Diomedes",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Febo",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [],
+      "evidencia": "Usado como nombre de Apolo: 'el hijo que Febo Apolo recibió en sus brazos'; ya recogido en el glosario como variante de Apolo; se devuelve por aparición de forma simple 'Febo' no listada como variante",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Apolo",
+      "categoria": "persona",
+      "variantes": [
+        "Febo"
+      ],
+      "epitetos": [],
+      "evidencia": "'el hijo que Febo Apolo recibió en sus brazos'; 'Febo Apolo dijo entonces al furibundo Marte'; la forma simple 'Febo' aparece sola en el fragmento y no estaba listada como variante",
+      "confianza": "alta"
+    },
+    {
+      "termino": "Sarpedón",
+      "categoria": "persona",
+      "variantes": [],
+      "epitetos": [
+        "caudillo de los licios",
+        "igual á un dios",
+        "hijo de Júpiter"
+      ],
+      "evidencia": "Sarpedón habla directamente a Héctor y Tlepólemo; es herido por Tlepólemo; 'Sarpedón, hijo de Júpiter'",
+      "confianza": "alta"
+    }
+  ]
+}

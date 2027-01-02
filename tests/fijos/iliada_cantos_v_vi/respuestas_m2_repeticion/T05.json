@@ -1,0 +1,1181 @@
+{
+  "id": "T05",
+  "pasaje": "155 «¡Hermano querido! Para tu muerte celebré el jurado convenio cuando te puse delante de todos á fin de que lucharas por los aqueos, tú solo, con los troyanos. Así te han herido: pisoteando los juramentos de fidelidad. Pero no serán inútiles el pacto, la sangre de los corderos, las libaciones de vino puro y el apretón de manos en que confiábamos. Si el Olímpico no los castiga ahora, lo hará más tarde, y pagarán cuanto hicieron con una gran pena: con sus propias cabezas, sus mujeres y sus hijos. Bien lo conoce mi inteligencia y lo presiente mi corazón: día vendrá en que perezcan la sagrada Ilión, Príamo y su pueblo armado con lanzas de fresno; el excelso Jove Saturnio, que vive en el éter, irritado por este engaño, agitará contra ellos su égida espantosa. Todo esto ha de suceder irremisiblemente. Pero será grande mi pesar, oh Menelao, si mueres y llegas al término fatal de tu vida, y he de volver con oprobio á la árida Argos; porque los aqueos se acordarán en seguida de su tierra patria, dejaremos como trofeo en poder de Príamo y de los troyanos á la argiva Helena, y tus huesos se pudrirán en Troya á causa de una empresa no llevada á cumplimiento. Y alguno de los troyanos soberbios exclamará saltando sobre la tumba del glorioso Menelao: Así realice Agamenón todas sus venganzas como ésta; pues trajo inútilmente un ejército aqueo y regresó á su patria con las naves vacías, dejando aquí al valiente Menelao. Y cuando esto diga, ábraseme la anchurosa tierra.»",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 4,
+    "char": 7669,
+    "hechos": [
+      {
+        "id": 10024,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles propuso a Agamenón entregar a Criseida al dios y prometió que los aqueos le pagarían el triple o el cuádruple si Júpiter les permitía tomar Troya.",
+        "momento_canonico": "en la respuesta de Aquiles a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Júpiter",
+          "entidad: Troya",
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 26,
+        "char_inicio": 6718,
+        "char_fin": 6866,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10027,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles declaró que no había venido a pelear contra los troyanos por culpa propia de éstos, pues no se llevaron sus vacas ni caballos ni destruyeron su cosecha en Ptía, sino que siguió a Agamenón para que éste y Menelao se vengaran de los troyanos.",
+        "momento_canonico": "en el discurso de Aquiles acusando a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao",
+          "entidad: Troya",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 12,
+        "char_inicio": 7989,
+        "char_fin": 8396,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10059,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles se lamentó ante Tetis de que Agamenón le había ultrajado arrebatándole su recompensa, y le pidió que fuera al Olimpo a rogar a Júpiter para que los teucros obtuvieran la victoria y los aqueos dieran satisfacción a Aquiles.",
+        "momento_canonico": "en el lamento de Aquiles dirigido a Tetis",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Júpiter",
+          "entidad: Olimpo",
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 22,
+        "char_inicio": 18353,
+        "char_fin": 21787,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20001,
+        "orden_fragmento": 2,
+        "hecho": "Júpiter decidió enviar al Sueño pernicioso a la tienda de Agamenón con el encargo de ordenarle que armara a los aqueos para atacar Troya.",
+        "momento_canonico": "al inicio del fragmento narrativo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Júpiter",
+          "entidad: Troya",
+          "entidad: aqueos"
+        ],
+        "puesto": 38,
+        "char_inicio": 56,
+        "char_fin": 863,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20002,
+        "orden_fragmento": 2,
+        "hecho": "Júpiter ordenó al Sueño decir a Agamenón que los inmortales olímpicos ya no estaban discordes porque Juno los había persuadido con sus ruegos, y que podría tomar Troya.",
+        "momento_canonico": "en el discurso de Júpiter al Sueño",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Júpiter",
+          "entidad: Olimpo",
+          "entidad: Troya"
+        ],
+        "puesto": 23,
+        "char_inicio": 562,
+        "char_fin": 863,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20004,
+        "orden_fragmento": 2,
+        "hecho": "El Sueño disfrazado de Néstor dijo a Agamenón que venía como mensajero de Júpiter y le ordenó armar a los aqueos para atacar Troya, afirmando que podría tomarla porque los inmortales ya no estaban discordes por los ruegos de Juno.",
+        "momento_canonico": "en el parlamento del Sueño a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Sueño",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Júpiter",
+          "entidad: Troya",
+          "entidad: aqueos"
+        ],
+        "puesto": 35,
+        "char_inicio": 1190,
+        "char_fin": 1951,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20007,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón ordenó a los heraldos convocar a junta a los aqueos cuando la Aurora subía al Olimpo para anunciar el día.",
+        "momento_canonico": "al amanecer del día narrado",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Olimpo",
+          "entidad: aqueos"
+        ],
+        "puesto": 46,
+        "char_inicio": 2614,
+        "char_fin": 2874,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20014,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón se levantó en la junta empuñando el cetro que Vulcano hiciera para Júpiter, quien lo dio a Mercurio, que lo regaló a Pélope, quien lo entregó a Atreo; Atreo al morir lo legó a Tiestes, y Tiestes lo dejó a Agamenón para que reinara en muchas islas y en el país de Argos.",
+        "momento_canonico": "en la descripción del cetro de Agamenón en la junta",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Argos",
+          "entidad: Júpiter",
+          "lexica"
+        ],
+        "puesto": 18,
+        "char_inicio": 5474,
+        "char_fin": 5933,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20015,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón declaró en la junta que Júpiter le había prometido destruir Troya pero que todo había sido engaño funesto, y que ahora le ordenaba regresar a Argos sin gloria tras perder muchos hombres.",
+        "momento_canonico": "en el discurso de Agamenón a la junta general",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Argos",
+          "entidad: Júpiter",
+          "entidad: Troya",
+          "lexica"
+        ],
+        "puesto": 8,
+        "char_inicio": 5933,
+        "char_fin": 7470,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20016,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón afirmó que los aqueos superan en número a los troyanos que moran en Ilión, pero que hombres de muchas ciudades han venido en ayuda de los troyanos.",
+        "momento_canonico": "en el discurso de Agamenón a la junta general",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Troya",
+          "entidad: aqueos",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 11,
+        "char_inicio": 6609,
+        "char_fin": 7110,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20021,
+        "orden_fragmento": 2,
+        "hecho": "Minerva bajó del Olimpo, llegó a las naves y halló a Ulises inmóvil sin tocar su nave porque el pesar le llegaba al corazón.",
+        "momento_canonico": "tras la orden de Juno a Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Olimpo",
+          "lexica"
+        ],
+        "puesto": 51,
+        "char_inicio": 8698,
+        "char_fin": 9006,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20029,
+        "orden_fragmento": 2,
+        "hecho": "Tersites insultó a Agamenón ante la junta, reprochándole que tenía las tiendas repletas de bronce y mujeres, que había ofendido a Aquiles arrebatándole su recompensa, y animando a los aqueos a volver a la patria.",
+        "momento_canonico": "en el discurso de Tersites a la junta",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tersites",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 57,
+        "char_inicio": 11895,
+        "char_fin": 12774,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20039,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón oró a Júpiter pidiendo destruir el palacio de Príamo antes de que se pusiera el sol y matar a Héctor.",
+        "momento_canonico": "durante el sacrificio de Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Júpiter",
+          "entidad: Príamo"
+        ],
+        "puesto": 48,
+        "char_inicio": 21747,
+        "char_fin": 22141,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20042,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón mandó a los heraldos llamar a la batalla; Minerva acompañaba a los reyes llevando la égida inmortal que no envejece, con cien áureos borlones del valor de cien bueyes cada uno, e instigaba a los aqueos a salir al campo.",
+        "momento_canonico": "al formarse el ejército aqueo para el combate",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: aqueos",
+          "entidad: égida"
+        ],
+        "puesto": 37,
+        "char_inicio": 23370,
+        "char_fin": 23967,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20055,
+        "orden_fragmento": 2,
+        "hecho": "Los de Lacedemonia y ciudades vecinas llegaron en sesenta naves al mando de Menelao, hermano de Agamenón; Menelao los animaba impulsado por su propio ardor y anhelaba vengar la huída y los gemidos de Helena.",
+        "momento_canonico": "en el catálogo de las naves, contingente lacedemonio",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Helena",
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 16,
+        "char_inicio": 30263,
+        "char_fin": 30756,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20078,
+        "orden_fragmento": 2,
+        "hecho": "Júpiter envió a Iris de los pies ligeros a dar la triste noticia a los teucros, quienes estaban reunidos en los pórticos del palacio de Príamo deliberando.",
+        "momento_canonico": "tras la descripción del avance aqueo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Príamo",
+          "entidad: troyanos"
+        ],
+        "puesto": 45,
+        "char_inicio": 40539,
+        "char_fin": 40787,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30010,
+        "orden_fragmento": 3,
+        "hecho": "Héctor anunció a teucros y aqueos la propuesta de Alejandro: combate singular entre Alejandro y Menelao por Helena y sus riquezas, con juramento de paz y amistad para los demás.",
+        "momento_canonico": "en el discurso de Héctor ante ambos ejércitos",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Helena",
+          "entidad: Menelao",
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 17,
+        "char_inicio": 4574,
+        "char_fin": 4963,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30011,
+        "orden_fragmento": 3,
+        "hecho": "Menelao pidió que se trajeran corderos para sacrificar a la Tierra, el Sol y Júpiter, y que se llamara a Príamo en persona para sancionar los juramentos.",
+        "momento_canonico": "en el discurso de Menelao ante los ejércitos",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Menelao",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Menelao",
+          "entidad: Príamo",
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 5077,
+        "char_fin": 5877,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30017,
+        "orden_fragmento": 3,
+        "hecho": "Iris halló a Helena en el palacio tejiendo una gran tela doble, purpúrea, en la que entretejía los trabajos que teucros y aqueos habían padecido por ella.",
+        "momento_canonico": "tras acudir Iris al palacio en busca de Helena",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Helena",
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 33,
+        "char_inicio": 6744,
+        "char_fin": 6971,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30023,
+        "orden_fragmento": 3,
+        "hecho": "Los ancianos troyanos, al ver a Helena, dijeron que no era reprensible que troyanos y aqueos sufrieran por una mujer tan hermosa como ella, pero aconsejaron que se fuera en las naves antes de que se convirtiera en una plaga.",
+        "momento_canonico": "cuando los ancianos vieron acercarse a Helena",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Príamo",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Helena",
+          "entidad: Príamo",
+          "entidad: Troya",
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 6,
+        "char_inicio": 8390,
+        "char_fin": 8697,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30025,
+        "orden_fragmento": 3,
+        "hecho": "Helena identificó al hombre que Príamo señalaba como Agamenón Atrida, buen rey y esforzado combatiente, que había sido cuñado de ella.",
+        "momento_canonico": "en respuesta a la pregunta de Príamo sobre Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Helena",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Helena",
+          "entidad: Príamo"
+        ],
+        "puesto": 29,
+        "char_inicio": 9480,
+        "char_fin": 9654,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30029,
+        "orden_fragmento": 3,
+        "hecho": "Antenor describió que entre los troyanos reunidos Menelao sobresalía por sus anchas espaldas de pie, pero sentado era Ulises más majestuoso; Menelao hablaba poco y claramente sin ser verboso, mientras Ulises permanecía con vista baja y ojos en el suelo, pareciendo un ignorante, pero cuando hablaba nadie le disputaba.",
+        "momento_canonico": "en la descripción de Antenor sobre la embajada anterior",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Antenor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: Troya",
+          "entidad: troyanos"
+        ],
+        "puesto": 30,
+        "char_inicio": 10932,
+        "char_fin": 11698,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30030,
+        "orden_fragmento": 3,
+        "hecho": "Helena identificó al tercer personaje señalado por Príamo como Ayax Telamonio, antemural de los aqueos.",
+        "momento_canonico": "cuando Príamo preguntó por el tercer personaje",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Helena",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Helena",
+          "entidad: Príamo",
+          "entidad: aqueos"
+        ],
+        "puesto": 27,
+        "char_inicio": 11861,
+        "char_fin": 11978,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30038,
+        "orden_fragmento": 3,
+        "hecho": "El Atrida cortó con la daga pelo de la cabeza de los corderos, y los heraldos lo repartieron a los próceres teucros y aquivos.",
+        "momento_canonico": "durante la ceremonia de juramentos en la llanura",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 32,
+        "char_inicio": 14176,
+        "char_fin": 14335,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30039,
+        "orden_fragmento": 3,
+        "hecho": "Agamenón pronunció el juramento invocando a Júpiter, el Sol, los ríos, la Tierra y los dioses infernales: si Alejandro mata a Menelao, Helena y las riquezas son suyas y los aqueos vuelven; si Menelao mata a Alejandro, los troyanos devuelven a Helena y las riquezas y pagan indemnización; y si Príamo y sus hijos se niegan a pagar, Agamenón seguirá combatiendo hasta terminar la guerra.",
+        "momento_canonico": "en la plegaria-juramento de Agamenón ante ambos ejércitos",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Helena",
+          "entidad: Júpiter",
+          "entidad: Menelao",
+          "entidad: Príamo",
+          "entidad: Troya",
+          "entidad: aqueos",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 14422,
+        "char_fin": 15140,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30043,
+        "orden_fragmento": 3,
+        "hecho": "Príamo dijo que regresaría a Ilión porque no podría ver con sus ojos a su hijo combatiendo con Menelao.",
+        "momento_canonico": "tras los juramentos en la llanura",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Príamo",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: Príamo",
+          "entidad: Troya"
+        ],
+        "puesto": 25,
+        "char_inicio": 15733,
+        "char_fin": 16003,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30044,
+        "orden_fragmento": 3,
+        "hecho": "Príamo colocó los corderos en el carro, subió con Antenor y volvieron a Ilión.",
+        "momento_canonico": "tras el discurso de Príamo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Príamo",
+          "entidad: Troya"
+        ],
+        "puesto": 52,
+        "char_inicio": 16003,
+        "char_fin": 16193,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30059,
+        "orden_fragmento": 3,
+        "hecho": "Venus amenazó a Helena con abandonarla y poner funestos odios entre teucros y dánaos si no obedecía.",
+        "momento_canonico": "en la respuesta colérica de Venus a Helena",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Venus",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Helena",
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 24,
+        "char_inicio": 21149,
+        "char_fin": 21399,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30060,
+        "orden_fragmento": 3,
+        "hecho": "Helena tuvo miedo y siguió en silencio a la diosa Venus sin que ninguna de las troyanas lo advirtiera.",
+        "momento_canonico": "tras la amenaza de Venus",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Helena",
+          "entidad: Troya"
+        ],
+        "puesto": 54,
+        "char_inicio": 21399,
+        "char_fin": 21576,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30067,
+        "orden_fragmento": 3,
+        "hecho": "Agamenón declaró ante troyanos, dárdanos y aliados que la victoria había quedado por Menelao, y exigió que le entregaran a Helena con sus riquezas y pagaran una indemnización.",
+        "momento_canonico": "tras la desaparición de Alejandro del campo de batalla",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Helena",
+          "entidad: Menelao",
+          "entidad: Troya",
+          "entidad: troyanos"
+        ],
+        "puesto": 5,
+        "char_inicio": 23317,
+        "char_fin": 23569,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40000,
+        "orden_fragmento": 4,
+        "hecho": "Los dioses celebraban consejo sentados en el áureo pavimento junto a Júpiter, mientras Hebe escanciaba néctar y contemplaban la ciudad de Troya.",
+        "momento_canonico": "al inicio del fragmento narrativo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Troya"
+        ],
+        "puesto": 40,
+        "char_inicio": 67,
+        "char_fin": 271,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40002,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter afirma que Juno y Minerva protegen a Menelao pero se contentan con mirarlo desde lejos, mientras Venus acompaña constantemente a Alejandro y lo libra de las Parcas.",
+        "momento_canonico": "en el discurso de Júpiter",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Menelao"
+        ],
+        "puesto": 41,
+        "char_inicio": 368,
+        "char_fin": 643,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40003,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter propone deliberar si conviene reanudar el combate o reconciliar a ambos pueblos, mencionando la posibilidad de que Troya continúe poblada y Menelao se lleve a Helena.",
+        "momento_canonico": "en el discurso de Júpiter",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Helena",
+          "entidad: Júpiter",
+          "entidad: Menelao",
+          "entidad: Troya",
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 643,
+        "char_fin": 970,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40007,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter afirma que la sagrada Troya era la ciudad más querida de su corazón entre las habitadas por hombres, junto con Príamo y su pueblo.",
+        "momento_canonico": "en la respuesta de Júpiter a Juno",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Príamo",
+          "entidad: Troya",
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 2209,
+        "char_fin": 2400,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40008,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter afirma que su altar en Troya jamás careció de libaciones y víctimas.",
+        "momento_canonico": "en la respuesta de Júpiter a Juno",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Troya"
+        ],
+        "puesto": 47,
+        "char_inicio": 2400,
+        "char_fin": 2503,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40009,
+        "orden_fragmento": 4,
+        "hecho": "Juno afirma que las tres ciudades que más quiere son Argos, Esparta y Micenas, y que cede a Júpiter la destrucción de Troya a cambio de poder actuar libremente.",
+        "momento_canonico": "en la respuesta de Juno a Júpiter",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Argos",
+          "entidad: Júpiter",
+          "entidad: Troya"
+        ],
+        "puesto": 14,
+        "char_inicio": 2503,
+        "char_fin": 3154,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40011,
+        "orden_fragmento": 4,
+        "hecho": "Juno pide a Júpiter que mande a Minerva al campo de batalla para que los teucros sean los primeros en violar los juramentos contra los aqueos.",
+        "momento_canonico": "al final del discurso de Juno",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 13,
+        "char_inicio": 3154,
+        "char_fin": 3339,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40012,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter ordenó a Minerva que fuera al campo de los teucros y los aqueos y procurara que los teucros empezaran a ofender contra lo jurado a los aqueos.",
+        "momento_canonico": "tras el acuerdo entre Júpiter y Juno",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 15,
+        "char_inicio": 3352,
+        "char_fin": 3614,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40013,
+        "orden_fragmento": 4,
+        "hecho": "Minerva bajó en raudo vuelo del Olimpo y cayó en medio del campo como una fúlgida estrella, asombrando a teucros y aqueos.",
+        "momento_canonico": "tras la orden de Júpiter a Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Olimpo",
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 10,
+        "char_inicio": 3614,
+        "char_fin": 4119,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40016,
+        "orden_fragmento": 4,
+        "hecho": "Minerva disfrazada instó a Pándaro a disparar una flecha contra Menelao, prometiéndole gloria entre los teucros y presentes de Alejandro, y sugiriéndole que votara una hecatombe de corderos a Apolo Licio en Zelea.",
+        "momento_canonico": "en el discurso de Minerva disfrazada a Pándaro",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: troyanos"
+        ],
+        "puesto": 43,
+        "char_inicio": 4686,
+        "char_fin": 5229,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40019,
+        "orden_fragmento": 4,
+        "hecho": "Los compañeros de Pándaro le cubrieron con sus escudos mientras tensaba el arco para que los aqueos no pudieran atacarle antes de que hiriera a Menelao.",
+        "momento_canonico": "al preparar Pándaro el disparo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: aqueos"
+        ],
+        "puesto": 44,
+        "char_inicio": 5586,
+        "char_fin": 5812,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40023,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón se estremeció al ver la sangre que manaba de la herida de Menelao.",
+        "momento_canonico": "tras herir la flecha a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao"
+        ],
+        "puesto": 42,
+        "char_inicio": 7329,
+        "char_fin": 7422,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40025,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón asió de la mano a Menelao y le habló entre hondos suspiros mientras los compañeros gemían.",
+        "momento_canonico": "tras la herida de Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao"
+        ],
+        "puesto": 49,
+        "char_inicio": 7560,
+        "char_fin": 7669,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40026,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón afirma que fue él quien puso a Menelao delante de todos para luchar solo con los troyanos por los aqueos, en el contexto del juramento.",
+        "momento_canonico": "en el discurso de Agamenón a Menelao tras la herida",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao",
+          "entidad: Troya",
+          "entidad: aqueos",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 7669,
+        "char_fin": 7890,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40027,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón predice que Júpiter castigará a los troyanos por violar los juramentos, con sus vidas, mujeres e hijos, e Ilión perecerá.",
+        "momento_canonico": "en el discurso de Agamenón a Menelao tras la herida",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Júpiter",
+          "entidad: Troya",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 4,
+        "char_inicio": 8020,
+        "char_fin": 8478,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40028,
+        "orden_fragmento": 4,
+        "hecho": "Menelao respondió a Agamenón tranquilizándole y afirmando que la flecha no le había herido mortalmente gracias al cinturón, la faja y la chapa.",
+        "momento_canonico": "en la respuesta de Menelao a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Menelao",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao"
+        ],
+        "puesto": 53,
+        "char_inicio": 9150,
+        "char_fin": 9392,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40029,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón ordenó al heraldo Taltibio que llamara a Macaón, hijo de Esculapio, para que reconociera la herida de Menelao.",
+        "momento_canonico": "tras el intercambio entre Agamenón y Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao"
+        ],
+        "puesto": 55,
+        "char_inicio": 9544,
+        "char_fin": 9834,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40036,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón afirmó a Idomeneo que lo honra de modo especial entre los dánaos en la guerra y en el banquete, y que tiene siempre la copa llena como él.",
+        "momento_canonico": "en el discurso de Agamenón a Idomeneo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: aqueos"
+        ],
+        "puesto": 50,
+        "char_inicio": 13165,
+        "char_fin": 13516,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40037,
+        "orden_fragmento": 4,
+        "hecho": "Idomeneo prometió ser fiel aliado de Agamenón y pidió que se exhortara a los demás aqueos a pelear cuanto antes contra los teucros por haber roto los pactos.",
+        "momento_canonico": "en la respuesta de Idomeneo a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Idomeneo",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 20,
+        "char_inicio": 13582,
+        "char_fin": 13955,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40043,
+        "orden_fragmento": 4,
+        "hecho": "Los cefalenios aguardaban sin haber oído el grito de guerra porque las falanges de teucros y aqueos se ponían entonces en movimiento.",
+        "momento_canonico": "al encontrar Agamenón a Menesteo y Ulises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 56,
+        "char_inicio": 16966,
+        "char_fin": 17323,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40055,
+        "orden_fragmento": 4,
+        "hecho": "Esténelo, hijo de Capaneo, replicó a Agamenón afirmando que él y Diomedes son más valientes que sus padres, pues tomaron Tebas de siete puertas con ejército menor, confiando en Júpiter.",
+        "momento_canonico": "en la réplica de Esténelo a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Esténelo",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Júpiter",
+          "lexica"
+        ],
+        "puesto": 28,
+        "char_inicio": 20775,
+        "char_fin": 21222,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40058,
+        "orden_fragmento": 4,
+        "hecho": "Las falanges de los dánaos avanzaron en silencio y ordenadas al combate, mientras los teucros avanzaban con confuso vocerío porque procedían de diferentes países con lenguas distintas.",
+        "momento_canonico": "al iniciarse el avance de ambos ejércitos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: aqueos",
+          "entidad: troyanos"
+        ],
+        "puesto": 60,
+        "char_inicio": 21790,
+        "char_fin": 22714,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50061,
+        "orden_fragmento": 5,
+        "hecho": "Venus pidió a Marte sus corceles para poder volver al Olimpo, afirmando que la había herido un hombre, el Tidida, capaz de pelear con el padre Júpiter.",
+        "momento_canonico": "verso 359",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Venus",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Olimpo"
+        ],
+        "puesto": 59,
+        "char_inicio": 18839,
+        "char_fin": 19079,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50068,
+        "orden_fragmento": 5,
+        "hecho": "Dione relató que el hijo de Júpiter que lleva la égida disparó a Plutón una veloz saeta en la puerta del infierno, y que Peón le curó con drogas calmantes en el palacio de Júpiter.",
+        "momento_canonico": "verso 381",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Dione",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: égida"
+        ],
+        "puesto": 58,
+        "char_inicio": 20810,
+        "char_fin": 21268,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50072,
+        "orden_fragmento": 5,
+        "hecho": "Minerva y Juno intentaron zaherir a Jove Saturnio con mordaces palabras; Minerva sugirió irónicamente que Ciprina quiso persuadir a una aquea a que se fuera con los troyanos y se rasguñó la mano con un broche de oro.",
+        "momento_canonico": "verso 421",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Júpiter",
+          "entidad: Troya",
+          "entidad: troyanos"
+        ],
+        "puesto": 34,
+        "char_inicio": 22067,
+        "char_fin": 22472,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50079,
+        "orden_fragmento": 5,
+        "hecho": "Marte tomó la figura del ágil Acamante, caudillo de los tracios, y enardeció a los troyanos y a los hijos de Príamo.",
+        "momento_canonico": "verso 460",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Príamo",
+          "entidad: Troya",
+          "entidad: troyanos"
+        ],
+        "puesto": 36,
+        "char_inicio": 24347,
+        "char_fin": 24522,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50087,
+        "orden_fragmento": 5,
+        "hecho": "Agamenón hirió a Deicoonte Pergásida, compañero del magnánimo Eneas, venerado por los troyanos como prole de Príamo por su arrojo, clavándole el dardo en el empeine tras atravesar el escudo.",
+        "momento_canonico": "verso 529",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Príamo",
+          "entidad: Troya",
+          "entidad: troyanos"
+        ],
+        "puesto": 19,
+        "char_inicio": 28279,
+        "char_fin": 28716,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50111,
+        "orden_fragmento": 5,
+        "hecho": "Juno vio que Marte y Héctor mataban a muchos argivos y dijo a Minerva que vana sería su promesa a Menelao de que destruiría la bien murada Ilión si dejaban que Marte ejerciera sus furores.",
+        "momento_canonico": "verso 711",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: Troya",
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 21,
+        "char_inicio": 37575,
+        "char_fin": 37998,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60063,
+        "orden_fragmento": 6,
+        "hecho": "La fiel despensera informó a Héctor de que Andrómaca había subido a la gran torre de Ilión porque supo que los teucros llevaban la peor parte y era grande el ímpetu de los aqueos, llevando consigo a la nodriza con el niño.",
+        "momento_canonico": "respuesta de la despensera a Héctor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Teano",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Troya",
+          "entidad: aqueos",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 31,
+        "char_inicio": 19762,
+        "char_fin": 20230,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60074,
+        "orden_fragmento": 6,
+        "hecho": "Héctor presintió que día vendrá en que perezcan la sagrada Ilión, Príamo y su pueblo.",
+        "momento_canonico": "discurso de Héctor a Andrómaca",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Príamo",
+          "entidad: Troya",
+          "lexica"
+        ],
+        "puesto": 39,
+        "char_inicio": 23221,
+        "char_fin": 23372,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "entidad: Agamenón": 109,
+      "entidad: Argos": 8,
+      "entidad: Helena": 35,
+      "entidad: Júpiter": 83,
+      "entidad: Menelao": 53,
+      "entidad: Olimpo": 19,
+      "entidad: Príamo": 30,
+      "entidad: Troya": 65,
+      "entidad: aqueos": 93,
+      "entidad: troyanos": 65,
+      "entidad: égida": 3,
+      "lexica": 30
+    },
+    "hechos_omitidos": 285,
+    "pasajes": [
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 7,
+        "inicio_char": 8020,
+        "fin_char": 9241,
+        "texto": "Si el Olímpico no los castiga ahora, lo hará más tarde, y pagarán cuanto hicieron con una gran pena: con sus propias cabezas, sus mujeres y sus hijos. Bien lo conoce mi inteligencia y lo presiente mi corazón: día vendrá en que perezcan la sagrada Ilión, Príamo y su pueblo armado con lanzas de fresno; el excelso Jove Saturnio, que vive en el éter, irritado por este engaño, agitará contra ellos su égida espantosa. Todo esto ha de suceder irremisiblemente. Pero será grande mi pesar, oh Menelao, si mueres y llegas al término fatal de tu vida, y he de volver con oprobio á la árida Argos; porque los aqueos se acordarán en seguida de su tierra patria, dejaremos como trofeo en poder de Príamo y de los troyanos á la argiva Helena, y tus huesos se pudrirán en Troya á causa de una empresa no llevada á cumplimiento. Y alguno de los troyanos soberbios exclamará saltando sobre la tumba del glorioso Menelao: Así realice Agamenón todas sus venganzas como ésta; pues trajo inútilmente un ejército aqueo y regresó á su patria con las naves vacías, dejando aquí al valiente Menelao. Y cuando esto diga, ábraseme la anchurosa tierra.»\n\n183 Para tranquilizarle, respondió el rubio Menelao: «Ten ánimo y no espantes á los aqueos.",
+        "similitud": 0.9163645505905151
+      },
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 6,
+        "inicio_char": 6955,
+        "fin_char": 8170,
+        "texto": "141 Como una mujer meonia ó caria tiñe en púrpura el marfil que ha de adornar el freno de un caballo, muchos jinetes desean llevarlo y aquélla lo guarda en su casa para un rey á fin de que sea ornamento para el caballo y motivo de gloria para el caballero; de la misma manera, oh Menelao, se tiñeron de sangre tus bien formados muslos, las piernas y los hermosos tobillos.\n\n148 Estremecióse el rey de hombres Agamenón, al ver la negra sangre que manaba de la herida. Estremecióse asimismo Menelao, caro á Marte; mas como advirtiera que quedaban fuera el nervio y las plumas, recobró el ánimo en su pecho. Y el rey Agamenón, asiendo de la mano á Menelao, dijo entre hondos suspiros mientras los compañeros gemían:\n\n155 «¡Hermano querido! Para tu muerte celebré el jurado convenio cuando te puse delante de todos á fin de que lucharas por los aqueos, tú solo, con los troyanos. Así te han herido: pisoteando los juramentos de fidelidad. Pero no serán inútiles el pacto, la sangre de los corderos, las libaciones de vino puro y el apretón de manos en que confiábamos. Si el Olímpico no los castiga ahora, lo hará más tarde, y pagarán cuanto hicieron con una gran pena: con sus propias cabezas, sus mujeres y sus hijos.",
+        "similitud": 0.885260529204577
+      },
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 0,
+        "inicio_char": 0,
+        "fin_char": 1307,
+        "texto": "CANTO IV\nVIOLACIÓN DE LOS JURAMENTOS.—AGAMENÓN REVISTA LAS TROPAS\n\n1 Sentados en el áureo pavimento á la vera de Júpiter, los dioses celebraban consejo. La venerable Hebe escanciaba néctar, y ellos recibían sucesivamente la copa de oro y contemplaban la ciudad de Troya. Pronto el Saturnio intentó zaherir á Juno con mordaces palabras; y hablando fingidamente, dijo:\n\n7 «Dos son las diosas que protegen á Menelao, Juno argiva y Minerva alalcomenia; pero sentadas á distancia, se contentan con mirarle; mientras que la risueña Venus acompaña constantemente al otro y le libra de las Parcas, y ahora le ha salvado cuando él mismo creía perecer. Pero como la victoria quedó por Menelao, caro á Marte, deliberemos sobre sus futuras consecuencias; si conviene promover nuevamente el funesto combate y la terrible pelea, ó reconciliar á entrambos pueblos. Si á todos pluguiera y agradara, la ciudad del rey Príamo continuaría poblada y Menelao se llevaría la argiva Helena.»\n\n20 Así se expresó. Minerva y Juno, que tenían los asientos contiguos y pensaban en causar daño á los teucros, se mordieron los labios. Minerva, aunque airada contra su padre y poseída de feroz cólera, guardó silencio y nada dijo; pero á Juno no le cupo la ira en el pecho, y exclamó:\n\n25 «¡Crudelísimo Saturnio! ¡Qué palabras proferiste!",
+        "similitud": 0.8753563836004521
+      },
+      {
+        "orden_fragmento": 3,
+        "orden_en_fragmento": 20,
+        "inicio_char": 22351,
+        "fin_char": 23624,
+        "texto": "437 Contestó Paris: «Mujer, no me zahieras con amargos reproches. Hoy ha vencido Menelao con el auxilio de Minerva; otro día le venceré yo, pues también tenemos dioses que nos protegen. Mas, ea, acostémonos y volvamos á ser amigos. Jamás la pasión se apoderó de mi espíritu como ahora; ni cuando, después de robarte, partimos de la amena Lacedemonia en las naves que atraviesan el ponto y llegamos á la isla de Cránae, donde me unió contigo amoroso consorcio: con tal ansia te amo en este momento y tan dulce es el deseo que de mí se apodera.»\n\n447 Dijo, y se encaminó al tálamo; la esposa le siguió, y ambos se acostaron en el torneado lecho.\n\n449 El Atrida se revolvía entre la muchedumbre, como una fiera, buscando al deiforme Alejandro. Pero ningún troyano ni aliado ilustre pudo mostrárselo á Menelao, caro á Marte; que no por amistad le hubiesen ocultado, pues á todos se les había hecho tan odioso como la negra muerte. Y Agamenón, rey de hombres, les dijo:\n\n456 «¡Oíd, troyanos, dárdanos y aliados! Es evidente que la victoria quedó por Menelao, caro á Marte; entregadnos la argiva Helena con sus riquezas y pagad una indemnización, la que sea justa, para que llegue á conocimiento de los hombres venideros.»\n\n461 Así dijo el Atrida, y los demás aqueos aplaudieron.",
+        "similitud": 0.8734659031947924
+      },
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 3,
+        "inicio_char": 2876,
+        "fin_char": 3932,
+        "texto": "¡Que ninguno de los que caigan en nuestras manos se libre de tener nefanda muerte, ni siquiera el que la madre lleve en el vientre, ni ese escape! ¡Perezcan todos los de Ilión, sin que sepultura alcancen ni memoria dejen!»\n\n61 Así diciendo, cambió la mente de su hermano con la oportuna exhortación. Repelió Menelao al héroe Adrasto que, herido en el ijar por el rey Agamenón, cayó de espaldas. El Atrida le puso el pie en el pecho y le arrancó la lanza. Y Néstor animaba á los argivos, dando grandes voces:\n\n67 «¡Amigos, héroes dánaos, ministros de Marte! Que nadie se quede atrás para recoger despojos y volver, cargado de ellos, á las naves; ahora matemos hombres y luego con más tranquilidad despojaréis en la llanura los cadáveres de cuantos mueran.»\n\n72 Con tales palabras les excitó á todos el valor y la fuerza. Y los teucros hubieran vuelto á entrar en Ilión, acosados por los belicosos aqueos y vencidos por su cobardía, si Heleno Priámida, el mejor de los augures, no se hubiese presentado á Eneas y á Héctor para decirles:\n\n77 «¡Eneas y Héctor!",
+        "similitud": 0.872177004814148
+      }
+    ],
+    "entorno_antes": "ierro al arco. Armado así, rechinó el gran arco circular, crujió la cuerda, y saltó la puntiaguda flecha deseosa de volar sobre la multitud.\n\n127 No se olvidaron de ti, oh Menelao, los felices é inmortales dioses y especialmente la hija de Júpiter, que impera en las batallas; la cual, poniéndose delante, desvió la amarga flecha: apartóla del cuerpo como la madre ahuyenta una mosca de su niño que duerme plácidamente, y la dirigió al lugar donde los anillos de oro sujetaban el cinturón y la coraza era doble. La amarga saeta atravesó el ajustado cinturón, obra de artífice; se clavó en la magnífica coraza, y rompiendo la chapa que el héroe llevaba para proteger el cuerpo contra las flechas y que le defendió mucho, rasguñó la piel y al momento brotó de la herida la negra sangre.\n\n141 Como una mujer meonia ó caria tiñe en púrpura el marfil que ha de adornar el freno de un caballo, muchos jinetes desean llevarlo y aquélla lo guarda en su casa para un rey á fin de que sea ornamento para el caballo y motivo de gloria para el caballero; de la misma manera, oh Menelao, se tiñeron de sangre tus bien formados muslos, las piernas y los hermosos tobillos.\n\n148 Estremecióse el rey de hombres Agamenón, al ver la negra sangre que manaba de la herida. Estremecióse asimismo Menelao, caro á Marte; mas como advirtiera que quedaban fuera el nervio y las plumas, recobró el ánimo en su pecho. Y el rey Agamenón, asiendo de la mano á Menelao, dijo entre hondos suspiros mientras los compañeros gemían:\n\n",
+    "entorno_despues": "155 «¡Hermano querido! Para tu muerte celebré el jurado convenio cuando te puse delante de todos á fin de que lucharas por los aqueos, tú solo, con los troyanos. Así te han herido: pisoteando los juramentos de fidelidad. Pero no serán inútiles el pacto, la sangre de los corderos, las libaciones de vino puro y el apretón de manos en que confiábamos. Si el Olímpico no los castiga ahora, lo hará más tarde, y pagarán cuanto hicieron con una gran pena: con sus propias cabezas, sus mujeres y sus hijos. Bien lo conoce mi inteligencia y lo presiente mi corazón: día vendrá en que perezcan la sagrada Ilión, Príamo y su pueblo armado con lanzas de fresno; el excelso Jove Saturnio, que vive en el éter, irritado por este engaño, agitará contra ellos su égida espantosa. Todo esto ha de suceder irremisiblemente. Pero será grande mi pesar, oh Menelao, si mueres y llegas al término fatal de tu vida, y he de volver con oprobio á la árida Argos; porque los aqueos se acordarán en seguida de su tierra patria, dejaremos como trofeo en poder de Príamo y de los troyanos á la argiva Helena, y tus huesos se pudrirán en Troya á causa de una empresa no llevada á cumplimiento. Y alguno de los troyanos soberbios exclamará saltando sobre la tumba del glorioso Menelao: Así realice Agamenón todas sus venganzas como ésta; pues trajo inútilmente un ejército aqueo y regresó á su patria con las naves vacías, dejando aquí al valiente Menelao. Y cuando esto diga, ábraseme la anchurosa tierra.»\n\n183 Para tranquiliz"
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "hechos_omitidos": 285
+  }
+}

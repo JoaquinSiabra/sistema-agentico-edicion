@@ -1,0 +1,1139 @@
+{
+  "tipo_documental": "Narración épica en tercera persona con numeración de versos",
+  "personajes": [
+    "Ayax Telamonio",
+    "Diomedes",
+    "Euríalo",
+    "Polipetes",
+    "Ulises",
+    "Teucro",
+    "Antíloco Nestórida",
+    "Agamenón",
+    "Leito",
+    "Eurípilo",
+    "Menelao",
+    "Adrasto",
+    "Néstor",
+    "Heleno Priámida",
+    "Eneas",
+    "Héctor",
+    "Glauco",
+    "Andrómaca",
+    "Alejandro",
+    "Helena",
+    "Hécuba",
+    "Teano",
+    "Minerva",
+    "Aquiles",
+    "Eetión",
+    "Diana",
+    "Júpiter",
+    "Marte",
+    "Sarpedón",
+    "Belerofonte",
+    "Sísifo Eólida",
+    "Preto",
+    "Antea",
+    "Laodamia",
+    "Isandro",
+    "Hipóloco",
+    "Licurgo",
+    "Baco",
+    "Tetis",
+    "Saturno",
+    "Eneo",
+    "Escamandrio",
+    "Acamante",
+    "Axilo Teutránida",
+    "Calesio",
+    "Dreso",
+    "Ofeltio",
+    "Abarbarea",
+    "Bucolión",
+    "Laomedonte",
+    "Astíalo",
+    "Pidites",
+    "Ablero",
+    "Élato",
+    "Fílaco",
+    "Melantio",
+    "Laódice"
+  ],
+  "lugares": [
+    "Símois",
+    "Janto",
+    "Arisbe",
+    "Esepo",
+    "Pédaso",
+    "Sátniois",
+    "Troya",
+    "Argos",
+    "Licia",
+    "Éfira",
+    "Ale",
+    "Tebas",
+    "Puertas Esceas",
+    "Pérgamo",
+    "Sidón",
+    "Olimpo",
+    "Orco",
+    "Meseida",
+    "Hiperea",
+    "cabrahigo",
+    "Placo",
+    "Nisa"
+  ],
+  "organizaciones": [],
+  "objetos": [
+    "peplo",
+    "cetro",
+    "hecatombe",
+    "égida"
+  ],
+  "hechos_canonicos": [
+    {
+      "hecho": "Teucros y aqueos quedaron solos en la batalla, lanzándose mutuamente broncíneas lanzas, y la pelea se extendía entre las corrientes del Símois y del Janto.",
+      "momento_canonico": "al inicio del fragmento narrativo",
+      "frases": [
+        3,
+        3
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Ayax Telamonio rompió el primero la falange troyana e hirió de muerte al tracio Acamante, hijo de Eusoro, el más denodado de los tracios.",
+      "momento_canonico": "al inicio del fragmento narrativo",
+      "frases": [
+        4,
+        4
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "La lanza de Ayax Telamonio acertó a Acamante en la cimera del casco, la punta broncínea atravesó el hueso y las tinieblas cubrieron sus ojos.",
+      "momento_canonico": "al inicio del fragmento narrativo",
+      "frases": [
+        5,
+        5
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes mató a Axilo Teutránida, que moraba en Arisbe, era rico y muy hospitalario con todos los que pasaban por el camino.",
+      "momento_canonico": "tras la muerte de Acamante",
+      "frases": [
+        6,
+        6
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes mató también al escudero de Axilo, Calesio, que gobernaba los caballos, y ambos penetraron en el seno de la tierra.",
+      "momento_canonico": "tras la muerte de Axilo",
+      "frases": [
+        7,
+        8
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Euríalo dio muerte a Dreso, Ofeltio, y a los dos mellizos hijos de Bucolión y la náyade Abarbarea: Esepo y Pédaso.",
+      "momento_canonico": "continuación de la enumeración de bajas troyanas",
+      "frases": [
+        9,
+        9
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Bucolión era hijo primogénito y bastardo del ilustre Laomedonte, apacentaba ovejas y tuvo amoroso consorcio con la náyade Abarbarea, que quedó encinta y dio a luz los dos mellizos Esepo y Pédaso.",
+      "momento_canonico": "al narrar el linaje de las víctimas de Euríalo",
+      "frases": [
+        9,
+        9
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Polipetes dejó sin vida a Astíalo; Ulises, con la broncínea lanza, mató a Pidites percosio; y Teucro mató a Aretaón divino.",
+      "momento_canonico": "continuación de la enumeración de bajas troyanas",
+      "frases": [
+        10,
+        10
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Antíloco Nestórida mató con la pica reluciente a Ablero; Agamenón mató a Élato, que habitaba en Pédaso a orillas del Sátniois; Leito mató a Fílaco mientras huía; y Eurípilo mató a Melantio.",
+      "momento_canonico": "continuación de la enumeración de bajas troyanas",
+      "frases": [
+        11,
+        11
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Menelao cogió vivo a Adrasto, cuyos caballos chocaron con un tamarisco y rompieron el carro, dejándole caer al suelo boca abajo en el polvo.",
+      "momento_canonico": "al narrar la captura de Adrasto",
+      "frases": [
+        12,
+        13
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Adrasto suplicó a Menelao que lo hiciera prisionero y prometió un inmenso rescate en bronce, oro y hierro labrado que su opulento padre guardaría en casa.",
+      "momento_canonico": "durante la súplica de Adrasto a Menelao",
+      "frases": [
+        14,
+        15
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Adrasto"
+      }
+    },
+    {
+      "hecho": "Menelao iba a entregar a Adrasto a su escudero para llevarlo a las naves cuando Agamenón corrió a su encuentro y le increpó.",
+      "momento_canonico": "tras la súplica de Adrasto",
+      "frases": [
+        17,
+        17
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Agamenón exhortó a Menelao a no perdonar a ningún troyano, ni siquiera al no nacido, y a que perecieran todos sin sepultura ni memoria.",
+      "momento_canonico": "discurso de Agamenón a Menelao",
+      "frases": [
+        18,
+        23
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Agamenón"
+      }
+    },
+    {
+      "hecho": "Agamenón cambió la mente de Menelao con su exhortación; Menelao repelió a Adrasto, Agamenón lo hirió en el ijar y le arrancó la lanza poniéndole el pie en el pecho.",
+      "momento_canonico": "tras el discurso de Agamenón",
+      "frases": [
+        24,
+        26
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Néstor animó a los argivos a no detenerse a recoger despojos sino a matar hombres primero y despojar después los cadáveres.",
+      "momento_canonico": "tras la muerte de Adrasto",
+      "frases": [
+        27,
+        29
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Los teucros hubieran vuelto a entrar en Ilión acosados por los aqueos si Heleno Priámida, el mejor de los augures, no se hubiera presentado a Eneas y Héctor.",
+      "momento_canonico": "tras la arenga de Néstor",
+      "frases": [
+        31,
+        31
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Heleno Priámida ordenó a Eneas y Héctor quedarse a reanimar las falanges y ordenó a Héctor ir a la ciudad a pedir a su madre que llevara a las matronas al templo de Minerva para ofrecer el peplo más hermoso del palacio y votar sacrificar doce vacas de un año si Minerva apartaba de Ilión a Diomedes.",
+      "momento_canonico": "discurso de Heleno Priámida a Eneas y Héctor",
+      "frases": [
+        32,
+        37
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Heleno Priámida"
+      }
+    },
+    {
+      "hecho": "Heleno Priámida consideraba a Diomedes el más esforzado de todos los aqueos, más temible incluso que Aquiles.",
+      "momento_canonico": "discurso de Heleno Priámida a Eneas y Héctor",
+      "frases": [
+        35,
+        37
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Heleno Priámida"
+      }
+    },
+    {
+      "hecho": "Héctor obedeció a su hermano Heleno, saltó del carro sin dejar las armas, recorrió el ejército blandiendo dos lanzas y promovió una terrible pelea.",
+      "momento_canonico": "tras el discurso de Heleno Priámida",
+      "frases": [
+        38,
+        39
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Los teucros volvieron la cara y afrontaron a los argivos; los argivos retrocedieron creyendo que algún dios había descendido del cielo para socorrer a los troyanos.",
+      "momento_canonico": "tras la acción de Héctor sobre las tropas",
+      "frases": [
+        40,
+        40
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Héctor exhortó a troyanos y aliados a mostrar su valor mientras él iba a Ilión a encargar a los próceres y esposas que oraran y ofrecieran hecatombes a los dioses.",
+      "momento_canonico": "discurso de Héctor a los teucros antes de partir a la ciudad",
+      "frases": [
+        42,
+        43
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Héctor, de tremolante casco, partió llevando el abollonado escudo cuya negra piel le batía el cuello y los talones.",
+      "momento_canonico": "tras la exhortación de Héctor a los teucros",
+      "frases": [
+        44,
+        44
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Glauco, vástago de Hipóloco, y Diomedes, hijo de Tideo, salieron al espacio entre ambos ejércitos deseosos de combatir.",
+      "momento_canonico": "mientras Héctor se dirige a la ciudad",
+      "frases": [
+        45,
+        46
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Diomedes preguntó a Glauco quién era, declarando que nunca lo había visto en batalla y advirtiéndole que si era inmortal no quería luchar con dioses.",
+      "momento_canonico": "encuentro entre Glauco y Diomedes",
+      "frases": [
+        47,
+        52
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Diomedes"
+      }
+    },
+    {
+      "hecho": "Diomedes narró que Licurgo, hijo de Driante, persiguió a las nodrizas de Baco en los montes de Nisa; el dios, espantado, se arrojó al mar y Tetis lo recibió; los dioses se irritaron contra Licurgo, el Saturnio lo cegó y su vida no fue larga.",
+      "momento_canonico": "discurso de Diomedes antes del combate con Glauco",
+      "frases": [
+        51,
+        51
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Diomedes"
+      }
+    },
+    {
+      "hecho": "Glauco respondió a Diomedes comparando la generación de los hombres a las hojas y le relató su linaje: descendiente de Sísifo Eólida a través de Glauco y Belerofonte, criado en Éfira en la Argólide.",
+      "momento_canonico": "respuesta de Glauco al interrogatorio de Diomedes",
+      "frases": [
+        53,
+        58
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Glauco"
+      }
+    },
+    {
+      "hecho": "Sísifo Eólida engendró a Glauco, y éste al eximio Belerofonte, a quien los dioses concedieron gentileza y valor.",
+      "momento_canonico": "relato genealógico de Glauco",
+      "frases": [
+        59,
+        59
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Glauco"
+      }
+    },
+    {
+      "hecho": "Preto, muy poderoso entre los argivos, tramó contra Belerofonte y lo echó de la ciudad porque la divina Antea, mujer de Preto, le había acusado falsamente de querer juntarse con ella.",
+      "momento_canonico": "relato genealógico de Glauco",
+      "frases": [
+        60,
+        65
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Glauco"
+      }
+    },
+    {
+      "hecho": "Antea mintió al rey Preto acusando a Belerofonte de haber querido juntarse con ella sin que ella lo deseara, cuando en realidad fue ella quien lo había deseado y no pudo persuadirle.",
+      "momento_canonico": "relato genealógico de Glauco",
+      "frases": [
+        61,
+        63
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Glauco"
+      }
+    },
+    {
+      "hecho": "Preto envió a Belerofonte a Licia con un díptico que contenía mortíferas señales para que su suegro lo hiciera perecer.",
+      "momento_canonico": "relato genealógico de Glauco",
+      "frases": [
+        65,
+        65
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Glauco"
+      }
+    },
+    {
+      "hecho": "Belerofonte llegó a la vasta Licia; el rey lo hospedó nueve días matando bueyes, y al décimo le mostró la nota de Preto y le ordenó matar a la Quimera, ser de cabeza de león, cola de dragón y cuerpo de cabra que respiraba llamas.",
+      "momento_canonico": "relato genealógico de Glauco",
+      "frases": [
+        66,
+        67
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Glauco"
+      }
+    },
+    {
+      "hecho": "Belerofonte mató a la Quimera alentado por divinales indicaciones, luego luchó con los afamados Solimos, luego con las varoniles Amazonas.",
+      "momento_canonico": "relato genealógico de Glauco",
+      "frases": [
+        67,
+        69
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Glauco"
+      }
+    },
+    {
+      "hecho": "Al regresar a la ciudad, el rey de Licia le tendió una celada con los varones más fuertes, pero Belerofonte los mató a todos; el rey comprendió que era vástago de una deidad, lo retuvo, lo casó con su hija y compartió con él la realeza.",
+      "momento_canonico": "relato genealógico de Glauco",
+      "frases": [
+        70,
+        71
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Glauco"
+      }
+    },
+    {
+      "hecho": "Los licios acotaron a Belerofonte un hermoso campo de frutales y sembradío para que lo cultivara.",
+      "momento_canonico": "relato genealógico de Glauco",
+      "frases": [
+        71,
+        71
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Glauco"
+      }
+    },
+    {
+      "hecho": "La esposa de Belerofonte le dio tres hijos: Isandro, Hipóloco y Laodamia; Laodamia, amada por Júpiter, parió al deiforme Sarpedón.",
+      "momento_canonico": "relato genealógico de Glauco",
+      "frases": [
+        72,
+        72
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Glauco"
+      }
+    },
+    {
+      "hecho": "Cuando Belerofonte se atrajo el odio de las deidades, vagaba solo por los campos de Ale; Marte hizo morir a Isandro en combate con los Solimos, y Diana mató a su hija.",
+      "momento_canonico": "relato genealógico de Glauco",
+      "frases": [
+        73,
+        73
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Glauco"
+      }
+    },
+    {
+      "hecho": "Hipóloco engendró a Glauco y lo envió a Troya recomendándole que descollara entre todos y no deshonrase el linaje de sus antepasados, los hombres más valientes de Éfira y la extensa Licia.",
+      "momento_canonico": "final del relato genealógico de Glauco",
+      "frases": [
+        74,
+        75
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Glauco"
+      }
+    },
+    {
+      "hecho": "Diomedes se alegró al oír el linaje de Glauco y le reveló que el divino Eneo había hospedado al eximio Belerofonte veinte días, intercambiando magníficos presentes: Eneo dio un tahalí de púrpura y Belerofonte una copa doble de oro.",
+      "momento_canonico": "respuesta de Diomedes a Glauco",
+      "frases": [
+        77,
+        79
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Diomedes"
+      }
+    },
+    {
+      "hecho": "Diomedes declaró que Tideo lo dejó muy niño al salir para Tebas, donde pereció el ejército aqueo.",
+      "momento_canonico": "respuesta de Diomedes a Glauco",
+      "frases": [
+        80,
+        80
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Diomedes"
+      }
+    },
+    {
+      "hecho": "Diomedes propuso a Glauco que no se acometieran con la lanza y que trocaran sus armaduras para que todos supieran que eran huéspedes paternos.",
+      "momento_canonico": "final del discurso de Diomedes a Glauco",
+      "frases": [
+        81,
+        84
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Diomedes"
+      }
+    },
+    {
+      "hecho": "Diomedes y Glauco descendieron de los carros y se estrecharon la mano en prueba de amistad.",
+      "momento_canonico": "tras el acuerdo entre ambos guerreros",
+      "frases": [
+        85,
+        85
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Júpiter Saturnio hizo perder la razón a Glauco, que permutó sus armas de oro por las de bronce de Diomedes: las de Glauco valían cien bueyes y las de Diomedes nueve.",
+      "momento_canonico": "tras el apretón de manos entre Glauco y Diomedes",
+      "frases": [
+        86,
+        86
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Al pasar Héctor por la encina y las puertas Esceas, las esposas e hijos de los troyanos acudieron corriendo a preguntarle por sus familiares, y él les encargó que orasen a los dioses.",
+      "momento_canonico": "al llegar Héctor a las puertas de Troya",
+      "frases": [
+        87,
+        87
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "El palacio de Príamo tenía cincuenta cámaras de pulimentada piedra donde dormían sus hijos con sus esposas, y enfrente otras doce donde se acostaban sus yernos con sus mujeres.",
+      "momento_canonico": "al llegar Héctor al palacio de Príamo",
+      "frases": [
+        88,
+        88
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "La madre de Héctor, Hécuba, salió a su encuentro cuando iba en busca de Laódice, la más hermosa de las princesas, y le preguntó por qué había venido dejando el combate.",
+      "momento_canonico": "al llegar Héctor al palacio de Príamo",
+      "frases": [
+        88,
+        93
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Hécuba ofreció a Héctor vino dulce para que libara a Júpiter y a los inmortales y recobrase fuerzas.",
+      "momento_canonico": "discurso de Hécuba a Héctor",
+      "frases": [
+        92,
+        93
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Hécuba"
+      }
+    },
+    {
+      "hecho": "Héctor rechazó el vino declarando que no se atrevía a libar sin lavarse las manos ni es lícito orar al Saturnio manchado de sangre y polvo.",
+      "momento_canonico": "respuesta de Héctor a Hécuba",
+      "frases": [
+        94,
+        95
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Héctor ordenó a Hécuba congregar a las matronas, llevar perfumes, entrar al templo de Minerva, poner sobre las rodillas de la diosa el peplo mayor y más bello, y votar sacrificar doce vacas de un año si Minerva apartaba de Ilión a Diomedes.",
+      "momento_canonico": "instrucciones de Héctor a Hécuba",
+      "frases": [
+        96,
+        96
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Héctor declaró que iría a la casa de Paris a llamarle, expresando deseo de que la tierra se lo tragara y llamándole gran plaga para los troyanos.",
+      "momento_canonico": "final del discurso de Héctor a Hécuba",
+      "frases": [
+        97,
+        100
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Hécuba llamó a las esclavas, que congregaron a las matronas; luego bajó al aposento donde se guardaban los peplos bordados, obra de mujeres que Alejandro trajo de Sidón en el mismo viaje en que robó a Helena, y tomó el peplo mayor y más hermoso para ofrecerlo a Minerva.",
+      "momento_canonico": "tras las instrucciones de Héctor a Hécuba",
+      "frases": [
+        101,
+        102
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Teano, la de hermosas mejillas, hija de Ciseo y esposa de Antenor, era sacerdotisa de Minerva elegida por los troyanos, y abrió las puertas del templo cuando llegaron las matronas.",
+      "momento_canonico": "al llegar las matronas a la acrópolis",
+      "frases": [
+        103,
+        103
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Teano puso el peplo sobre las rodillas de Minerva y rogó a la diosa que quebrara la lanza a Diomedes, lo hiciera caer ante las puertas Esceas, y prometió sacrificar doce vacas de un año si se apiadaba de la ciudad.",
+      "momento_canonico": "plegaria de Teano ante Minerva",
+      "frases": [
+        104,
+        107
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Teano"
+      }
+    },
+    {
+      "hecho": "Palas Minerva no accedió a la plegaria de Teano.",
+      "momento_canonico": "tras la plegaria de Teano",
+      "frases": [
+        108,
+        108
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Mientras las mujeres invocaban a Minerva, Héctor se encaminó al magnífico palacio que Alejandro se había labrado con los más hábiles constructores de Troya, con cámara nupcial, sala y patio, en la acrópolis cerca de los palacios de Príamo y Héctor.",
+      "momento_canonico": "mientras las matronas oran en el templo de Minerva",
+      "frases": [
+        109,
+        109
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Héctor entró llevando una lanza de once codos con punta broncínea sujeta por áureo anillo.",
+      "momento_canonico": "al entrar Héctor en el palacio de Alejandro",
+      "frases": [
+        110,
+        110
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "En la cámara Héctor halló a Alejandro acicalando sus armas, escudo y loriga, y probando el corvo arco; y a la argiva Helena sentada entre sus esclavas ocupándolas en labores.",
+      "momento_canonico": "al entrar Héctor en la cámara de Alejandro",
+      "frases": [
+        111,
+        111
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Héctor increpó a Alejandro reprochándole que guardara rencor mientras los hombres perecen combatiendo por su causa y amenazándole con que la ciudad podría ser pasto de las llamas.",
+      "momento_canonico": "discurso de Héctor a Alejandro",
+      "frases": [
+        113,
+        117
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Alejandro respondió a Héctor que permanecía allí no por rencor sino por entregarse al dolor, y que su esposa lo estaba exhortando con blandas palabras a volver al combate.",
+      "momento_canonico": "respuesta de Alejandro a Héctor",
+      "frases": [
+        118,
+        123
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Alejandro"
+      }
+    },
+    {
+      "hecho": "Helena habló a Héctor lamentando su propio nacimiento y el destino que la dio por esposa a Alejandro, a quien calificó de falto de firmeza, y le ofreció asiento por la fatiga que cargaba.",
+      "momento_canonico": "discurso de Helena a Héctor",
+      "frases": [
+        126,
+        131
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Helena"
+      }
+    },
+    {
+      "hecho": "Helena afirmó que Júpiter les dio tan mala suerte a ella y a Alejandro para que sirvieran de asunto a los cantos de los venideros.",
+      "momento_canonico": "discurso de Helena a Héctor",
+      "frases": [
+        131,
+        131
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Helena"
+      }
+    },
+    {
+      "hecho": "Héctor rechazó el asiento de Helena y le pidió que animara a Alejandro para que saliera a la ciudad antes de que él regresara de visitar a su esposa e hijo, manifestando ignorar si volvería de la batalla.",
+      "momento_canonico": "respuesta de Héctor a Helena",
+      "frases": [
+        132,
+        133
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Héctor llegó a su palacio lleno de gente pero no encontró a Andrómaca, que estaba en la torre con el niño y una criada, llorando.",
+      "momento_canonico": "al llegar Héctor a su palacio",
+      "frases": [
+        134,
+        135
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Héctor preguntó a las esclavas adónde había ido Andrómaca.",
+      "momento_canonico": "al no encontrar a Andrómaca en el palacio",
+      "frases": [
+        136,
+        140
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "La fiel despensera informó a Héctor de que Andrómaca había subido a la gran torre de Ilión porque supo que los teucros llevaban la peor parte y era grande el ímpetu de los aqueos, llevando consigo a la nodriza con el niño.",
+      "momento_canonico": "respuesta de la despensera a Héctor",
+      "frases": [
+        141,
+        143
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Teano"
+      }
+    },
+    {
+      "hecho": "Héctor salió presuroso y llegó a las puertas Esceas, donde le salió al encuentro Andrómaca, hija del magnánimo Eetión, que era rey de los cilicios y vivía al pie del Placo en Tebas de Hipoplacia.",
+      "momento_canonico": "al salir Héctor en busca de Andrómaca",
+      "frases": [
+        144,
+        146
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Acompañaba a Andrómaca una doncella llevando en brazos al hijo de Héctor, a quien su padre llamaba Escamandrio y los demás Astianacte, porque solo por Héctor se salvaba Ilión.",
+      "momento_canonico": "al encontrarse Héctor con Andrómaca ante las puertas Esceas",
+      "frases": [
+        147,
+        147
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Héctor vio al niño y sonrió silenciosamente; Andrómaca, llorosa, se detuvo a su vera y le asió de la mano.",
+      "momento_canonico": "encuentro de Héctor con Andrómaca y el niño",
+      "frases": [
+        148,
+        149
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Andrómaca lamentó a Héctor que su valor lo perdería, que los aqueos lo acometerían todos a una, y que si moría no habría consuelo para ella pues ya no tenía padre ni madre.",
+      "momento_canonico": "discurso de Andrómaca a Héctor ante las puertas Esceas",
+      "frases": [
+        153,
+        156
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Andrómaca"
+      }
+    },
+    {
+      "hecho": "Aquiles mató al padre de Andrómaca, Eetión, cuando tomó Tebas la de altas puertas, ciudad populosa de los cilicios; no lo despoló por temor religioso, sino que quemó el cadáver con las armas y le erigió un túmulo, alrededor del cual plantaron álamos las ninfas Oréades.",
+      "momento_canonico": "relato de Andrómaca sobre su familia",
+      "frases": [
+        157,
+        157
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Andrómaca"
+      }
+    },
+    {
+      "hecho": "Aquiles mató a los siete hermanos de Andrómaca el mismo día, entre los bueyes y las ovejas.",
+      "momento_canonico": "relato de Andrómaca sobre su familia",
+      "frases": [
+        158,
+        158
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Andrómaca"
+      }
+    },
+    {
+      "hecho": "Aquiles trajo a la madre de Andrómaca como botín y la puso en libertad por un inmenso rescate, pero Diana la hirió luego en el palacio de su padre.",
+      "momento_canonico": "relato de Andrómaca sobre su familia",
+      "frases": [
+        159,
+        159
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Andrómaca"
+      }
+    },
+    {
+      "hecho": "Andrómaca suplicó a Héctor que se quedara en la torre y pusiera el ejército junto al cabrahigo, señalando ese punto como el más accesible de la muralla.",
+      "momento_canonico": "discurso de Andrómaca a Héctor",
+      "frases": [
+        160,
+        161
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Andrómaca"
+      }
+    },
+    {
+      "hecho": "Andrómaca informó a Héctor de que los dos Ayaces, Idomeneo, los Atridas y el fuerte hijo de Tideo ya por tres veces se habían encaminado al sitio del cabrahigo para intentar el asalto.",
+      "momento_canonico": "discurso de Andrómaca a Héctor",
+      "frases": [
+        162,
+        162
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Andrómaca"
+      }
+    },
+    {
+      "hecho": "Héctor respondió a Andrómaca que le preocupan esas cosas pero que mucho se sonrojaría ante los troyanos si huyera del combate, y que siempre supo ser valiente y pelear en primera fila.",
+      "momento_canonico": "respuesta de Héctor a Andrómaca",
+      "frases": [
+        163,
+        163
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Héctor presintió que día vendrá en que perezcan la sagrada Ilión, Príamo y su pueblo.",
+      "momento_canonico": "discurso de Héctor a Andrómaca",
+      "frases": [
+        164,
+        164
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Héctor expresó que lo que más le duele no es la futura desgracia de Troya sino que algún aqueo se lleve a Andrómaca llorosa como esclava para tejer en Argos o ir por agua a la fuente Meseida o Hiperea.",
+      "momento_canonico": "discurso de Héctor a Andrómaca",
+      "frases": [
+        165,
+        168
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Héctor tendió los brazos al hijo, pero el niño se recostó gritando en el seno de la nodriza asustado por el bronce y el penacho de crines del yelmo de su padre.",
+      "momento_canonico": "tras el discurso de Héctor a Andrómaca",
+      "frases": [
+        169,
+        169
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Héctor y Andrómaca sonrieron; Héctor dejó el casco en el suelo, besó y meció al niño, y rogó a Júpiter y a los dioses que su hijo fuera ilustre entre los teucros y más valiente que él.",
+      "momento_canonico": "tras el llanto del niño",
+      "frases": [
+        170,
+        173
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Héctor rogó a Júpiter y a los demás dioses que su hijo reinara poderosamente en Ilión y que al volver de la batalla cargado de despojos regocijara el alma de su madre.",
+      "momento_canonico": "plegaria de Héctor a Júpiter",
+      "frases": [
+        172,
+        173
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Héctor puso el niño en brazos de Andrómaca, que lo recibió sonriendo todavía con el rostro bañado en lágrimas.",
+      "momento_canonico": "tras la plegaria de Héctor",
+      "frases": [
+        174,
+        174
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Héctor dijo a Andrómaca que nadie lo enviaría al Orco antes de lo dispuesto por el hado, y que ningún hombre puede librarse de su suerte una vez nacido; le ordenó volver a casa a ocuparse en las labores del telar.",
+      "momento_canonico": "palabras finales de Héctor a Andrómaca antes de separarse",
+      "frases": [
+        176,
+        178
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Héctor se puso el yelmo y Andrómaca regresó a su casa volviendo la cabeza de cuando en cuando y vertiendo copiosas lágrimas.",
+      "momento_canonico": "separación de Héctor y Andrómaca",
+      "frases": [
+        179,
+        179
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Las esclavas del palacio de Héctor lloraban por él vivo aún, porque no esperaban que volviera del combate librándose de los aqueos.",
+      "momento_canonico": "al regresar Andrómaca al palacio",
+      "frases": [
+        180,
+        181
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Paris, en cuanto vistió las armas de bronce, salió presuroso de la ciudad y alcanzó a Héctor cerca del lugar del coloquio con Andrómaca.",
+      "momento_canonico": "al retomar la narración sobre Paris tras la despedida de Héctor y Andrómaca",
+      "frases": [
+        182,
+        184
+      ],
+      "atribucion": {
+        "tipo": "narrador_documental",
+        "personaje": null
+      }
+    },
+    {
+      "hecho": "Alejandro se disculpó ante Héctor por haberle hecho esperar y no haber venido con la prontitud ordenada.",
+      "momento_canonico": "discurso de Alejandro a Héctor al alcanzarle",
+      "frases": [
+        185,
+        186
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Alejandro"
+      }
+    },
+    {
+      "hecho": "Héctor respondió a Alejandro que nadie justo reprocharía su faena en el combate pues es valiente, pero que a veces se abandona y no quiere pelear, lo que aflige a Héctor cuando oye murmurar a los troyanos.",
+      "momento_canonico": "respuesta de Héctor a Alejandro al final del fragmento",
+      "frases": [
+        187,
+        188
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    },
+    {
+      "hecho": "Héctor propuso a Alejandro ir juntos al combate, esperando poder ofrecer luego la copa de la libertad a los dioses sempiternos por haber echado de Troya a los aqueos.",
+      "momento_canonico": "final del fragmento",
+      "frases": [
+        189,
+        189
+      ],
+      "atribucion": {
+        "tipo": "afirmacion_interesada",
+        "personaje": "Héctor"
+      }
+    }
+  ]
+}

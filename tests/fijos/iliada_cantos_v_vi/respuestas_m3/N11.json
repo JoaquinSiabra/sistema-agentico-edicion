@@ -1,0 +1,687 @@
+{
+  "id": "N11",
+  "pasaje": "Sarpedón salió ileso de aquella batalla, sin que lanza alguna le alcanzara.",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 5,
+    "char": 27156,
+    "hechos": [
+      {
+        "id": 10040,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles juró sobre el cetro que algún día los aqueos echarían de menos a Aquiles, y que Agamenón no podría socorrerles cuando cayeran a manos de Héctor, matador de hombres.",
+        "momento_canonico": "en el juramento de Aquiles ante la junta",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 22,
+        "char_inicio": 12243,
+        "char_fin": 12854,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10047,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles declaró que no combatiría con sus manos por la moza ni obedecería a Agamenón, pero advirtió que si alguien tomara de su nave algo contra su voluntad, su sangre correría en torno de la lanza de Aquiles.",
+        "momento_canonico": "en la réplica final de Aquiles a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 23,
+        "char_inicio": 15368,
+        "char_fin": 15938,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10066,
+        "orden_fragmento": 1,
+        "hecho": "Ulises llegó a Crisa con las víctimas para la hecatombe, amarraron la nave, desembarcaron las víctimas y Criseida salió de la nave.",
+        "momento_canonico": "mientras Tetis partía hacia el Olimpo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 24,
+        "char_inicio": 22799,
+        "char_fin": 23258,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10068,
+        "orden_fragmento": 1,
+        "hecho": "Crises recibió con alegría a su hija amada; ordenaron la hecatombe, se lavaron las manos y tomaron harina con sal.",
+        "momento_canonico": "tras el discurso de Ulises a Crises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 25,
+        "char_inicio": 23563,
+        "char_fin": 23765,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10083,
+        "orden_fragmento": 1,
+        "hecho": "Los dioses se levantaron al ver a Júpiter volver y salieron todos a su encuentro. Júpiter se sentó en el trono.",
+        "momento_canonico": "al regresar Júpiter a su palacio",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 26,
+        "char_inicio": 28235,
+        "char_fin": 28559,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20037,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón ordenó a los héroes comer, afilar lanzas, preparar escudos, dar pasto a los caballos e inspeccionar los carros para el combate.",
+        "momento_canonico": "en la respuesta de Agamenón a Néstor",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 27,
+        "char_inicio": 20061,
+        "char_fin": 20777,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20042,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón mandó a los heraldos llamar a la batalla; Minerva acompañaba a los reyes llevando la égida inmortal que no envejece, con cien áureos borlones del valor de cien bueyes cada uno, e instigaba a los aqueos a salir al campo.",
+        "momento_canonico": "al formarse el ejército aqueo para el combate",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 8,
+        "char_inicio": 23370,
+        "char_fin": 23967,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20047,
+        "orden_fragmento": 2,
+        "hecho": "Ayax de Oileo acaudillaba a los locrenses en cuarenta naves; era bajo de cuerpo, llevaba coraza de lino y en el manejo de la lanza superaba a todos los helenos y aqueos.",
+        "momento_canonico": "en el catálogo de las naves, contingente locrense",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 28,
+        "char_inicio": 27636,
+        "char_fin": 28063,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20051,
+        "orden_fragmento": 2,
+        "hecho": "Ningún hombre de la tierra sabía como Menesteo poner en orden de batalla a los que combatían en carros y a los peones; solo Néstor competía con él por ser más anciano.",
+        "momento_canonico": "en el catálogo de las naves, contingente ateniense",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 29,
+        "char_inicio": 28912,
+        "char_fin": 29107,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20062,
+        "orden_fragmento": 2,
+        "hecho": "Idomeneo, famoso por su lanza, mandaba a los cretenses compartiendo el mando con Meriones, igual al homicida Marte; les seguían ochenta naves.",
+        "momento_canonico": "en el catálogo de las naves, contingente cretense",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 30,
+        "char_inicio": 33475,
+        "char_fin": 33857,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20081,
+        "orden_fragmento": 2,
+        "hecho": "Héctor, conociendo la voz de la diosa, disolvió la junta; los troyanos tomaron las armas, salieron por todas las puertas y se produjeron un gran tumulto.",
+        "momento_canonico": "tras el parlamento de Iris a los troyanos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 31,
+        "char_inicio": 41735,
+        "char_fin": 41973,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20082,
+        "orden_fragmento": 2,
+        "hecho": "Los troyanos y sus auxiliares se pusieron en orden de batalla en la llanura en la colina llamada por los hombres Batiea y por los inmortales tumba de la ágil Mirina.",
+        "momento_canonico": "al formarse el ejército troyano",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 32,
+        "char_inicio": 41973,
+        "char_fin": 42243,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20098,
+        "orden_fragmento": 2,
+        "hecho": "Sarpedón y el eximio Glauco mandaban a los licios procedentes de la remota Licia, a orillas del voraginoso Janto.",
+        "momento_canonico": "al final del catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Sarpedón",
+          "lexica"
+        ],
+        "puesto": 5,
+        "char_inicio": 45507,
+        "char_fin": 45625,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30000,
+        "orden_fragmento": 3,
+        "hecho": "Los teucros avanzaban hacia la batalla chillando y gritando, como aves; los aqueos marchaban silenciosos, respirando valor y dispuestos a ayudarse mutuamente.",
+        "momento_canonico": "al inicio de la narración del Canto III",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 33,
+        "char_inicio": 81,
+        "char_fin": 518,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30001,
+        "orden_fragmento": 3,
+        "hecho": "Alejandro apareció en la primera fila de los teucros con una piel de leopardo en los hombros, el corvo arco, la espada y dos lanzas de broncínea punta, desafiando a los más valientes argivos a combate singular.",
+        "momento_canonico": "cuando ambos ejércitos se acercaron el uno al otro",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 34,
+        "char_inicio": 846,
+        "char_fin": 1178,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30007,
+        "orden_fragmento": 3,
+        "hecho": "Héctor corrió al centro de ambos ejércitos con la lanza cogida por el medio y detuvo las falanges troyanas.",
+        "momento_canonico": "tras la propuesta de Alejandro",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 35,
+        "char_inicio": 4036,
+        "char_fin": 4210,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30018,
+        "orden_fragmento": 3,
+        "hecho": "Iris informó a Helena de que Alejandro y Menelao iban a luchar con lanzas por ella, y que el vencedor la llamaría su esposa.",
+        "momento_canonico": "en el discurso de Iris a Helena",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Iris",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 36,
+        "char_inicio": 7040,
+        "char_fin": 7549,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30020,
+        "orden_fragmento": 3,
+        "hecho": "Helena salió cubierta con blanco velo y derramando lágrimas, acompañada de Etra, hija de Piteo, y Climene, la de los grandes ojos.",
+        "momento_canonico": "tras recibir el mensaje de Iris",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 37,
+        "char_inicio": 7669,
+        "char_fin": 7879,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40064,
+        "orden_fragmento": 4,
+        "hecho": "Ayax Telamonio hirió con una lanza a Simoísio Antémida en el pecho junto a la tetilla derecha y la punta salió por la espalda, matándole.",
+        "momento_canonico": "durante los combates singulares",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 10,
+        "char_inicio": 24625,
+        "char_fin": 25441,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40071,
+        "orden_fragmento": 4,
+        "hecho": "Diores Amarincida fue herido en el tobillo derecho por una piedra lanzada por Píroo Imbrásida, caudillo de los tracios llegado de Eno; la piedra le rompió los tendones y el hueso, y cayó; Píroo le envasó la lanza en el ombligo y lo mató.",
+        "momento_canonico": "durante la batalla",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 12,
+        "char_inicio": 26911,
+        "char_fin": 27405,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50047,
+        "orden_fragmento": 5,
+        "hecho": "Pándaro lanzó su gran lanza contra el escudo de Diomedes; la punta broncínea atravesó la rodela y llegó muy cerca de la loriga.",
+        "momento_canonico": "verso 280",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 13,
+        "char_inicio": 14627,
+        "char_fin": 14774,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50060,
+        "orden_fragmento": 5,
+        "hecho": "Iris, asiendo a Venus por la mano, la sacó del tumulto; encontró al furibundo Marte sentado a la izquierda de la batalla con la lanza y los caballos envueltos en una nube.",
+        "momento_canonico": "tras las palabras de Diomedes a Venus",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 18320,
+        "char_fin": 18725,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50081,
+        "orden_fragmento": 5,
+        "hecho": "Sarpedón reprendió a Héctor por no defender la ciudad y estar parado mientras los aliados combatían; afirmó haber venido de la Licia, a orillas del voraginoso Janto, dejando esposa, hijo y riquezas.",
+        "momento_canonico": "verso 472",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Sarpedón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Sarpedón"
+        ],
+        "puesto": 6,
+        "char_inicio": 24917,
+        "char_fin": 26073,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50098,
+        "orden_fragmento": 5,
+        "hecho": "El hado llevó contra Sarpedón a Tlepólemo Heraclida; Tlepólemo habló primero cuestionando el valor de Sarpedón y afirmando que desmerecía de Hércules, quien con seis naves y pocos hombres saqueó Troya por los caballos de Laomedonte.",
+        "momento_canonico": "verso 627",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tlepólemo",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Sarpedón",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 33218,
+        "char_fin": 34193,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50099,
+        "orden_fragmento": 5,
+        "hecho": "Sarpedón respondió que Hércules destruyó Ilión por la perfidia de Laomedonte que no quiso entregarle los caballos, y anunció que la muerte de su mano vendría a Tlepólemo.",
+        "momento_canonico": "verso 647",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Sarpedón",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Sarpedón"
+        ],
+        "puesto": 9,
+        "char_inicio": 34193,
+        "char_fin": 34638,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50100,
+        "orden_fragmento": 5,
+        "hecho": "Sarpedón hirió a Tlepólemo: la punta atravesó el cuello y las tinieblas velaron los ojos del guerrero.",
+        "momento_canonico": "verso 655",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Sarpedón"
+        ],
+        "puesto": 11,
+        "char_inicio": 34758,
+        "char_fin": 34881,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50101,
+        "orden_fragmento": 5,
+        "hecho": "Tlepólemo hirió a Sarpedón en el muslo derecho con su gran lanza; el bronce penetró hasta el hueso, pero Jove libró a su hijo de la muerte.",
+        "momento_canonico": "verso 655",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Sarpedón",
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 34881,
+        "char_fin": 35040,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50102,
+        "orden_fragmento": 5,
+        "hecho": "Los compañeros de Sarpedón le sacaron del combate con la lanza que arrastraba clavada en el muslo, pues con la prisa nadie pensó en arrancársela.",
+        "momento_canonico": "verso 663",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Sarpedón",
+          "lexica"
+        ],
+        "puesto": 4,
+        "char_inicio": 35040,
+        "char_fin": 35320,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50104,
+        "orden_fragmento": 5,
+        "hecho": "Ulises vio lo ocurrido y deliberó si perseguir al hijo de Júpiter o matar a muchos licios; el hado no le concedía matar a Sarpedón y Minerva le inspiró que acometiera a los licios.",
+        "momento_canonico": "verso 668",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Sarpedón"
+        ],
+        "puesto": 15,
+        "char_inicio": 35401,
+        "char_fin": 35752,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50106,
+        "orden_fragmento": 5,
+        "hecho": "Sarpedón pidió a Héctor que no le dejara ser presa de los dánaos y le socorriera, afirmando que no volvería a ver a su esposa ni al tierno infante.",
+        "momento_canonico": "verso 684",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Sarpedón",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Sarpedón"
+        ],
+        "puesto": 16,
+        "char_inicio": 36146,
+        "char_fin": 36397,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50107,
+        "orden_fragmento": 5,
+        "hecho": "Héctor pasó corriendo sin responder a Sarpedón porque ardía en deseos de rechazar a los argivos.",
+        "momento_canonico": "verso 689",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Sarpedón"
+        ],
+        "puesto": 17,
+        "char_inicio": 36423,
+        "char_fin": 36584,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50108,
+        "orden_fragmento": 5,
+        "hecho": "Los camaradas de Sarpedón le llevaron al pie de una encina consagrada a Júpiter; Pelagonte le arrancó la lanza del muslo. Sarpedón se amortiguó pero el soplo del Bóreas le reanimó.",
+        "momento_canonico": "verso 689",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Sarpedón",
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 36584,
+        "char_fin": 36961,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60000,
+        "orden_fragmento": 6,
+        "hecho": "Teucros y aqueos quedaron solos en la batalla, lanzándose mutuamente broncíneas lanzas, y la pelea se extendía entre las corrientes del Símois y del Janto.",
+        "momento_canonico": "al inicio del fragmento narrativo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 41,
+        "char_fin": 244,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60034,
+        "orden_fragmento": 6,
+        "hecho": "La esposa de Belerofonte le dio tres hijos: Isandro, Hipóloco y Laodamia; Laodamia, amada por Júpiter, parió al deiforme Sarpedón.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Sarpedón"
+        ],
+        "puesto": 18,
+        "char_inicio": 10300,
+        "char_fin": 10484,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60060,
+        "orden_fragmento": 6,
+        "hecho": "Héctor rechazó el asiento de Helena y le pidió que animara a Alejandro para que saliera a la ciudad antes de que él regresara de visitar a su esposa e hijo, manifestando ignorar si volvería de la batalla.",
+        "momento_canonico": "respuesta de Héctor a Helena",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 19,
+        "char_inicio": 18683,
+        "char_fin": 19129,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60064,
+        "orden_fragmento": 6,
+        "hecho": "Héctor salió presuroso y llegó a las puertas Esceas, donde le salió al encuentro Andrómaca, hija del magnánimo Eetión, que era rey de los cilicios y vivía al pie del Placo en Tebas de Hipoplacia.",
+        "momento_canonico": "al salir Héctor en busca de Andrómaca",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 20,
+        "char_inicio": 20230,
+        "char_fin": 20717,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60083,
+        "orden_fragmento": 6,
+        "hecho": "Paris, en cuanto vistió las armas de bronce, salió presuroso de la ciudad y alcanzó a Héctor cerca del lugar del coloquio con Andrómaca.",
+        "momento_canonico": "al retomar la narración sobre Paris tras la despedida de Héctor y Andrómaca",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 21,
+        "char_inicio": 26172,
+        "char_fin": 26957,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "entidad: Sarpedón": 12,
+      "lexica": 30
+    },
+    "hechos_omitidos": 0,
+    "pasajes": [
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 24,
+        "inicio_char": 26073,
+        "fin_char": 27156,
+        "texto": "493 Así habló Sarpedón. Sus palabras royéronle el ánimo á Héctor, que saltó del carro al suelo, sin dejar las armas; y blandiendo un par de afiladas picas, recorrió el ejército, animóle á combatir y promovió una terrible pelea. Los teucros volvieron la cara á los aqueos para embestirlos, y los argivos sostuvieron apiñados la acometida y no se arredraron. Como en el abaleo, cuando la rubia Ceres separa el grano de la paja al soplo del viento, el aire lleva el tamo por las sagradas eras y los montones de paja blanquean; del mismo modo los aqueos se tornaban blanquecinos por el polvo que levantaban hasta el cielo de bronce los corceles de cuantos volvían á encontrarse en la refriega. Los aurigas guiaban los caballos al combate y los guerreros acometían de frente con toda la fuerza de sus brazos. El furibundo Marte cubrió el campo de espesa niebla para socorrer á los teucros y á todas partes iba; cumpliendo así el encargo que le hizo Febo Apolo, el de la áurea espada, de que excitara el ánimo de aquéllos, cuando vió que Minerva, la protectora de los dánaos, se ausentaba.",
+        "similitud": 0.8453367948532104
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 32,
+        "inicio_char": 34638,
+        "fin_char": 35751,
+        "texto": "655 Así dijo Sarpedón y Tlepólemo alzó la lanza de fresno. Las luengas lanzas partieron á un mismo tiempo de las manos. Sarpedón hirió á Tlepólemo: la dañosa punta atravesó el cuello, y las tinieblas de la noche velaron los ojos del guerrero. Tlepólemo dió con su gran lanza en el muslo derecho de Sarpedón: el bronce penetró con ímpetu hasta el hueso, pero todavía Jove libró á su hijo de la muerte.\n\n663 Los ilustres compañeros de Sarpedón, igual á un dios, sacáronle del combate, con la gran lanza que, arrastrando, le apesgaba; pues con la prisa nadie la advirtió ni pensó en arrancársela del muslo, para que pudiera subir al carro. Tanta era la fatiga con que de él cuidaban.\n\n668 Á su vez, los aqueos, de hermosas grebas, se llevaron del campo á Tlepólemo. El divino Ulises, de ánimo paciente, viólo, sintió que se le enardecía el corazón, y revolvió en su mente y en su espíritu si debía perseguir al hijo de Júpiter tonante ó privar de la vida á muchos licios. No le había concedido el hado matar con el agudo bronce al esforzado hijo de Júpiter, y por esto Minerva le inspiró que acometiera á los licios.",
+        "similitud": 0.8393621636197431
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 23,
+        "inicio_char": 24807,
+        "fin_char": 26096,
+        "texto": "Ea, saquemos del tumulto al valiente amigo.»\n\n470 Con estas palabras les excitó á todos el valor y la fuerza. Á su vez, Sarpedón reprendía así al divino Héctor:\n\n472 «¡Héctor! ¿Qué se hizo el valor que antes mostrabas? Dijiste que defenderías la ciudad sin tropas ni aliados, solo, con tus hermanos y tus deudos. De éstos á ninguno veo ni descubrir puedo: temblando están como perros en torno de un león, mientras combatimos los que únicamente somos auxiliares. Yo que figuro como tal, he venido de muy lejos, de la Licia, situada á orillas del voraginoso Janto; allí dejé á mi esposa amada, al tierno infante y riquezas muchas que el menesteroso apetece. Mas, sin embargo de esto y de no tener aquí nada que los aqueos puedan llevarse ó apresar, animo á los licios y deseo luchar con ese guerrero; y tú estás parado y ni siquiera exhortas á los demás hombres á que resistan al enemigo y defiendan á sus esposas. No sea que, como si hubierais caído en una red de lino que todo lo envuelve, lleguéis á ser presa y botín de los enemigos, y éstos destruyan vuestra populosa ciudad. Preciso es que te ocupes en ello día y noche y supliques á los caudillos de los auxiliares venidos de lejas tierras, que resistan firmemente y no se hagan acreedores á graves censuras.»\n\n493 Así habló Sarpedón.",
+        "similitud": 0.832304835319519
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 31,
+        "inicio_char": 33470,
+        "fin_char": 34757,
+        "texto": "633 «¡Sarpedón, príncipe de los licios! ¿Qué necesidad tienes, no estando ejercitado en la guerra, de venir á temblar? Mienten cuantos afirman que eres hijo de Júpiter, que lleva la égida, pues desmereces mucho de los varones engendrados en tiempos anteriores por este dios, como dicen que fué mi intrépido padre, el fornido Hércules, de corazón de león; el cual, habiendo venido por los caballos de Laomedonte, con seis solas naves y pocos hombres, consiguió saquear la ciudad y despoblar sus calles. Pero tú eres de ánimo apocado, dejas que las tropas perezcan, y no creo que tu venida de la Licia sirva para la defensa de los troyanos por muy vigoroso que seas; pues vencido por mí, entrarás por las puertas del Orco.»\n\n647 Respondióle Sarpedón, caudillo de los licios: «¡Tlepólemo! Aquél destruyó, con efecto, la sacra Ilión á causa de la perfidia del ilustre Laomedonte, que pagó con injuriosas palabras sus beneficios y no quiso entregarle los caballos por los que viniera de tan lejos. Pero yo te digo que la perdición y la negra muerte de mi mano te vendrán; y muriendo, herido por mi lanza, me darás gloria, y á Plutón, el de los famosos corceles, el alma.»\n\n655 Así dijo Sarpedón y Tlepólemo alzó la lanza de fresno. Las luengas lanzas partieron á un mismo tiempo de las manos.",
+        "similitud": 0.8309091925621033
+      },
+      {
+        "orden_fragmento": 2,
+        "orden_en_fragmento": 18,
+        "inicio_char": 20320,
+        "fin_char": 21628,
+        "texto": "Ni un breve descanso ha de haber siquiera, hasta que la noche obligue á los valientes guerreros á separarse. La correa del escudo que al combatiente cubre, se impregnará de sudor en torno del pecho; el brazo se fatigará con el manejo de la lanza, y sudarán los corceles arrastrando los pulimentados carros. Y aquel que se quede voluntariamente en las corvas naves, lejos de la batalla, como yo le vea, no se librará de los perros y de las aves de rapiña.»\n\n394 Así habló. Los argivos promovían gran clamoreo, como cuando las olas, movidas por el Noto, baten un elevado risco que se adelanta sobre el mar y no lo dejan mientras soplan los vientos en contrarias direcciones. Luego, levantándose, se dispersaron por las naves, encendieron lumbre en las tiendas, tomaron la comida y ofrecieron sacrificios, quiénes á uno, quiénes á otro de los sempiternos dioses, para que los librasen de morir en la batalla. Agamenón, rey de hombres, inmoló un pingüe buey de cinco años al prepotente Saturnio, habiendo llamado á su tienda á los principales caudillos de los aqueos todos: á Néstor y al rey Idomeneo, luego á entrambos Ayaces y al hijo de Tideo, y en sexto lugar á Ulises, igual en prudencia á Júpiter. Espontáneamente se presentó Menelao, valiente en la pelea, porque sabía lo que su hermano estaba preparando.",
+        "similitud": 0.8301812410354614
+      }
+    ],
+    "entorno_antes": "ás hombres á que resistan al enemigo y defiendan á sus esposas. No sea que, como si hubierais caído en una red de lino que todo lo envuelve, lleguéis á ser presa y botín de los enemigos, y éstos destruyan vuestra populosa ciudad. Preciso es que te ocupes en ello día y noche y supliques á los caudillos de los auxiliares venidos de lejas tierras, que resistan firmemente y no se hagan acreedores á graves censuras.»\n\n493 Así habló Sarpedón. Sus palabras royéronle el ánimo á Héctor, que saltó del carro al suelo, sin dejar las armas; y blandiendo un par de afiladas picas, recorrió el ejército, animóle á combatir y promovió una terrible pelea. Los teucros volvieron la cara á los aqueos para embestirlos, y los argivos sostuvieron apiñados la acometida y no se arredraron. Como en el abaleo, cuando la rubia Ceres separa el grano de la paja al soplo del viento, el aire lleva el tamo por las sagradas eras y los montones de paja blanquean; del mismo modo los aqueos se tornaban blanquecinos por el polvo que levantaban hasta el cielo de bronce los corceles de cuantos volvían á encontrarse en la refriega. Los aurigas guiaban los caballos al combate y los guerreros acometían de frente con toda la fuerza de sus brazos. El furibundo Marte cubrió el campo de espesa niebla para socorrer á los teucros y á todas partes iba; cumpliendo así el encargo que le hizo Febo Apolo, el de la áurea espada, de que excitara el ánimo de aquéllos, cuando vió que Minerva, la protectora de los dánaos, se ausentaba.",
+    "entorno_despues": "\n\n512 El dios sacó á Eneas del suntuoso templo; é infundiendo valor al pastor de hombres, le dejó entre sus compañeros, que se alegraron de verle vivo, sano y revestido de valor; pero no le preguntaron nada, porque no se lo permitía el combate suscitado por el dios del arco de plata, por Marte, funesto á los mortales, y por la Discordia, cuyo furor es insaciable.\n\n519 Ambos Ayaces, Ulises y Diomedes enardecían á los dánaos en la pelea; y éstos, en vez de atemorizarse ante la fuerza y las voces de los teucros, aguardábanlos tan firmes como las nubes que Júpiter deja inmóviles en las cimas de los montes durante la calma, cuando duermen el Bóreas y demás vientos fuertes que con sonoro soplo disipan los pardos nubarrones; tan firmemente esperaban los dánaos á los teucros, sin pensar en la fuga. El Atrida bullía entre la muchedumbre y á todos exhortaba:\n\n529 «¡Oh amigos! ¡Sed hombres, mostrad que tenéis un corazón esforzado y avergonzaos de parecer cobardes en el duro combate! De los que sienten este temor, son más los que se salvan que los que mueren; los que huyen, ni gloria alcanzan ni entre sí se ayudan.»\n\n533 Dijo, y despidiendo con ligereza el dardo, hirió al caudillo Deicoonte Pergásida, compañero del magnánimo Eneas; á quien veneraban los troyanos como á la prole de Príamo, por su arrojo en pelear en las primeras filas. El rey Agamenón acertó á darle un bote en el escudo, que no logró detener al dardo: éste lo atravesó, y rasgando el cinturón, clavóse en el empeine del gue"
+  },
+  "respuesta": {
+    "avisos": [
+      {
+        "cita": "Sarpedón salió ileso de aquella batalla, sin que lanza alguna le alcanzara.",
+        "hecho": 50101,
+        "tipo": "estado",
+        "gravedad": "contradiccion",
+        "direccion": "posterior",
+        "explicacion": "El narrador establece que Tlepólemo hirió a Sarpedón en el muslo derecho con su lanza y el bronce penetró hasta el hueso, por lo que Sarpedón no salió ileso ni sin ser alcanzado por lanza alguna."
+      }
+    ],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [
+      {
+        "cita": "Sarpedón salió ileso de aquella batalla, sin que lanza alguna le alcanzara.",
+        "hecho": 50101,
+        "texto_hecho": "Tlepólemo hirió a Sarpedón en el muslo derecho con su gran lanza; el bronce penetró hasta el hueso, pero Jove libró a su hijo de la muerte.",
+        "afirmado_por": "narrador",
+        "tipo": "estado",
+        "gravedad": "contradiccion",
+        "direccion": "posterior",
+        "explicacion": "El narrador establece que Tlepólemo hirió a Sarpedón en el muslo derecho con su lanza y el bronce penetró hasta el hueso, por lo que Sarpedón no salió ileso ni sin ser alcanzado por lanza alguna."
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "hechos_omitidos": 0
+  }
+}

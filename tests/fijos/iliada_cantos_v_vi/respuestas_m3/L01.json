@@ -1,0 +1,1048 @@
+{
+  "id": "L01",
+  "pasaje": "512 El dios sacó á Eneas del suntuoso templo; é infundiendo valor al pastor de hombres, le dejó entre sus compañeros, que se alegraron de verle vivo, sano y revestido de valor; pero no le preguntaron nada, porque no se lo permitía el combate suscitado por el dios del arco de plata, por Marte, funesto á los mortales, y por la Discordia, cuyo furor es insaciable.",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 5,
+    "char": 27158,
+    "hechos": [
+      {
+        "id": 10010,
+        "orden_fragmento": 1,
+        "hecho": "Apolo oyó la plegaria de Crises y, enojado, descendió del Olimpo con arco y carcaj, disparó flechas primero contra mulos y perros y luego contra hombres, ardiendo continuamente muchas piras de cadáveres.",
+        "momento_canonico": "tras la plegaria de Crises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 54,
+        "char_inicio": 2266,
+        "char_fin": 2791,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10024,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles propuso a Agamenón entregar a Criseida al dios y prometió que los aqueos le pagarían el triple o el cuádruple si Júpiter les permitía tomar Troya.",
+        "momento_canonico": "en la respuesta de Aquiles a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 57,
+        "char_inicio": 6718,
+        "char_fin": 6866,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10042,
+        "orden_fragmento": 1,
+        "hecho": "Néstor era el orador de los pilios de cuya boca las palabras fluían más dulces que la miel; había visto perecer dos generaciones de hombres y reinaba sobre la tercera.",
+        "momento_canonico": "al levantarse Néstor en la junta",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 60,
+        "char_inicio": 13006,
+        "char_fin": 13316,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10085,
+        "orden_fragmento": 1,
+        "hecho": "Júpiter respondió a Juno que no esperara conocer todas sus decisiones, que lo que pudiera decirse ningún dios ni hombre lo sabría antes que ella, pero que lo que quisiera resolver sin contar con los dioses no debía preguntarlo.",
+        "momento_canonico": "en la respuesta de Júpiter a Juno",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 20,
+        "char_inicio": 28779,
+        "char_fin": 29096,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30001,
+        "orden_fragmento": 3,
+        "hecho": "Alejandro apareció en la primera fila de los teucros con una piel de leopardo en los hombros, el corvo arco, la espada y dos lanzas de broncínea punta, desafiando a los más valientes argivos a combate singular.",
+        "momento_canonico": "cuando ambos ejércitos se acercaron el uno al otro",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 33,
+        "char_inicio": 846,
+        "char_fin": 1178,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40059,
+        "orden_fragmento": 4,
+        "hecho": "Marte excitaba a los teucros y Minerva a los aqueos, acompañados por el Terror, la Fuga y la Discordia, hermana del homicida Marte.",
+        "momento_canonico": "al iniciarse el avance de ambos ejércitos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Discordia",
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 22714,
+        "char_fin": 23169,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50007,
+        "orden_fragmento": 5,
+        "hecho": "Minerva tomó por la mano al furibundo Marte y le habló para que ambos se retiraran y dejaran pelear solos a teucros y aqueos.",
+        "momento_canonico": "verso 31",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 15,
+        "char_inicio": 1563,
+        "char_fin": 1922,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50008,
+        "orden_fragmento": 5,
+        "hecho": "Minerva sacó a Marte de la liza y le hizo sentar en la herbosa ribera del Escamandro.",
+        "momento_canonico": "verso 35",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 18,
+        "char_inicio": 1922,
+        "char_fin": 2026,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50027,
+        "orden_fragmento": 5,
+        "hecho": "Minerva dijo a Diomedes que había infundido en su pecho el paterno valor de Tideo y apartado la niebla de sus ojos para que conociera a dioses y hombres en batalla.",
+        "momento_canonico": "verso 124",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 23,
+        "char_inicio": 6643,
+        "char_fin": 6891,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50034,
+        "orden_fragmento": 5,
+        "hecho": "Eneas advirtió que Diomedes destruía las hileras de los teucros y fue en busca de Pándaro por la liza.",
+        "momento_canonico": "verso 166",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 16,
+        "char_inicio": 8875,
+        "char_fin": 9111,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50035,
+        "orden_fragmento": 5,
+        "hecho": "Eneas pidió a Pándaro que disparara una flecha contra Diomedes, advirtiendo que podría ser un dios airado con los teucros.",
+        "momento_canonico": "verso 171",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Eneas",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 19,
+        "char_inicio": 9111,
+        "char_fin": 9557,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50041,
+        "orden_fragmento": 5,
+        "hecho": "Eneas propuso a Pándaro subir a su carro para acometer juntos a Diomedes, describiéndole los corceles de Tros como capaces de perseguir y huir con igual ligereza.",
+        "momento_canonico": "verso 217",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Eneas",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 21,
+        "char_inicio": 11458,
+        "char_fin": 12022,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50042,
+        "orden_fragmento": 5,
+        "hecho": "Pándaro propuso que Eneas guiara los corceles, pues tirarían mejor obedeciendo al auriga al que estaban acostumbrados, mientras él esperaría la acometida de Diomedes con la lanza.",
+        "momento_canonico": "verso 229",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Pándaro",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 24,
+        "char_inicio": 12022,
+        "char_fin": 12500,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50043,
+        "orden_fragmento": 5,
+        "hecho": "Eneas y Pándaro subieron al carro y guiaron los corceles hacia Diomedes.",
+        "momento_canonico": "verso 239",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 26,
+        "char_inicio": 12500,
+        "char_fin": 12622,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50044,
+        "orden_fragmento": 5,
+        "hecho": "Esténelo advirtió a Diomedes que Pándaro era hábil arquero e hijo de Licaón, y que Eneas se gloriaba de ser hijo de Anquises y Venus, instándole a retirarse.",
+        "momento_canonico": "verso 243",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Esténelo",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 28,
+        "char_inicio": 12702,
+        "char_fin": 13137,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50045,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes rechazó huir, afirmó que sus fuerzas seguían sin menoscabo y que Minerva no le dejaba temblar; ordenó a Esténelo que si mataba a ambos tomara los corceles de Eneas.",
+        "momento_canonico": "verso 251",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 29,
+        "char_inicio": 13137,
+        "char_fin": 14320,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50046,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes afirmó que los corceles de Eneas pertenecían a la raza que Júpiter dio a Tros en pago de su hijo Ganimedes, y que Anquises adquirió caballos de esa raza a hurto sin que Laomedonte lo advirtiera, de los cuales nacieron seis, criando cuatro y dando dos a Eneas.",
+        "momento_canonico": "verso 251",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 31,
+        "char_inicio": 13544,
+        "char_fin": 14266,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50051,
+        "orden_fragmento": 5,
+        "hecho": "Eneas saltó del carro con escudo y lanza para defender el cadáver de Pándaro como un león.",
+        "momento_canonico": "verso 297",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 34,
+        "char_inicio": 15487,
+        "char_fin": 15792,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50052,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes cogió una gran piedra que dos hombres actuales no podrían llevar e hirió a Eneas en la articulación del isquion con el fémur, rompiendo la cótila y desgarrando tendones y piel.",
+        "momento_canonico": "verso 297",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 36,
+        "char_inicio": 15792,
+        "char_fin": 16167,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50053,
+        "orden_fragmento": 5,
+        "hecho": "Venus, hija de Júpiter y madre de Eneas concebido de Anquises, tendió sus brazos al hijo y le cubrió con un doblez de su manto para defenderle de los tiros.",
+        "momento_canonico": "verso 311",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 37,
+        "char_inicio": 16167,
+        "char_fin": 16563,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50054,
+        "orden_fragmento": 5,
+        "hecho": "Mientras Venus sacaba a Eneas de la liza, Esténelo sujetó los caballos de Diomedes, tomó los corceles de Eneas y los entregó a Deípilo para que los llevara a las naves.",
+        "momento_canonico": "verso 318",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 16563,
+        "char_fin": 17170,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50058,
+        "orden_fragmento": 5,
+        "hecho": "Venus, dando una gran voz, apartó a Eneas, que Febo Apolo recibió en sus brazos y envolvió en espesa nube.",
+        "momento_canonico": "verso 318",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 40,
+        "char_inicio": 17801,
+        "char_fin": 18019,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50060,
+        "orden_fragmento": 5,
+        "hecho": "Iris, asiendo a Venus por la mano, la sacó del tumulto; encontró al furibundo Marte sentado a la izquierda de la batalla con la lanza y los caballos envueltos en una nube.",
+        "momento_canonico": "tras las palabras de Diomedes a Venus",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 22,
+        "char_inicio": 18320,
+        "char_fin": 18725,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50061,
+        "orden_fragmento": 5,
+        "hecho": "Venus pidió a Marte sus corceles para poder volver al Olimpo, afirmando que la había herido un hombre, el Tidida, capaz de pelear con el padre Júpiter.",
+        "momento_canonico": "verso 359",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Venus",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 25,
+        "char_inicio": 18839,
+        "char_fin": 19079,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50062,
+        "orden_fragmento": 5,
+        "hecho": "Marte cedió a Venus los corceles de áureas bridas; Iris tomó las riendas y guió el carro hasta el Olimpo.",
+        "momento_canonico": "verso 359",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 27,
+        "char_inicio": 19079,
+        "char_fin": 19477,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50064,
+        "orden_fragmento": 5,
+        "hecho": "Venus afirmó que Diomedes la hirió porque ella sacaba de la liza a su hijo Eneas, y que los dánaos se atrevían a combatir con los inmortales.",
+        "momento_canonico": "verso 375",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Venus",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 19739,
+        "char_fin": 20021,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50066,
+        "orden_fragmento": 5,
+        "hecho": "Dione relató que Marte estuvo trece meses atado con fuertes cadenas en una cárcel de bronce por Oto y Efialtes, hijos de Aloeo, y que Eribea lo comunicó a Mercurio, quien sacó furtivamente a Marte casi exánime.",
+        "momento_canonico": "verso 381",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Dione",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 5,
+        "char_inicio": 20290,
+        "char_fin": 20654,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50073,
+        "orden_fragmento": 5,
+        "hecho": "Júpiter sonrió y dijo a Venus que a ella no le estaban asignadas las acciones bélicas, que debía dedicarse a los trabajos del himeneo y que Marte y Minerva cuidarían de la guerra.",
+        "momento_canonico": "verso 428",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 30,
+        "char_inicio": 22496,
+        "char_fin": 22753,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50074,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes cerró tres veces con Eneas para matarle y tres veces Apolo agitó el refulgente escudo protegiéndole.",
+        "momento_canonico": "verso 431",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 43,
+        "char_inicio": 22785,
+        "char_fin": 23121,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50076,
+        "orden_fragmento": 5,
+        "hecho": "El Tidida retrocedió para no atraerse la cólera de Apolo; el dios sacó a Eneas del combate y le llevó al templo de la sacra Pérgamo, donde Latona y Diana le curaron y aumentaron su vigor y belleza.",
+        "momento_canonico": "verso 443",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 23431,
+        "char_fin": 23731,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50077,
+        "orden_fragmento": 5,
+        "hecho": "Apolo formó un simulacro de Eneas con su armadura, alrededor del cual teucros y aqueos combatieron.",
+        "momento_canonico": "verso 443",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 46,
+        "char_inicio": 23731,
+        "char_fin": 23950,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50078,
+        "orden_fragmento": 5,
+        "hecho": "Febo Apolo pidió a Marte que entrara en la liza para sacar al Tidida, quien había herido primero a Ciprina y luego había cerrado con el propio Apolo.",
+        "momento_canonico": "verso 455",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Apolo",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 32,
+        "char_inicio": 23998,
+        "char_fin": 24288,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50079,
+        "orden_fragmento": 5,
+        "hecho": "Marte tomó la figura del ágil Acamante, caudillo de los tracios, y enardeció a los troyanos y a los hijos de Príamo.",
+        "momento_canonico": "verso 460",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 35,
+        "char_inicio": 24347,
+        "char_fin": 24522,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50080,
+        "orden_fragmento": 5,
+        "hecho": "Marte, disfrazado de Acamante, dijo a los hijos de Príamo que Eneas, hijo del magnánimo Anquises, yacía en tierra y les exhortó a sacarlo del tumulto.",
+        "momento_canonico": "verso 464",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Marte",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Eneas",
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 24522,
+        "char_fin": 24853,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50084,
+        "orden_fragmento": 5,
+        "hecho": "El furibundo Marte cubrió el campo de espesa niebla para socorrer a los teucros, cumpliendo el encargo de Febo Apolo de excitar el ánimo de aquéllos cuando vio que Minerva se ausentaba.",
+        "momento_canonico": "verso 493",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 38,
+        "char_inicio": 26877,
+        "char_fin": 27158,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50085,
+        "orden_fragmento": 5,
+        "hecho": "Apolo sacó a Eneas del suntuoso templo, le infundió valor y le dejó entre sus compañeros, que se alegraron de verle vivo y sano pero no le preguntaron nada por el combate.",
+        "momento_canonico": "verso 512",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Eneas",
+          "lexica"
+        ],
+        "puesto": 4,
+        "char_inicio": 27158,
+        "char_fin": 27523,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50087,
+        "orden_fragmento": 5,
+        "hecho": "Agamenón hirió a Deicoonte Pergásida, compañero del magnánimo Eneas, venerado por los troyanos como prole de Príamo por su arrojo, clavándole el dardo en el empeine tras atravesar el escudo.",
+        "momento_canonico": "verso 529",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 49,
+        "char_inicio": 28279,
+        "char_fin": 28716,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50088,
+        "orden_fragmento": 5,
+        "hecho": "Eneas mató a Cretón y Orsíloco, hijos mellizos de Diocles de Feras, descendiente del anchuroso Alfeo, quienes habían ido a Troya en negras naves para vengar a los Atridas.",
+        "momento_canonico": "verso 541",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 51,
+        "char_inicio": 28716,
+        "char_fin": 29589,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50090,
+        "orden_fragmento": 5,
+        "hecho": "Antíloco se colocó al lado de Menelao; Eneas no se atrevió a esperarlos y ellos llevaron los cadáveres de Cretón y Orsíloco a sus amigos.",
+        "momento_canonico": "verso 561",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 55,
+        "char_inicio": 29986,
+        "char_fin": 30333,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50093,
+        "orden_fragmento": 5,
+        "hecho": "Héctor atisbó a Menelao y Antíloco en las filas, arremetió a ellos gritando con las fuertes falanges troyanas que capitaneaban Marte y Belona.",
+        "momento_canonico": "verso 590",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 39,
+        "char_inicio": 31061,
+        "char_fin": 31368,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50094,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes retrocedió al ver a Héctor con Marte y gritó a los suyos que se batieran en retirada porque un dios acompañaba a Héctor.",
+        "momento_canonico": "verso 596",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 41,
+        "char_inicio": 31368,
+        "char_fin": 32055,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50102,
+        "orden_fragmento": 5,
+        "hecho": "Los compañeros de Sarpedón le sacaron del combate con la lanza que arrastraba clavada en el muslo, pues con la prisa nadie pensó en arrancársela.",
+        "momento_canonico": "verso 663",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 44,
+        "char_inicio": 35040,
+        "char_fin": 35320,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50109,
+        "orden_fragmento": 5,
+        "hecho": "Los argivos, al saber que Marte estaba con los teucros, ni se volvían hacia las naves ni rechazaban el ataque, sino que se batían en retirada.",
+        "momento_canonico": "verso 699",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 42,
+        "char_inicio": 36961,
+        "char_fin": 37183,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50110,
+        "orden_fragmento": 5,
+        "hecho": "Héctor y el férreo Marte mataron a Teutrante, Orestes, Treco, Enomao, Heleno Enópida y Oresbio.",
+        "momento_canonico": "verso 703",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 45,
+        "char_inicio": 37183,
+        "char_fin": 37575,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50111,
+        "orden_fragmento": 5,
+        "hecho": "Juno vio que Marte y Héctor mataban a muchos argivos y dijo a Minerva que vana sería su promesa a Menelao de que destruiría la bien murada Ilión si dejaban que Marte ejerciera sus furores.",
+        "momento_canonico": "verso 711",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 6,
+        "char_inicio": 37575,
+        "char_fin": 37998,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50113,
+        "orden_fragmento": 5,
+        "hecho": "Minerva dejó caer su peplo bordado, vistió la loriga de Júpiter, se puso la égida floqueada con Discordia, Fuerza, Persecución y la cabeza de la Gorgona, y se cubrió con el áureo casco de doble cimera.",
+        "momento_canonico": "verso 733",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Discordia"
+        ],
+        "puesto": 17,
+        "char_inicio": 38668,
+        "char_fin": 39259,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50115,
+        "orden_fragmento": 5,
+        "hecho": "Juno preguntó a Júpiter si no se indignaba ante los hechos de Marte y le pidió permiso para ahuyentarle del combate causándole graves heridas.",
+        "momento_canonico": "verso 757",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 11,
+        "char_inicio": 39971,
+        "char_fin": 40330,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50116,
+        "orden_fragmento": 5,
+        "hecho": "Júpiter respondió a Juno que aguijara contra Marte a Minerva, que era quien solía causarle más vivos dolores.",
+        "momento_canonico": "verso 764",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 47,
+        "char_inicio": 40330,
+        "char_fin": 40490,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50121,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes respondió a Minerva que la reconocía, que no le dominaba el terror sino que recordaba sus órdenes de no combatir con los dioses salvo con Venus, y que retrocedía porque comprendía que Marte imperaba en la batalla.",
+        "momento_canonico": "verso 814",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 13,
+        "char_inicio": 42999,
+        "char_fin": 43519,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50122,
+        "orden_fragmento": 5,
+        "hecho": "Minerva dijo a Diomedes que no temiera a Marte ni a ningún inmortal, que ella le ayudaría; le ordenó enderezar los caballos hacia Marte y herirle de cerca, indicando que Marte había prometido combatir contra los teucros en favor de los argivos pero estaba con aquéllos.",
+        "momento_canonico": "verso 825",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 8,
+        "char_inicio": 43519,
+        "char_fin": 43968,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50124,
+        "orden_fragmento": 5,
+        "hecho": "Minerva guió los caballos hacia Marte, quien mataba al gigantesco Perifante, hijo de Oquesio y el más valiente de los etolos.",
+        "momento_canonico": "verso 835",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 52,
+        "char_inicio": 44221,
+        "char_fin": 44477,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50125,
+        "orden_fragmento": 5,
+        "hecho": "Minerva se puso el casco de Plutón para que Marte no la conociera.",
+        "momento_canonico": "verso 835",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 56,
+        "char_inicio": 44477,
+        "char_fin": 44560,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50126,
+        "orden_fragmento": 5,
+        "hecho": "Marte dirigió la broncínea lanza hacia Diomedes por cima del yugo y las riendas, pero Minerva la cogió y la alejó del carro haciendo que el golpe fuera en vano.",
+        "momento_canonico": "verso 846",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte"
+        ],
+        "puesto": 58,
+        "char_inicio": 44733,
+        "char_fin": 44955,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50127,
+        "orden_fragmento": 5,
+        "hecho": "Diomedes atacó a Marte con la broncínea pica, y Minerva apuntándola a la ijada del dios le hirió y desgarró el hermoso cutis; Marte bramó como gritarían nueve o diez mil hombres.",
+        "momento_canonico": "verso 846",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 10,
+        "char_inicio": 44955,
+        "char_fin": 45362,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50131,
+        "orden_fragmento": 5,
+        "hecho": "Júpiter mandó a Peón que curara a Marte; éste le sanó aplicándole drogas calmantes, pues nada mortal había en él; Hebe le lavó y puso magníficas vestiduras y Marte se sentó al lado de Júpiter.",
+        "momento_canonico": "verso 899",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 12,
+        "char_inicio": 47315,
+        "char_fin": 47679,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50132,
+        "orden_fragmento": 5,
+        "hecho": "Juno y Minerva regresaron al palacio del gran Júpiter cuando hubieron conseguido que Marte dejara de matar hombres.",
+        "momento_canonico": "verso 907",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Marte",
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 47679,
+        "char_fin": 47858,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60009,
+        "orden_fragmento": 6,
+        "hecho": "Menelao cogió vivo a Adrasto, cuyos caballos chocaron con un tamarisco y rompieron el carro, dejándole caer al suelo boca abajo en el polvo.",
+        "momento_canonico": "al narrar la captura de Adrasto",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 48,
+        "char_inicio": 1900,
+        "char_fin": 2323,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60015,
+        "orden_fragmento": 6,
+        "hecho": "Los teucros hubieran vuelto a entrar en Ilión acosados por los aqueos si Heleno Priámida, el mejor de los augures, no se hubiera presentado a Eneas y Héctor.",
+        "momento_canonico": "tras la arenga de Néstor",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Eneas"
+        ],
+        "puesto": 59,
+        "char_inicio": 3696,
+        "char_fin": 3912,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60037,
+        "orden_fragmento": 6,
+        "hecho": "Diomedes se alegró al oír el linaje de Glauco y le reveló que el divino Eneo había hospedado al eximio Belerofonte veinte días, intercambiando magníficos presentes: Eneo dio un tahalí de púrpura y Belerofonte una copa doble de oro.",
+        "momento_canonico": "respuesta de Diomedes a Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 50,
+        "char_inicio": 11087,
+        "char_fin": 11546,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60044,
+        "orden_fragmento": 6,
+        "hecho": "La madre de Héctor, Hécuba, salió a su encuentro cuando iba en busca de Laódice, la más hermosa de las princesas, y le preguntó por qué había venido dejando el combate.",
+        "momento_canonico": "al llegar Héctor al palacio de Príamo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 53,
+        "char_inicio": 12710,
+        "char_fin": 13722,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "entidad: Discordia": 2,
+      "entidad: Eneas": 25,
+      "entidad: Marte": 34,
+      "lexica": 30
+    },
+    "hechos_omitidos": 15,
+    "pasajes": [
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 25,
+        "inicio_char": 27158,
+        "fin_char": 28277,
+        "texto": "512 El dios sacó á Eneas del suntuoso templo; é infundiendo valor al pastor de hombres, le dejó entre sus compañeros, que se alegraron de verle vivo, sano y revestido de valor; pero no le preguntaron nada, porque no se lo permitía el combate suscitado por el dios del arco de plata, por Marte, funesto á los mortales, y por la Discordia, cuyo furor es insaciable.\n\n519 Ambos Ayaces, Ulises y Diomedes enardecían á los dánaos en la pelea; y éstos, en vez de atemorizarse ante la fuerza y las voces de los teucros, aguardábanlos tan firmes como las nubes que Júpiter deja inmóviles en las cimas de los montes durante la calma, cuando duermen el Bóreas y demás vientos fuertes que con sonoro soplo disipan los pardos nubarrones; tan firmemente esperaban los dánaos á los teucros, sin pensar en la fuga. El Atrida bullía entre la muchedumbre y á todos exhortaba:\n\n529 «¡Oh amigos! ¡Sed hombres, mostrad que tenéis un corazón esforzado y avergonzaos de parecer cobardes en el duro combate! De los que sienten este temor, son más los que se salvan que los que mueren; los que huyen, ni gloria alcanzan ni entre sí se ayudan.»",
+        "similitud": 0.9093811566006464
+      },
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 19,
+        "inicio_char": 21222,
+        "fin_char": 22284,
+        "texto": "411 Mirándole con torva faz, le contestó el fuerte Diomedes: «Calla, amigo; obedece mi consejo. Yo no me enfado porque Agamenón, pastor de hombres, anime á los aqueos, de hermosas grebas, antes del combate. Suya será la gloria, si los aqueos rinden á los teucros y toman la sagrada Ilión; suyo el gran pesar, si los aqueos son vencidos. Ea, pensemos tan sólo en mostrar nuestro impetuoso valor.»\n\n419 Dijo, saltó del carro al suelo sin dejar las armas, y tan terrible fué el resonar del bronce sobre su pecho, que hubiera sentido pavor hasta un hombre muy esforzado.\n\n422 Como las olas impelidas por el Céfiro se suceden en la ribera sonora, y primero se levantan en alta mar, braman después al romperse en la playa y en los promontorios, suben combándose á lo alto y escupen la espuma; así las falanges de los dánaos marchaban sucesivamente y sin interrupción al combate. Los capitanes daban órdenes á los suyos respectivos, y éstos avanzaban callados (no hubieras dicho que les siguieran á aquéllos tantos hombres con voz en el pecho) y temerosos de sus jefes.",
+        "similitud": 0.8447486758232117
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 27,
+        "inicio_char": 29314,
+        "fin_char": 30523,
+        "texto": "Como dos leones criados por su madre en la espesa selva de la cumbre de un monte, devastan los establos, robando bueyes y pingües ovejas, hasta que los hombres los matan con el afilado bronce; del mismo modo, aquéllos, que parecían altos abetos, cayeron vencidos por Eneas.\n\n561 Al verlos derribados en el suelo, condolióse Menelao, caro á Marte, y en seguida, revestido de luciente bronce y blandiendo la lanza, se abrió camino por las primeras filas: Marte le excitaba el valor para que sucumbiera á manos de Eneas. Pero Antíloco, hijo del magnánimo Néstor, que lo advirtió, se fué en pos del pastor de hombres temiendo que le ocurriera algo y les frustrara la empresa. Cuando los dos guerreros, deseosos de pelear, calaban las agudas lanzas para acometerse, colocóse Antíloco al lado del pastor de hombres; Eneas, aunque era luchador brioso, no se atrevió á esperarlos; y ellos pudieron llevarse los cadáveres de aquellos infelices, ponerlos en las manos de sus amigos y volver á combatir en el punto más avanzado.\n\n576 Entonces mataron á Pilémenes, igual á Marte, caudillo de los ardidos paflagones que de escudos van armados: el Atrida Menelao, famoso por su pica, envasóle la lanza junto á la clavícula.",
+        "similitud": 0.8438514471054077
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 6,
+        "inicio_char": 6475,
+        "fin_char": 7731,
+        "texto": "121 Tal fué su ruego. Palas Minerva le oyó, agilitóle los miembros todos y especialmente los pies y las manos, y poniéndose á su lado pronunció estas aladas palabras:\n\n124 «Cobra ánimo, Diomedes, y pelea con los teucros; pues ya infundí en tu pecho el paterno intrépido valor del jinete Tideo, agitador del escudo, y aparté la niebla que cubría tus ojos para que en la batalla conozcas á los dioses y á los hombres. Si alguno de aquéllos viene á tentarte, no quieras combatir con los inmortales; pero si se presentara en la lid Venus, hija de Jove, hiérela con el agudo bronce.»\n\n133 Dicho esto, Minerva, la de los brillantes ojos, se fué. El hijo de Tideo volvió á mezclarse con los combatientes delanteros; y si antes ardía en deseos de pelear contra los troyanos, entonces sintió que se le triplicaba el brío, como un león á quien el pastor hiere levemente al asaltar un redil de lanudas ovejas y no lo mata, sino que le excita la fuerza: el pastor desiste de rechazarlo y entra en el establo; las ovejas, al verse sin defensa, huyen para caer pronto hacinadas unas sobre otras, y la fiera sale del cercado con ágil salto. Con tal furia penetró en las filas troyanas el fuerte Diomedes.\n\n144 Entonces hizo morir á Astinoo y á Hipirón, pastor de hombres.",
+        "similitud": 0.8431080673272584
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 21,
+        "inicio_char": 22472,
+        "fin_char": 23730,
+        "texto": "426 De este modo habló. Sonrióse el padre de los hombres y de los dioses, y llamando á la dorada Venus, le dijo:\n\n428 «Á ti, hija mía, no te han sido asignadas las acciones bélicas: dedícate á los dulces trabajos del himeneo, y el impetuoso Marte y Minerva cuidarán de aquéllas.»\n\n431 Así los dioses conversaban. Diomedes, valiente en el combate, cerró con Eneas, no obstante comprender que el mismo Apolo extendía la mano sobre él; pues impulsado por el deseo de acabar con el héroe y despojarle de las magníficas armas, ya ni al gran dios respetaba. Tres veces asaltó á Eneas con intención de matarle; tres veces agitó Apolo el refulgente escudo. Y cuando, semejante á un dios, atacaba por cuarta vez, el flechador Apolo le increpó con aterradoras voces:\n\n440 «¡Tidida, piénsalo mejor y retírate! No quieras igualarte á las deidades, pues jamás fueron semejantes la raza de los inmortales dioses y la de los hombres que andan por la tierra.»\n\n443 Tal dijo. El Tidida retrocedió un poco para no atraerse la cólera del flechador Apolo; y el dios, sacando á Eneas del combate, le llevó al templo que tenía en la sacra Pérgamo: dentro de éste, Latona y Diana, que se complace en tirar flechas, curaron al héroe y le aumentaron el vigor y la belleza del cuerpo.",
+        "similitud": 0.8390220403671265
+      }
+    ],
+    "entorno_antes": " hombres á que resistan al enemigo y defiendan á sus esposas. No sea que, como si hubierais caído en una red de lino que todo lo envuelve, lleguéis á ser presa y botín de los enemigos, y éstos destruyan vuestra populosa ciudad. Preciso es que te ocupes en ello día y noche y supliques á los caudillos de los auxiliares venidos de lejas tierras, que resistan firmemente y no se hagan acreedores á graves censuras.»\n\n493 Así habló Sarpedón. Sus palabras royéronle el ánimo á Héctor, que saltó del carro al suelo, sin dejar las armas; y blandiendo un par de afiladas picas, recorrió el ejército, animóle á combatir y promovió una terrible pelea. Los teucros volvieron la cara á los aqueos para embestirlos, y los argivos sostuvieron apiñados la acometida y no se arredraron. Como en el abaleo, cuando la rubia Ceres separa el grano de la paja al soplo del viento, el aire lleva el tamo por las sagradas eras y los montones de paja blanquean; del mismo modo los aqueos se tornaban blanquecinos por el polvo que levantaban hasta el cielo de bronce los corceles de cuantos volvían á encontrarse en la refriega. Los aurigas guiaban los caballos al combate y los guerreros acometían de frente con toda la fuerza de sus brazos. El furibundo Marte cubrió el campo de espesa niebla para socorrer á los teucros y á todas partes iba; cumpliendo así el encargo que le hizo Febo Apolo, el de la áurea espada, de que excitara el ánimo de aquéllos, cuando vió que Minerva, la protectora de los dánaos, se ausentaba.\n\n",
+    "entorno_despues": "512 El dios sacó á Eneas del suntuoso templo; é infundiendo valor al pastor de hombres, le dejó entre sus compañeros, que se alegraron de verle vivo, sano y revestido de valor; pero no le preguntaron nada, porque no se lo permitía el combate suscitado por el dios del arco de plata, por Marte, funesto á los mortales, y por la Discordia, cuyo furor es insaciable.\n\n519 Ambos Ayaces, Ulises y Diomedes enardecían á los dánaos en la pelea; y éstos, en vez de atemorizarse ante la fuerza y las voces de los teucros, aguardábanlos tan firmes como las nubes que Júpiter deja inmóviles en las cimas de los montes durante la calma, cuando duermen el Bóreas y demás vientos fuertes que con sonoro soplo disipan los pardos nubarrones; tan firmemente esperaban los dánaos á los teucros, sin pensar en la fuga. El Atrida bullía entre la muchedumbre y á todos exhortaba:\n\n529 «¡Oh amigos! ¡Sed hombres, mostrad que tenéis un corazón esforzado y avergonzaos de parecer cobardes en el duro combate! De los que sienten este temor, son más los que se salvan que los que mueren; los que huyen, ni gloria alcanzan ni entre sí se ayudan.»\n\n533 Dijo, y despidiendo con ligereza el dardo, hirió al caudillo Deicoonte Pergásida, compañero del magnánimo Eneas; á quien veneraban los troyanos como á la prole de Príamo, por su arrojo en pelear en las primeras filas. El rey Agamenón acertó á darle un bote en el escudo, que no logró detener al dardo: éste lo atravesó, y rasgando el cinturón, clavóse en el empeine del guerr"
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [],
+    "descartados": [],
+    "hechos_omitidos": 15
+  }
+}

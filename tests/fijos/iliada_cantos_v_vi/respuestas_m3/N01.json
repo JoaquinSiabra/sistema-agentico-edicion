@@ -1,0 +1,1081 @@
+{
+  "id": "N01",
+  "pasaje": "Muerto Acamante, tomó el mando de los tracios el héroe Píroo, que con él los regía, y los volvió contra los aqueos.",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 6,
+    "char": 654,
+    "hechos": [
+      {
+        "id": 10000,
+        "orden_fragmento": 1,
+        "hecho": "El canto trata sobre la cólera del Pelida Aquiles, que causó infinitos males a los aqueos y precipitó al Orco muchas almas valerosas de héroes.",
+        "momento_canonico": "al inicio del fragmento, en la invocación",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 22,
+        "char_inicio": 29,
+        "char_fin": 349,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10003,
+        "orden_fragmento": 1,
+        "hecho": "Apolo suscitó una maligna peste en el ejército aqueo como consecuencia del ultraje que Agamenón infirió al sacerdote Crises.",
+        "momento_canonico": "tras la invocación inicial, al comenzar la narración",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 58,
+        "char_inicio": 456,
+        "char_fin": 596,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10006,
+        "orden_fragmento": 1,
+        "hecho": "Todos los aqueos aprobaron que se respetase al sacerdote y se admitiera el rescate, pero Agamenón se negó y mandó a Crises enhoramala con amenazador lenguaje.",
+        "momento_canonico": "tras la súplica de Crises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 18,
+        "char_inicio": 1145,
+        "char_fin": 1350,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10024,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles propuso a Agamenón entregar a Criseida al dios y prometió que los aqueos le pagarían el triple o el cuádruple si Júpiter les permitía tomar Troya.",
+        "momento_canonico": "en la respuesta de Aquiles a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 17,
+        "char_inicio": 6718,
+        "char_fin": 6866,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10073,
+        "orden_fragmento": 1,
+        "hecho": "Al amanecer del día siguiente se hicieron a la mar para volver al campamento aqueo, y Apolo les envió próspero viento.",
+        "momento_canonico": "al amanecer tras el sacrificio en Crisa",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 34,
+        "char_inicio": 25206,
+        "char_fin": 25550,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20004,
+        "orden_fragmento": 2,
+        "hecho": "El Sueño disfrazado de Néstor dijo a Agamenón que venía como mensajero de Júpiter y le ordenó armar a los aqueos para atacar Troya, afirmando que podría tomarla porque los inmortales ya no estaban discordes por los ruegos de Juno.",
+        "momento_canonico": "en el parlamento del Sueño a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Sueño",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 16,
+        "char_inicio": 1190,
+        "char_fin": 1951,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20011,
+        "orden_fragmento": 2,
+        "hecho": "Néstor apoyó el sueño de Agamenón ante el consejo, argumentando que si lo hubiera tenido otro aqueo lo creerían falso, pero que lo ha tenido quien se gloría de ser el más poderoso de los aqueos.",
+        "momento_canonico": "en el discurso de Néstor tras Agamenón en el consejo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Néstor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 19,
+        "char_inicio": 4345,
+        "char_fin": 4628,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20026,
+        "orden_fragmento": 2,
+        "hecho": "Los aqueos volvieron de las naves y tiendas a la junta por obra de Ulises.",
+        "momento_canonico": "tras la intervención de Ulises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 10807,
+        "char_fin": 11170,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20029,
+        "orden_fragmento": 2,
+        "hecho": "Tersites insultó a Agamenón ante la junta, reprochándole que tenía las tiendas repletas de bronce y mujeres, que había ofendido a Aquiles arrebatándole su recompensa, y animando a los aqueos a volver a la patria.",
+        "momento_canonico": "en el discurso de Tersites a la junta",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Tersites",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 20,
+        "char_inicio": 11895,
+        "char_fin": 12774,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20042,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón mandó a los heraldos llamar a la batalla; Minerva acompañaba a los reyes llevando la égida inmortal que no envejece, con cien áureos borlones del valor de cien bueyes cada uno, e instigaba a los aqueos a salir al campo.",
+        "momento_canonico": "al formarse el ejército aqueo para el combate",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 15,
+        "char_inicio": 23370,
+        "char_fin": 23967,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20056,
+        "orden_fragmento": 2,
+        "hecho": "Los de Pilos y ciudades vecinas eran mandados por Néstor, caballero gerenio, y habían llegado en noventa naves. En Dorio las Musas privaron del canto al tracio Tamiris cuando volvía de casa de Eurito el ecaleo, por haberse jactado de superar a las propias Musas.",
+        "momento_canonico": "en el catálogo de las naves, contingente de Pilos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 26,
+        "char_inicio": 30756,
+        "char_fin": 31368,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20061,
+        "orden_fragmento": 2,
+        "hecho": "Toante, hijo de Andremón, regía a los etolos; Meleagro ya había muerto y los hijos del magnánimo Eneo tampoco existían. Le seguían cuarenta naves.",
+        "momento_canonico": "en el catálogo de las naves, contingente etolo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 40,
+        "char_inicio": 33152,
+        "char_fin": 33475,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20062,
+        "orden_fragmento": 2,
+        "hecho": "Idomeneo, famoso por su lanza, mandaba a los cretenses compartiendo el mando con Meriones, igual al homicida Marte; les seguían ochenta naves.",
+        "momento_canonico": "en el catálogo de las naves, contingente cretense",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 42,
+        "char_inicio": 33475,
+        "char_fin": 33857,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20068,
+        "orden_fragmento": 2,
+        "hecho": "Protesilao fue el primer aqueo en saltar de la nave y un dárdano lo mató; en Fílace quedaron su desolada esposa y la casa a medio acabar. Podarces, su hermano menor, lo reemplazó al mando de cuarenta naves.",
+        "momento_canonico": "en el catálogo de las naves, contingente de Protesilao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 44,
+        "char_inicio": 35956,
+        "char_fin": 36751,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20070,
+        "orden_fragmento": 2,
+        "hecho": "Los de Metona y ciudades vecinas tuvieron por capitán a Filoctetes, hábil arquero, y llegaron en siete naves con cincuenta remeros cada una; pero Filoctetes se hallaba en Lemnos, donde los aqueos lo dejaron al ser mordido por un reptil ponzoñoso. Medonte, hijo bastardo de Oileo, lo reemplazaba al mando.",
+        "momento_canonico": "en el catálogo de las naves, contingente de Filoctetes",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 21,
+        "char_inicio": 37016,
+        "char_fin": 37753,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20084,
+        "orden_fragmento": 2,
+        "hecho": "Eneas, valiente hijo de Anquises y la divina Venus, era caudillo de los dardanios; compartían el mando con él Arquéloco y Acamante, hijos de Antenor.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Acamante",
+          "lexica"
+        ],
+        "puesto": 6,
+        "char_inicio": 42419,
+        "char_fin": 42693,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20089,
+        "orden_fragmento": 2,
+        "hecho": "Los tracios que viven a orillas del Helesponto eran regidos por Acamante y el héroe Píroo.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Acamante",
+          "entidad: Píroo Imbrásida",
+          "entidad: tracios",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 43699,
+        "char_fin": 43804,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20094,
+        "orden_fragmento": 2,
+        "hecho": "Los misios eran regidos por Cromis y el augur Énomo, quien no pudo librarse de la muerte a pesar de sus agüeros y sucumbió a manos de Aquiles en el río.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 48,
+        "char_inicio": 44484,
+        "char_fin": 44713,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30053,
+        "orden_fragmento": 3,
+        "hecho": "Venus rompió la correa del casco de Alejandro, que quedó vacío en manos de Menelao; el héroe lo arrojó a los aqueos y sus compañeros lo recogieron.",
+        "momento_canonico": "cuando Menelao arrastraba a Alejandro hacia los aqueos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 13,
+        "char_inicio": 19325,
+        "char_fin": 19640,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40011,
+        "orden_fragmento": 4,
+        "hecho": "Juno pide a Júpiter que mande a Minerva al campo de batalla para que los teucros sean los primeros en violar los juramentos contra los aqueos.",
+        "momento_canonico": "al final del discurso de Juno",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 11,
+        "char_inicio": 3154,
+        "char_fin": 3339,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40012,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter ordenó a Minerva que fuera al campo de los teucros y los aqueos y procurara que los teucros empezaran a ofender contra lo jurado a los aqueos.",
+        "momento_canonico": "tras el acuerdo entre Júpiter y Juno",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 12,
+        "char_inicio": 3352,
+        "char_fin": 3614,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40052,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón narra que los cadmeos pusieron una emboscada de cincuenta jóvenes a Tideo al marcharse, al mando de Meón Hemónida y Polifonte, y que Tideo los mató a todos menos a Meón, a quien permitió volver.",
+        "momento_canonico": "en la increpación de Agamenón a Diomedes",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "lexica"
+        ],
+        "puesto": 52,
+        "char_inicio": 20170,
+        "char_fin": 20518,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40056,
+        "orden_fragmento": 4,
+        "hecho": "Diomedes ordenó a Esténelo que callara y obedeciese, y aceptó que Agamenón animara a los aqueos antes del combate.",
+        "momento_canonico": "en la respuesta de Diomedes a Esténelo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Diomedes",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 60,
+        "char_inicio": 21222,
+        "char_fin": 21619,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40058,
+        "orden_fragmento": 4,
+        "hecho": "Las falanges de los dánaos avanzaron en silencio y ordenadas al combate, mientras los teucros avanzaban con confuso vocerío porque procedían de diferentes países con lenguas distintas.",
+        "momento_canonico": "al iniciarse el avance de ambos ejércitos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 59,
+        "char_inicio": 21790,
+        "char_fin": 22714,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40059,
+        "orden_fragmento": 4,
+        "hecho": "Marte excitaba a los teucros y Minerva a los aqueos, acompañados por el Terror, la Fuga y la Discordia, hermana del homicida Marte.",
+        "momento_canonico": "al iniciarse el avance de ambos ejércitos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 57,
+        "char_inicio": 22714,
+        "char_fin": 23169,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40068,
+        "orden_fragmento": 4,
+        "hecho": "Ante la muerte de Democoonte, Héctor y los combatientes delanteros retrocedieron y los argivos avanzaron retirando los muertos.",
+        "momento_canonico": "tras la muerte de Democoonte",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 10,
+        "char_inicio": 26182,
+        "char_fin": 26334,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40071,
+        "orden_fragmento": 4,
+        "hecho": "Diores Amarincida fue herido en el tobillo derecho por una piedra lanzada por Píroo Imbrásida, caudillo de los tracios llegado de Eno; la piedra le rompió los tendones y el hueso, y cayó; Píroo le envasó la lanza en el ombligo y lo mató.",
+        "momento_canonico": "durante la batalla",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Píroo Imbrásida",
+          "entidad: tracios",
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 26911,
+        "char_fin": 27405,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40072,
+        "orden_fragmento": 4,
+        "hecho": "Toante el etolo alanceó a Píroo en el pecho por encima de una tetilla, atravesándole el pulmón, le arrancó la lanza y le hundió la espada en el vientre matándole, aunque no pudo despojarle de la armadura por verse rodeado de los tracios.",
+        "momento_canonico": "tras la muerte de Diores",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Píroo Imbrásida",
+          "entidad: tracios",
+          "lexica"
+        ],
+        "puesto": 5,
+        "char_inicio": 27405,
+        "char_fin": 27942,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40073,
+        "orden_fragmento": 4,
+        "hecho": "El caudillo de los tracios y el de los epeos de broncíneas lorigas cayeron juntos en el polvo, y a su alrededor murieron otros muchos.",
+        "momento_canonico": "tras las muertes de Diores y Píroo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: tracios"
+        ],
+        "puesto": 27,
+        "char_inicio": 27942,
+        "char_fin": 28090,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40074,
+        "orden_fragmento": 4,
+        "hecho": "Ese día un gran número de teucros y aqueos cayeron juntos en el polvo.",
+        "momento_canonico": "al final del fragmento",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 56,
+        "char_inicio": 28090,
+        "char_fin": 28373,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50000,
+        "orden_fragmento": 5,
+        "hecho": "Palas Minerva infundió a Diomedes valor y audacia para que brillara entre todos los argivos, e hizo salir de su casco y escudo una llama incesante parecida a una estrella de otoño.",
+        "momento_canonico": "al inicio del fragmento, verso 1",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 55,
+        "char_inicio": 33,
+        "char_fin": 313,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50007,
+        "orden_fragmento": 5,
+        "hecho": "Minerva tomó por la mano al furibundo Marte y le habló para que ambos se retiraran y dejaran pelear solos a teucros y aqueos.",
+        "momento_canonico": "verso 31",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 1563,
+        "char_fin": 1922,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50009,
+        "orden_fragmento": 5,
+        "hecho": "Los dánaos pusieron en fuga a los teucros y cada uno de sus caudillos mató a un hombre.",
+        "momento_canonico": "verso 35",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 54,
+        "char_inicio": 2026,
+        "char_fin": 2115,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50022,
+        "orden_fragmento": 5,
+        "hecho": "Pándaro se jactó de haber herido al más fuerte de los aqueos y atribuyó su decisión de venir a la Licia a la inspiración de Apolo.",
+        "momento_canonico": "verso 102",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Pándaro",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 53,
+        "char_inicio": 5419,
+        "char_fin": 5669,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50064,
+        "orden_fragmento": 5,
+        "hecho": "Venus afirmó que Diomedes la hirió porque ella sacaba de la liza a su hijo Eneas, y que los dánaos se atrevían a combatir con los inmortales.",
+        "momento_canonico": "verso 375",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Venus",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 51,
+        "char_inicio": 19739,
+        "char_fin": 20021,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50077,
+        "orden_fragmento": 5,
+        "hecho": "Apolo formó un simulacro de Eneas con su armadura, alrededor del cual teucros y aqueos combatieron.",
+        "momento_canonico": "verso 443",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 50,
+        "char_inicio": 23731,
+        "char_fin": 23950,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50079,
+        "orden_fragmento": 5,
+        "hecho": "Marte tomó la figura del ágil Acamante, caudillo de los tracios, y enardeció a los troyanos y a los hijos de Príamo.",
+        "momento_canonico": "verso 460",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Acamante",
+          "entidad: tracios",
+          "lexica"
+        ],
+        "puesto": 4,
+        "char_inicio": 24347,
+        "char_fin": 24522,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50080,
+        "orden_fragmento": 5,
+        "hecho": "Marte, disfrazado de Acamante, dijo a los hijos de Príamo que Eneas, hijo del magnánimo Anquises, yacía en tierra y les exhortó a sacarlo del tumulto.",
+        "momento_canonico": "verso 464",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Marte",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Acamante"
+        ],
+        "puesto": 28,
+        "char_inicio": 24522,
+        "char_fin": 24853,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50083,
+        "orden_fragmento": 5,
+        "hecho": "Los teucros volvieron la cara a los aqueos para embestirlos y los argivos sostuvieron apiñados la acometida sin arredrarse.",
+        "momento_canonico": "verso 493",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 8,
+        "char_inicio": 26301,
+        "char_fin": 26430,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50086,
+        "orden_fragmento": 5,
+        "hecho": "Los dos Ayaces, Ulises y Diomedes enardecían a los dánaos en la pelea, quienes esperaban a los teucros firmes sin pensar en la fuga.",
+        "momento_canonico": "verso 519",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 49,
+        "char_inicio": 27523,
+        "char_fin": 27958,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50103,
+        "orden_fragmento": 5,
+        "hecho": "Los aqueos se llevaron del campo a Tlepólemo.",
+        "momento_canonico": "verso 668",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 47,
+        "char_inicio": 35320,
+        "char_fin": 35401,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50105,
+        "orden_fragmento": 5,
+        "hecho": "Ulises mató a Cérano, Alástor, Cromio, Alcandro, Halio, Noemón y Prítanis, y habría matado a más licios si no lo hubiese notado Héctor, quien infundió terror a los dánaos.",
+        "momento_canonico": "verso 668",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 46,
+        "char_inicio": 35752,
+        "char_fin": 36058,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50106,
+        "orden_fragmento": 5,
+        "hecho": "Sarpedón pidió a Héctor que no le dejara ser presa de los dánaos y le socorriera, afirmando que no volvería a ver a su esposa ni al tierno infante.",
+        "momento_canonico": "verso 684",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Sarpedón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 45,
+        "char_inicio": 36146,
+        "char_fin": 36397,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50107,
+        "orden_fragmento": 5,
+        "hecho": "Héctor pasó corriendo sin responder a Sarpedón porque ardía en deseos de rechazar a los argivos.",
+        "momento_canonico": "verso 689",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 43,
+        "char_inicio": 36423,
+        "char_fin": 36584,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50109,
+        "orden_fragmento": 5,
+        "hecho": "Los argivos, al saber que Marte estaba con los teucros, ni se volvían hacia las naves ni rechazaban el ataque, sino que se batían en retirada.",
+        "momento_canonico": "verso 699",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 41,
+        "char_inicio": 36961,
+        "char_fin": 37183,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50111,
+        "orden_fragmento": 5,
+        "hecho": "Juno vio que Marte y Héctor mataban a muchos argivos y dijo a Minerva que vana sería su promesa a Menelao de que destruiría la bien murada Ilión si dejaban que Marte ejerciera sus furores.",
+        "momento_canonico": "verso 711",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 39,
+        "char_inicio": 37575,
+        "char_fin": 37998,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50118,
+        "orden_fragmento": 5,
+        "hecho": "Juno tomó el aspecto del magnánimo Esténtor, que tenía vozarrón de bronce y gritaba tanto como cincuenta hombres, y exhortó a los argivos recordando que antes, con Aquiles en las batallas, los teucros no pasaban de las puertas dardanias.",
+        "momento_canonico": "verso 778",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 38,
+        "char_inicio": 41165,
+        "char_fin": 41812,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50122,
+        "orden_fragmento": 5,
+        "hecho": "Minerva dijo a Diomedes que no temiera a Marte ni a ningún inmortal, que ella le ayudaría; le ordenó enderezar los caballos hacia Marte y herirle de cerca, indicando que Marte había prometido combatir contra los teucros en favor de los argivos pero estaba con aquéllos.",
+        "momento_canonico": "verso 825",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 37,
+        "char_inicio": 43519,
+        "char_fin": 43968,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60000,
+        "orden_fragmento": 6,
+        "hecho": "Teucros y aqueos quedaron solos en la batalla, lanzándose mutuamente broncíneas lanzas, y la pelea se extendía entre las corrientes del Símois y del Janto.",
+        "momento_canonico": "al inicio del fragmento narrativo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 23,
+        "char_inicio": 41,
+        "char_fin": 244,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60001,
+        "orden_fragmento": 6,
+        "hecho": "Ayax Telamonio rompió el primero la falange troyana e hirió de muerte al tracio Acamante, hijo de Eusoro, el más denodado de los tracios.",
+        "momento_canonico": "al inicio del fragmento narrativo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Acamante",
+          "entidad: tracios",
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 244,
+        "char_fin": 471,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60002,
+        "orden_fragmento": 6,
+        "hecho": "La lanza de Ayax Telamonio acertó a Acamante en la cimera del casco, la punta broncínea atravesó el hueso y las tinieblas cubrieron sus ojos.",
+        "momento_canonico": "al inicio del fragmento narrativo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "solapa",
+        "origen": [
+          "entidad: Acamante"
+        ],
+        "puesto": 24,
+        "char_inicio": 471,
+        "char_fin": 656,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60014,
+        "orden_fragmento": 6,
+        "hecho": "Néstor animó a los argivos a no detenerse a recoger despojos sino a matar hombres primero y despojar después los cadáveres.",
+        "momento_canonico": "tras la muerte de Adrasto",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 25,
+        "char_inicio": 3331,
+        "char_fin": 3633,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60015,
+        "orden_fragmento": 6,
+        "hecho": "Los teucros hubieran vuelto a entrar en Ilión acosados por los aqueos si Heleno Priámida, el mejor de los augures, no se hubiera presentado a Eneas y Héctor.",
+        "momento_canonico": "tras la arenga de Néstor",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 29,
+        "char_inicio": 3696,
+        "char_fin": 3912,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60017,
+        "orden_fragmento": 6,
+        "hecho": "Heleno Priámida consideraba a Diomedes el más esforzado de todos los aqueos, más temible incluso que Aquiles.",
+        "momento_canonico": "discurso de Heleno Priámida a Eneas y Héctor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Heleno Priámida",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 30,
+        "char_inicio": 4434,
+        "char_fin": 5282,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60019,
+        "orden_fragmento": 6,
+        "hecho": "Los teucros volvieron la cara y afrontaron a los argivos; los argivos retrocedieron creyendo que algún dios había descendido del cielo para socorrer a los troyanos.",
+        "momento_canonico": "tras la acción de Héctor sobre las tropas",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 31,
+        "char_inicio": 5479,
+        "char_fin": 5697,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60027,
+        "orden_fragmento": 6,
+        "hecho": "Preto, muy poderoso entre los argivos, tramó contra Belerofonte y lo echó de la ciudad porque la divina Antea, mujer de Preto, le había acusado falsamente de querer juntarse con ella.",
+        "momento_canonico": "relato genealógico de Glauco",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Glauco",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 32,
+        "char_inicio": 8182,
+        "char_fin": 8966,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60063,
+        "orden_fragmento": 6,
+        "hecho": "La fiel despensera informó a Héctor de que Andrómaca había subido a la gran torre de Ilión porque supo que los teucros llevaban la peor parte y era grande el ímpetu de los aqueos, llevando consigo a la nodriza con el niño.",
+        "momento_canonico": "respuesta de la despensera a Héctor",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Teano",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 33,
+        "char_inicio": 19762,
+        "char_fin": 20230,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60067,
+        "orden_fragmento": 6,
+        "hecho": "Andrómaca lamentó a Héctor que su valor lo perdería, que los aqueos lo acometerían todos a una, y que si moría no habría consuelo para ella pues ya no tenía padre ni madre.",
+        "momento_canonico": "discurso de Andrómaca a Héctor ante las puertas Esceas",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Andrómaca",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 35,
+        "char_inicio": 21191,
+        "char_fin": 21529,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60082,
+        "orden_fragmento": 6,
+        "hecho": "Las esclavas del palacio de Héctor lloraban por él vivo aún, porque no esperaban que volviera del combate librándose de los aqueos.",
+        "momento_canonico": "al regresar Andrómaca al palacio",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: aqueos",
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 25888,
+        "char_fin": 26172,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60086,
+        "orden_fragmento": 6,
+        "hecho": "Héctor propuso a Alejandro ir juntos al combate, esperando poder ofrecer luego la copa de la libertad a los dioses sempiternos por haber echado de Troya a los aqueos.",
+        "momento_canonico": "final del fragmento",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: aqueos"
+        ],
+        "puesto": 36,
+        "char_inicio": 27355,
+        "char_fin": 27565,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "entidad: Acamante": 6,
+      "entidad: Píroo Imbrásida": 3,
+      "entidad: aqueos": 93,
+      "entidad: tracios": 6,
+      "lexica": 30
+    },
+    "hechos_omitidos": 50,
+    "pasajes": [
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 25,
+        "inicio_char": 27405,
+        "fin_char": 28373,
+        "texto": "527 Mientras Píroo arremetía, Toante el etolo alanceóle en el pecho, por cima de una tetilla, y el bronce atravesó el pulmón. Acercósele Toante, le arrancó del pecho la ingente lanza, y hundiéndole la aguda espada en medio del vientre, le quitó la vida. Mas no pudo despojarle de la armadura, porque se vió rodeado por los compañeros del muerto, los tracios que dejan crecer la cabellera en lo más alto de la cabeza, quienes le asestaban sus largas picas; y aunque era corpulento, vigoroso é ilustre, fué rechazado y hubo de retroceder. Así cayeron y se juntaron en el polvo el caudillo de los tracios y el de los epeos, de broncíneas lorigas, y á su alrededor murieron otros muchos.\n\n539 Y quien, sin estar herido por flecha ó lanza, hubiera recorrido el campo llevado de la mano y protegido de las saetas por Palas Minerva, no habría reprochado los hechos de armas; pues aquel día gran número de teucros y de aqueos dieron, unos junto á otros, de bruces en el polvo.",
+        "similitud": 0.8500618517325101
+      },
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 0,
+        "inicio_char": 0,
+        "fin_char": 1084,
+        "texto": "CANTO VI\nCOLOQUIO DE HÉCTOR Y ANDRÓMACA\n\n1 Quedaron solos en la batalla horrenda teucros y aqueos, que se arrojaban unos á otros broncíneas lanzas; y la pelea se extendía, acá y allá de la llanura, entre las corrientes del Símois y del Janto.\n\n5 Ayax Telamonio, antemural de los aqueos, rompió el primero la falange troyana é hizo aparecer la aurora de la salvación entre los suyos, hiriendo de muerte al tracio más denodado, al alto y valiente Acamante, hijo de Eusoro. Acertóle en la cimera del casco guarnecido con crines de caballo, la lanza se clavó en la frente, la broncínea punta atravesó el hueso y las tinieblas cubrieron los ojos del guerrero.\n\n12 Diomedes, valiente en el combate, mató á Axilo Teutránida, que, abastado de bienes, moraba en la bien construída Arisbe; y era muy amigo de los hombres, porque en su casa, situada cerca del camino, á todos les daba hospitalidad. Pero ninguno de ellos vino entonces á librarle de la lúgubre muerte, y Diomedes le quitó la vida á él y á su escudero Calesio, que gobernaba los caballos. Ambos penetraron en el seno de la tierra.",
+        "similitud": 0.8293347707589072
+      },
+      {
+        "orden_fragmento": 2,
+        "orden_en_fragmento": 39,
+        "inicio_char": 43526,
+        "fin_char": 44711,
+        "texto": "840 Hipótoo acaudillaba las tribus de los valerosos pelasgos que habitaban en la fértil Larisa. Mandábanlos él y Pileo, vástago de Marte, hijos del pelasgo Leto Teutámida.\n\n844 Á los tracios, que viven á orillas del alborotado Helesponto, los regían Acamante y el héroe Píroo.\n\n846 Eufemo, hijo de Treceno Céada, alumno de Júpiter, era el capitán de los beligeros cicones.\n\n848 Pirecmes condujo los peonios, de corvos arcos, desde la lejana Amidón, de la ribera del anchuroso Axio, cuyas límpidas aguas se esparcen por la tierra.\n\n851 Á los paflagones, procedentes del país de los énetos, donde se crían las mulas cerriles, los mandaba Pilémenes, de corazón varonil: aquéllos poseían la ciudad de Citoro, cultivaban los campos de Sésamo y habitaban magníficas casas á orillas del Partenio, en Cromna, Egíalo y los altos montes Eritinos.\n\n856 Los halizones eran gobernados por Odio y Epístrofo y procedían de lejos: de Álibe, donde hay yacimientos de plata.\n\n858 Á los misios los regían Cromis y el augur Énomo, que no pudo librarse, á pesar de los agüeros, de la negra muerte; pues sucumbió á manos del Eácida, el de los pies ligeros, en el río donde éste mató también á otros teucros.",
+        "similitud": 0.8262010320305224
+      },
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 24,
+        "inicio_char": 26334,
+        "fin_char": 27530,
+        "texto": "Mas Apolo, que desde Pérgamo lo presenciaba, se indignó y con recios gritos exhortó á los teucros:\n\n509 «¡Acometed, teucros domadores de caballos! No cedáis en la batalla á los argivos, porque sus cuerpos no son de piedra ni de hierro para que puedan resistir, si los herís, el tajante bronce; ni pelea Aquiles, hijo de Tetis, la de hermosa cabellera, que se quedó en las naves y allí rumia la dolorosa cólera.»\n\n514 Así hablaba el terrible dios desde la ciudadela. Á su vez, la hija de Júpiter, la gloriosísima Tritogenia, recorría el ejército aqueo y animaba á los remisos.\n\n517 Fué entonces cuando el hado echó los lazos de la muerte á Diores Amarincida. Herido en el tobillo derecho por puntiaguda piedra que le tiró Píroo Imbrásida, caudillo de los tracios, que había llegado de Eno—la insolente piedra rompióle ambos tendones y el hueso,—cayó de espaldas en el polvo, y expirante tendía los brazos á sus camaradas cuando el mismo Píroo acudió presuroso y le envasó la lanza en el ombligo; derramáronse los intestinos y las tinieblas velaron los ojos del guerrero.\n\n527 Mientras Píroo arremetía, Toante el etolo alanceóle en el pecho, por cima de una tetilla, y el bronce atravesó el pulmón.",
+        "similitud": 0.8251247614473389
+      },
+      {
+        "orden_fragmento": 2,
+        "orden_en_fragmento": 35,
+        "inicio_char": 39000,
+        "fin_char": 40217,
+        "texto": "756 Á los magnetes gobernábalos Protoo, hijo de Tentredón. Los que habitaban á orillas del Peneo y en el frondoso Pelión, tenían, pues, por jefe al ligero Protoo. Cuarenta negras naves le seguían.\n\n760 Tales eran los caudillos y príncipes de los dánaos. Dime, Musa, cuál fué el mejor de los varones y cuáles los más excelentes caballos de cuantos con los Atridas llegaron. Entre los corceles sobresalían las yeguas del Feretíada, que guiaba Eumelo: eran ligeras como aves, apeladas, y de la misma edad y altura; criólas Apolo, el del arco de plata, en Perea, y llevaban consigo el terror de Marte. De los guerreros el más valiente fué Ayax Telamonio mientras duró la cólera de Aquiles, pues éste le superaba mucho; y también eran los mejores caballos los que llevaban al eximio Pelida. Mas Aquiles permanecía entonces en las corvas naves que atraviesan el ponto, por estar irritado contra Agamenón Atrida, pastor de hombres; su gente se solazaba en la playa tirando discos, venablos ó flechas; los corceles comían loto y apio palustre cerca de los carros de los capitanes que permanecían enfundados en las tiendas, y los guerreros, echando de menos á su jefe, caro á Marte, discurrían por el campamento y no peleaban.",
+        "similitud": 0.8231556626372739
+      }
+    ],
+    "entorno_antes": "CANTO VI\nCOLOQUIO DE HÉCTOR Y ANDRÓMACA\n\n1 Quedaron solos en la batalla horrenda teucros y aqueos, que se arrojaban unos á otros broncíneas lanzas; y la pelea se extendía, acá y allá de la llanura, entre las corrientes del Símois y del Janto.\n\n5 Ayax Telamonio, antemural de los aqueos, rompió el primero la falange troyana é hizo aparecer la aurora de la salvación entre los suyos, hiriendo de muerte al tracio más denodado, al alto y valiente Acamante, hijo de Eusoro. Acertóle en la cimera del casco guarnecido con crines de caballo, la lanza se clavó en la frente, la broncínea punta atravesó el hueso y las tinieblas cubrieron los ojos del guerrero.",
+    "entorno_despues": "\n\n12 Diomedes, valiente en el combate, mató á Axilo Teutránida, que, abastado de bienes, moraba en la bien construída Arisbe; y era muy amigo de los hombres, porque en su casa, situada cerca del camino, á todos les daba hospitalidad. Pero ninguno de ellos vino entonces á librarle de la lúgubre muerte, y Diomedes le quitó la vida á él y á su escudero Calesio, que gobernaba los caballos. Ambos penetraron en el seno de la tierra.\n\n20 Euríalo dió muerte á Dreso y Ofeltio, y fuése tras Esepo y Pédaso, á quienes la náyade Abarbarea concibiera en otro tiempo del eximio Bucolión, hijo primogénito y bastardo del ilustre Laomedonte (Bucolión apacentaba ovejas y tuvo amoroso consorcio con la ninfa, la cual quedó encinta y dió á luz los dos mellizos): el Mecistíada acabó con el valor de ambos, privó de vigor á sus bien formados miembros y les quitó la armadura de los hombros. El belígero Polipetes dejó sin vida á Astíalo; Ulises, con la broncínea lanza, á Pidites percosio; y Teucro, á Aretaón divino.\n\n32 Antíloco Nestórida mató con la pica reluciente á Ablero; Agamenón, rey de hombres, á Élato, que habitaba en la excelsa Pédaso, á orillas del Sátniois, de hermosa corriente; el héroe Leito, á Fílaco mientras huía; y Eurípilo, á Melantio.\n\n37 Menelao, valiente en la pelea, cogió vivo á Adrasto, cuyos caballos, corriendo despavoridos por la llanura, chocaron con las ramas de un tamarisco, rompieron el corvo carro por el extremo del timón, y se fueron á la ciudad con los que huían espantados"
+  },
+  "respuesta": {
+    "avisos": [
+      {
+        "cita": "tomó el mando de los tracios el héroe Píroo, que con él los regía, y los volvió contra los aqueos",
+        "hecho": 40072,
+        "tipo": "estado",
+        "gravedad": "contradiccion",
+        "direccion": "anterior",
+        "explicacion": "El narrador ya estableció antes de este punto que Toante el etolo mató a Píroo hundiéndole la espada en el vientre. Píroo no puede tomar el mando de los tracios porque ya está muerto."
+      }
+    ],
+    "notas": []
+  },
+  "informe": {
+    "avisos": [
+      {
+        "cita": "tomó el mando de los tracios el héroe Píroo, que con él los regía, y los volvió contra los aqueos",
+        "hecho": 40072,
+        "texto_hecho": "Toante el etolo alanceó a Píroo en el pecho por encima de una tetilla, atravesándole el pulmón, le arrancó la lanza y le hundió la espada en el vientre matándole, aunque no pudo despojarle de la armadura por verse rodeado de los tracios.",
+        "afirmado_por": "narrador",
+        "tipo": "estado",
+        "gravedad": "contradiccion",
+        "direccion": "anterior",
+        "explicacion": "El narrador ya estableció antes de este punto que Toante el etolo mató a Píroo hundiéndole la espada en el vientre. Píroo no puede tomar el mando de los tracios porque ya está muerto."
+      }
+    ],
+    "notas": [],
+    "descartados": [],
+    "hechos_omitidos": 50
+  }
+}

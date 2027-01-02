@@ -1,0 +1,102 @@
+[
+  {
+    "termino": "Parcas",
+    "pasadas_totales": 3,
+    "pasadas_que_lo_mencionan": 3,
+    "motivo": "empate sin mayoría clara",
+    "categorias_propuestas": [
+      {
+        "categoria": "persona",
+        "confianza": "media",
+        "evidencia": "Mencionadas en el fragmento 2 como entidades que arrebatan a los hombres ('los que no habéis sido arrebatados por las Parcas')"
+      },
+      {
+        "categoria": "pueblo",
+        "confianza": "media",
+        "evidencia": "Mencionadas colectivamente en fragmento 2 como agentes del destino mortal ('los que no habéis sido arrebatados por las Parcas')"
+      },
+      {
+        "categoria": "concepto_abstracto",
+        "confianza": "media",
+        "evidencia": "Mencionadas en Frag. 2 como entidad que arrebata a hombres ('los que no habéis sido arrebatados por las Parcas'); sin estructura jurídica ni diálogo directo"
+      }
+    ]
+  },
+  {
+    "termino": "Ayax",
+    "pasadas_totales": 3,
+    "pasadas_que_lo_mencionan": 1,
+    "motivo": "término ambiguo: sus variantes son entidades distintas",
+    "entidades": [
+      "Ayax Telamonio",
+      "Ayax de Oileo"
+    ]
+  },
+  {
+    "termino": "el Olímpico",
+    "motivo": "forma compartida",
+    "entidades": [
+      "Júpiter",
+      "Olimpo"
+    ],
+    "lote": "saneado"
+  },
+  {
+    "termino": "famoso por su lanza",
+    "motivo": "forma compartida",
+    "entidades": [
+      "Idomeneo",
+      "Tlepólemo"
+    ],
+    "lote": "saneado"
+  },
+  {
+    "termino": "la de hermosas mejillas",
+    "motivo": "forma compartida",
+    "entidades": [
+      "Briseida",
+      "Criseida"
+    ],
+    "lote": "saneado"
+  },
+  {
+    "termino": "valiente en la pelea",
+    "motivo": "forma compartida",
+    "entidades": [
+      "Diomedes",
+      "Menelao"
+    ],
+    "lote": "saneado"
+  },
+  {
+    "termino": "Janto",
+    "motivo": "categoría distinta de la ya fijada",
+    "categoria_fijada": "lugar",
+    "categoria_propuesta": "persona",
+    "evidencia": "'Enderezó luego sus pasos hacia Janto y Toón, hijos de Fénope' — aquí Janto es persona, hijo de Fénope, distinto del río Janto ya fijado",
+    "lote": [
+      "iliada_canto_v.txt"
+    ]
+  },
+  {
+    "termino": "Esepo",
+    "motivo": "categoría distinta de la ya fijada",
+    "categoria_fijada": "lugar",
+    "categoria_propuesta": "persona",
+    "evidencia": "Nombrado como uno de los mellizos hijos de Bucolión, muerto por Euríalo. Distinto del lugar 'Esepo' (río) ya fijado.",
+    "lote": [
+      "iliada_canto_vi.txt"
+    ]
+  },
+  {
+    "termino": "Heleno",
+    "motivo": "forma compartida",
+    "entidades": [
+      "Heleno Enópida",
+      "Heleno Priámida"
+    ],
+    "lote": [
+      "iliada_canto_vi.txt"
+    ]
+  }
+]

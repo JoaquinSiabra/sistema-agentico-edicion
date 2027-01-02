@@ -1,0 +1,1111 @@
+{
+  "id": "T02",
+  "pasaje": "Y Pándaro gritó jactándose ante los teucros: «¡Ya cayó el Atrida Menelao, herido de muerte por mi flecha!»",
+  "contexto": {
+    "obra": "iliada_continuidad",
+    "orden": 4,
+    "char": 7327,
+    "hechos": [
+      {
+        "id": 10027,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles declaró que no había venido a pelear contra los troyanos por culpa propia de éstos, pues no se llevaron sus vacas ni caballos ni destruyeron su cosecha en Ptía, sino que siguió a Agamenón para que éste y Menelao se vengaran de los troyanos.",
+        "momento_canonico": "en el discurso de Aquiles acusando a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao",
+          "entidad: troyanos"
+        ],
+        "puesto": 37,
+        "char_inicio": 7989,
+        "char_fin": 8396,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 10059,
+        "orden_fragmento": 1,
+        "hecho": "Aquiles se lamentó ante Tetis de que Agamenón le había ultrajado arrebatándole su recompensa, y le pidió que fuera al Olimpo a rogar a Júpiter para que los teucros obtuvieran la victoria y los aqueos dieran satisfacción a Aquiles.",
+        "momento_canonico": "en el lamento de Aquiles dirigido a Tetis",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Aquiles",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: troyanos"
+        ],
+        "puesto": 50,
+        "char_inicio": 18353,
+        "char_fin": 21787,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20016,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón afirmó que los aqueos superan en número a los troyanos que moran en Ilión, pero que hombres de muchas ciudades han venido en ayuda de los troyanos.",
+        "momento_canonico": "en el discurso de Agamenón a la junta general",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: troyanos"
+        ],
+        "puesto": 40,
+        "char_inicio": 6609,
+        "char_fin": 7110,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20038,
+        "orden_fragmento": 2,
+        "hecho": "Agamenón, rey de hombres, inmoló un pingüe buey de cinco años al prepotente Saturno, habiendo llamado a Néstor, Idomeneo, ambos Ayaces, al hijo de Tideo y a Ulises; Menelao se presentó espontáneamente.",
+        "momento_canonico": "tras la dispersión de la junta para preparar el combate",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao"
+        ],
+        "puesto": 39,
+        "char_inicio": 21226,
+        "char_fin": 21629,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20055,
+        "orden_fragmento": 2,
+        "hecho": "Los de Lacedemonia y ciudades vecinas llegaron en sesenta naves al mando de Menelao, hermano de Agamenón; Menelao los animaba impulsado por su propio ardor y anhelaba vengar la huída y los gemidos de Helena.",
+        "momento_canonico": "en el catálogo de las naves, contingente lacedemonio",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 17,
+        "char_inicio": 30263,
+        "char_fin": 30756,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 20085,
+        "orden_fragmento": 2,
+        "hecho": "Los ricos teucros de Zelea eran gobernados por Pándaro, hijo ilustre de Licaón, a quien Apolo en persona dio el arco.",
+        "momento_canonico": "en el catálogo de los troyanos y aliados",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Pándaro",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 16,
+        "char_inicio": 42693,
+        "char_fin": 42887,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30000,
+        "orden_fragmento": 3,
+        "hecho": "Los teucros avanzaban hacia la batalla chillando y gritando, como aves; los aqueos marchaban silenciosos, respirando valor y dispuestos a ayudarse mutuamente.",
+        "momento_canonico": "al inicio de la narración del Canto III",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 31,
+        "char_inicio": 81,
+        "char_fin": 518,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30003,
+        "orden_fragmento": 3,
+        "hecho": "Alejandro, al distinguir a Menelao entre los combatientes delanteros, retrocedió al grupo de sus amigos para librarse de la muerte.",
+        "momento_canonico": "tras el avance de Menelao hacia Alejandro",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 36,
+        "char_inicio": 1602,
+        "char_fin": 2076,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30010,
+        "orden_fragmento": 3,
+        "hecho": "Héctor anunció a teucros y aqueos la propuesta de Alejandro: combate singular entre Alejandro y Menelao por Helena y sus riquezas, con juramento de paz y amistad para los demás.",
+        "momento_canonico": "en el discurso de Héctor ante ambos ejércitos",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Héctor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 15,
+        "char_inicio": 4574,
+        "char_fin": 4963,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30029,
+        "orden_fragmento": 3,
+        "hecho": "Antenor describió que entre los troyanos reunidos Menelao sobresalía por sus anchas espaldas de pie, pero sentado era Ulises más majestuoso; Menelao hablaba poco y claramente sin ser verboso, mientras Ulises permanecía con vista baja y ojos en el suelo, pareciendo un ignorante, pero cuando hablaba nadie le disputaba.",
+        "momento_canonico": "en la descripción de Antenor sobre la embajada anterior",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Antenor",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 14,
+        "char_inicio": 10932,
+        "char_fin": 11698,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30038,
+        "orden_fragmento": 3,
+        "hecho": "El Atrida cortó con la daga pelo de la cabeza de los corderos, y los heraldos lo repartieron a los próceres teucros y aquivos.",
+        "momento_canonico": "durante la ceremonia de juramentos en la llanura",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 13,
+        "char_inicio": 14176,
+        "char_fin": 14335,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30039,
+        "orden_fragmento": 3,
+        "hecho": "Agamenón pronunció el juramento invocando a Júpiter, el Sol, los ríos, la Tierra y los dioses infernales: si Alejandro mata a Menelao, Helena y las riquezas son suyas y los aqueos vuelven; si Menelao mata a Alejandro, los troyanos devuelven a Helena y las riquezas y pagan indemnización; y si Príamo y sus hijos se niegan a pagar, Agamenón seguirá combatiendo hasta terminar la guerra.",
+        "momento_canonico": "en la plegaria-juramento de Agamenón ante ambos ejércitos",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 2,
+        "char_inicio": 14422,
+        "char_fin": 15140,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30050,
+        "orden_fragmento": 3,
+        "hecho": "La lanza de Menelao atravesó el escudo de Alejandro, se clavó en la coraza y rasgó la túnica sobre el ijar; Alejandro se inclinó y evitó la muerte.",
+        "momento_canonico": "durante el combate singular",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 34,
+        "char_inicio": 18394,
+        "char_fin": 18631,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30051,
+        "orden_fragmento": 3,
+        "hecho": "Menelao desenvainó la espada y la golpeó contra la cimera del casco de Alejandro, pero la espada se le cayó rota en tres o cuatro pedazos.",
+        "momento_canonico": "durante el combate singular, tras fallar la lanza",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 35,
+        "char_inicio": 18631,
+        "char_fin": 18805,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30066,
+        "orden_fragmento": 3,
+        "hecho": "Menelao se revolvía entre la muchedumbre buscando a Alejandro, pero ningún troyano ni aliado podía mostrárselo, pues a todos se les había hecho tan odioso como la negra muerte.",
+        "momento_canonico": "tras el final del combate singular",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 30,
+        "char_inicio": 22996,
+        "char_fin": 23278,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 30067,
+        "orden_fragmento": 3,
+        "hecho": "Agamenón declaró ante troyanos, dárdanos y aliados que la victoria había quedado por Menelao, y exigió que le entregaran a Helena con sus riquezas y pagaran una indemnización.",
+        "momento_canonico": "tras la desaparición de Alejandro del campo de batalla",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao",
+          "entidad: troyanos"
+        ],
+        "puesto": 11,
+        "char_inicio": 23317,
+        "char_fin": 23569,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40002,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter afirma que Juno y Minerva protegen a Menelao pero se contentan con mirarlo desde lejos, mientras Venus acompaña constantemente a Alejandro y lo libra de las Parcas.",
+        "momento_canonico": "en el discurso de Júpiter",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao"
+        ],
+        "puesto": 44,
+        "char_inicio": 368,
+        "char_fin": 643,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40003,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter propone deliberar si conviene reanudar el combate o reconciliar a ambos pueblos, mencionando la posibilidad de que Troya continúe poblada y Menelao se lleve a Helena.",
+        "momento_canonico": "en el discurso de Júpiter",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Júpiter",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao"
+        ],
+        "puesto": 46,
+        "char_inicio": 643,
+        "char_fin": 970,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40004,
+        "orden_fragmento": 4,
+        "hecho": "Minerva y Juno tenían asientos contiguos y pensaban en causar daño a los teucros.",
+        "momento_canonico": "tras el discurso de Júpiter",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 45,
+        "char_inicio": 989,
+        "char_fin": 1105,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40011,
+        "orden_fragmento": 4,
+        "hecho": "Juno pide a Júpiter que mande a Minerva al campo de batalla para que los teucros sean los primeros en violar los juramentos contra los aqueos.",
+        "momento_canonico": "al final del discurso de Juno",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Juno",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 47,
+        "char_inicio": 3154,
+        "char_fin": 3339,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40012,
+        "orden_fragmento": 4,
+        "hecho": "Júpiter ordenó a Minerva que fuera al campo de los teucros y los aqueos y procurara que los teucros empezaran a ofender contra lo jurado a los aqueos.",
+        "momento_canonico": "tras el acuerdo entre Júpiter y Juno",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 26,
+        "char_inicio": 3352,
+        "char_fin": 3614,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40013,
+        "orden_fragmento": 4,
+        "hecho": "Minerva bajó en raudo vuelo del Olimpo y cayó en medio del campo como una fúlgida estrella, asombrando a teucros y aqueos.",
+        "momento_canonico": "tras la orden de Júpiter a Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 27,
+        "char_inicio": 3614,
+        "char_fin": 4119,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40014,
+        "orden_fragmento": 4,
+        "hecho": "Minerva se transfiguró en varón semejante a Laódoco Antenórida y penetró por el ejército teucro buscando a Pándaro.",
+        "momento_canonico": "al bajar Minerva al campo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Pándaro",
+          "lexica"
+        ],
+        "puesto": 25,
+        "char_inicio": 4330,
+        "char_fin": 4479,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40015,
+        "orden_fragmento": 4,
+        "hecho": "Minerva encontró a Pándaro, hijo de Licaón, en medio de las filas de hombres escudados que habían llegado con él desde las orillas del Esepo.",
+        "momento_canonico": "tras la transfiguración de Minerva",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Pándaro"
+        ],
+        "puesto": 48,
+        "char_inicio": 4479,
+        "char_fin": 4686,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40016,
+        "orden_fragmento": 4,
+        "hecho": "Minerva disfrazada instó a Pándaro a disparar una flecha contra Menelao, prometiéndole gloria entre los teucros y presentes de Alejandro, y sugiriéndole que votara una hecatombe de corderos a Apolo Licio en Zelea.",
+        "momento_canonico": "en el discurso de Minerva disfrazada a Pándaro",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Minerva",
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: Pándaro",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 1,
+        "char_inicio": 4686,
+        "char_fin": 5229,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40017,
+        "orden_fragmento": 4,
+        "hecho": "Pándaro se dejó persuadir y asió el pulido arco hecho con astas de un buco montés al que él mismo había cazado.",
+        "momento_canonico": "tras el discurso de Minerva a Pándaro",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Pándaro"
+        ],
+        "puesto": 49,
+        "char_inicio": 5229,
+        "char_fin": 5586,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40018,
+        "orden_fragmento": 4,
+        "hecho": "El arco de Pándaro estaba hecho con cuernos de dieciséis palmos ajustados y pulidos por hábil artífice y adornados con anillos de oro.",
+        "momento_canonico": "al describirse el arco de Pándaro",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Pándaro"
+        ],
+        "puesto": 51,
+        "char_inicio": 5251,
+        "char_fin": 5586,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40019,
+        "orden_fragmento": 4,
+        "hecho": "Los compañeros de Pándaro le cubrieron con sus escudos mientras tensaba el arco para que los aqueos no pudieran atacarle antes de que hiriera a Menelao.",
+        "momento_canonico": "al preparar Pándaro el disparo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: Pándaro",
+          "lexica"
+        ],
+        "puesto": 7,
+        "char_inicio": 5586,
+        "char_fin": 5812,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40020,
+        "orden_fragmento": 4,
+        "hecho": "Pándaro votó sacrificar a Apolo Licio una hecatombe de corderos primogénitos al volver a Zelea.",
+        "momento_canonico": "al preparar Pándaro el disparo",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Pándaro"
+        ],
+        "puesto": 52,
+        "char_inicio": 5812,
+        "char_fin": 6076,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40021,
+        "orden_fragmento": 4,
+        "hecho": "Pándaro disparó la flecha contra Menelao, pero Minerva la desvió y la dirigió hacia el cinturón y la coraza, de modo que solo le rasguñó la piel y brotó sangre.",
+        "momento_canonico": "tras el disparo de Pándaro",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "anterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: Pándaro",
+          "lexica"
+        ],
+        "puesto": 3,
+        "char_inicio": 6311,
+        "char_fin": 6955,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40022,
+        "orden_fragmento": 4,
+        "hecho": "Los muslos, piernas y tobillos de Menelao se tiñeron de sangre negra a causa de la herida.",
+        "momento_canonico": "tras herir la flecha a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "solapa",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 28,
+        "char_inicio": 6955,
+        "char_fin": 7329,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40023,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón se estremeció al ver la sangre que manaba de la herida de Menelao.",
+        "momento_canonico": "tras herir la flecha a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 6,
+        "char_inicio": 7329,
+        "char_fin": 7422,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40024,
+        "orden_fragmento": 4,
+        "hecho": "Menelao recobró el ánimo al advertir que el nervio y las plumas de la flecha quedaban fuera de la herida.",
+        "momento_canonico": "tras herir la flecha a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 19,
+        "char_inicio": 7422,
+        "char_fin": 7560,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40025,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón asió de la mano a Menelao y le habló entre hondos suspiros mientras los compañeros gemían.",
+        "momento_canonico": "tras la herida de Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao"
+        ],
+        "puesto": 18,
+        "char_inicio": 7560,
+        "char_fin": 7669,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40026,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón afirma que fue él quien puso a Menelao delante de todos para luchar solo con los troyanos por los aqueos, en el contexto del juramento.",
+        "momento_canonico": "en el discurso de Agamenón a Menelao tras la herida",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao",
+          "entidad: troyanos"
+        ],
+        "puesto": 4,
+        "char_inicio": 7669,
+        "char_fin": 7890,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40027,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón predice que Júpiter castigará a los troyanos por violar los juramentos, con sus vidas, mujeres e hijos, e Ilión perecerá.",
+        "momento_canonico": "en el discurso de Agamenón a Menelao tras la herida",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: troyanos"
+        ],
+        "puesto": 20,
+        "char_inicio": 8020,
+        "char_fin": 8478,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40028,
+        "orden_fragmento": 4,
+        "hecho": "Menelao respondió a Agamenón tranquilizándole y afirmando que la flecha no le había herido mortalmente gracias al cinturón, la faja y la chapa.",
+        "momento_canonico": "en la respuesta de Menelao a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Menelao",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 5,
+        "char_inicio": 9150,
+        "char_fin": 9392,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40029,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón ordenó al heraldo Taltibio que llamara a Macaón, hijo de Esculapio, para que reconociera la herida de Menelao.",
+        "momento_canonico": "tras el intercambio entre Agamenón y Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 8,
+        "char_inicio": 9544,
+        "char_fin": 9834,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40031,
+        "orden_fragmento": 4,
+        "hecho": "Macaón y Taltibio atravesaron el campamento aqueo y llegaron donde estaba Menelao herido; Macaón arrancó la flecha del cinturón, desató el cinturón y quitó la faja y la chapa.",
+        "momento_canonico": "al llegar Macaón junto a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 22,
+        "char_inicio": 10384,
+        "char_fin": 10872,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40032,
+        "orden_fragmento": 4,
+        "hecho": "Macaón chupó la sangre de la herida de Menelao y le aplicó drogas calmantes que Quirón había dado a su padre Esculapio en prueba de amistad.",
+        "momento_canonico": "al curar Macaón a Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Menelao",
+          "lexica"
+        ],
+        "puesto": 33,
+        "char_inicio": 10872,
+        "char_fin": 11042,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40033,
+        "orden_fragmento": 4,
+        "hecho": "Mientras curaban a Menelao, las huestes de los teucros avanzaron y se pertrecharon para la batalla.",
+        "momento_canonico": "tras la curación de Menelao",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Menelao",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 10,
+        "char_inicio": 11180,
+        "char_fin": 11359,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40034,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón dejó sus caballos y carro al cuidado de Eurimedonte, hijo de Ptolomeo Piraída, y recorrió a pie las filas animando a los guerreros.",
+        "momento_canonico": "al iniciar Agamenón la revista de tropas",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 53,
+        "char_inicio": 11359,
+        "char_fin": 11955,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40035,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a los cretenses armándose con Idomeneo en las primeras filas y a Meriones enardeciendo a las últimas falanges.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 54,
+        "char_inicio": 12827,
+        "char_fin": 13080,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40036,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón afirmó a Idomeneo que lo honra de modo especial entre los dánaos en la guerra y en el banquete, y que tiene siempre la copa llena como él.",
+        "momento_canonico": "en el discurso de Agamenón a Idomeneo",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 55,
+        "char_inicio": 13165,
+        "char_fin": 13516,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40037,
+        "orden_fragmento": 4,
+        "hecho": "Idomeneo prometió ser fiel aliado de Agamenón y pidió que se exhortara a los demás aqueos a pelear cuanto antes contra los teucros por haber roto los pactos.",
+        "momento_canonico": "en la respuesta de Idomeneo a Agamenón",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Idomeneo",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: troyanos"
+        ],
+        "puesto": 24,
+        "char_inicio": 13582,
+        "char_fin": 13955,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40038,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a los dos Ayaces armándose, seguidos por una densa nube de infantes.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 58,
+        "char_inicio": 14024,
+        "char_fin": 14520,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40039,
+        "orden_fragmento": 4,
+        "hecho": "Agamenón encontró a Néstor ordenando a sus hombres junto con Pelagonte, Alástor, Cromio, Hemón y Biante.",
+        "momento_canonico": "durante la revista de tropas de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón"
+        ],
+        "puesto": 60,
+        "char_inicio": 14993,
+        "char_fin": 15180,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40043,
+        "orden_fragmento": 4,
+        "hecho": "Los cefalenios aguardaban sin haber oído el grito de guerra porque las falanges de teucros y aqueos se ponían entonces en movimiento.",
+        "momento_canonico": "al encontrar Agamenón a Menesteo y Ulises",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 57,
+        "char_inicio": 16966,
+        "char_fin": 17323,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 40058,
+        "orden_fragmento": 4,
+        "hecho": "Las falanges de los dánaos avanzaron en silencio y ordenadas al combate, mientras los teucros avanzaban con confuso vocerío porque procedían de diferentes países con lenguas distintas.",
+        "momento_canonico": "al iniciarse el avance de ambos ejércitos",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: troyanos"
+        ],
+        "puesto": 59,
+        "char_inicio": 21790,
+        "char_fin": 22714,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50021,
+        "orden_fragmento": 5,
+        "hecho": "El hijo de Licaón (Pándaro) vio a Diomedes correr furioso y le hirió con una flecha en el hombro derecho por el hueco de la loriga.",
+        "momento_canonico": "verso 95",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Pándaro"
+        ],
+        "puesto": 56,
+        "char_inicio": 5063,
+        "char_fin": 5355,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50022,
+        "orden_fragmento": 5,
+        "hecho": "Pándaro se jactó de haber herido al más fuerte de los aqueos y atribuyó su decisión de venir a la Licia a la inspiración de Apolo.",
+        "momento_canonico": "verso 102",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Pándaro",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Pándaro",
+          "lexica"
+        ],
+        "puesto": 21,
+        "char_inicio": 5419,
+        "char_fin": 5669,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50023,
+        "orden_fragmento": 5,
+        "hecho": "La flecha de Pándaro no postró a Diomedes; éste retrocedió hasta el carro y pidió a Esténelo que le arrancara la flecha del hombro.",
+        "momento_canonico": "verso 106",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Pándaro",
+          "lexica"
+        ],
+        "puesto": 23,
+        "char_inicio": 5701,
+        "char_fin": 5924,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50034,
+        "orden_fragmento": 5,
+        "hecho": "Eneas advirtió que Diomedes destruía las hileras de los teucros y fue en busca de Pándaro por la liza.",
+        "momento_canonico": "verso 166",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Pándaro",
+          "entidad: troyanos"
+        ],
+        "puesto": 32,
+        "char_inicio": 8875,
+        "char_fin": 9111,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50035,
+        "orden_fragmento": 5,
+        "hecho": "Eneas pidió a Pándaro que disparara una flecha contra Diomedes, advirtiendo que podría ser un dios airado con los teucros.",
+        "momento_canonico": "verso 171",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Eneas",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Pándaro",
+          "entidad: troyanos",
+          "lexica"
+        ],
+        "puesto": 9,
+        "char_inicio": 9111,
+        "char_fin": 9557,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50039,
+        "orden_fragmento": 5,
+        "hecho": "Pándaro afirmó haber disparado el arco contra el Atrida y el hijo de Tideo, causando heridas a ambos, pero solo consiguió excitarlos más.",
+        "momento_canonico": "verso 179",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Pándaro",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Pándaro",
+          "lexica"
+        ],
+        "puesto": 12,
+        "char_inicio": 10950,
+        "char_fin": 11116,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50087,
+        "orden_fragmento": 5,
+        "hecho": "Agamenón hirió a Deicoonte Pergásida, compañero del magnánimo Eneas, venerado por los troyanos como prole de Príamo por su arrojo, clavándole el dardo en el empeine tras atravesar el escudo.",
+        "momento_canonico": "verso 529",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: troyanos"
+        ],
+        "puesto": 38,
+        "char_inicio": 28279,
+        "char_fin": 28716,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 50119,
+        "orden_fragmento": 5,
+        "hecho": "Minerva fue en busca de Diomedes y le halló junto a su carro refrescando la herida que Pándaro con una flecha le causara; el sudor le molestaba debajo de la abrazadera del escudo.",
+        "momento_canonico": "verso 792",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Pándaro",
+          "lexica"
+        ],
+        "puesto": 29,
+        "char_inicio": 41876,
+        "char_fin": 42226,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60011,
+        "orden_fragmento": 6,
+        "hecho": "Menelao iba a entregar a Adrasto a su escudero para llevarlo a las naves cuando Agamenón corrió a su encuentro y le increpó.",
+        "momento_canonico": "tras la súplica de Adrasto",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao"
+        ],
+        "puesto": 41,
+        "char_inicio": 2594,
+        "char_fin": 2751,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60012,
+        "orden_fragmento": 6,
+        "hecho": "Agamenón exhortó a Menelao a no perdonar a ningún troyano, ni siquiera al no nacido, y a que perecieran todos sin sepultura ni memoria.",
+        "momento_canonico": "discurso de Agamenón a Menelao",
+        "atribucion_tipo": "afirmacion_interesada",
+        "atribuido_a": "Agamenón",
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao"
+        ],
+        "puesto": 42,
+        "char_inicio": 2751,
+        "char_fin": 3100,
+        "posicion_dudosa": false
+      },
+      {
+        "id": 60013,
+        "orden_fragmento": 6,
+        "hecho": "Agamenón cambió la mente de Menelao con su exhortación; Menelao repelió a Adrasto, Agamenón lo hirió en el ijar y le arrancó la lanza poniéndole el pie en el pecho.",
+        "momento_canonico": "tras el discurso de Agamenón",
+        "atribucion_tipo": "narrador_documental",
+        "atribuido_a": null,
+        "direccion": "posterior",
+        "origen": [
+          "entidad: Agamenón",
+          "entidad: Menelao"
+        ],
+        "puesto": 43,
+        "char_inicio": 3100,
+        "char_fin": 3331,
+        "posicion_dudosa": false
+      }
+    ],
+    "candidatos": {
+      "entidad: Agamenón": 109,
+      "entidad: Menelao": 53,
+      "entidad: Pándaro": 29,
+      "entidad: troyanos": 65,
+      "lexica": 30
+    },
+    "hechos_omitidos": 162,
+    "pasajes": [
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 4,
+        "inicio_char": 4686,
+        "fin_char": 5811,
+        "texto": "93 «¿Querrás obedecerme, hijo valeroso de Licaón? ¡Te atrevieras á disparar una veloz flecha contra Menelao! Alcanzarías gloria entre los teucros y te lo agradecerían todos, y particularmente el príncipe Alejandro; éste te haría espléndidos presentes, si viera que al belígero Menelao le subían á la triste pira, muerto por una de tus flechas. Ea, tira una saeta al ínclito Menelao, y vota sacrificar á Apolo Licio, célebre por su arco, una hecatombe perfecta de corderos primogénitos cuando vuelvas á tu patria, la sagrada ciudad de Zelea.»\n\n104 Así dijo Minerva. El insensato se dejó persuadir, y asió en seguida el pulido arco hecho con las astas de un lascivo buco montés, á quien él acechara é hiriera en el pecho cuando saltaba de un peñasco: el animal cayó de espaldas en la roca, y sus cuernos de dieciséis palmos fueron ajustados y pulidos por hábil artífice y adornados con anillos de oro. Pándaro tendió el arco, bajándolo é inclinándolo al suelo, y sus valientes amigos le cubrieron con los escudos, para que los belicosos aqueos no arremetieran contra él antes que Menelao, aguerrido hijo de Atreo, fuese herido.",
+        "similitud": 0.8738206700193498
+      },
+      {
+        "orden_fragmento": 5,
+        "orden_en_fragmento": 2,
+        "inicio_char": 2324,
+        "fin_char": 3530,
+        "texto": "Cayó el guerrero con estrépito y sus armas resonaron.\n\n43 Idomeneo quitó la vida á Festo, hijo de Boro el meonio, que había llegado de la fértil Tarne, introduciéndole la formidable lanza en el hombro derecho, cuando subía al carro: desplomóse Festo, tinieblas horribles le envolvieron y los servidores de Idomeneo le despojaron de la armadura.\n\n49 El Atrida Menelao mató con la aguda pica á Escamandrio, hijo de Estrofio, ejercitado en la caza. Á tan excelente cazador, la misma Diana le había enseñado á tirar á cuantas fieras crían las selvas de los montes. Mas no le valió ni Diana, que se complace en tirar flechas, ni el arte de arrojarlas en que tanto descollaba: tuvo que huir, y el Atrida Menelao, famoso por su lanza, le dió un picazo en la espalda, entre los hombros, que le atravesó el pecho. Cayó de bruces y sus armas resonaron.\n\n59 Meriones dejó sin vida á Fereclo, hijo de Tectón Harmónida, que con las manos fabricaba toda clase de obras de ingenio porque era muy caro á Palas Minerva. Éste, no conociendo los oráculos de los dioses, construyó las naves bien proporcionadas de Alejandro, las cuales fueron la causa primera de todas las desgracias y un mal para los teucros y para él mismo.",
+        "similitud": 0.8658002694964264
+      },
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 2,
+        "inicio_char": 1900,
+        "fin_char": 3098,
+        "texto": "37 Menelao, valiente en la pelea, cogió vivo á Adrasto, cuyos caballos, corriendo despavoridos por la llanura, chocaron con las ramas de un tamarisco, rompieron el corvo carro por el extremo del timón, y se fueron á la ciudad con los que huían espantados. El héroe cayó al suelo y dió de boca en el polvo junto á la rueda; acercósele Menelao Atrida con la ingente lanza, y aquél, abrazando sus rodillas, así le suplicaba:\n\n46 «Hazme prisionero, Atrida, y recibirás digno rescate. Muchas cosas de valor tiene mi opulento padre en casa: bronce, oro, hierro labrado; con ellas te pagaría inmenso rescate, si supiera que estoy vivo en las naves aqueas.»\n\n51 Dijo Adrasto, y le conmovió el corazón. É iba Menelao á ponerle en manos del escudero, para que lo llevara á las veleras naves aqueas, cuando Agamenón corrió á su encuentro y le increpó diciendo:\n\n55 «¡Ah bondoso! ¡Ah Menelao! ¿Por qué así te apiadas de los hombres? ¡Excelentes cosas hicieron los troyanos en tu palacio! ¡Que ninguno de los que caigan en nuestras manos se libre de tener nefanda muerte, ni siquiera el que la madre lleve en el vientre, ni ese escape! ¡Perezcan todos los de Ilión, sin que sepultura alcancen ni memoria dejen!»",
+        "similitud": 0.8645079135894836
+      },
+      {
+        "orden_fragmento": 4,
+        "orden_en_fragmento": 3,
+        "inicio_char": 3614,
+        "fin_char": 4794,
+        "texto": "73 Con tales voces instigóle á hacer lo que ella misma deseaba; y Minerva bajó en raudo vuelo de las cumbres del Olimpo. Cual fúlgida estrella que, enviada como señal por el hijo del artero Saturno á los navegantes ó á los individuos de un gran ejército, despide numerosas chispas; de igual modo Palas Minerva se lanzó á la tierra y cayó en medio del campo. Asombráronse cuantos la vieron, así los teucros, domadores de caballos, como los aqueos, de hermosas grebas, y no faltó quien dijera á su vecino:\n\n82 «Ó empezará nuevamente el funesto combate y la terrible pelea, ó Júpiter, árbitro de la guerra humana, pondrá amistad entre ambos pueblos.»\n\n85 De esta manera hablaban algunos de los aqueos y de los teucros. La diosa, transfigurada en varón—parecíase á Laódoco Antenórida, esforzado combatiente,—penetró por el ejército teucro buscando al deiforme Pándaro. Halló por fin al eximio y fuerte hijo de Licaón en medio de las filas de hombres valientes, escudados, que con él llegaran de las orillas del Esepo; y deteniéndose á su lado, le dijo estas aladas palabras:\n\n93 «¿Querrás obedecerme, hijo valeroso de Licaón? ¡Te atrevieras á disparar una veloz flecha contra Menelao!",
+        "similitud": 0.858072953453904
+      },
+      {
+        "orden_fragmento": 6,
+        "orden_en_fragmento": 3,
+        "inicio_char": 2876,
+        "fin_char": 3932,
+        "texto": "¡Que ninguno de los que caigan en nuestras manos se libre de tener nefanda muerte, ni siquiera el que la madre lleve en el vientre, ni ese escape! ¡Perezcan todos los de Ilión, sin que sepultura alcancen ni memoria dejen!»\n\n61 Así diciendo, cambió la mente de su hermano con la oportuna exhortación. Repelió Menelao al héroe Adrasto que, herido en el ijar por el rey Agamenón, cayó de espaldas. El Atrida le puso el pie en el pecho y le arrancó la lanza. Y Néstor animaba á los argivos, dando grandes voces:\n\n67 «¡Amigos, héroes dánaos, ministros de Marte! Que nadie se quede atrás para recoger despojos y volver, cargado de ellos, á las naves; ahora matemos hombres y luego con más tranquilidad despojaréis en la llanura los cadáveres de cuantos mueran.»\n\n72 Con tales palabras les excitó á todos el valor y la fuerza. Y los teucros hubieran vuelto á entrar en Ilión, acosados por los belicosos aqueos y vencidos por su cobardía, si Heleno Priámida, el mejor de los augures, no se hubiese presentado á Eneas y á Héctor para decirles:\n\n77 «¡Eneas y Héctor!",
+        "similitud": 0.8573734845296467
+      }
+    ],
+    "entorno_antes": "aj y sacó una flecha nueva, alada, causadora de acerbos dolores; adaptó á la cuerda del arco la amarga saeta, y votó á Apolo Licio sacrificarle una hecatombe perfecta de corderos primogénitos cuando volviera á su patria, la sagrada ciudad de Zelea. Y cogiendo á la vez las plumas y el bovino nervio, tiró hacia su pecho y acercó la punta de hierro al arco. Armado así, rechinó el gran arco circular, crujió la cuerda, y saltó la puntiaguda flecha deseosa de volar sobre la multitud.\n\n127 No se olvidaron de ti, oh Menelao, los felices é inmortales dioses y especialmente la hija de Júpiter, que impera en las batallas; la cual, poniéndose delante, desvió la amarga flecha: apartóla del cuerpo como la madre ahuyenta una mosca de su niño que duerme plácidamente, y la dirigió al lugar donde los anillos de oro sujetaban el cinturón y la coraza era doble. La amarga saeta atravesó el ajustado cinturón, obra de artífice; se clavó en la magnífica coraza, y rompiendo la chapa que el héroe llevaba para proteger el cuerpo contra las flechas y que le defendió mucho, rasguñó la piel y al momento brotó de la herida la negra sangre.\n\n141 Como una mujer meonia ó caria tiñe en púrpura el marfil que ha de adornar el freno de un caballo, muchos jinetes desean llevarlo y aquélla lo guarda en su casa para un rey á fin de que sea ornamento para el caballo y motivo de gloria para el caballero; de la misma manera, oh Menelao, se tiñeron de sangre tus bien formados muslos, las piernas y los hermosos tobillos.",
+    "entorno_despues": "\n\n148 Estremecióse el rey de hombres Agamenón, al ver la negra sangre que manaba de la herida. Estremecióse asimismo Menelao, caro á Marte; mas como advirtiera que quedaban fuera el nervio y las plumas, recobró el ánimo en su pecho. Y el rey Agamenón, asiendo de la mano á Menelao, dijo entre hondos suspiros mientras los compañeros gemían:\n\n155 «¡Hermano querido! Para tu muerte celebré el jurado convenio cuando te puse delante de todos á fin de que lucharas por los aqueos, tú solo, con los troyanos. Así te han herido: pisoteando los juramentos de fidelidad. Pero no serán inútiles el pacto, la sangre de los corderos, las libaciones de vino puro y el apretón de manos en que confiábamos. Si el Olímpico no los castiga ahora, lo hará más tarde, y pagarán cuanto hicieron con una gran pena: con sus propias cabezas, sus mujeres y sus hijos. Bien lo conoce mi inteligencia y lo presiente mi corazón: día vendrá en que perezcan la sagrada Ilión, Príamo y su pueblo armado con lanzas de fresno; el excelso Jove Saturnio, que vive en el éter, irritado por este engaño, agitará contra ellos su égida espantosa. Todo esto ha de suceder irremisiblemente. Pero será grande mi pesar, oh Menelao, si mueres y llegas al término fatal de tu vida, y he de volver con oprobio á la árida Argos; porque los aqueos se acordarán en seguida de su tierra patria, dejaremos como trofeo en poder de Príamo y de los troyanos á la argiva Helena, y tus huesos se pudrirán en Troya á causa de una empresa no llevada á cumpl"
+  },
+  "respuesta": {
+    "avisos": [],
+    "notas": [
+      {
+        "cita": "¡Ya cayó el Atrida Menelao, herido de muerte por mi flecha!",
+        "hecho": 40021,
+        "explicacion": "El narrador establece que Minerva desvió la flecha y Menelao solo sufrió un rasguño superficial con sangre, no una herida mortal. La jactancia de Pándaro sobre haber matado a Menelao es una afirmación de personaje que puede ser falsa o exagerada, lo que la excluye de aviso formal, pero contrasta con lo narrado."
+      }
+    ]
+  },
+  "informe": {
+    "avisos": [],
+    "notas": [
+      {
+        "cita": "¡Ya cayó el Atrida Menelao, herido de muerte por mi flecha!",
+        "hecho": 40021,
+        "texto_hecho": "Pándaro disparó la flecha contra Menelao, pero Minerva la desvió y la dirigió hacia el cinturón y la coraza, de modo que solo le rasguñó la piel y brotó sangre.",
+        "afirmado_por": "narrador",
+        "explicacion": "El narrador establece que Minerva desvió la flecha y Menelao solo sufrió un rasguño superficial con sangre, no una herida mortal. La jactancia de Pándaro sobre haber matado a Menelao es una afirmación de personaje que puede ser falsa o exagerada, lo que la excluye de aviso formal, pero contrasta con lo narrado."
+      }
+    ],
+    "descartados": [],
+    "hechos_omitidos": 162
+  }
+}
