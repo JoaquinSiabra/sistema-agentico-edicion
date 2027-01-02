@@ -1,0 +1,195 @@
+{
+  "descripcion": "Banco nuevo de posición de los hechos en los Cantos V y VI de la Ilíada (Segalá); diseño y umbrales en docs/cantos_v_vi.md. Mismo criterio de acierto que tests/fijos/posiciones/casos.json: algún hecho del canon se solapa con el tramo y comparte al menos el 40 % de las raíces de contenido de la referencia. P19 y P20 son escenas largas. Las referencias son cortas a propósito, para medir la posición y no la redacción: el resultado no es del todo comparable con el de los Cantos I-IV. Escrito a partir del texto y fijado el 2027-01-02, antes de extraer los Cantos V y VI: no se ajusta a los resultados.",
+  "entradas": [
+    {
+      "id": "P01",
+      "tramo": {
+        "orden": 5,
+        "verso": 9,
+        "cita": "se la clavó á aquél en el pecho, entre las tetillas"
+      },
+      "referencia": "Diomedes mató a Fegeo clavándole la lanza en el pecho."
+    },
+    {
+      "id": "P02",
+      "tramo": {
+        "orden": 5,
+        "verso": 290,
+        "cita": "el duro bronce cortó la punta de la lengua"
+      },
+      "referencia": "La lanza de Diomedes atravesó los dientes de Pándaro y le cortó la lengua."
+    },
+    {
+      "id": "P03",
+      "tramo": {
+        "orden": 5,
+        "verso": 318,
+        "cita": "apoderándose de los corceles, de lindas crines, de Eneas"
+      },
+      "referencia": "Esténelo se apoderó de los corceles de Eneas y los entregó a Deípilo para que los llevara a las naves."
+    },
+    {
+      "id": "P04",
+      "tramo": {
+        "orden": 5,
+        "verso": 318,
+        "cita": "la punta atravesó el peplo divino"
+      },
+      "referencia": "Diomedes rasguñó con la pica la mano de Venus."
+    },
+    {
+      "id": "P05",
+      "tramo": {
+        "orden": 5,
+        "verso": 381,
+        "cita": "le tuvieron trece meses atado con fuertes cadenas"
+      },
+      "referencia": "Oto y Efialtes tuvieron a Marte trece meses atado con cadenas en una cárcel de bronce."
+    },
+    {
+      "id": "P06",
+      "tramo": {
+        "orden": 5,
+        "verso": 443,
+        "cita": "Latona y Diana, que se complace en tirar flechas, curaron al héroe"
+      },
+      "referencia": "Apolo llevó a Eneas a su templo de Pérgamo, donde Latona y Diana le curaron."
+    },
+    {
+      "id": "P07",
+      "tramo": {
+        "orden": 5,
+        "verso": 533,
+        "cita": "clavóse en el empeine del guerrero"
+      },
+      "referencia": "Agamenón mató a Deicoonte con un dardo que le atravesó el escudo y el cinturón."
+    },
+    {
+      "id": "P08",
+      "tramo": {
+        "orden": 5,
+        "verso": 655,
+        "cita": "la dañosa punta atravesó el cuello"
+      },
+      "referencia": "Sarpedón mató a Tlepólemo atravesándole el cuello con la lanza."
+    },
+    {
+      "id": "P09",
+      "tramo": {
+        "orden": 5,
+        "verso": 846,
+        "cita": "apuntándola á la ijada del dios"
+      },
+      "referencia": "Diomedes, ayudado por Minerva, hirió a Marte con la pica en la ijada."
+    },
+    {
+      "id": "P10",
+      "tramo": {
+        "orden": 6,
+        "verso": 5,
+        "cita": "alto y valiente Acamante, hijo de Eusoro"
+      },
+      "referencia": "Áyax Telamonio rompió la falange troyana e hirió de muerte al tracio Acamante."
+    },
+    {
+      "id": "P11",
+      "tramo": {
+        "orden": 6,
+        "verso": 12,
+        "cita": "abastado de bienes, moraba en la bien construída Arisbe"
+      },
+      "referencia": "Axilo, rico en bienes, moraba en Arisbe y daba hospitalidad a todos en su casa."
+    },
+    {
+      "id": "P12",
+      "tramo": {
+        "orden": 6,
+        "verso": 61,
+        "cita": "herido en el ijar por el rey Agamenón, cayó de espaldas"
+      },
+      "referencia": "Menelao repelió a Adrasto, y Agamenón le hirió en el ijar."
+    },
+    {
+      "id": "P13",
+      "tramo": {
+        "orden": 6,
+        "verso": 166,
+        "cita": "matara á la ineluctable Quimera"
+      },
+      "referencia": "El rey de Licia ordenó a Belerofonte matar a la Quimera, y él le dio muerte."
+    },
+    {
+      "id": "P14",
+      "tramo": {
+        "orden": 6,
+        "verso": 215,
+        "cita": "el divino Eneo hospedó en su palacio al eximio Belerofonte"
+      },
+      "referencia": "Eneo hospedó a Belerofonte veinte días en su palacio."
+    },
+    {
+      "id": "P15",
+      "tramo": {
+        "orden": 6,
+        "verso": 232,
+        "cita": "permutó sus armas por las de Diomedes Tidida"
+      },
+      "referencia": "Glauco permutó sus armas de oro por las de bronce de Diomedes."
+    },
+    {
+      "id": "P16",
+      "tramo": {
+        "orden": 6,
+        "verso": 311,
+        "cita": "En la cámara halló á Alejandro"
+      },
+      "referencia": "Héctor halló a Alejandro en la cámara, acicalando las armas, y a Helena entre sus esclavas."
+    },
+    {
+      "id": "P17",
+      "tramo": {
+        "orden": 6,
+        "verso": 369,
+        "cita": "mas no encontró á Andrómaca, la de níveos brazos"
+      },
+      "referencia": "Héctor no encontró en el palacio a Andrómaca, que estaba en la torre con el niño."
+    },
+    {
+      "id": "P18",
+      "tramo": {
+        "orden": 6,
+        "verso": 407,
+        "cita": "dió muerte á Eetión, y sin despojarle"
+      },
+      "referencia": "Aquiles mató a Eetión, padre de Andrómaca, cuando tomó Tebas, y quemó el cadáver con sus armas."
+    },
+    {
+      "id": "P19",
+      "desde": {
+        "orden": 5,
+        "verso": 655,
+        "cita": "en el muslo derecho de Sarpedón"
+      },
+      "hasta": {
+        "orden": 5,
+        "verso": 689,
+        "cita": "el soplo del Bóreas le reanimó"
+      },
+      "referencia": "Sarpedón, herido en el muslo por la lanza de Tlepólemo, fue sacado del combate por sus compañeros; Pelagonte le arrancó la lanza."
+    },
+    {
+      "id": "P20",
+      "desde": {
+        "orden": 6,
+        "verso": 297,
+        "cita": "abrióles las puertas del templo Teano"
+      },
+      "hasta": {
+        "orden": 6,
+        "verso": 311,
+        "cita": "pero Palas Minerva no accedió"
+      },
+      "referencia": "Teano puso el peplo sobre las rodillas de Minerva y le rogó por la ciudad, pero la diosa no accedió."
+    }
+  ]
+}
